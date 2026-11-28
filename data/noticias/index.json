@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-28",
- "gerado_em": "2026-11-28T18:17:13Z",
+ "gerado_em": "2026-11-28T19:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -27,11 +27,19 @@
    "ok": true,
    "lidos": 26,
    "aceitos": 16,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
+   "ok": true,
+   "lidos": 10,
+   "aceitos": 7,
+   "possiveis": 0
+  },
+  {
+   "fonte": "Google Notícias",
+   "consulta": "Pazolini governador eleito transição",
    "ok": true,
    "lidos": 9,
    "aceitos": 8,
@@ -39,25 +47,17 @@
   },
   {
    "fonte": "Google Notícias",
-   "consulta": "Pazolini governador eleito transição",
-   "ok": true,
-   "lidos": 8,
-   "aceitos": 7,
-   "possiveis": 0
-  },
-  {
-   "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 22,
-   "aceitos": 3,
+   "lidos": 18,
+   "aceitos": 4,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -65,16 +65,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 5,
+   "lidos": 7,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 3,
+   "lidos": 6,
+   "aceitos": 2,
    "possiveis": 2
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 45,
+   "lidos": 41,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
-   "possiveis": 5
+   "aceitos": 0,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
-   "aceitos": 4,
-   "possiveis": 5
+   "lidos": 31,
+   "aceitos": 2,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 24,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,16 +153,16 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 60,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 100,
-   "aceitos": 0,
+   "lidos": 55,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -194,7 +194,7 @@
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
    "lidos": 19,
-   "aceitos": 12,
+   "aceitos": 14,
    "possiveis": 0
   },
   {
@@ -242,7 +242,7 @@
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -278,22 +278,61 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 356,
-  "excluir": 30,
-  "possivel": 30,
-  "oficial_sem_tema": 1,
-  "veiculo_excluido": 41,
-  "sem_contexto_com_tema": 21,
-  "caixa_alta": 5,
-  "generico_sem_ancora": 1,
-  "veiculo_outra_praca": 16,
-  "outro_estado": 24,
+  "sem_contexto": 339,
+  "excluir": 38,
+  "possivel": 29,
+  "veiculo_excluido": 44,
+  "sem_contexto_com_tema": 23,
+  "generico_sem_ancora": 2,
+  "veiculo_outra_praca": 10,
+  "outro_estado": 27,
+  "caixa_alta": 4,
   "exterior_sem_ancora": 3,
-  "sigla_sem_ancora": 9
+  "sigla_sem_ancora": 10
  },
  "itens": [
+  {
+   "id": "4d7b849b87a2",
+   "titulo": "Banestes: inscrições para concursos de níveis médio e superior seguem até dezembro",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjZtNXh5R3d1SGZMcHZEd3VZNG5Vd1VhN3lTRkZjRklwYTVRX3RubFM4RlRWWGphcjd5RHlaYXlPZUhFUi1nNHlwS3gyakx1YzdEem4yZktmYXMzQVBScmM2R09jekFKUWl4STBYQTZEZ3d1TXV4anNnMkQ5X1drRnoydGtScWlJSTNHNnZqT3hDTEZGZDBIQTNTOGE3a00wdDZ3ZTVhVk5vdzBLTGhJa3ZhWmlzZw?oc=5",
+   "data": "2026-11-28T18:46:16Z",
+   "coletado_em": "2026-11-28T19:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "d4d47f59092f",
+   "titulo": "Pazolini reencontra policiais civis aposentados e recebe homenagem do Sindipol-ES",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVzltSldlUEl0R3NzWnlnb0kxVzFLVEZrQjEtWlVMVE9xdWdOTVpzY0x3RFJJN1hWVkhVdXZvMlFVOWhCT0s3SmJsaFEteU8zcG9GU1M0cElLUFZfbmhXbUlQX2xFcThYZkMxejJqeTRYdWxjeDBmSG45YnFpaUNFSFlzX1kwRW1sY2xhbEZwZHJseEdnSHZiV2Jyei10b2FBcUw4aG0za01PbXd5THExWW85SEg5UEJW?oc=5",
+   "data": "2026-11-28T18:45:00Z",
+   "coletado_em": "2026-11-28T19:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "512328f81934",
+   "titulo": "Novo governo Lula: veja ministros já escolhidos",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ad2htTFdUV29qWkNjcFlfRGdHV2M2Tk1EYVZPdVBkUlBjZWVnMFZKUVp5bFN1YXU0cjdXV0dkTkExc1BGMU0yQWV6XzZvNkg1NXhvSTIya3ZQN3RZa1dhNXBMUFpKMktDcHNjR29sYnRaemtD?oc=5",
+   "data": "2026-11-28T18:32:44Z",
+   "coletado_em": "2026-11-28T19:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
   {
    "id": "8674d8e517cf",
    "titulo": "Governo distribui R$ 1 milhão entre 91 pessoas; veja quem está na lista",
