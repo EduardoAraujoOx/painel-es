@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-28",
- "gerado_em": "2026-11-28T17:33:39Z",
+ "gerado_em": "2026-11-28T18:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,21 +25,13 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 43,
-   "aceitos": 29,
-   "possiveis": 3
+   "lidos": 26,
+   "aceitos": 16,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
-   "ok": true,
-   "lidos": 10,
-   "aceitos": 8,
-   "possiveis": 0
-  },
-  {
-   "fonte": "Google Notícias",
-   "consulta": "Pazolini governador eleito transição",
    "ok": true,
    "lidos": 9,
    "aceitos": 8,
@@ -47,10 +39,18 @@
   },
   {
    "fonte": "Google Notícias",
+   "consulta": "Pazolini governador eleito transição",
+   "ok": true,
+   "lidos": 8,
+   "aceitos": 7,
+   "possiveis": 0
+  },
+  {
+   "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
    "lidos": 22,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 22,
    "aceitos": 0,
    "possiveis": 7
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 48,
+   "lidos": 45,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 1,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,31 +137,31 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 3,
-   "possiveis": 3
+   "lidos": 58,
+   "aceitos": 4,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 28,
+   "lidos": 23,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 31,
    "aceitos": 0,
-   "possiveis": 7
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 100,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 21,
-   "aceitos": 14,
+   "lidos": 19,
+   "aceitos": 12,
    "possiveis": 0
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 0
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -281,19 +280,32 @@
  ],
  "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 339,
+  "sem_contexto": 356,
   "excluir": 30,
-  "possivel": 29,
-  "veiculo_excluido": 47,
-  "caixa_alta": 6,
+  "possivel": 30,
+  "oficial_sem_tema": 1,
+  "veiculo_excluido": 41,
   "sem_contexto_com_tema": 21,
-  "generico_sem_ancora": 2,
-  "veiculo_outra_praca": 10,
-  "outro_estado": 30,
+  "caixa_alta": 5,
+  "generico_sem_ancora": 1,
+  "veiculo_outra_praca": 16,
+  "outro_estado": 24,
   "exterior_sem_ancora": 3,
-  "sigla_sem_ancora": 12
+  "sigla_sem_ancora": 9
  },
  "itens": [
+  {
+   "id": "8674d8e517cf",
+   "titulo": "Governo distribui R$ 1 milhão entre 91 pessoas; veja quem está na lista",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1ZlLWdNQWRlS1l6LVJOMTZFOV9nNWlsZkt0WFJ5R0QyWWlDeERWRWQ0UUJBWnNIbkstc2RuWlJRblhKSzdSY3ZCM2NMX3p4UFdtNmNYOE1JR3dCOVVhVHptV3FpTTNvVkpnS1J0T2wwSlM4UDlTei1CRVBYRzc2TWhYQ3FENDNJRDR0MjBlR2xMMTlXa1A1SGtWRWlDMEh6MFM4Y212cUk2NHhxeE9v?oc=5",
+   "data": "2026-11-28T17:41:00Z",
+   "coletado_em": "2026-11-28T18:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "d95afb7aaa98",
    "titulo": "Detran fecha vias do SAFS e do Autódromo",
