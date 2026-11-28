@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-28",
- "gerado_em": "2026-11-28T15:17:20Z",
+ "gerado_em": "2026-11-28T16:17:12Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 27,
-   "aceitos": 16,
+   "lidos": 44,
+   "aceitos": 30,
    "possiveis": 3
   },
   {
@@ -50,8 +50,8 @@
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
    "lidos": 24,
-   "aceitos": 3,
-   "possiveis": 1
+   "aceitos": 4,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 8,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -81,15 +81,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 38,
    "aceitos": 0,
-   "possiveis": 25
+   "possiveis": 21
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 52,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 1,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,31 +137,31 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 61,
    "aceitos": 4,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 21,
+   "lidos": 26,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 61,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 54,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 8,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -280,20 +280,45 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 374,
-  "excluir": 37,
-  "oficial_sem_tema": 1,
-  "possivel": 46,
-  "veiculo_excluido": 47,
-  "sem_contexto_com_tema": 20,
-  "caixa_alta": 5,
-  "generico_sem_ancora": 1,
-  "veiculo_outra_praca": 17,
+  "sem_contexto": 371,
+  "excluir": 41,
+  "possivel": 42,
+  "veiculo_excluido": 57,
+  "caixa_alta": 6,
+  "sem_contexto_com_tema": 21,
+  "generico_sem_ancora": 2,
+  "veiculo_outra_praca": 16,
   "exterior_sem_ancora": 4,
-  "outro_estado": 23,
-  "sigla_sem_ancora": 8
+  "outro_estado": 31,
+  "sigla_sem_ancora": 12
  },
  "itens": [
+  {
+   "id": "d58e2616bf24",
+   "titulo": "Governo planeja criar \"Ponte Bahia-Espírito Santo\"",
+   "veiculo": "Portal Salvador FM",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT28xRDlieW9qVHh3YS1Jd2ctcG81bHFJZXF1NnpDd1dVWnVNenRHWVRYd1lNalhQUmN1aHBTd1pWRTJTWEI4N01HaWNVRVJxWDZpc3QtZkk2WlJraHNpTGM5YjhEX1ozQU91aTYzc282TGNZVngxUHkwTWx1ZUxlRkNOamlob3pYR3dXdExMY3dwYjNMWnc?oc=5",
+   "data": "2026-11-28T15:42:41Z",
+   "coletado_em": "2026-11-28T16:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "bd800f9d32fe",
+   "titulo": "Governo da Bahia prepara licitação de ponte de R$ 22,5 milhões para conectar estado ao Espírito Santo",
+   "veiculo": "deolhonacidade.net",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU1lyX21CaVRuUkN0Qy1QeHB6VVhDNGVfRGMydDdXSHJ2cjFjZWtDTkZvcGtGaDByQVA3aTlkQjVoNWplZUYtcDA2UlhBSnZDSVNNd01IVEFQbTFXNkpSNnFCbWJlU0ZUVkd2ZWtPc2N4ZEJ1ek9IamczZGNRa3lGdl9wVHFyb3BpS253MDUzMVFGVGtTV1FKX29hTEtLcm1qT09fZkdQLXpkTFJydzREWE04Nm9nUWs1SENlRnBjMFVvS0EzVEhtcEMwcw?oc=5",
+   "data": "2026-11-28T15:25:33Z",
+   "coletado_em": "2026-11-28T16:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
   {
    "id": "c4bf7dec47af",
    "titulo": "Conheça Danielle Calazans, primeira mulher escolhida para comandar o Banestes",
@@ -419,6 +444,18 @@
    ]
   },
   {
+   "id": "078fbcbba7c9",
+   "titulo": "Jerônimo Monteiro: álbum do governo (reedição)",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOai1rM0NpNE13SkEyTnZlSnRkWHU4VzNwcF9ISzVVdFZXVnZlWWNteWFJNl9rX2lNNnNzOGFmVlhYWjZOS1lCUHJJX2U3eEhLYjh3cEpfelNjWmxLWU1zbWtFeTRzRjFZbzF0MFVZMWJscDR0eFpWd3R0S2w0TERqdUh0a2pZZ0VDcEJBU2owZVU?oc=5",
+   "data": "2026-11-28T05:26:58Z",
+   "coletado_em": "2026-11-28T16:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "049b58b7e143",
    "titulo": "Vitória: gastos da prefeitura, emendas e notícias",
    "veiculo": "Século Diário",
@@ -455,12 +492,48 @@
    "temas": []
   },
   {
+   "id": "b5ecf35dde3b",
+   "titulo": "Pedro Canário: gastos da prefeitura, emendas e notícias",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wS1ZQMnY2QzhsMHVLRllYMmpadjdINHlSX2dCT21LZ3hOOExrQ2VEVll2VTBjc1Z5V0ZaOEpwZE9FRWxTaUJGNWx1aEFMVDhNNm82aUpFZ1l1RTZ4a1pnTENtcw?oc=5",
+   "data": "2026-11-28T04:05:23Z",
+   "coletado_em": "2026-11-28T16:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "75d8ef807fee",
+   "titulo": "Pinheiros: gastos da prefeitura, emendas e notícias",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Fc3JPR0tGMi11QjlrOXo4X1NaYWtMUHhURV9lc1h1Y3Q0OXJWVXFTSFl6Y1I1UDlMbkVyTVBudGhab19aMzV6cGdlM2VsOG80eDZINS1GUnJhUlpOMlE?oc=5",
+   "data": "2026-11-28T03:46:39Z",
+   "coletado_em": "2026-11-28T16:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "c923e470f177",
    "titulo": "Vila Velha: gastos da prefeitura, emendas e notícias",
    "veiculo": "Século Diário",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oUWFpblhVbllyYm55ck1uXzA5ajQ5b1NEVFl3TXhzYXJ0WjF0OWJSSS01V2Q5WW10c0M1eDlqcDl5MEZaTmw4SVJ5MXppejR3ME5STnlOdXNIMjB4SEtB?oc=5",
    "data": "2026-11-28T03:45:48Z",
    "coletado_em": "2026-11-28T15:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "a3701879e90f",
+   "titulo": "Linhares: gastos da prefeitura, emendas e notícias",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2aFp5ZTlrS2lqaG14My1NYURSOWhGSG80SVBSaU5NOHNKS0F5dGw4bHVhOGxNSE91cF8wQU1kY0lIN0J0ZW42bHlpeVhLVUVhV04wbm9TTWwtSVZ4?oc=5",
+   "data": "2026-11-28T03:45:10Z",
+   "coletado_em": "2026-11-28T16:17:12Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
@@ -485,6 +558,18 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BUDJKczFZc3dIZGhzZGw2djhfSGUwWVVrcEt5SWZBeVFiZHlIekx3OHRPb0xyTXloYmVLN3VLTjVLMEw4QjhKWHV3ak9PeVk4dW1kTE9LLTZMenFOZFBhVTdKN0NSbUE?oc=5",
    "data": "2026-11-28T03:42:34Z",
    "coletado_em": "2026-11-28T15:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "956ffe3775ca",
+   "titulo": "Jerônimo Monteiro: gastos da prefeitura, emendas e notícias",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYNkZiRl9wZlFiVTYtTzdEWG9BMHVhdk0yY3hyREw3YkFFanVJM0tyOU5OWWctR1hDQlBOUUhOcm0zZUVkZFMwWkhSeHNBTDUzSW1BWGFtRjBrUWFfTzFwMVdCZVBieGdZ?oc=5",
+   "data": "2026-11-28T03:42:16Z",
+   "coletado_em": "2026-11-28T16:17:12Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
@@ -527,12 +612,36 @@
    "temas": []
   },
   {
+   "id": "f2cac7ed93b4",
+   "titulo": "Conceição da Barra: gastos da prefeitura, emendas e notícias",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YUzY3a2RKazBMYUhTZU1tdHgzYy1VWU9yeEViTElxU2lITWJIRUJSWDFNb3VXa2lVS3o2ZTJmdmFWTEY5QmJ4Q2pXM05vNXAxME43eDdKNzlFbDNEZnREMjJrLTN4a1A1UEE?oc=5",
+   "data": "2026-11-28T03:40:01Z",
+   "coletado_em": "2026-11-28T16:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "5c8c258b34df",
    "titulo": "Pancas: gastos da prefeitura, emendas e notícias",
    "veiculo": "Século Diário",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lbGtqc0N0T25uaVVBSmJ3NnJsUTdVTTZESVJYUXl3TmtxU1o5NHRVcTJfdC1oeWVfNXowQXpHY09LaUR3Sk1XZWl1VExIclhOTEZIMVlWTnVwQQ?oc=5",
    "data": "2026-11-28T03:39:43Z",
    "coletado_em": "2026-11-28T15:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "ebd0014c76bf",
+   "titulo": "Mucurici: gastos da prefeitura, emendas e notícias",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtSTJPS2c4bXcwSEN3WTFpOFlyU3pmSmVHZl9jX1Yydlh1SFFBUEQwTnRhVGxsTU85R0ZwYzBWMUxVRWphaGt1R3ZwdU9mWi1Fa1V5S0Znc190WjZU?oc=5",
+   "data": "2026-11-28T03:39:06Z",
+   "coletado_em": "2026-11-28T16:17:12Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
@@ -593,6 +702,18 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxSEtFTmdWYVNtaTAxTjM5eUJIWTBiVWNETE4wVE5GUFFLeVRMRGJXdkY0b1E0bzRfSnIzYXFVSmk0UFIzSXZXd2RWYjBmTl92aXJzMnN2VHVka3c?oc=5",
    "data": "2026-11-28T03:35:54Z",
    "coletado_em": "2026-11-28T15:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "b0364bdf80f6",
+   "titulo": "Nova Venécia: gastos da prefeitura, emendas e notícias",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JenJYcG5aNWx5MUdPZEFoT0FkRHNJdFVoSUM3Q0I0cGJHQjBvaDhDTkoxd3hxY1kyM2FYMjRQd005bVdwRkJBOF9xWlFwc1d3OFRWNFBTaWpaQVJPYVFNSlRB?oc=5",
+   "data": "2026-11-28T03:35:35Z",
+   "coletado_em": "2026-11-28T16:17:12Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
@@ -683,6 +804,18 @@
    "temas": []
   },
   {
+   "id": "a7f6a21be5a4",
+   "titulo": "Baixo Guandu: gastos da prefeitura, emendas e notícias",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QRGV2NkVPTFpwU0p5dVNZRUZOUk5NZFVJQkpQY3NjQWtlYjFqdHdyOEFnRC1fRDZPdWZYYkZ6Z2VnTTVILTJlbnpNRXh5SUdHWURyM3N5c0Y1WDNiTC1SWmln?oc=5",
+   "data": "2026-11-28T03:09:54Z",
+   "coletado_em": "2026-11-28T16:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "a0c383a3f297",
    "titulo": "Marechal Floriano: gastos da prefeitura, emendas e notícias",
    "veiculo": "Século Diário",
@@ -743,6 +876,18 @@
    "temas": [
     "financas"
    ]
+  },
+  {
+   "id": "62830a66d1fb",
+   "titulo": "Governador Lindenberg: gastos da prefeitura, emendas e notícias",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvVGtEVlgyeUFWR09YR1dUOVFiSmxFMkpjNEdwQVNLYWYtWWVCVzloMDRXT3FiYVZTRGdkQ2NjUTlQdldFNE5pYVJQc0NCMC1jdWpNOF9YaUZnWHJucU5GUnFHVnRIbmctQTVlYzd3?oc=5",
+   "data": "2026-11-28T01:14:44Z",
+   "coletado_em": "2026-11-28T16:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "9d1d74bbdd0b",
@@ -871,6 +1016,30 @@
    "temas": [
     "financas"
    ]
+  },
+  {
+   "id": "ae3fe91292f8",
+   "titulo": "ÁUDIO: Secti e Sebrae selecionam 120 startups baianas para participar do BTX 2026",
+   "veiculo": "Ba.Gov",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQelEzSzZmTGFLX2hvV2JSeExBWmlQQk02QTJFTDNTb0Y1ZHBIV1ZuMk5CNFZGRS04NzFsOUZOM0w5WFpFdWdEVUFSTG5ua2JnN1pjSDlVX0NkSnlWVjJuVDBoSkhTbC1uS0Z6emZyN3dLR18zMUNqdUdKN1VzTVRBekt1VFdmNjA1OFo0X244RVlWSjZZWTVVbjl2MlhmTkstOGVKT0IyRHk3Zjk2R01aQjVfUW5WZUtsR3o2SEdKRWdYcXZTV083TllwLXhfZw?oc=5",
+   "data": "2026-11-27T22:11:59Z",
+   "coletado_em": "2026-11-28T16:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "d81bcba6cc8d",
+   "titulo": "Secti e SEC lançam 5ª edição da Revista Bahia Faz Ciência com pesquisas desenvolvidas por jovens baianos",
+   "veiculo": "Ba.Gov",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSjNYWmhBTlo3MDdaSXlZQWdGcTRWVHRjcjRVdDFzYmlmX28tWkNmVU1NX0paSy1rS205TE5IODE3TDBJRmVKVndRNjA1MlYxTjhnN0RvZnNnMm5DcThEczVyUTloNW1BTDk2R0dfZmhCV0ZVUkJhVmVlM05tWEZWSk5zeGhEc0ZqazBlVHJ1YTNYcGMzZk5rZDhYQUhpbVlrTTF3d2lvNWhqM2VIYVZ4TWNJbTVadFB4dEd6dDZR?oc=5",
+   "data": "2026-11-27T21:49:04Z",
+   "coletado_em": "2026-11-28T16:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "e0ced412d633",
