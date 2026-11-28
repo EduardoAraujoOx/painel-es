@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-28",
- "gerado_em": "2026-11-28T20:17:14Z",
+ "gerado_em": "2026-11-28T21:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,17 +25,17 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 24,
-   "aceitos": 12,
-   "possiveis": 4
+   "lidos": 37,
+   "aceitos": 21,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 7,
-   "possiveis": 0
+   "lidos": 8,
+   "aceitos": 6,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 18,
-   "aceitos": 3,
-   "possiveis": 2
+   "lidos": 16,
+   "aceitos": 2,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -65,9 +65,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 3,
-   "possiveis": 1
+   "lidos": 8,
+   "aceitos": 2,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -81,15 +81,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 100,
    "aceitos": 1,
-   "possiveis": 7
+   "possiveis": 17
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 41,
+   "lidos": 39,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 59,
    "aceitos": 2,
    "possiveis": 6
   },
@@ -145,15 +145,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 26,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 29,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 9,
+   "lidos": 7,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -201,7 +201,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 1,
+   "lidos": 0,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 1,
    "possiveis": 2
   },
   {
@@ -275,26 +275,38 @@
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   }
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 321,
-  "excluir": 31,
-  "oficial_sem_tema": 1,
-  "possivel": 28,
-  "veiculo_excluido": 43,
-  "sem_contexto_com_tema": 22,
-  "generico_sem_ancora": 1,
-  "veiculo_outra_praca": 15,
+  "sem_contexto": 392,
+  "excluir": 29,
+  "possivel": 38,
+  "veiculo_excluido": 44,
+  "sem_contexto_com_tema": 20,
+  "veiculo_outra_praca": 18,
   "exterior_sem_ancora": 4,
   "caixa_alta": 3,
-  "outro_estado": 21,
-  "sigla_sem_ancora": 11
+  "outro_estado": 19,
+  "sigla_sem_ancora": 13
  },
  "itens": [
+  {
+   "id": "4a80101cf46d",
+   "titulo": "Reforma Tributária será destaque em encontro da avicultura capixaba",
+   "veiculo": "Conexão Safra",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZmtCeUY5aGdsR3YxdUpZSi1iejJKc3YxSGltTGUzQ0hfaDVTb1BHb1RwRks2SW9ZdjlFM2JMOHFWNTJYYlVfTGZMU1hBejZ4SVRoTnl5M1ZVZm5QajdKc21IUy1YMzNVVFNGR3E3NUdUQWRQMGZoZkh3UUdRZ1p6WWU4bDVVa2N3RkF6V2xlamt1N3JGN0dNQzJicjRXZHpOS0JZ?oc=5",
+   "data": "2026-11-28T20:37:19Z",
+   "coletado_em": "2026-11-28T21:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "865a870cba15",
    "titulo": "Juiz de Cuiabá absolve ex-adjunto da Sefaz e advogada em ação sobre suposto desvio de R$ 12 milhões",
@@ -424,6 +436,20 @@
    ]
   },
   {
+   "id": "95e38dcc24dd",
+   "titulo": "Código Tributário Nacional",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zeGhlRlpYanZoT0d6NF9Mc2l5cTR0VWFVSk1na0hXVlB2bzFDeVZ3TmlFOFpNR3B6N0UwS21IZVNsTmE5RGpjaVFSbERkd0hjN1NJVGE4dXRycFhGTEdaUnJBRUJyX1RON2JZbFY5WThMLVRERmxLTU1n?oc=5",
+   "data": "2026-11-28T14:27:10Z",
+   "coletado_em": "2026-11-28T21:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
    "id": "c4bf7dec47af",
    "titulo": "Conheça Danielle Calazans, primeira mulher escolhida para comandar o Banestes",
    "veiculo": "portal jornal do norte",
@@ -534,6 +560,34 @@
    ]
   },
   {
+   "id": "f2e3c114ff39",
+   "titulo": "Regime Jurídico dos Servidores Públicos Civis da União",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYi04MDI5N2pzRzlxRm5uWndXSlgzUHNYZ0tFZlNDVUJIVmg4YXFTOXp2UjNHZDJfNG04clJUSzZnS0d4emVXOUpIY3M4elpYOXAySk5pVkRYaksxMG4zdWdjSXg5OENKWE5MZEo1RnJKeHpzaEdWZ2xmb1R4LTg5YkxmYUlzSGJSRTRwM0VKejhWV25YTWxId1dZV1d5SVk?oc=5",
+   "data": "2026-11-28T06:47:59Z",
+   "coletado_em": "2026-11-28T21:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "013cb315d1d3",
+   "titulo": "Lei de Licitações e Contratos Administrativos",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWm5Ma0ZjYmRzR05OV2x4SUV1OWVoLU13ZzVvUVNiXzAtd1kxSnFlVkdHQ2twYlZMRkw5UTQ3V0NfOGtTand4TGJVcG1FbzhPaDZMOHRMVUFLZ1NnYkVaR2VyUnZIRHdmelJucXlDOGdsYjkzbFdmYXpuWVlMR3VXY2sxVld3WmJKSTJhVXFGbVJzX1U?oc=5",
+   "data": "2026-11-28T06:21:33Z",
+   "coletado_em": "2026-11-28T21:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
    "id": "343689c4f5df",
    "titulo": "O que pensa Pazolini sobre a escolha de Lula para o Ministério da Fazenda",
    "veiculo": "A Gazeta",
@@ -560,6 +614,34 @@
    "temas": []
   },
   {
+   "id": "f68e8ee5870e",
+   "titulo": "Lei de Improbidade Administrativa",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcl80NVJweDhrbGJiV0xCMi1ncjRoQ2F1NkdIVWZFTTI2Z2U2am9kSlhUTnRuZkU4OC1jX0hELXFVOTNxN2JXNHBveG5vZnZHbmxoVU1mMGJ3d3dhTThrV09Cb0s0czJBaUpYeWRBeHN2Ql9RTVNaNXY3ZUpwVUJVVnYyZw?oc=5",
+   "data": "2026-11-28T05:26:36Z",
+   "coletado_em": "2026-11-28T21:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "7916d0886ed9",
+   "titulo": "Lei de Responsabilidade Fiscal",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxbWZTNGJkOE9Balc2VEtGZTRHdjkycXdlcEVvUmFzaWFuTW9zaEY4UWtJODdZdjZrNzhTYkRzV2dPdlowb1g5WjRrS3JFZjlzSDgtMDlnNE5IWkNPdFpMWUx0Smo2X0xGMTRYbC1NSW9KbUJTOHUxWTZyM19mQ1U?oc=5",
+   "data": "2026-11-28T05:06:10Z",
+   "coletado_em": "2026-11-28T21:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
    "id": "0fb5bdd273e3",
    "titulo": "História do Estado do Espírito Santo",
    "veiculo": "Século Diário",
@@ -578,6 +660,18 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82V3F2a1dJc3p0VWVNQkt2VmRpRWg3cDZSbl92eVUwM0JTczc3aTJqWC1nTjVPOElYUjhHSVh2cFJmUlk4TnhlLXA0YUhKZXkwbU5VWWk0R09IN0E?oc=5",
    "data": "2026-11-28T04:47:03Z",
    "coletado_em": "2026-11-28T15:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "f34d26da26ba",
+   "titulo": "Alto Rio Novo: gastos da prefeitura, emendas e notícias",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4cE81SmNGdno1Ym9FZ0JuMTR5SU9pd3RnbVRwNk4wOEhQRUZ6dzVHRW5WMm5NcVBCdU5fMUkxVDJHaWZuYWpWbzZzRWdyaloyX1k4MU11TmpIa3J6bEtuT0lnSQ?oc=5",
+   "data": "2026-11-28T04:46:25Z",
+   "coletado_em": "2026-11-28T21:17:14Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
@@ -662,6 +756,18 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50Rm1GV1NVTlVsbG9zbDAyLWVNMEpEWnBuQWJzWWtkbTZSbTJqaWNkZTdlN3hET0ZoYS01ZjBzeHRKNC0ySHFRbE5MaDUtZjAyMVNvRjlZSU0xMi1wTFNfcWhubEU?oc=5",
    "data": "2026-11-28T03:44:34Z",
    "coletado_em": "2026-11-28T15:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "e6182789da46",
+   "titulo": "Marataízes: gastos da prefeitura, emendas e notícias",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NTVRpc283WDVfdVNWSk5jOUlHeFNoeXJqb3U3dGNzTkROWkFITE0tOTNjMUZpVXdVU3k0cVJSdmxFRzlHODk4QTZ0WDdobV9fZE50UWZuLUFULXJQZU1R?oc=5",
+   "data": "2026-11-28T03:43:44Z",
+   "coletado_em": "2026-11-28T21:17:14Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
@@ -896,6 +1002,18 @@
    "temas": []
   },
   {
+   "id": "0f99cc7c3f0f",
+   "titulo": "Vila Pavão: gastos da prefeitura, emendas e notícias",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tTmlhWnlOWUJaZXVaSGRyajNlcnpiUU02ZVJyekZCQzZ5T19HRjNXZHZ3T1hpS1YzUzBoWXdjZXozUEhfNmEtZEhhdmlVRVNNdkJ1UmxCWnQ2LWlyXzhr?oc=5",
+   "data": "2026-11-28T03:32:11Z",
+   "coletado_em": "2026-11-28T21:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "93e9e03d621b",
    "titulo": "Brejetuba: gastos da prefeitura, emendas e notícias",
    "veiculo": "Século Diário",
@@ -950,6 +1068,18 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rLUNxV1h3Wm5mU2pDSVk1Y3Z5S0R2N0syTjZ5TlNyaWFsZl9YOURreEliZ1VPRFN0OWtLdEVmV08tcUdxc215RkQ5Qm0wR0I5dGVFVFJtS2VXMTVjSklCOA?oc=5",
    "data": "2026-11-28T03:09:50Z",
    "coletado_em": "2026-11-28T15:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "ed7a1e87d69a",
+   "titulo": "Fundão: gastos da prefeitura, emendas e notícias",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44MzdnVWlzWThxWHJhQUhZell5eFk2NjJhWTEzTHMtUGtSNkJBQ0xvUU9PUkFOUkplZG5sQ0ozR01GY2NYT2VET0JqbEJTaS1CeWlqVTA0RS1iQQ?oc=5",
+   "data": "2026-11-28T02:14:20Z",
+   "coletado_em": "2026-11-28T21:17:14Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
@@ -1896,7 +2026,12 @@
    "url": "https://www.folhavitoria.com.br/politica/pazolini-anuncia-denis-prates-como-novo-controlador-geral-do-es/",
    "data": "2026-11-26T20:17:37Z",
    "coletado_em": "2026-11-26T21:17:13Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT1pBMjBrVU90LThHR0MyTWVZSVBhU19faW1BTVlLbkZXN2hkMjZjT19vY0RLbzczdUd6SEhGa3ZXc3QwbWZwZmNsaGdzSzVPRV9CUG5vMDN3UFpYTFROUHFpVzc1ZUJER3JmU1doZFJQTWRVa19sUVNqTllWNDNLMHJkUXpHOVRvaHlEbDJ1NEF6ZDdnZlR4SE9Ycm5fVTlf?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
