@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-28",
- "gerado_em": "2026-11-28T16:17:12Z",
+ "gerado_em": "2026-11-28T17:33:39Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 44,
-   "aceitos": 30,
+   "lidos": 43,
+   "aceitos": 29,
    "possiveis": 3
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 24,
+   "lidos": 22,
    "aceitos": 4,
    "possiveis": 2
   },
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 8,
+   "lidos": 7,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -81,15 +81,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 38,
+   "lidos": 24,
    "aceitos": 0,
-   "possiveis": 21
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 48,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
-   "aceitos": 4,
-   "possiveis": 4
+   "lidos": 31,
+   "aceitos": 3,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 28,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
-   "aceitos": 1,
-   "possiveis": 6
+   "lidos": 62,
+   "aceitos": 0,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 1,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,21 +279,33 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 371,
-  "excluir": 41,
-  "possivel": 42,
-  "veiculo_excluido": 57,
+  "sem_contexto": 339,
+  "excluir": 30,
+  "possivel": 29,
+  "veiculo_excluido": 47,
   "caixa_alta": 6,
   "sem_contexto_com_tema": 21,
   "generico_sem_ancora": 2,
-  "veiculo_outra_praca": 16,
-  "exterior_sem_ancora": 4,
-  "outro_estado": 31,
+  "veiculo_outra_praca": 10,
+  "outro_estado": 30,
+  "exterior_sem_ancora": 3,
   "sigla_sem_ancora": 12
  },
  "itens": [
+  {
+   "id": "d95afb7aaa98",
+   "titulo": "Detran fecha vias do SAFS e do Autódromo",
+   "veiculo": "DF Soberano",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmcwQmNLYkpJVXNlUTVTQkdYRGRxWjU2aXJCSHdiSjJiSjZaOGNmT1FFX1pMempjal8wOWlCbkZMYkh2b1pLSmU1UjdqUjRvSEF3Qkx0Yi1HTWhTV0swdWdrUTU0MGcwT3VsemtEMTRtbllVbWJWSmlBTmhKUllWaW12UG5QSXFYakRvZVZxX3c5Q0Y3OU5sNVByYVlkZGVOcU9LSVhGLXU0TzA?oc=5",
+   "data": "2026-11-28T16:25:00Z",
+   "coletado_em": "2026-11-28T17:33:39Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "d58e2616bf24",
    "titulo": "Governo planeja criar \"Ponte Bahia-Espírito Santo\"",
@@ -300,6 +313,18 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT28xRDlieW9qVHh3YS1Jd2ctcG81bHFJZXF1NnpDd1dVWnVNenRHWVRYd1lNalhQUmN1aHBTd1pWRTJTWEI4N01HaWNVRVJxWDZpc3QtZkk2WlJraHNpTGM5YjhEX1ozQU91aTYzc282TGNZVngxUHkwTWx1ZUxlRkNOamlob3pYR3dXdExMY3dwYjNMWnc?oc=5",
    "data": "2026-11-28T15:42:41Z",
    "coletado_em": "2026-11-28T16:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "9a05fb87b909",
+   "titulo": "Credenciamento de clínicas médicas e psicológicas do Detran de Mato Grosso cresce mais de 250% e ch…",
+   "veiculo": "CenárioMT",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM1o3SVpFOWJHUUdZLXJDRkZRYkFVa0s2NEJlZml4d094d0tPMGtWUEdIWVNqN3pxM2ZrNTFSUHkwd29OTFh0R205SVl1RkNETHE4VDdvX2RfalFzMmczWEFYTktnWE9rZWxOQW1fb1dNU3EtZGtHekFEeEZzbk9sWFVCQUVOWjhPTGNyNi1zeDRQeGRFSUtDUm1Ja0x0UU0?oc=5",
+   "data": "2026-11-28T15:38:13Z",
+   "coletado_em": "2026-11-28T17:33:39Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
