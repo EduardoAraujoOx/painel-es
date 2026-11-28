@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-28",
- "gerado_em": "2026-11-28T22:17:15Z",
+ "gerado_em": "2026-11-28T23:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,24 +18,24 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 9,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 35,
-   "aceitos": 20,
-   "possiveis": 2
+   "lidos": 21,
+   "aceitos": 9,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 6,
-   "possiveis": 1
+   "lidos": 7,
+   "aceitos": 5,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 16,
+   "lidos": 17,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -65,15 +65,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 2,
-   "possiveis": 2
+   "lidos": 9,
+   "aceitos": 3,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -81,17 +81,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 23,
-   "aceitos": 1,
+   "lidos": 22,
+   "aceitos": 0,
    "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 39,
-   "aceitos": 2,
-   "possiveis": 1
+   "lidos": 37,
+   "aceitos": 1,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
-   "aceitos": 2,
-   "possiveis": 7
+   "lidos": 31,
+   "aceitos": 0,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 59,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 7,
+   "lidos": 6,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 8,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Folha Vitória",
@@ -227,23 +227,22 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -252,7 +251,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 4,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "A Gazeta",
@@ -279,20 +278,46 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 323,
-  "excluir": 27,
-  "possivel": 29,
-  "veiculo_excluido": 44,
-  "sem_contexto_com_tema": 20,
-  "veiculo_outra_praca": 17,
+  "sem_contexto": 345,
+  "excluir": 32,
+  "oficial_sem_tema": 1,
+  "possivel": 27,
+  "veiculo_excluido": 45,
+  "sem_contexto_com_tema": 22,
+  "veiculo_outra_praca": 12,
   "exterior_sem_ancora": 4,
-  "caixa_alta": 3,
-  "outro_estado": 20,
-  "sigla_sem_ancora": 13
+  "caixa_alta": 4,
+  "outro_estado": 26,
+  "sigla_sem_ancora": 14,
+  "generico_sem_ancora": 1
  },
  "itens": [
+  {
+   "id": "b3dbbe66ea57",
+   "titulo": "Netanyahu propõe governo rotativo com Eisenkot de primeiro-ministro no início",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/netanyahu-propoe-governo-rotativo-com-eisenkot-de-primeiro-ministro-no-inicio-1126",
+   "data": "2026-11-28T22:35:43Z",
+   "coletado_em": "2026-11-28T23:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "4b3efaa5e369",
+   "titulo": "Etapa do Circuito Estadual de Tênis de Mesa movimenta cerca de 100 atletas em Cariacica",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/esportes/2026/11/etapa-do-circuito-estadual-de-tenis-de-mesa-movimenta-cerca-de-100-atletas-em-cariacica/",
+   "data": "2026-11-28T21:53:32Z",
+   "coletado_em": "2026-11-28T23:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "3a6e975f7bee",
    "titulo": "Crianças de 6 anos poderão acumular até R$ 344 mil para aposentadoria com ajuda do governo neste país",
@@ -322,6 +347,20 @@
    ]
   },
   {
+   "id": "bd05bf1a1184",
+   "titulo": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/seguranca/justica/2026/11/stf-dino-emendas-flavio/",
+   "data": "2026-11-28T20:50:20Z",
+   "coletado_em": "2026-11-28T23:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
    "id": "4a80101cf46d",
    "titulo": "Reforma Tributária será destaque em encontro da avicultura capixaba",
    "veiculo": "Conexão Safra",
@@ -333,6 +372,20 @@
    "triagem": 9,
    "temas": [
     "financas"
+   ]
+  },
+  {
+   "id": "f5d6f5a73c42",
+   "titulo": "“Achei que, com amor, poderia mudar”, diz servidora torturada e resgatada em cárcere privado no ES",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/seguranca/policia/2026/11/amor-servidora-carcere-es/",
+   "data": "2026-11-28T20:05:47Z",
+   "coletado_em": "2026-11-28T23:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
    ]
   },
   {
@@ -1753,6 +1806,18 @@
    "temas": [
     "contratos"
    ]
+  },
+  {
+   "id": "4800d2882493",
+   "titulo": "Bebê recém-nascido fica sem respirar e é salvo por agentes do Detran em Caruaru",
+   "veiculo": "Blog do Bruno Muniz",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOME9FUjJjRmZiXzlmLXdwQXZUbmg1MkoxN1l2R3ZOQmtkc0FNX0xvRnJKMDR2aFo3dEw1RDZ1ZXV0QTJMZXdvT1lYQUxaU0Itb3phOXR0QmZsNFZVN25JX3FiNFNpdUtZbElrSGZuRzVvLXZ3elY0SU5yRE90RGIzRlEwX01kelZCbXhRNFp4cTM?oc=5",
+   "data": "2026-11-27T11:14:00Z",
+   "coletado_em": "2026-11-28T23:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "700dda7fb1be",
