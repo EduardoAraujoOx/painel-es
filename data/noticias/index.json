@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-29",
- "gerado_em": "2026-11-29T12:17:14Z",
+ "gerado_em": "2026-11-29T14:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,15 +18,15 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 9,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 33,
-   "aceitos": 16,
+   "lidos": 32,
+   "aceitos": 15,
    "possiveis": 2
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 14,
+   "lidos": 13,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -83,13 +83,13 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 2,
-   "possiveis": 8
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 22,
+   "lidos": 18,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 0,
-   "possiveis": 5
+   "aceitos": 1,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -137,25 +137,25 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
-   "aceitos": 1,
-   "possiveis": 7
+   "lidos": 31,
+   "aceitos": 0,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 18,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 27,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 10,
+   "aceitos": 9,
    "possiveis": 6
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -279,21 +278,35 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 376,
-  "excluir": 28,
-  "possivel": 27,
-  "veiculo_excluido": 41,
-  "generico_sem_ancora": 3,
-  "veiculo_outra_praca": 20,
-  "sem_contexto_com_tema": 21,
+  "sem_contexto": 383,
+  "excluir": 23,
+  "possivel": 31,
+  "veiculo_excluido": 29,
+  "generico_sem_ancora": 1,
+  "veiculo_outra_praca": 12,
+  "sem_contexto_com_tema": 18,
   "exterior_sem_ancora": 3,
-  "caixa_alta": 4,
-  "outro_estado": 30,
-  "sigla_sem_ancora": 13
+  "caixa_alta": 2,
+  "outro_estado": 20,
+  "sigla_sem_ancora": 7
  },
  "itens": [
+  {
+   "id": "e1d5827af0dc",
+   "titulo": "Assembleia Legislativa: termômetro para Mesa Diretora",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNekZBaHJfMHFtaHpZZ3F2Sy1jdjRLcEk4M29HMXFfTUV0UkRjdVdlQ1pEOFhEa2hEbDZkZWJ2M1dqSmREQ1E3Z3RCX0lsZFlMdTE5SWZXZmtSMU5wR0pxWDQwYXlTLTNILVhRV3ZNZ0pNMU50VDNIdUs2MU1GNFJvWGRGWHJ6bVVOWHdvRzhRdWtrUXJ4QUFxOURqODVRMUcyUnA3Zlo5ZTM?oc=5",
+   "data": "2026-11-29T13:37:42Z",
+   "coletado_em": "2026-11-29T14:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
   {
    "id": "0d13588704d7",
    "titulo": "Peter Costa: Um prefeito, agora deputado, forjado pelas águas",
