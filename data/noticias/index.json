@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-29",
- "gerado_em": "2026-11-29T20:17:13Z",
+ "gerado_em": "2026-11-29T21:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,24 +25,24 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 30,
-   "aceitos": 11,
+   "lidos": 28,
+   "aceitos": 9,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 5,
+   "lidos": 4,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 7,
+   "lidos": 7,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -65,16 +65,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 2,
+   "lidos": 3,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 3,
+   "lidos": 3,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -89,15 +89,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 83,
+   "lidos": 90,
    "aceitos": 1,
    "possiveis": 5
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,23 +137,23 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 28,
+   "lidos": 39,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 19,
+   "lidos": 17,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 26,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -178,7 +178,7 @@
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
    "lidos": 3,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 7,
+   "lidos": 10,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 4
   },
   {
@@ -226,17 +226,16 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -251,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
@@ -259,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -275,25 +274,39 @@
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   }
  ],
  "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 336,
-  "excluir": 17,
-  "possivel": 24,
-  "generico_sem_ancora": 1,
-  "veiculo_outra_praca": 10,
-  "veiculo_excluido": 27,
-  "sem_contexto_com_tema": 7,
-  "exterior_sem_ancora": 4,
-  "caixa_alta": 3,
+  "sem_contexto": 372,
+  "excluir": 21,
+  "veiculo_outra_praca": 8,
+  "possivel": 27,
+  "generico_sem_ancora": 2,
+  "veiculo_excluido": 28,
+  "sem_contexto_com_tema": 9,
+  "exterior_sem_ancora": 3,
+  "caixa_alta": 2,
   "outro_estado": 18,
-  "sigla_sem_ancora": 9
+  "sigla_sem_ancora": 11
  },
  "itens": [
+  {
+   "id": "656f87864c93",
+   "titulo": "Trabuco na Fazenda: veja como novo ministro poderá impactar juros, aposentadorias e empregos",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU0RQVVBic2lINGJZU1VUelpUSDZIQ1Qxc2tiYzJEVllCTnJ0YUhfZGMxQUpvUmh6VGExVDlBZ01BdEhRSF9iWkd6UUc0X1RobVJRQzdUaXJLQWF3dEpjLVZhQkJDcTc4SC0yWWx2TEh1aUZ6RXZQVk1YTGZZYW5Bc1RB?oc=5",
+   "data": "2026-11-29T20:57:39Z",
+   "coletado_em": "2026-11-29T21:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "910c3104ccbe",
    "titulo": "MEI pode fazer concurso público? Veja quando CNPJ pode impedir posse",
