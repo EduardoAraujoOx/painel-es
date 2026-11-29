@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-29",
- "gerado_em": "2026-11-29T16:17:13Z",
+ "gerado_em": "2026-11-29T17:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,22 +18,22 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 9,
-   "aceitos": 3,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 14,
-   "possiveis": 2
+   "lidos": 21,
+   "aceitos": 11,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 7,
+   "lidos": 7,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 2,
-   "possiveis": 8
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 6,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 50,
    "aceitos": 1,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -153,16 +153,16 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 45,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 100,
-   "aceitos": 1,
+   "lidos": 57,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 6,
+   "lidos": 5,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 8,
+   "lidos": 13,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 7,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Folha Vitória",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 1,
-   "possiveis": 2
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -280,17 +281,17 @@
  ],
  "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 392,
-  "excluir": 28,
-  "possivel": 31,
-  "veiculo_excluido": 41,
-  "generico_sem_ancora": 3,
-  "veiculo_outra_praca": 21,
-  "sem_contexto_com_tema": 15,
+  "sem_contexto": 365,
+  "excluir": 23,
+  "possivel": 29,
+  "veiculo_excluido": 32,
+  "veiculo_outra_praca": 20,
+  "sem_contexto_com_tema": 13,
   "exterior_sem_ancora": 4,
-  "caixa_alta": 3,
-  "outro_estado": 32,
-  "sigla_sem_ancora": 13
+  "caixa_alta": 2,
+  "outro_estado": 25,
+  "sigla_sem_ancora": 14,
+  "generico_sem_ancora": 1
  },
  "itens": [
   {
@@ -1820,6 +1821,21 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "300a0b6f97f7",
+   "titulo": "Ex-servidores terão bens vasculhados por fraude na Sefaz; Justiça busca R$ 3,6 milhões",
+   "veiculo": "VG Notícias",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZFk5MXI1VDZNQWJES190YmVscjNDdTI3T2lQUGF1TW1Hamh5Zzg2R0d1V0tkSXZRUUdUaVNfbUo1X1U5R1l1R2ttaEN3eFh3WlZBeUJjOHp3R0N2VFprb254UHgxTndvMld1QWpEUmJrVGRDNDRTUUJYTzQ5NWZGeWM1TkNnUTJMNWlDUDhmSkZqVjFxcDViYzJpVDllZVpzZjJLUGc3dTF4bVE0TzNmUmpGM1pXbFBLcV9xYXF5UExrd1U5X0E?oc=5",
+   "data": "2026-11-27T17:38:00Z",
+   "coletado_em": "2026-11-29T17:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "pessoal"
+   ]
   },
   {
    "id": "f845d8b7ff90",
