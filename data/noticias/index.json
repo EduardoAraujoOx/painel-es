@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-30",
- "gerado_em": "2026-11-30T21:17:14Z",
+ "gerado_em": "2026-11-30T22:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 27,
-   "aceitos": 6,
-   "possiveis": 7
+   "lidos": 44,
+   "aceitos": 9,
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -57,7 +57,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 4,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 66,
+   "lidos": 63,
    "aceitos": 3,
-   "possiveis": 11
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 14,
+   "lidos": 15,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 49,
+   "lidos": 25,
    "aceitos": 0,
-   "possiveis": 4
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -161,7 +161,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 100,
+   "lidos": 55,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 5,
+   "lidos": 7,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 1
   },
   {
@@ -278,22 +278,37 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "possivel": 32,
-  "sem_contexto": 288,
-  "generico_sem_ancora": 4,
-  "oficial_sem_tema": 2,
-  "veiculo_excluido": 36,
-  "excluir": 28,
-  "veiculo_outra_praca": 9,
-  "sem_contexto_com_tema": 9,
-  "outro_estado": 25,
+  "sem_contexto": 294,
+  "generico_sem_ancora": 3,
+  "oficial_sem_tema": 3,
+  "veiculo_excluido": 30,
+  "excluir": 31,
+  "veiculo_outra_praca": 5,
+  "sem_contexto_com_tema": 3,
+  "outro_estado": 24,
   "exterior_sem_ancora": 2,
   "caixa_alta": 2,
-  "sigla_sem_ancora": 4
+  "sigla_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "a89246bf7e1e",
+   "titulo": "Pazolini anuncia troca gradual de comissionados em serviços essenciais do ES",
+   "veiculo": "ES Fala",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX3IzYnFSc1JRVjBWM28zekh4bmVrdGRWa1FGVzdCYVJXb2kxQmxrV3ZyTFo0SmJualVTdzE5bkw0VEd0Zzk1bEhubTNfczhKeTI2eHM3ak8tdVNkWHBWaVNHSGo0NWNnNVpkVjVVa3AycHRLMVl5OTR0U3QzdlRKcnhkcXF6UW5QMWozbEdJSjRqcjlTS3p1eGUzb1cwY01PZi13OEF2RE42TDVlRnRibg?oc=5",
+   "data": "2026-11-30T21:52:24Z",
+   "coletado_em": "2026-11-30T22:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "pessoal"
+   ]
+  },
   {
    "id": "e3e63be8fc67",
    "titulo": "PSD de Kassab deve assumir Ministério das Cidades no governo Lula",
@@ -583,6 +598,32 @@
     "pessoal",
     "controle"
    ]
+  },
+  {
+   "id": "0e988786fe97",
+   "titulo": "Após pacote de leis, MPES empossa promotores",
+   "veiculo": "ES Hoje",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2NTT2s3V0laaVVtaVNPUHJWeER2YUUwazRJNlEtcDdNcW93YkQtUlJwV2o4cy1rV3l0SG04cHZ1eUdQZWd3ZEU3LU5GTVU1YVdEUGo1WEdfYlk2ek0tV3RkTUpPc3Y3UTE0WG5uMnd0aFFXbjJTd1RqOW4wSGVpWVEwY19oaWpVb3MtRjZnSQ?oc=5",
+   "data": "2026-11-30T18:27:01Z",
+   "coletado_em": "2026-11-30T22:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "ec61bce9698c",
+   "titulo": "Grupo de Saxofones da Fames apresenta concerto dedicado ao universo do tango",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWpsTUVoZkJlY0VvcUJ3YXFRVnVTMDB0UjBENlBnb1BuSGE2N0podDdFT2VadFVfdV94ckdlVURVRF93TDVyM2k3cU9hcWI4MFNKaTQ4a1lHbXJjTmNPSm9wVkNaREVia1hHWWJSYk9BZEhITGJMcGxGdW8tUkNqbzhkVW5za29oRHM0c2NEX3NEM0tQVGN4YU1sQndIaTA?oc=5",
+   "data": "2026-11-30T18:23:00Z",
+   "coletado_em": "2026-11-30T22:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "c200c77cec07",
