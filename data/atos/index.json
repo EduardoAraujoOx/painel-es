@@ -1,17 +1,19 @@
 {
- "ref": "2026-11-27",
- "gerado_em": "2026-11-27T10:17:44Z",
+ "ref": "2026-11-30",
+ "gerado_em": "2026-11-30T09:17:25Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-10-31",
  "baseline": false,
  "contagem": {
-  "paralisacao": 5,
+  "paralisacao": 6,
   "suspensao": 3,
   "rescisao": 25,
   "cancelamento": 6,
   "anulacao": 1
  },
- "novos": [],
+ "novos": [
+  "2071833"
+ ],
  "edicoes_lidas": [
   11522,
   11528,
@@ -55,9 +57,22 @@
   11668,
   11672,
   11677,
-  11681
+  11681,
+  11688
  ],
  "itens": [
+  {
+   "id": "2071833",
+   "edicao": 11688,
+   "data": "2026-11-30",
+   "tipo": "paralisacao",
+   "alvo": "contrato",
+   "titulo": "Extrato 3ª Ordem de Paralisação CT110-2023",
+   "orgao": "Secretaria de Estado da Educação - SEDU -",
+   "setor": "Contrato",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2071833/11688",
+   "visto_em": "2026-11-30T09:17:25Z"
+  },
   {
    "id": "2070551",
    "edicao": 11681,
