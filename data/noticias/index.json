@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-30",
- "gerado_em": "2026-11-30T09:52:49Z",
+ "gerado_em": "2026-11-30T10:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 31,
+   "lidos": 33,
    "aceitos": 6,
    "possiveis": 2
   },
@@ -33,7 +33,7 @@
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 1,
+   "lidos": 0,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 12,
+   "lidos": 11,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 42,
+   "lidos": 43,
    "aceitos": 1,
    "possiveis": 4
   },
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 4,
+   "lidos": 5,
    "aceitos": 1,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 3
   },
   {
@@ -278,17 +278,17 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 257,
+  "sem_contexto": 259,
   "excluir": 21,
-  "generico_sem_ancora": 3,
+  "generico_sem_ancora": 4,
   "veiculo_outra_praca": 9,
   "possivel": 15,
   "sem_contexto_com_tema": 8,
   "exterior_sem_ancora": 3,
-  "outro_estado": 19,
-  "veiculo_excluido": 9,
+  "outro_estado": 20,
+  "veiculo_excluido": 8,
   "sigla_sem_ancora": 6
  },
  "itens": [
@@ -299,6 +299,18 @@
    "url": "https://www.agazeta.com.br/mundo/as-razoes-para-a-vitoria-da-direita-na-espanha-e-o-que-pode-mudar-com-a-entrada-da-direita-radical-no-governo-1126",
    "data": "2026-11-30T09:43:50Z",
    "coletado_em": "2026-11-30T09:52:49Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "6fca8651c9da",
+   "titulo": "As razões para a vitória da direita na Espanha — e o que pode mudar se a direita radical entrar no governo",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/as-razoes-para-a-vitoria-da-direita-na-espanha-e-o-que-pode-mudar-se-a-direita-radical-entrar-no-governo-1126",
+   "data": "2026-11-30T09:43:50Z",
+   "coletado_em": "2026-11-30T10:17:13Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
@@ -367,6 +379,18 @@
    "temas": [
     "contratos"
    ]
+  },
+  {
+   "id": "7ec337068b61",
+   "titulo": "Jerônimo Rodrigues prestigia Festival da Educadora FM, que premia a artistas e estudantes da rede estadual",
+   "veiculo": "Alagonews",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV1dPcnd2LXNYV0loYzF3bUlCYVFKTVA5N3FHX3c1Tk9fcE5ZOUo1Y3VjQnBieHFJSDNVcVp4T2ZQNlM4cHNrWk9IT3ZFVEJGN3JpOGU1aUE1dGVfU2QzNnN3RHBnRmV3MW1MQVdMN2N2LVFMXzUxR3JneVZmWFF5RlNDVy1DR1U0M3JqSm5kRWVIcF9pWWNqbUtQV1A1M0lNRkZCZVdxYkI5MUQzYVRMY19OTEl6YUJQSE01Wi1YcnRFQ2pHdEVsejlmaGFMaE1uYmd3bXNfMVBzVWtO?oc=5",
+   "data": "2026-11-30T01:57:04Z",
+   "coletado_em": "2026-11-30T10:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "22a199896eb8",
