@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-30",
- "gerado_em": "2026-11-30T14:17:14Z",
+ "gerado_em": "2026-11-30T15:17:26Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,22 +18,22 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
-   "possiveis": 1
+   "aceitos": 2,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 30,
-   "aceitos": 6,
-   "possiveis": 2
+   "lidos": 40,
+   "aceitos": 7,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 0,
+   "lidos": 1,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -41,16 +41,16 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 4,
+   "lidos": 6,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 1,
+   "lidos": 12,
+   "aceitos": 2,
    "possiveis": 2
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 12,
+   "lidos": 13,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -89,17 +89,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 13,
-   "aceitos": 2,
+   "lidos": 16,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 54,
    "aceitos": 2,
-   "possiveis": 8
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 3,
-   "possiveis": 1
+   "lidos": 8,
+   "aceitos": 2,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 42,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 14,
+   "lidos": 16,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -154,15 +154,15 @@
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 28,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
-   "aceitos": 2,
+   "lidos": 100,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 8,
    "possiveis": 4
   },
   {
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 4
   },
   {
@@ -278,21 +278,101 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "sem_contexto": 257,
+  "sem_contexto": 267,
+  "generico_sem_ancora": 5,
   "excluir": 19,
-  "generico_sem_ancora": 3,
-  "possivel": 26,
-  "veiculo_outra_praca": 10,
-  "sem_contexto_com_tema": 7,
-  "veiculo_excluido": 20,
+  "possivel": 27,
+  "veiculo_outra_praca": 8,
+  "sem_contexto_com_tema": 10,
   "exterior_sem_ancora": 2,
-  "outro_estado": 17,
+  "outro_estado": 20,
+  "veiculo_excluido": 31,
   "caixa_alta": 1,
   "sigla_sem_ancora": 7
  },
  "itens": [
+  {
+   "id": "9499823a5c5b",
+   "titulo": "Polícia Militar do ES prepara concurso com 95 vagas na área da Saúde",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/concursos/policia-militar-do-es-prepara-concurso-com-95-vagas-na-area-da-saude-1126",
+   "data": "2026-11-30T15:07:30Z",
+   "coletado_em": "2026-11-30T15:17:26Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "2fa04880136e",
+   "titulo": "Alerta geral no Brasil para todas as pessoas com dívidas ativa no cartão de crédito",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd1ZhM1hlWEt4Q0MtZ0RiRzhDTkhlYm5MZ2NXYVZCMGtyR3ZKWml5aUtPRWV6dWlETlNhRzJYTFZKTlMwX1J3eDRMVUFiNEh2R2tnbDM5TGQ4WjhHVGJLci1HUUw5dzFaVm9rSlNrNE9OOXRGQjdqUDVFWktxSThiM2hDYi1lVVZFY0VWZWRkdUVHQkJtcTJ5MjF3WW11NzRqN0pHaEItX0tta05rSVF5YV9RNWtFSHRPNHEyRENCWEZoZw?oc=5",
+   "data": "2026-11-30T14:40:35Z",
+   "coletado_em": "2026-11-30T15:17:26Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "65b1f0badae9",
+   "titulo": "Orçamento de 2027 prevê R$ 57,5 bilhões em emendas parlamentares",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAteU5jNURMcmd6MDRfbUo5VS0tem1jSW5VOWg0YVU0cFdKMVFMekNfZ3dsZkhObXFFVldfQjlrb0NzaHVmakd4cXcwbWRlWGQ3VUEtcVN4R2ZfWXZPMkM0dmtBLWk1dWtfZlJqVWNxazA2NWhr?oc=5",
+   "data": "2026-11-30T14:30:49Z",
+   "coletado_em": "2026-11-30T15:17:26Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "0d6eab54d3a5",
+   "titulo": "Pazolini escanteia bolsonarismo, troca Bolsonaro por Camata e prega união política",
+   "veiculo": "Portal Tempo Novo",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15a1ZqbWNMdjVhcXlvZmZJWjJaNEo4WVFBYWZHOGFWQ2VyQkpIRllxanhFWHN2Z281eXRWaHE1VWpibEhyNUtWYzE0aTY2ZDBfdUU4LVg0UUctcmdsbi1OaDNPZHVBYmZadTUzTUVhVW5kdw?oc=5",
+   "data": "2026-11-30T14:28:00Z",
+   "coletado_em": "2026-11-30T15:17:26Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "ff31e20eeeea",
+   "titulo": "Mucurici está prestes a inaugurar Centro de Convivência do Idoso construído em parceria com o Governo do Estado",
+   "veiculo": "portalsbn.com.br",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUy1ocDFiUGRibFV2Vl9fMGVBcVhteG52WVVxQ2UzYndTVnNia0VMUDFSdXA3eXBpN2VMakNGWGJBd2lYZWltaTk0elNoblJ2clRmR1lwX1VRZExNdzBpT21iTk1qWW9oMDkyOVM3TlEwS25OZFZ2YXBWTDNyRG1yaWhhbHJPVVVlSFlBY3pRVkNBdzR4NVJUVTJ6Si01ZDF1OGh5UkpXZk9nWXFROEhrWk9td0dZOEF5MkdWWDdHNVBBMlFpa3ZWeEozMU5TQnY0VEE?oc=5",
+   "data": "2026-11-30T14:26:47Z",
+   "coletado_em": "2026-11-30T15:17:26Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "21374bbf22a3",
+   "titulo": "Banestes, Cofen e Idaf: seleções reúnem mais de 33 mil vagas com salários de até R$ 19.505",
+   "veiculo": "Portal 27",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPczNfZUFZQXVDU0ZKRUVoNDh2aF9kVzNVbERydmpYdjFIdVRzMzVNUUpMRXg1ZTVIXzctTlYxckdWQXNoYmwxNEVNWkVHYUdCLV9wckNmZFF2alRvYVBTMVhoZUlzbExZek9leFhhOVgycUV5djhPdHFqLS1MTmRmVjVjRTRFdDlXSTRPLWhjc05ObmRUbWdseVNIMm1pRVNMRXpqUXJrbUZNazhTTDJUb0c5Ul9jRzQ?oc=5",
+   "data": "2026-11-30T14:20:34Z",
+   "coletado_em": "2026-11-30T15:17:26Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "593496e3cb54",
    "titulo": "Pedidos de rescisão indireta sobem 674% em cinco anos",
@@ -305,6 +385,20 @@
    "triagem": 9,
    "temas": [
     "contratos"
+   ]
+  },
+  {
+   "id": "de6f239ab97c",
+   "titulo": "R$ 1,1 milhão em diárias pagas em Nova Venécia na mira do Tribunal de Contas",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/11/diarias-camara-de-nova-venecia-tces/",
+   "data": "2026-11-30T14:03:00Z",
+   "coletado_em": "2026-11-30T15:17:26Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "controle"
    ]
   },
   {
