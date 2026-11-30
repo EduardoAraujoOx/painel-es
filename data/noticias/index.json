@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-30",
- "gerado_em": "2026-11-30T09:17:13Z",
+ "gerado_em": "2026-11-30T09:52:49Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 32,
+   "lidos": 31,
    "aceitos": 6,
    "possiveis": 2
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 41,
+   "lidos": 42,
    "aceitos": 1,
    "possiveis": 4
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 11,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 27,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 20,
+   "lidos": 18,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -278,20 +278,44 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 262,
+  "sem_contexto": 257,
   "excluir": 21,
   "generico_sem_ancora": 3,
   "veiculo_outra_praca": 9,
-  "possivel": 14,
-  "sem_contexto_com_tema": 7,
+  "possivel": 15,
+  "sem_contexto_com_tema": 8,
   "exterior_sem_ancora": 3,
   "outro_estado": 19,
   "veiculo_excluido": 9,
-  "sigla_sem_ancora": 8
+  "sigla_sem_ancora": 6
  },
  "itens": [
+  {
+   "id": "8b58e96f3fdc",
+   "titulo": "As razões para a vitória da direita na Espanha — e o que pode mudar com a entrada da direita radical no governo",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/as-razoes-para-a-vitoria-da-direita-na-espanha-e-o-que-pode-mudar-com-a-entrada-da-direita-radical-no-governo-1126",
+   "data": "2026-11-30T09:43:50Z",
+   "coletado_em": "2026-11-30T09:52:49Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "ba2247f2a434",
+   "titulo": "Transcol: rodoviários paralisam atividades e ônibus ficam nas garagens nesta segunda-feira",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/transito/transcol-rodoviarios-paralisam-atividades-e-onibus-ficam-nas-garagens-nesta-segunda-feira/",
+   "data": "2026-11-30T09:22:59Z",
+   "coletado_em": "2026-11-30T09:52:49Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "5a83fc2cd047",
    "titulo": "Transcol: rodoviários param ônibus contra proposta que prevê 1h20 a mais na jornada",
