@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-30",
- "gerado_em": "2026-11-30T12:17:15Z",
+ "gerado_em": "2026-11-30T13:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 35,
-   "aceitos": 6,
+   "lidos": 37,
+   "aceitos": 7,
    "possiveis": 3
   },
   {
@@ -40,16 +40,17 @@
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
-   "ok": true,
-   "lidos": 4,
-   "aceitos": 3,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 429: Too Many Requests"
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 10,
+   "lidos": 11,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -65,7 +66,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -73,7 +74,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -89,17 +90,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 1,
+   "lidos": 11,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 42,
+   "lidos": 45,
    "aceitos": 1,
-   "possiveis": 4
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +114,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 2,
+   "lidos": 9,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -129,7 +130,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +138,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 28,
    "aceitos": 0,
    "possiveis": 6
   },
@@ -145,7 +146,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 11,
+   "lidos": 12,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,7 +154,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 27,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -210,15 +211,15 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
-   "possiveis": 3
+   "aceitos": 7,
+   "possiveis": 4
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -235,7 +236,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 2,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -250,7 +251,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -258,7 +259,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -278,20 +279,91 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "sem_contexto": 257,
-  "excluir": 18,
+  "excluir": 17,
   "generico_sem_ancora": 3,
-  "possivel": 15,
+  "possivel": 20,
   "veiculo_outra_praca": 12,
   "sem_contexto_com_tema": 8,
-  "exterior_sem_ancora": 3,
-  "outro_estado": 16,
-  "veiculo_excluido": 12,
+  "exterior_sem_ancora": 2,
+  "outro_estado": 17,
+  "veiculo_excluido": 16,
   "sigla_sem_ancora": 9
  },
  "itens": [
+  {
+   "id": "f1e8dbad40c2",
+   "titulo": "Reajuste INSS 2027: previsão de alta de 5,4%",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CZGNaUzRwX210Y2NUR3Z3YnVXc0tUWWRUWnZfQnJnbDNaRVFoZmhZc25kU2tsSkkxYnFBaGRBb0lZVjZBMS1zRXNjTzIyNHY2eGlrOFZfM01qT3dTalJILVNWWERldkVQMTRKNDAwUkg5bWkx?oc=5",
+   "data": "2026-11-30T13:09:14Z",
+   "coletado_em": "2026-11-30T13:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "77f9ee858ee0",
+   "titulo": "Motoristas de ônibus definem em assembleia possível greve",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUFA4ZHJYOWp6TElMZFMwSUFSSENQdmFLLTRoSXVsQWl0NllFNk1zVGl3dTRLRHZxS3B6THEwbWdmbWxiZXZQZnVkbXhYUVhHSlc0LUprVzdNUjR4MjN4OG9TNUhjTi05N3ctbnFuWWdxNW9VTGpzMkxwc2xJWFVtRkpVdw?oc=5",
+   "data": "2026-11-30T13:05:33Z",
+   "coletado_em": "2026-11-30T13:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "5e6d2de02898",
+   "titulo": "Pazolini admite dar mais espaço à bispa Eliane Leal e ao PL no governo",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/leticia-goncalves/pazolini-admite-dar-mais-espaco-a-bispa-eliane-leal-e-ao-pl-no-governo-1126",
+   "data": "2026-11-30T13:02:00Z",
+   "coletado_em": "2026-11-30T13:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "3588cc64bd8b",
+   "titulo": "Salário, jornada e plano de saúde: entenda os motivos da paralisação do Transcol",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/transito/salario-jornada-e-plano-de-saude-entenda-os-motivos-da-paralisacao-do-transcol/",
+   "data": "2026-11-30T12:55:52Z",
+   "coletado_em": "2026-11-30T13:17:15Z",
+   "outras": [
+    {
+     "veiculo": "Folha do ES",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXp0SzlLSEpaUFVVSWpHQW04SWlLTFk2SHRxYzRYdXRwWEdsNGFqZmZNaXo3MTVOVm5EMjVCZzYtdGZFUllJOFZKdXNTbXdxMlVfTlVOZkVIQ0k4Y0xpbDA2SXpBSFhIY29lTk5yZzY0MmlGTFFvd3RXUkxiY0kyNmRPN0MtYU5ZQnFaa2hJd1hJMk9pcjdpY0hxalIyZDllY0ZB?oc=5"
+    }
+   ],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "7a409e36ccac",
+   "titulo": "Imposto de Renda: Receita paga nesta 2ª (30) lote de R$ 666 milhões da malha fina",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/ta-no-lucro/imposto-de-renda-receita-paga-nesta-2-30-lote-de-r-666-milhoes-da-malha-fina-1126",
+   "data": "2026-11-30T12:31:04Z",
+   "coletado_em": "2026-11-30T13:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "9aabb7b31df5",
    "titulo": "Paralisação de ônibus do Transcol foi feita de forma ilegal, afirma advogado trabalhista",
@@ -367,6 +439,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "257926981e0d",
+   "titulo": "Bahia define banca organizadora de concurso com 187 vagas na Sefaz",
+   "veiculo": "A TARDE",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVl0VW56dngyOS1KZmhpZ2FUQUFXRFBFRC1TZG45YVh0S29TV1EySWNvbVNkeG5SaW1rMG82SFl3dlY2OHdjZHF5UnFVQzlObGZXZXpWNUkwQURpZ1ZlSHg0cjJCT2tVdEI4RG9YejVreTNFZUwyQ3duOVdRYlRKNlFvZkNET1hTQmpOTEwtYTFUaFVpZ2VwYlpKVlA4Z1ZJWndhUzBfYk4xUdIBsgFBVV95cUxPelU4Q3hhZ3hUa012b2EzRnBwMUdGeHhYVzMxaEMyUzFjVWNfRnJDNnVGNWkzamZ5clNlak16V3ozRG9ndXEwMHJZaktGOFF1TXBYM3UwMGV4VC1ueFFvTUpKel9idEhTalJEdnp0Z0JxZ2x5RkJGYWlKRmQwQVlRV3U2eUFiMm8zZDdGSW1vWGhuWFFWbXZueHBmb2ktQmFYazNwdE9YVjVqMi1EZE1wY0d3?oc=5",
+   "data": "2026-11-30T10:58:38Z",
+   "coletado_em": "2026-11-30T13:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
    ]
   },
   {
