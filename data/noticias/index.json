@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-30",
- "gerado_em": "2026-11-30T11:17:13Z",
+ "gerado_em": "2026-11-30T12:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 25,
+   "lidos": 35,
    "aceitos": 6,
-   "possiveis": 1
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -89,15 +89,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 0,
+   "lidos": 10,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 42,
    "aceitos": 1,
    "possiveis": 4
   },
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 1,
-   "possiveis": 1
+   "lidos": 8,
+   "aceitos": 2,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 7,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 27,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 20,
+   "lidos": 25,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 3,
+   "lidos": 4,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 3
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 3,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -278,20 +278,83 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 258,
-  "excluir": 20,
+  "sem_contexto": 257,
+  "excluir": 18,
   "generico_sem_ancora": 3,
-  "veiculo_outra_praca": 8,
   "possivel": 15,
-  "veiculo_excluido": 8,
-  "sem_contexto_com_tema": 7,
+  "veiculo_outra_praca": 12,
+  "sem_contexto_com_tema": 8,
   "exterior_sem_ancora": 3,
-  "outro_estado": 19,
-  "sigla_sem_ancora": 7
+  "outro_estado": 16,
+  "veiculo_excluido": 12,
+  "sigla_sem_ancora": 9
  },
  "itens": [
+  {
+   "id": "9aabb7b31df5",
+   "titulo": "Paralisação de ônibus do Transcol foi feita de forma ilegal, afirma advogado trabalhista",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/paralisacao-de-onibus-do-transcol-foi-feita-de-forma-ilegal-afirma-advogado-trabalhista-1126",
+   "data": "2026-11-30T12:06:26Z",
+   "coletado_em": "2026-11-30T12:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "b1d3527e1c1c",
+   "titulo": "Bahia define Cesgranrio como banca de concurso da Sefaz com 187 vagas previstas para 2027",
+   "veiculo": "Fala Você Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZVNHeHBEV2J1cWdGWm9iMjlNMk14WDk2T0szR0pfcVRBWDZVTzJmckFUWnBNRjhWUW9OU2lCU3NqNnVoVGFJbmU1ZFcxbDl4TlQzNWpraDU0bElMNVoyY2FGdUhMMEVUVVBjR0NwZkN6QjVFdHVnVnUtcWJKYzFnY0pfQ05HQmdvZlpNMDVmcFRGcEhvclBOMVFUQmo2VmtvYklfSEEtN2dQX2Raaks4M0dhdVVPaE11dlhsMURnUEpPOTZ2TzJEYm14OUlPVm5qOEJ1WUxTSzNZTzg?oc=5",
+   "data": "2026-11-30T12:01:00Z",
+   "coletado_em": "2026-11-30T12:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "pessoal"
+   ]
+  },
+  {
+   "id": "3df156d0a205",
+   "titulo": "Paralisação do Transcol: veja como ficam as aulas nas redes públicas da Grande Vitória",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/educacao/paralisacao-do-transcol-veja-como-ficam-as-aulas-nas-redes-publicas-da-grande-vitoria/",
+   "data": "2026-11-30T11:37:21Z",
+   "coletado_em": "2026-11-30T12:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "4313dfbf08fd",
+   "titulo": "Ônibus do Transcol voltam a circular após paralisação na Grande Vitória",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZURYOXY1V01XTV9zM2VfSzJPbmZpMWhKa3BRdzdDSEhQVmxLQ1NnSlFtUkItbUFBSzQyRHM5cGJYcTVGamt6V0ZQSjM3d2YzazRDblJQYU5PLXhCMDl4R3VYNUFwVGNfNm1hNmZCZHNmbnVKSTIwWFVkcG1mXzZ6OUtB?oc=5",
+   "data": "2026-11-30T11:30:27Z",
+   "coletado_em": "2026-11-30T12:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "a328185348e1",
+   "titulo": "Assembleia do ES vota auxílio de R$ 3,5 mil a famílias atingidas pelas chuvas",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFB6a1ZoTEVIZklDYThqeGF2eEluTjhNQ0lsOHZXeU1UcHhPcjRjMXpWU25HVHFuRHBFb1NOZUdvM1FiUG52Z01zbDFfQ3NGdHlHYUtERVZvOFBHWk8zZzNjbEdfWmhyWGJZSlZaNkpTblJDUE94eDBKN29oYXJfQkZSdW5SWjdnVWIwS1RtTHp4dVVlb2lteS1DcloyMEtXbUlITg?oc=5",
+   "data": "2026-11-30T11:28:04Z",
+   "coletado_em": "2026-11-30T12:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "78e87707d1f3",
    "titulo": "Lorenzo Pazolini com toques de Paulo Hartung",
