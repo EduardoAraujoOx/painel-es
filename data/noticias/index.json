@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-30",
- "gerado_em": "2026-11-30T17:17:14Z",
+ "gerado_em": "2026-11-30T18:26:52Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,7 +18,7 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 9,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
@@ -27,14 +27,14 @@
    "ok": true,
    "lidos": 26,
    "aceitos": 4,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 1,
-   "aceitos": 0,
+   "lidos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 0,
+   "lidos": 7,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 11,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 53,
    "aceitos": 2,
-   "possiveis": 10
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 1,
+   "lidos": 11,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 26,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 16,
+   "lidos": 15,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 34,
+   "lidos": 39,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 9,
-   "possiveis": 3
+   "aceitos": 8,
+   "possiveis": 2
   },
   {
    "fonte": "Folha Vitória",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,21 +278,47 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 272,
+  "sem_contexto": 274,
   "generico_sem_ancora": 2,
   "excluir": 19,
-  "veiculo_outra_praca": 8,
-  "possivel": 26,
-  "veiculo_excluido": 30,
-  "sem_contexto_com_tema": 5,
-  "outro_estado": 19,
+  "possivel": 23,
+  "veiculo_outra_praca": 9,
+  "veiculo_excluido": 35,
+  "sem_contexto_com_tema": 6,
+  "outro_estado": 21,
   "exterior_sem_ancora": 2,
   "caixa_alta": 1,
-  "sigla_sem_ancora": 3
+  "sigla_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "c200c77cec07",
+   "titulo": "Governo do ES entrega 17 máquinas a municípios com investimento de R$ 6 milhões",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVE5vSnBHWFRZX1BYdWV2YnJ3RHNXSS1HVDM1VDBqVjNwbkJJRWx1ZnJPaEJJOGNFUmpyVlhuX3c0SFYtN0hjS2NFV1cxQUxqSWdhMHFsQlJZUHRucTBMNkZKSXhQd2VpbWh5UjMxVF9SMmp2RzljUXpRVUgtclUxcHZIcHR2OC1wRGM4ODNUSXgzSmtDZXlyTjhTOWZnZ0k0UWp3ek13SnpycV9wQVAyVm9aaTYtZ2Vy?oc=5",
+   "data": "2026-11-30T18:11:11Z",
+   "coletado_em": "2026-11-30T18:26:52Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "fa3e44b89911",
+   "titulo": "Espírito Santo terá primeiro Hospital Público Veterinário Estadual em Cariacica",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcklrQXc0akZSN04zOFJyRFRHRVNuV3VJZ0FiNENkNHREemhRcE1BX0ZVd3pzbGJVb0pzT3hfYkZqSk9FNktLR0Y5UWRzQVpabnItY0MxcU1ZUmlpRWhCYXQyVlFKemJQRGFlSTRUUWVzaHRDZk9ucm43UDRWRUJwN2hXVlc0TTQxSXdZNkFxOUN0VDFTQlgxNmNKcHYxeFNublZUYXhybk9wdDkzYXpmWHE0RzdEUlUydkE?oc=5",
+   "data": "2026-11-30T17:27:46Z",
+   "coletado_em": "2026-11-30T18:26:52Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "424a7ed9496f",
    "titulo": "Receita paga lote da malha fina do Imposto de Renda",
@@ -567,6 +593,18 @@
    "temas": [
     "financas"
    ]
+  },
+  {
+   "id": "a39c1155888e",
+   "titulo": "Débitos no Detran: como consultar, pagar e regularizar",
+   "veiculo": "Doutor Multas",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vaG9vc3VYQ2loVGxRQTlTVHEzMXk3dGdxRGl2OVFHMnZEMzhTWUpxdDVUc3NhSlRYSk1sZnkyWkdIU0xCY0owbHFHc0Z5ZlF1MlFUbGNUazdPUdIBX0FVX3lxTE9ScmloZzhnS2ozd0JEa0Qza05aS1IzY3doRTlIakpsYkJXMHFST1llQkpVZDNscjVKaWY2NWtOdUwwcDlNWW8weWg1TDFPblI4aDVCRXpKRFhuSHRmV1NN?oc=5",
+   "data": "2026-11-30T12:22:01Z",
+   "coletado_em": "2026-11-30T18:26:52Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "9aabb7b31df5",
