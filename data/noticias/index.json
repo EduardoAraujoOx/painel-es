@@ -1,6 +1,6 @@
 {
  "ref": "2026-11-30",
- "gerado_em": "2026-11-30T00:17:14Z",
+ "gerado_em": "2026-11-30T01:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -33,8 +33,8 @@
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 1,
+   "lidos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -83,13 +83,13 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 2,
-   "possiveis": 10
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 12,
+   "lidos": 11,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 64,
+   "lidos": 61,
    "aceitos": 1,
    "possiveis": 4
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 29,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -153,16 +153,16 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
-   "aceitos": 0,
+   "lidos": 27,
+   "aceitos": 1,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 100,
-   "aceitos": 1,
+   "lidos": 56,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 2
   },
   {
@@ -278,19 +278,19 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 339,
-  "excluir": 24,
+  "sem_contexto": 327,
+  "excluir": 25,
   "generico_sem_ancora": 2,
-  "possivel": 24,
+  "possivel": 22,
   "veiculo_outra_praca": 8,
-  "veiculo_excluido": 28,
+  "veiculo_excluido": 25,
   "sem_contexto_com_tema": 9,
   "exterior_sem_ancora": 3,
   "caixa_alta": 1,
   "outro_estado": 16,
-  "sigla_sem_ancora": 8
+  "sigla_sem_ancora": 6
  },
  "itens": [
   {
@@ -319,6 +319,20 @@
    "triagem": 9,
    "temas": [
     "pessoal"
+   ]
+  },
+  {
+   "id": "f2a9781e2db1",
+   "titulo": "Idaf aumenta arrecadação para R$ 1,8 milhão com gestão e digitalização",
+   "veiculo": "Acre Agora",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQlFfMmZZU3hYVDA4S3dfUmtpc1BjRWc1aXR0ckl2OGp5ekgwV1QxMUlSNWU4WVJkWjA3QTZOV1EzaFBzT3Bsb29QM0ZQZjE2bVVwVDItQ0lRbGRWN0djbDRPNGpGQVU0TWdkUGlXNmk2TGg5dkYtT0xPcmJjYVE4SGlMbDBHOUE5YXJhWDR4blFjUnZKdkFWWHBHN2w2SVhUaTQ4X2lXUkhDOGVa0gGsAUFVX3lxTFBCUV8yZllTeFhUMDhLd19Sa2lzUGNFZzVpdHRySXY4anl6SDBXVDExSVI1ZThZUmRaMDdBNk5XUTNoUHNPcGxvb1AzRlBmMTZtVXBUMi1DSVFsZFY3R2NsNE80akZBVTRNZ2RQaVc2aTZMaDl2Ri1PTE9yYmNhUThIaUxsMEc5QTlhcmFYNHhuUWNSdkp2QVZYcEc3bDZJWFRpNDhfaVdSSEM4ZVo?oc=5",
+   "data": "2026-11-29T19:50:29Z",
+   "coletado_em": "2026-11-30T01:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
    ]
   },
   {
@@ -617,6 +631,18 @@
    "url": "https://www.agazeta.com.br/mundo/eleicao-na-espanha-o-que-muda-para-brasileiros-se-direita-radical-entrar-no-governo-pela-primeira-vez-1126",
    "data": "2026-11-28T18:06:13Z",
    "coletado_em": "2026-11-28T20:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "2d88a31514da",
+   "titulo": "O que muda para os brasileiros na Espanha se direita radical entrar no governo?",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/o-que-muda-para-os-brasileiros-na-espanha-se-direita-radical-entrar-no-governo-1126",
+   "data": "2026-11-28T18:06:13Z",
+   "coletado_em": "2026-11-30T01:17:13Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
