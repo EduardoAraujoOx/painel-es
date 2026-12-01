@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-01",
- "gerado_em": "2026-12-01T22:17:16Z",
+ "gerado_em": "2026-12-01T23:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 21,
+   "lidos": 20,
    "aceitos": 8,
    "possiveis": 3
   },
@@ -41,17 +41,17 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 8,
+   "lidos": 7,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 15,
+   "lidos": 16,
    "aceitos": 3,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 77,
+   "lidos": 85,
    "aceitos": 4,
-   "possiveis": 12
+   "possiveis": 13
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 4,
    "possiveis": 3
   },
@@ -137,17 +137,17 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
-   "aceitos": 1,
+   "lidos": 26,
+   "aceitos": 0,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 29,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -155,13 +155,13 @@
    "ok": true,
    "lidos": 53,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 54,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 7,
+   "lidos": 0,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -210,24 +210,24 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
-   "possiveis": 4
+   "aceitos": 5,
+   "possiveis": 5
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
-   "possiveis": 0
+   "aceitos": 1,
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
-   "possiveis": 2
+   "aceitos": 3,
+   "possiveis": 3
   },
   {
    "fonte": "ES Hoje",
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -278,22 +278,102 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 323,
-  "possivel": 41,
-  "generico_sem_ancora": 5,
+  "sem_contexto": 313,
+  "possivel": 46,
+  "generico_sem_ancora": 4,
   "oficial_sem_tema": 2,
-  "outro_estado": 30,
-  "excluir": 35,
-  "sem_contexto_com_tema": 15,
+  "outro_estado": 29,
+  "sem_contexto_com_tema": 12,
+  "excluir": 33,
   "exterior_sem_ancora": 2,
-  "veiculo_excluido": 61,
-  "veiculo_outra_praca": 13,
-  "caixa_alta": 3,
-  "sigla_sem_ancora": 4
+  "veiculo_excluido": 53,
+  "caixa_alta": 2,
+  "sigla_sem_ancora": 7,
+  "veiculo_outra_praca": 6
  },
  "itens": [
+  {
+   "id": "d7abb0345db0",
+   "titulo": "Líder do PT diz que levará a Moretti proposta de ajuste fiscal de R$ 1 tri",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/lider-do-pt-diz-que-levara-a-moretti-proposta-de-ajuste-fiscal-de-r-1-tri-1226",
+   "data": "2026-12-01T23:14:37Z",
+   "coletado_em": "2026-12-01T23:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "7cdd3c989a99",
+   "titulo": "Servidores de Vitória vão receber abono de R$ 2 mil",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/agora/servidores-de-vitoria-vao-receber-abono-de-r-2-mil-1226",
+   "data": "2026-12-01T22:54:41Z",
+   "coletado_em": "2026-12-01T23:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "45de98566a4d",
+   "titulo": "Trabuco afirma que vai cumprir ajuste fiscal e manter políticas sociais",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/trabuco-afirma-que-vai-cumprir-ajuste-fiscal-e-manter-politicas-sociais/",
+   "data": "2026-12-01T22:36:38Z",
+   "coletado_em": "2026-12-01T23:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "c023d0d9d5b1",
+   "titulo": "Veto do governo Lula às bets reduz apostas em 97%",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWNjE0MExYVXd6SVF1WTQ0QndDaTFiajlVWWJIdzJuVDR3OG5aQUE5UjB1Ym5QTm5FZThjdmdxd2JfMGlNTFNNT04zNHNUcmxKbHh6LVRMYmtIelhBYkUtNThfdDJlcWNfVGFFSjlNV0N1QQ?oc=5",
+   "data": "2026-12-01T22:33:42Z",
+   "coletado_em": "2026-12-01T23:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "0a78cb28c94b",
+   "titulo": "Vitória anuncia abono de R$ 2 mil para mais de 17 mil servidores",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/vitoria-anuncia-abono-de-r-2-mil-para-mais-de-17-mil-servidores/",
+   "data": "2026-12-01T22:30:02Z",
+   "coletado_em": "2026-12-01T23:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "3d3877359155",
+   "titulo": "Gripe aviária: é seguro consumir produtos de aves do ES? Veja o que o governo diz",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/agro/gripe-aviaria-e-seguro-consumir-produtos-de-aves-do-es-veja-o-que-o-governo-diz-1226",
+   "data": "2026-12-01T22:26:15Z",
+   "coletado_em": "2026-12-01T23:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "ac746192d6ee",
    "titulo": "Minas Gerais detalha balanço de dois anos do Acordo do Rio Doce",
@@ -321,6 +401,18 @@
    "temas": [
     "transicao"
    ]
+  },
+  {
+   "id": "1f67538d9cae",
+   "titulo": "Detran leiloa 637 lotes de veículos em oito municípios da Bahia; veja como participar",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR2RuZ21mMEMzdWV5SXBETkRXcDY1TXVDWmJFR3E2UnhDNU1zcS1TUXhoSm9icnNDek9Fb19ZQVlzS2JQWUg3Y0g3VUc5SW9rd2d1VjJBNGFGNDVUZDJid0VBZUh2eHp1d0g2eVphbzZkYUlUX3ZxbG1tdGcwTVZQajNtcXhxbWFGMlHSAYoBQVVfeXFMUEdkbmdtZjBDM3VleUlwRE5EV3A2NU11Q1piRUdxNlJ4QzVNc3EtU1F4aEpvYnJzQ3pPRW9fWUFZc0tiUFlIN2NIN1VHOUlva3dndVYyQTRhRjQ1VGQyYndFQWVIdnh6dXdINnlaYW82ZGFJVF92cWxtbXRnME1WUGozbXF4cW1hRjJR?oc=5",
+   "data": "2026-12-01T20:35:28Z",
+   "coletado_em": "2026-12-01T23:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "1b5b52d98130",
