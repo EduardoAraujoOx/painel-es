@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-01",
- "gerado_em": "2026-12-01T16:07:34Z",
+ "gerado_em": "2026-12-01T16:17:26Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 7,
+   "lidos": 18,
+   "aceitos": 8,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 24,
-   "aceitos": 10,
-   "possiveis": 8
+   "lidos": 45,
+   "aceitos": 15,
+   "possiveis": 11
   },
   {
    "fonte": "Google Notícias",
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 10,
+   "lidos": 9,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -114,7 +114,7 @@
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
    "lidos": 23,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 3
   },
   {
@@ -138,23 +138,23 @@
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 52,
-   "aceitos": 1,
-   "possiveis": 3
+   "aceitos": 0,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 18,
+   "lidos": 17,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
-   "aceitos": 1,
+   "lidos": 28,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -178,7 +178,7 @@
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 8,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -278,22 +278,50 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 6,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 291,
-  "possivel": 36,
+  "sem_contexto": 306,
+  "possivel": 39,
   "generico_sem_ancora": 6,
   "oficial_sem_tema": 2,
-  "excluir": 36,
-  "sem_contexto_com_tema": 12,
-  "outro_estado": 21,
-  "exterior_sem_ancora": 3,
   "veiculo_excluido": 42,
+  "excluir": 37,
+  "sem_contexto_com_tema": 13,
+  "outro_estado": 22,
+  "exterior_sem_ancora": 3,
   "veiculo_outra_praca": 8,
   "caixa_alta": 2,
   "sigla_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "da1268d7e5f0",
+   "titulo": "Pazolini anuncia Juliana Rohsner como secretária estadual de Educação",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNUVZVWFFSUltX1gyZmJKTzlmR1NtdGZpbWktODB3UjdLblJFUG0yRGZualRDNkktSHo3aVI1dGlBb0lIT3VkTkE3MUJDcklReVpBcmtUR0FiemV5bjJxSENiWllkTjVSdVhBQjh6ek5QN3pjeTZfR0Y5Tk5EY3o1SFFpMjNqQkdJemFBN1plTHpScHdOSFVnTkNn?oc=5",
+   "data": "2026-12-01T16:08:35Z",
+   "coletado_em": "2026-12-01T16:17:26Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "8bac7b3f3c7f",
+   "titulo": "Lorenzo Pazolini anuncia Juliana Rohsner como secretária de Educação do Espírito Santo",
+   "veiculo": "Portal 27",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHRZS21zWTBqR0MzMDdKMDRoZTY0bm5xS1JOVks5YTZQaTI0eWR6LS0tRE1yY0VqUHk3cWxwQTdNaHlaajhlZ3l3QmdEQmhPZ0cyX09iQUpIN0xmc0dpdDB0V3IzTlRweVNxS0xrcE5QSWlaTHZZRXU5ek5TVjJqQVEzMG9LRl92bTREMWJ2MThodnZEU0JBYVhlMjNUR2R3RjJseWxrOU01cnZVTXRMOW5fNGRfdw?oc=5",
+   "data": "2026-12-01T16:08:07Z",
+   "coletado_em": "2026-12-01T16:17:26Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "7bf1281a5e47",
    "titulo": "Pazolini anuncia Juliana Rohsner como nova secretária estadual de Educação",
