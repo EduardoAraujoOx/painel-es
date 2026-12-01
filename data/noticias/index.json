@@ -1,6 +1,6 @@
 {
- "ref": "2026-11-30",
- "gerado_em": "2026-11-30T23:24:56Z",
+ "ref": "2026-12-01",
+ "gerado_em": "2026-12-01T00:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 25,
-   "aceitos": 7,
-   "possiveis": 7
+   "lidos": 46,
+   "aceitos": 10,
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 17,
+   "lidos": 18,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 14,
+   "lidos": 15,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 12,
-   "aceitos": 1,
-   "possiveis": 1
+   "lidos": 14,
+   "aceitos": 2,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 51,
+   "lidos": 26,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -145,15 +145,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 14,
+   "lidos": 12,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 47,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 9,
-   "possiveis": 4
+   "aceitos": 8,
+   "possiveis": 5
   },
   {
    "fonte": "Folha Vitória",
@@ -280,20 +280,46 @@
  ],
  "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "possivel": 33,
-  "sem_contexto": 283,
+  "possivel": 36,
+  "sem_contexto": 301,
   "generico_sem_ancora": 4,
-  "oficial_sem_tema": 2,
-  "veiculo_excluido": 37,
+  "oficial_sem_tema": 3,
+  "veiculo_excluido": 40,
   "excluir": 30,
   "veiculo_outra_praca": 8,
-  "sem_contexto_com_tema": 10,
-  "outro_estado": 26,
+  "outro_estado": 25,
+  "sem_contexto_com_tema": 3,
   "exterior_sem_ancora": 3,
   "caixa_alta": 2,
-  "sigla_sem_ancora": 4
+  "sigla_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "c166338b4a52",
+   "titulo": "Congresso e juízes pressionam e STF não descarta aumento de teto salarial de servidores",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/congresso-e-juizes-pressionam-e-stf-nao-descarta-aumento-de-teto-salarial-de-servidores-1126",
+   "data": "2026-11-30T23:38:40Z",
+   "coletado_em": "2026-12-01T00:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "980fa21225cc",
+   "titulo": "Alckmin assumirá novo Ministério da Segurança Pública: como ex-rival de Lula virou aposta em área crítica do governo",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/alckmin-assumira-novo-ministerio-da-seguranca-publica-como-ex-rival-de-lula-virou-aposta-em-area-critica-do-governo-1126",
+   "data": "2026-11-30T23:01:17Z",
+   "coletado_em": "2026-12-01T00:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "055d9e914e2c",
    "titulo": "Alckmin na Segurança Pública: o ex-rival que virou aposta de Lula para a área crítica do governo",
