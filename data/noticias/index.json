@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-01",
- "gerado_em": "2026-12-01T19:17:19Z",
+ "gerado_em": "2026-12-01T20:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,41 +17,41 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 16,
+   "lidos": 20,
    "aceitos": 8,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 25,
-   "aceitos": 12,
-   "possiveis": 7
+   "lidos": 49,
+   "aceitos": 19,
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 6,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 8,
+   "lidos": 7,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 21,
+   "lidos": 19,
    "aceitos": 3,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 69,
+   "lidos": 66,
    "aceitos": 4,
    "possiveis": 12
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 23,
+   "lidos": 21,
    "aceitos": 5,
    "possiveis": 3
   },
@@ -145,9 +145,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 27,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 4,
+   "lidos": 5,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -177,7 +177,7 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 7,
    "possiveis": 0
   },
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -280,20 +280,48 @@
  ],
  "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 309,
-  "possivel": 40,
+  "sem_contexto": 315,
+  "possivel": 44,
+  "generico_sem_ancora": 6,
   "oficial_sem_tema": 2,
-  "generico_sem_ancora": 4,
-  "excluir": 30,
+  "veiculo_excluido": 46,
+  "excluir": 31,
+  "outro_estado": 22,
   "sem_contexto_com_tema": 13,
-  "outro_estado": 23,
   "exterior_sem_ancora": 2,
-  "veiculo_excluido": 39,
-  "caixa_alta": 2,
   "veiculo_outra_praca": 12,
-  "sigla_sem_ancora": 3
+  "caixa_alta": 2,
+  "sigla_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "6a65e5de27f2",
+   "titulo": "Obra da 5ª faixa da Segunda Ponte sofre atraso; veja novo prazo de entrega",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/5-faixa-da-segunda-ponte-fica-pronta-ate-fevereiro-1226",
+   "data": "2026-12-01T19:57:00Z",
+   "coletado_em": "2026-12-01T20:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao"
+   ]
+  },
+  {
+   "id": "d3c66bb54251",
+   "titulo": "Tem impostos atrasados? ES abre edital com desconto de até 60% em débitos",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/tem-impostos-atrasados-es-abre-edital-com-desconto-de-ate-60-em-debitos/",
+   "data": "2026-12-01T19:48:27Z",
+   "coletado_em": "2026-12-01T20:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "b7f633002fe0",
    "titulo": "Quem é a professora que o Governador Pazolini escolheu para comandar a Educação do ES?",
@@ -431,13 +459,32 @@
    "temas": []
   },
   {
+   "id": "af6644c5f2a0",
+   "titulo": "Juliana Rohsner será secretária estadual de Educação no governo de Lorenzo Pazolini",
+   "veiculo": "Sudeste Agora",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV3B4UmhBSWsxVFZaZnlGbDFVLWJ0TjJ6eWE2b0hURTNhLV8yeWlZN0xCZUo3SjI1dEdrSDJNcUFrWE1DMTNuSl8wQTh3c1VrSkJkaWl5VE9VVTNxZl9waWxQMVdIN2UxQWcwdlIyb045MVJnS1A3UElhcGtRWDdTaHlMT2psb0dYUVoyY1g0aWluNjZ2TnFyd3ROb0IyT2w4ZkZMWWROMjdzZHpGQWRQRjllQVlWS0ZOelHSAboBQVVfeXFMTldweFJoQUlrMVRWWmZ5RmwxVS1idE4yenlhNm9IVEUzYS1fMnlpWTdMQmVKN0oyNXRHa0gyTXFBa1hNQzEzbkpfMEE4d3NVa0pCZGlpeVRPVVUzcWZfcGlsUDFXSDdlMUFnMHZSMm9OOTFSZ0tQN1BJYXBrUVg3U2h5TE9qbG9HWFFaMmNYNGlpbjY2dk5xcnd0Tm9CMk9sOGZGTFlkTjI3c2R6RkFkUEY5ZUFZVktGTnpR?oc=5",
+   "data": "2026-12-01T16:27:47Z",
+   "coletado_em": "2026-12-01T20:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
    "id": "da1268d7e5f0",
    "titulo": "Pazolini anuncia Juliana Rohsner como secretária estadual de Educação",
    "veiculo": "TC Online",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNUVZVWFFSUltX1gyZmJKTzlmR1NtdGZpbWktODB3UjdLblJFUG0yRGZualRDNkktSHo3aVI1dGlBb0lIT3VkTkE3MUJDcklReVpBcmtUR0FiemV5bjJxSENiWllkTjVSdVhBQjh6ek5QN3pjeTZfR0Y5Tk5EY3o1SFFpMjNqQkdJemFBN1plTHpScHdOSFVnTkNn?oc=5",
    "data": "2026-12-01T16:08:35Z",
    "coletado_em": "2026-12-01T16:17:26Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Aqui Notícias",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGVPd1RGNWdWWE5YakFBMVhLMThvaGNPWU1uOVE5X3djZlRjZmk4SXhIYnVTVENyQ1AyMXFQLVF0OXh6M183Y1BzQXZQUjh5Y3VGcWdUX0EzTUNBd3d1dmp6d3Rjb3pad0dSUkZGdWdMbkItR3dGcmpweWYyT3hDV2pEUG9VQ3dodUM1cnNHZHpNUGlkMXdHMFVodXlkSFBKb3ZjdkNR?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
