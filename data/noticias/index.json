@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-01",
- "gerado_em": "2026-12-01T14:17:26Z",
+ "gerado_em": "2026-12-01T15:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 44,
-   "aceitos": 10,
-   "possiveis": 10
+   "lidos": 25,
+   "aceitos": 9,
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 16,
+   "lidos": 19,
    "aceitos": 3,
    "possiveis": 4
   },
@@ -57,8 +57,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 0,
+   "lidos": 6,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -81,9 +81,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 11,
+   "lidos": 10,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 62,
    "aceitos": 3,
-   "possiveis": 10
+   "possiveis": 11
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 15,
+   "lidos": 17,
    "aceitos": 3,
    "possiveis": 3
   },
@@ -137,23 +137,23 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 52,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 17,
+   "lidos": 16,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 58,
    "aceitos": 2,
    "possiveis": 3
   },
@@ -161,7 +161,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 100,
+   "lidos": 55,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 1
   },
   {
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -266,7 +266,7 @@
    "consulta": "https://simnoticias.com.br/politica/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -280,20 +280,62 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 297,
-  "possivel": 40,
-  "generico_sem_ancora": 3,
+  "sem_contexto": 301,
+  "possivel": 37,
+  "generico_sem_ancora": 5,
   "oficial_sem_tema": 2,
-  "veiculo_excluido": 43,
-  "excluir": 39,
-  "veiculo_outra_praca": 9,
-  "outro_estado": 21,
-  "sem_contexto_com_tema": 6,
+  "veiculo_excluido": 50,
+  "excluir": 38,
+  "sem_contexto_com_tema": 11,
+  "outro_estado": 24,
   "exterior_sem_ancora": 3,
+  "veiculo_outra_praca": 13,
   "caixa_alta": 2,
-  "sigla_sem_ancora": 7
+  "sigla_sem_ancora": 6
  },
  "itens": [
+  {
+   "id": "176863406df3",
+   "titulo": "Pazolini anuncia nova secretária de Educação do ES",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/politica/pazolini-anuncia-nova-secretaria-de-educacao-do-es/",
+   "data": "2026-12-01T15:13:38Z",
+   "coletado_em": "2026-12-01T15:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "6ed72c18795b",
+   "titulo": "Entenda quem recebe o bônus anunciado pelo INSS junto com a aposentadoria de novembro",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWVHVjVDcXQwQ1RsVVk5QTdMWU5pb0N4TXdrOF9VeHNVaWIzdVlXN1V5djFZbzV5TW9UcDUxcVZZRVVUYklRREZSQWxfTndDRWRkMDkxdnRPeDl0d01EYW04anV5LXBZcFVoOTMxV0JERHZCLTBPMWdkdkhhajBZRmhyMHlDMkFIWHRVUFRkbjJWdU5kQldZd3Q3MUxXemdOV3JoU3VUUWRXRjVQQVpYTUFyaExtUUJxWE1YQ1Q5SWdPcVVT?oc=5",
+   "data": "2026-12-01T14:30:53Z",
+   "coletado_em": "2026-12-01T15:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "5c1e89001a8c",
+   "titulo": "Governador eleito e autoridades políticas são homenageadas em Sessão Solene na Câmara de Cachoeiro",
+   "veiculo": "Jornal Espírito Santo Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZHBOT2Y0b3JNMHlTVFo4SHJqb3lyenNMc04weHFYbkFUSnI0Q0VISlVZbXBIN3NjSlJ5N3pQRUY2c1pTY1RNY0dxR05SWFcyOVZkSzJHTGpibHlwa0djRWhNNl9sZzdUR3VUMC1YY3RMeFBoaE1xbXAzMGpncGUzdEs3b0ltWVdxYTdjdm1CMUJHQ0ROUXliWmtZYXhUMTExMW5PWXl0N3BGLW14UDZaYjg5cmlfZ1VxMFhfZGFnX0tNTThlYzlnd2tIOHlzNmdiSkE?oc=5",
+   "data": "2026-12-01T14:29:15Z",
+   "coletado_em": "2026-12-01T15:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
   {
    "id": "98323582bf7f",
    "titulo": "ICVC e Vôlei Vida são campeões estaduais de vôlei",
@@ -835,6 +877,21 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "b823365a54c9",
+   "titulo": "Estado | Equipe de transição de Vicentinho analisa projetos de infraestrutura e contratos",
+   "veiculo": "T1 Notícias",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV1dwWUtRVFFkTEFaN2h6QndjQ2tFUmZOcDFaZG02ZWJwNXY4SzNqeGR5d1NDcWczZnY2VFVybWlWQkRseVJPMnI4SE1BOGlMZWZuWGdvWngxdkFrUDI4WXFSZlBOTW1SSnltbjRUZ3lxbTlnZ0ItRDhLOEIzUU80YmFOS1haaklyUDM1OGtvQ3V2OXBtc2p3T1o3SGh6M014YXdNWVJXZUExQnB3YV9NSEplQTNfX3pkQUx1WkN3?oc=5",
+   "data": "2026-11-30T20:10:50Z",
+   "coletado_em": "2026-12-01T15:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "contratos"
    ]
   },
   {
