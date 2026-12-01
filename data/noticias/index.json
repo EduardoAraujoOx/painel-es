@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-01",
- "gerado_em": "2026-12-01T15:17:15Z",
+ "gerado_em": "2026-12-01T16:07:34Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,22 +18,22 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 15,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 25,
-   "aceitos": 9,
-   "possiveis": 9
+   "lidos": 24,
+   "aceitos": 10,
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -42,16 +42,16 @@
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
    "lidos": 10,
-   "aceitos": 9,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 19,
+   "lidos": 21,
    "aceitos": 3,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 62,
-   "aceitos": 3,
+   "lidos": 63,
+   "aceitos": 4,
    "possiveis": 11
   },
   {
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 17,
-   "aceitos": 3,
+   "lidos": 23,
+   "aceitos": 6,
    "possiveis": 3
   },
   {
@@ -138,24 +138,24 @@
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 52,
-   "aceitos": 0,
-   "possiveis": 4
+   "aceitos": 1,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 16,
+   "lidos": 18,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
-   "aceitos": 2,
-   "possiveis": 3
+   "lidos": 27,
+   "aceitos": 1,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,22 +278,102 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 6,
  "descartes_na_coleta": {
-  "sem_contexto": 301,
-  "possivel": 37,
-  "generico_sem_ancora": 5,
+  "sem_contexto": 291,
+  "possivel": 36,
+  "generico_sem_ancora": 6,
   "oficial_sem_tema": 2,
-  "veiculo_excluido": 50,
-  "excluir": 38,
-  "sem_contexto_com_tema": 11,
-  "outro_estado": 24,
+  "excluir": 36,
+  "sem_contexto_com_tema": 12,
+  "outro_estado": 21,
   "exterior_sem_ancora": 3,
-  "veiculo_outra_praca": 13,
+  "veiculo_excluido": 42,
+  "veiculo_outra_praca": 8,
   "caixa_alta": 2,
-  "sigla_sem_ancora": 6
+  "sigla_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "7bf1281a5e47",
+   "titulo": "Pazolini anuncia Juliana Rohsner como nova secretária estadual de Educação",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd3g3bFhkeWdTMTRRQXF4b3p5WUxhZTBMWnRZbEpna1UtNEtXUjRVMUpaSzZMaDhZX19xaDItdk9LNnJPc2gxUVd3SUx5QUVSUzFOcmI3Q0l0NUl3Sk9XSTZuV20wallTbUZzSWF0bXFnY2xlbWY1VE1pSUowbUpQdWwxdWFRbFhxSWRfSEVHVUlHeVJOc0ttU3BvMThmcXlXeHNGVmtQbXpZTkRWOVkzV3F4WQ?oc=5",
+   "data": "2026-12-01T16:01:56Z",
+   "coletado_em": "2026-12-01T16:07:34Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "ad7a9dbd8693",
+   "titulo": "Securitização transforma dívidas em investimentos e movimenta o mercado",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/artigos/securitizacao-transforma-dividas-em-investimentos-e-movimenta-o-mercado-1226",
+   "data": "2026-12-01T16:00:00Z",
+   "coletado_em": "2026-12-01T16:07:34Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "34b315803723",
+   "titulo": "Juliana Rohsner será a nova secretária de Educação do ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/juliana-rohsner-sera-a-nova-secretaria-de-educacao-do-es/",
+   "data": "2026-12-01T15:36:43Z",
+   "coletado_em": "2026-12-01T16:07:34Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "d4a0c066070c",
+   "titulo": "Emendas parlamentares elevam orçamento de 2027 do Ministério do Turismo",
+   "veiculo": "Agora ES",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUW8wTnpMVDBDVjVBNkZkSjF0UkVldkRtdGE1WDFibnRyTXV4MFg0MU1PNlpYUTZ6WjZneW83aHEwZFZSenRSN0JpVzhqNmJBU0FKY09GRnFSSHlSUzEyVGN0ODRFUDVtc2tQU2pTdTRKWTlvaU1kN0Q0S1BUQlNyb2RDVGlpMkV1RUowT011LTBBWlh2Q1UyQmJSUnhpbDVoZWstMVV3MnRHaDVH?oc=5",
+   "data": "2026-12-01T15:27:09Z",
+   "coletado_em": "2026-12-01T16:07:34Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "388c10564e6a",
+   "titulo": "Pazolini anuncia Juliana Rohsner como secretária de Educação",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/pazolini-anuncia-juliana-rohsner-como-secretaria-de-educacao/",
+   "data": "2026-12-01T15:24:26Z",
+   "coletado_em": "2026-12-01T16:07:34Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "f51008ba4d88",
+   "titulo": "Secretária de Educação do ES: Juliana Rohsner assume em 2027",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDNVd6R2hVNkJqSjRqQkhmeERRNjN3aGtSOEVib0k3SVdYVDNBd3RVck1NQk4waXpHQ0tHYzcxZ1Y0ay0zdjhVNzlVN01CUEM5eDg5NG5aamZiSmVsQTc2VVJ1c3ZzMGN0VWtuSHptc2pVaG1WWjZpVVI0Q3A?oc=5",
+   "data": "2026-12-01T15:17:37Z",
+   "coletado_em": "2026-12-01T16:07:34Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "176863406df3",
    "titulo": "Pazolini anuncia nova secretária de Educação do ES",
@@ -583,6 +663,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "2be53ef62f06",
+   "titulo": "Governo do Espírito Santo institui a COPEES para elaborar o novo Plano Estadual de Educação",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTFNHZVpxVEFTVkJRODE1OUdVLTFkaHJWdjJwUkJJdXF3MWZhcUxfNW9fOUdqZHg1WUlhNmozZllaeHl4V3dZT09hSmxYTTJfUFlWUDJJenNkZHhQWjgyZGdMSnhfT2hXT0VjYWZWSzFTVzZDRVlCM0otY0hwdkk4Q3BCRW1MVlJsVWRQN2U1MEh3ODFxVTJDUGJOaVo0bkExUmVhSWpvMFNCWEpvYjdJd3NxXzc?oc=5",
+   "data": "2026-12-01T05:02:27Z",
+   "coletado_em": "2026-12-01T16:07:34Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "ccedc708eb13",
@@ -1160,6 +1252,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "2ce58f9c2c17",
+   "titulo": "Secretaria da Educação do ES define regras de cálculo e repasse do Progefe às escolas a partir de 2027",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd0Jtc0N5WUJSaGlESm9tZ1hqZm5IOXZqZ0VJZF9FSGF6UWhqdm95MzBiZXllc0RoRzVFR1VwSlJuX21VcTBvcnMyWmNibGNTZmlHNVlFdW9BOVNQV1JEZVVyTmRsT1ZmUlI4anJhWGhZNUJrSmpQT2kzcUJKOEJ0b2g4Mk9WNXFHTFBFYjJFY2dyMU96YWw4WE5KSXNHcVh1TzhvNjYzcll4X0RuM2lv?oc=5",
+   "data": "2026-11-30T17:12:49Z",
+   "coletado_em": "2026-12-01T16:07:34Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "6e5e8f238b97",
