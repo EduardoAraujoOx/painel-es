@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-01",
- "gerado_em": "2026-12-01T13:17:20Z",
+ "gerado_em": "2026-12-01T14:17:26Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 13,
-   "aceitos": 5,
-   "possiveis": 2
+   "lidos": 15,
+   "aceitos": 6,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 25,
-   "aceitos": 9,
-   "possiveis": 7
+   "lidos": 44,
+   "aceitos": 10,
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 14,
+   "lidos": 16,
    "aceitos": 3,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 6,
+   "lidos": 33,
+   "aceitos": 7,
    "possiveis": 3
   },
   {
@@ -98,7 +98,7 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 58,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 10
   },
   {
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 18,
+   "lidos": 15,
    "aceitos": 3,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -145,23 +145,23 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 16,
+   "lidos": 17,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 56,
    "aceitos": 2,
-   "possiveis": 0
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 100,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -177,7 +177,7 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 8,
    "possiveis": 0
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 3
   },
   {
@@ -218,8 +218,8 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
-   "possiveis": 0
+   "aceitos": 1,
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -227,7 +227,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 4,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "ES Hoje",
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,22 +278,46 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 277,
-  "possivel": 35,
+  "sem_contexto": 297,
+  "possivel": 40,
   "generico_sem_ancora": 3,
   "oficial_sem_tema": 2,
-  "veiculo_excluido": 30,
-  "excluir": 35,
-  "veiculo_outra_praca": 4,
+  "veiculo_excluido": 43,
+  "excluir": 39,
+  "veiculo_outra_praca": 9,
+  "outro_estado": 21,
   "sem_contexto_com_tema": 6,
-  "outro_estado": 18,
   "exterior_sem_ancora": 3,
   "caixa_alta": 2,
-  "sigla_sem_ancora": 3
+  "sigla_sem_ancora": 7
  },
  "itens": [
+  {
+   "id": "98323582bf7f",
+   "titulo": "ICVC e Vôlei Vida são campeões estaduais de vôlei",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/esportes/icvc-e-volei-vida-sao-campeoes-estaduais-de-volei/",
+   "data": "2026-12-01T14:00:00Z",
+   "coletado_em": "2026-12-01T14:17:26Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "4a70086f2712",
+   "titulo": "Espírito Santo terá primeiro Hospital Público Veterinário Estadual com investimento de R$ 38,2 milhões",
+   "veiculo": "Portal 27",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZGFnaGZqTGM0NjkzclhSMkdBSGpfUkw5Q2JKU2NvZXBNeHBKOGs2NVZscUZlZEZYblEyNkMxcjFCaHBEam5sWG05dG43c1U1eXVXU1ZiMEt4eW53NXFrMFRkSTRSYTd5VmRKNmVxQldQSTF6SUJxRDBtS3VEdlR2ajFJeFU5REk0dENhZGIxQ0pOMzFUNE1DejQzNG9kdUJGQXZ0TGNUcjd3bHY0T3JiWngwZy1FTHM3RnE1QkMxNlRfQXN1dXFCdA?oc=5",
+   "data": "2026-12-01T13:27:32Z",
+   "coletado_em": "2026-12-01T14:17:26Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "9e262761db7a",
    "titulo": "Governo detalha contenção de R$ 12,6 bilhões no Orçamento de 2026",
@@ -329,7 +353,12 @@
    "url": "https://www.folhavitoria.com.br/economia/supermercados-do-es-pedem-adiamento-de-novo-imposto-e-alertam-para-alta-nos-precos-dos-alimentos/",
    "data": "2026-12-01T12:03:21Z",
    "coletado_em": "2026-12-01T12:17:15Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Folha do ES",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOazdvLXE2d1N3bGM1blJCX2tiSXZGMmszVzVWZ0QxNHNCZjhIQi1kTGFDWGZrRmo5UnhhX1c5cFZUejY4UndJb005UFdfbDE4Q1lsZjV2UV9tN2hoOFNCTXVsZUFfeHZKTnlBdDI5U3h0dzM1ekFfRHlZb1NqS1JXMUtxY2daRGZlV25mNlV6aXlEeFV2RTBPeDFQUjFGTWtYT2x1ZHF4cmVFUDFtbXJMT0JJNnFuT0F1OTVj?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -359,6 +388,21 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "308657d3f645",
+   "titulo": "Transição de Vicentinho mapeia contratos do Detran e projetos como Hospital da Mulher na TOPAR",
+   "veiculo": "Araguaína Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbFhKRFRpLWt5VGx0RjNkV3dVVjEyMHV2djJpR09XTlc3Vk5IczVaOEpJVEsyUnN5NHUxWGMxYm1MYXBCTEhiNGJLcHh3V3JYaGVvNmk3ZnpaRk1uSHFLaHBPaGZhb0tFWDVlMDdmZUVRdjVrOFplS09rYW9RelJ1X1VXRmFxaHZ1cHExeEN5VUkwMk91MDBkX0I1TnVxR3dRR1VFbGhCblBLM2M1c2pCOV82Tk9DcTZIUm9TZUl3YVdIaUNKd2VxX3NJbkRibF9ZaXdLNExlWno?oc=5",
+   "data": "2026-12-01T10:52:00Z",
+   "coletado_em": "2026-12-01T14:17:26Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "contratos"
+   ]
   },
   {
    "id": "22420b5e05c5",
@@ -1061,6 +1105,18 @@
    "temas": []
   },
   {
+   "id": "6e5e8f238b97",
+   "titulo": "CAISAN-ES aprova diretrizes estaduais para fluxo integrado de atendimento a famílias em risco de insegurança alimentar",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZG94UllNN0ZjbmppLWpCOEk0TjhNeW1Dbi1IdHpCaHJOVTVlbERsdnlucG5MUnJvWnExanVZeXEwM051UC1VN1RKQ2RWT1RGeXlVRmhlSGEtaGstNzRiZWZsalZ4WDczOWgyTGhxNEhFNzA3R1lFd1dEWlRlQ2ZpU3lHQkJhZU5jWkxyTS1SWnFSMFk1SVJTeTRTNE1OTURDZFlwQWRNVDlFbmw0RHc0V25kcw?oc=5",
+   "data": "2026-11-30T17:11:52Z",
+   "coletado_em": "2026-12-01T14:17:26Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "424a7ed9496f",
    "titulo": "Receita paga lote da malha fina do Imposto de Renda",
    "veiculo": "Folha Vitória",
@@ -1234,6 +1290,20 @@
    "triagem": 9,
    "temas": [
     "controle"
+   ]
+  },
+  {
+   "id": "cdc405e02fca",
+   "titulo": "Déficit nominal do setor público soma R$ 75,944 bi em outubro, mostra BC",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTzA0UnpZUWdpQnp1TUJFVVVDY3IxaUtXQWxqMkNmVTRkT2xjUUxkQ2ticzQ3ZzVVQ2VfUzVfMWFsZDUtN0M2UEhUOG1jRUhUazNyNzlKNk9USXZLZ1NHTXdWdF9YLVo1djhZZjRUNDlhRG8xLTh1ZXdaLUI0VjhNQkstLWkzb2hNRy1rQk9UaVFYeTFETmpEbzM2UFA?oc=5",
+   "data": "2026-11-30T13:56:00Z",
+   "coletado_em": "2026-12-01T14:17:26Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
    ]
   },
   {
@@ -1590,6 +1660,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "5c59a4a8641c",
+   "titulo": "Saúde do ES repassa R$ 7,47 milhões do Fundo Estadual de Saúde ao DER para obra do hospital de Cariacica",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdXFwM1k4dmtXcnRFMlBZRVplVEoyZ09fM19WMzdybkRBc1RFQlZmYmFlVWVLekJKUEkyS0tRaFR4emdReVZJQTJvTDM0QXJVQXYxelRmdjJkOEZpQUN5aElIb2pwRVU3bjhmTnNxRFJfVDlpV0VvMnBUS1B0ZEMxYWJKVml4MUxsbUdFODVOaU50NURYelZTVE5VRVpBeVVLYXNTcnBHVklieFAxMmVXdw?oc=5",
+   "data": "2026-11-30T05:00:58Z",
+   "coletado_em": "2026-12-01T14:17:26Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "ddecfc7b4d64",
