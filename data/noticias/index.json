@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-01",
- "gerado_em": "2026-12-01T00:17:13Z",
+ "gerado_em": "2026-12-01T01:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 46,
-   "aceitos": 10,
-   "possiveis": 9
+   "lidos": 24,
+   "aceitos": 7,
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -73,16 +73,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 3,
+   "lidos": 5,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 1,
+   "lidos": 14,
+   "aceitos": 0,
    "possiveis": 1
   },
   {
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 64,
+   "lidos": 63,
    "aceitos": 3,
    "possiveis": 10
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 2,
+   "lidos": 12,
+   "aceitos": 1,
    "possiveis": 2
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 7,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 12,
+   "lidos": 11,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 47,
+   "lidos": 27,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -169,16 +169,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 1,
+   "lidos": 3,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 6,
+   "lidos": 8,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 4,
    "possiveis": 3
   },
   {
@@ -278,22 +278,62 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "possivel": 36,
-  "sem_contexto": 301,
+  "sem_contexto": 274,
   "generico_sem_ancora": 4,
-  "oficial_sem_tema": 3,
-  "veiculo_excluido": 40,
-  "excluir": 30,
-  "veiculo_outra_praca": 8,
-  "outro_estado": 25,
+  "oficial_sem_tema": 2,
+  "veiculo_excluido": 31,
+  "excluir": 31,
+  "veiculo_outra_praca": 5,
   "sem_contexto_com_tema": 3,
+  "outro_estado": 22,
   "exterior_sem_ancora": 3,
   "caixa_alta": 2,
   "sigla_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "990cd4f04697",
+   "titulo": "Hospital veterinário estadual gratuito começa a atender em dezembro",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/pet/hospital-veterinario-estadual-gratuito-comeca-a-atender-em-dezembro/",
+   "data": "2026-12-01T00:59:01Z",
+   "coletado_em": "2026-12-01T01:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "82e1e062a22e",
+   "titulo": "Ales aprova Cartão Reconstrução de R$ 3,5 mil para vítimas de chuvas no ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/ales-aprova-cartao-reconstrucao-de-r-35-mil-para-vitimas-de-chuvas-no-es/",
+   "data": "2026-12-01T00:40:07Z",
+   "coletado_em": "2026-12-01T01:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "3c0cd69b3af6",
+   "titulo": "TRE multa Capitã Estéfane por divulgar vídeo sobre Pazolini",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/tre-multa-capita-estefane-por-divulgar-video-sobre-pazolini/",
+   "data": "2026-12-01T00:38:04Z",
+   "coletado_em": "2026-12-01T01:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "c166338b4a52",
    "titulo": "Congresso e juízes pressionam e STF não descarta aumento de teto salarial de servidores",
