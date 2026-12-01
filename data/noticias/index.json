@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-01",
- "gerado_em": "2026-12-01T18:17:14Z",
+ "gerado_em": "2026-12-01T19:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,31 +17,31 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 19,
+   "lidos": 16,
    "aceitos": 8,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 45,
-   "aceitos": 16,
-   "possiveis": 10
+   "lidos": 25,
+   "aceitos": 12,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 5,
+   "lidos": 8,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 8,
    "possiveis": 0
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 9,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 34,
    "aceitos": 7,
    "possiveis": 3
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 63,
+   "lidos": 69,
    "aceitos": 4,
    "possiveis": 12
   },
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 24,
+   "lidos": 23,
    "aceitos": 5,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
-   "aceitos": 0,
-   "possiveis": 2
+   "lidos": 51,
+   "aceitos": 1,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 21,
+   "lidos": 23,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,15 +153,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
-   "aceitos": 2,
+   "lidos": 24,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 100,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -177,7 +177,7 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 7,
    "possiveis": 0
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 4
   },
   {
@@ -219,15 +219,15 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
-   "possiveis": 1
+   "aceitos": 4,
+   "possiveis": 2
   },
   {
    "fonte": "ES Hoje",
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -278,22 +278,92 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 308,
-  "possivel": 42,
-  "generico_sem_ancora": 6,
+  "sem_contexto": 309,
+  "possivel": 40,
   "oficial_sem_tema": 2,
-  "veiculo_excluido": 41,
-  "excluir": 41,
-  "sem_contexto_com_tema": 9,
-  "outro_estado": 25,
-  "exterior_sem_ancora": 3,
+  "generico_sem_ancora": 4,
+  "excluir": 30,
+  "sem_contexto_com_tema": 13,
+  "outro_estado": 23,
+  "exterior_sem_ancora": 2,
+  "veiculo_excluido": 39,
   "caixa_alta": 2,
-  "sigla_sem_ancora": 3,
-  "veiculo_outra_praca": 8
+  "veiculo_outra_praca": 12,
+  "sigla_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "b7f633002fe0",
+   "titulo": "Quem é a professora que o Governador Pazolini escolheu para comandar a Educação do ES?",
+   "veiculo": "ES Fala",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORG5LUDkwZlktQkRSVzB0UHRjMmpGazdkaW11OWwydTBKYktFM2NPaVZ1QzdhS1ZjLXpCS0YwdUIwaXRqUGN6Q3p2Z0trcW1yc3JmQnpYREgzMVJPZzd6SDBSS1BybjQ2eHo0Tjh3TGFDZUZCUFUwMzZxUjIzenk5d2tFRjBDT29oanpuaU55MmMxVmpCNllWMElOQlA4OTNsNGhEUUNLa3FpY0F0?oc=5",
+   "data": "2026-12-01T19:00:00Z",
+   "coletado_em": "2026-12-01T19:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "ef129f64b832",
+   "titulo": "Pazolini anuncia nova secretária de Educação; veja quem é a escolhida",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/pazolini-anuncia-nova-secretaria-de-educacao-veja-quem-e-a-escolhida-1226",
+   "data": "2026-12-01T18:52:00Z",
+   "coletado_em": "2026-12-01T19:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "088bb3705490",
+   "titulo": "Furlanetti defende responsabilidade fiscal em almoço da Febraban com Durigan e Trabuco",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/furlanetti-defende-responsabilidade-fiscal-em-almoco-da-febraban-com-durigan-e-trabuco/",
+   "data": "2026-12-01T18:21:03Z",
+   "coletado_em": "2026-12-01T19:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "852b77888381",
+   "titulo": "Primeira Turma do STF mantém cancelamento de passaportes de Flávio Bolsonaro",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/primeira-turma-do-stf-mantem-cancelamento-de-passaportes-de-flavio-bolsonaro/",
+   "data": "2026-12-01T18:19:55Z",
+   "coletado_em": "2026-12-01T19:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "88506cded0df",
+   "titulo": "Responsabilidade fiscal não é escolha de ocasião, é condição para crescimento sustentável, diz Trabuco",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/economia/responsabilidade-fiscal-nao-e-escolha-de-ocasiao-e-condicao-para-crescimento-sustentavel-diz-trabuco-1226",
+   "data": "2026-12-01T18:19:45Z",
+   "coletado_em": "2026-12-01T19:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "e5db4d835d90",
    "titulo": "Plano climático do governo Lula sugere troca de carne por vegetais e insetos",
