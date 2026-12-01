@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-01",
- "gerado_em": "2026-12-01T11:17:24Z",
+ "gerado_em": "2026-12-01T12:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
+   "lidos": 45,
    "aceitos": 11,
    "possiveis": 10
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 15,
+   "lidos": 13,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 14,
+   "lidos": 11,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,17 +89,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 25,
-   "aceitos": 4,
+   "lidos": 29,
+   "aceitos": 6,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 61,
+   "lidos": 56,
    "aceitos": 4,
-   "possiveis": 10
+   "possiveis": 11
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 1,
+   "lidos": 18,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 14,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 47,
+   "lidos": 51,
    "aceitos": 2,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -278,22 +278,48 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "possivel": 35,
-  "sem_contexto": 300,
+  "possivel": 36,
+  "sem_contexto": 291,
   "generico_sem_ancora": 3,
   "oficial_sem_tema": 3,
-  "veiculo_excluido": 39,
-  "excluir": 30,
-  "veiculo_outra_praca": 7,
-  "outro_estado": 21,
+  "veiculo_excluido": 41,
+  "excluir": 36,
+  "veiculo_outra_praca": 5,
+  "outro_estado": 23,
   "sem_contexto_com_tema": 5,
   "exterior_sem_ancora": 3,
   "caixa_alta": 2,
-  "sigla_sem_ancora": 4
+  "sigla_sem_ancora": 5
  },
  "itens": [
+  {
+   "id": "8990c228f284",
+   "titulo": "Supermercados do ES pedem adiamento de novo imposto e alertam para alta nos preços dos alimentos",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/supermercados-do-es-pedem-adiamento-de-novo-imposto-e-alertam-para-alta-nos-precos-dos-alimentos/",
+   "data": "2026-12-01T12:03:21Z",
+   "coletado_em": "2026-12-01T12:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "b282b96a50c7",
+   "titulo": "Hospital veterinário estadual em Cariacica terá consultas grátis",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYmoweGN0d25NOGNBcFBldEFKWGNubTNqSkdhcmhNV09FZ3JHcG5JS1AyZ2FlQVB2Zm9XVE5fR1J6dGpPTTFxckg2Q1FMR1NwRER3dWRuUWF3S0J5VEJlbVVwMzNRaUlZRGltX08wcXFPSF8yTDRES0VRZDhBby11MC00MnBCUQ?oc=5",
+   "data": "2026-12-01T11:17:32Z",
+   "coletado_em": "2026-12-01T12:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "7caf53e4bbde",
    "titulo": "Rodoviários do Transcol fazem novo ato no Terminal de Carapina nesta terça-feira",
@@ -347,6 +373,18 @@
    "temas": []
   },
   {
+   "id": "a1f254d8af93",
+   "titulo": "Transcol hoje: novo ato anunciado na Serra e decisão sobre greve na quinta",
+   "veiculo": "Capixaba da Gema",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0lFaFlabm9sbzdDMDlaMTA4SWIyMkhMenJ2X0lMcm5jMzZGSTY2b3hxWTNibFJ4QXpiUVl6ZTZMSkt3bmFMNmgyczRDLVhCSVR1Mmg1ZU5HQ3NzMmg4aHFPMTZTcDBobFhqUUdscHhnWDBSc0drQTZyY0xnX0E4VU43cl8yN1FQcUVPbA?oc=5",
+   "data": "2026-12-01T09:55:25Z",
+   "coletado_em": "2026-12-01T12:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "e7d882b75248",
    "titulo": "Justiça trava contrato de R$ 222,9 mi do Hospital do Norte",
    "veiculo": "ES Hoje",
@@ -381,7 +419,12 @@
    "url": "https://www.folhavitoria.com.br/transito/nova-regra-impede-quase-2-mil-aprovados-na-prova-do-detran-de-tirar-cnh-no-es/",
    "data": "2026-12-01T09:15:00Z",
    "coletado_em": "2026-12-01T10:17:14Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Folha do ES",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdUVDWHVXbEY2ZVlsSEFISFpKejZVakRyZmswbVF3OVVRVW9hYVNVMmxRZzQ2dlRfNDg2cGtUS0JWemMxZFVUdGdSck1vUTN3a3lLRjZpSWFZb3NmTmxTX0V6V2NZNFd2MlllUVBGa3Ntd256TUpLUEJnLVdtYm02cmFMVkw3UThBMk1QRE11NUVkNjc5bmVTUlplcTBVeUJPVkE?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": []
@@ -498,7 +541,12 @@
    "url": "https://www.folhavitoria.com.br/politica/tre-multa-capita-estefane-por-divulgar-video-sobre-pazolini/",
    "data": "2026-12-01T00:38:04Z",
    "coletado_em": "2026-12-01T01:17:13Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Folha do ES",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeXFXRU1sZ0xWT2M0RDZUVi1abmdDMHZXbHhucHdpQ1hRbEhNbmhrU1FZTWYwOXJVMTNwejhMUUUxb1phaDB3UEN5SVlKWWdtdFdsc3hrNWlYamhPT1hVZWMxMEgtNVpTYTNON1l4SDhiX1owUnhybzlIbG5ZVHliT1FhZTdHcUpsQnc?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
