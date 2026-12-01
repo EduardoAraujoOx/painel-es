@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-01",
- "gerado_em": "2026-12-01T09:17:16Z",
+ "gerado_em": "2026-12-01T10:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 26,
+   "lidos": 25,
    "aceitos": 8,
    "possiveis": 7
   },
@@ -33,16 +33,16 @@
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 4,
+   "lidos": 6,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 8,
+   "lidos": 10,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 25,
    "aceitos": 4,
    "possiveis": 2
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 59,
    "aceitos": 4,
-   "possiveis": 9
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 17,
-   "aceitos": 3,
+   "lidos": 12,
+   "aceitos": 1,
    "possiveis": 2
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
-   "aceitos": 1,
-   "possiveis": 4
+   "lidos": 23,
+   "aceitos": 0,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 49,
+   "lidos": 48,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 3
   },
   {
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 2,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -267,7 +267,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
@@ -278,22 +278,74 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "possivel": 32,
-  "sem_contexto": 287,
-  "generico_sem_ancora": 4,
+  "possivel": 34,
+  "sem_contexto": 279,
+  "generico_sem_ancora": 3,
   "oficial_sem_tema": 2,
-  "veiculo_excluido": 45,
-  "excluir": 35,
-  "veiculo_outra_praca": 10,
-  "sem_contexto_com_tema": 12,
-  "outro_estado": 22,
+  "veiculo_excluido": 38,
+  "excluir": 33,
+  "veiculo_outra_praca": 8,
+  "sem_contexto_com_tema": 4,
+  "outro_estado": 19,
   "exterior_sem_ancora": 3,
   "caixa_alta": 2,
-  "sigla_sem_ancora": 6
+  "sigla_sem_ancora": 5
  },
  "itens": [
+  {
+   "id": "e828e14e9139",
+   "titulo": "Transcol: liminar impede paralisação surpresa de rodoviários na Grande Vitória",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/transcol-liminar-impede-paralisacao-surpresa-de-rodoviarios-na-grande-vitoria-1226",
+   "data": "2026-12-01T09:57:13Z",
+   "coletado_em": "2026-12-01T10:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "e7d882b75248",
+   "titulo": "Justiça trava contrato de R$ 222,9 mi do Hospital do Norte",
+   "veiculo": "ES Hoje",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV2VVaUhBenk4SXNybGFIYV9RXzdRN1VkdWxOVGJOQUFIT3gwbFNVN0U2MWQ2RTI5N2VkQlVNaUV1RDNMZjlVa2prNmkyZlM3OEhfS0VyaXk0MnBndVhHdkVFaV9NZDN4Z0hiU1hHSnZmU2lKRnB0SmRfY3dZT01vaUlBc1MyQ1c2ZnIyWHg2cEJ6X0h0Q0Z2LU1xQVdmUWxhaUJpaUFINTM?oc=5",
+   "data": "2026-12-01T09:43:23Z",
+   "coletado_em": "2026-12-01T10:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "43c60d251b9f",
+   "titulo": "Justiça trava contrato de R$ 222,9 milhões do Hospital do Norte",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/seguranca/justica/2026/12/justica-trava-contrato-de-r-2229-mi-do-hospital-do-norte/",
+   "data": "2026-12-01T09:43:23Z",
+   "coletado_em": "2026-12-01T10:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "b01ab24eafd3",
+   "titulo": "Nova regra impede quase 2 mil aprovados na prova do Detran de tirar CNH no ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/transito/nova-regra-impede-quase-2-mil-aprovados-na-prova-do-detran-de-tirar-cnh-no-es/",
+   "data": "2026-12-01T09:15:00Z",
+   "coletado_em": "2026-12-01T10:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "d383b6675ada",
    "titulo": "Secretariado de Pazolini: Deputado eleito sondado para assumir o Turismo",
@@ -308,6 +360,18 @@
     "transicao",
     "governador"
    ]
+  },
+  {
+   "id": "cd905261c4cc",
+   "titulo": "Ata da Assembleia Geral Extraordinária realizada em 18 de novembro de 2026. Jornal A Tribuna",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVVhqb0xjNFJnemhadmg3MEt2NFdXNHU3WDI2MFF1Z0RuSjF6TWZxbEdHbzV1SG4zY01wQjE2YjBPRG1ETVJ4VElQb2dkdmtOV1JMWW8zY3Qxd2tfUTZEU0dzLS1zNVczRUN5bm5tM0VQVlVZR1pEdm50V1U1by1fX2RvRjVvTndIb2R3LWJXQ0NmSU5hTWNwQWlfcktiMV9mUUtNMXdDYWpzT0dJUzVJTDctYjI5cTFSYjd2b0RzZmhObGlCNmVhYm50d2ZDajdfeTRkNnBSWHF6RWtpNkU2eURyS2lPVzg1UmtiaV9meDNJa2Z1YUt6eng4ZmJORjlzcE5BRWZuWGFZTUVaX1gzZjlKek9EQQ?oc=5",
+   "data": "2026-12-01T08:16:23Z",
+   "coletado_em": "2026-12-01T10:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "fd8258df9e69",
