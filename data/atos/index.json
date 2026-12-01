@@ -1,17 +1,19 @@
 {
- "ref": "2026-11-30",
- "gerado_em": "2026-11-30T21:17:28Z",
+ "ref": "2026-12-01",
+ "gerado_em": "2026-12-01T09:17:34Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-10-31",
  "baseline": false,
  "contagem": {
   "paralisacao": 6,
   "suspensao": 3,
-  "rescisao": 25,
+  "rescisao": 26,
   "cancelamento": 6,
   "anulacao": 1
  },
- "novos": [],
+ "novos": [
+  "2072244"
+ ],
  "edicoes_lidas": [
   11522,
   11528,
@@ -57,9 +59,22 @@
   11677,
   11681,
   11688,
-  11693
+  11693,
+  11694
  ],
  "itens": [
+  {
+   "id": "2072244",
+   "edicao": 11694,
+   "data": "2026-12-01",
+   "tipo": "rescisao",
+   "alvo": "contrato",
+   "titulo": "RESUMO DO TERMO DE RESCISÃO E DEVOLUÇÃO - DPM PLÁCIDO BARCELLOS.17ªCIA IND - 2021-5V7C4",
+   "orgao": "Secretaria de Estado de Segurança Pública e Defesa Social - SESP -",
+   "setor": "Termos",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2072244/11694",
+   "visto_em": "2026-12-01T09:17:34Z"
+  },
   {
    "id": "2071833",
    "edicao": 11688,
