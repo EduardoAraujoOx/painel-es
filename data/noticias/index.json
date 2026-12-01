@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-01",
- "gerado_em": "2026-12-01T12:17:15Z",
+ "gerado_em": "2026-12-01T13:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 12,
-   "aceitos": 4,
+   "lidos": 13,
+   "aceitos": 5,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 45,
-   "aceitos": 11,
-   "possiveis": 10
+   "lidos": 25,
+   "aceitos": 9,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 13,
+   "lidos": 14,
    "aceitos": 3,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -66,7 +66,7 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -89,17 +89,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 31,
    "aceitos": 6,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 58,
    "aceitos": 4,
-   "possiveis": 11
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 14,
+   "lidos": 16,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,15 +153,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 51,
+   "lidos": 25,
    "aceitos": 2,
-   "possiveis": 2
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 100,
+   "lidos": 54,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 7,
+   "lidos": 8,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 3
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -280,20 +280,48 @@
  ],
  "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "possivel": 36,
-  "sem_contexto": 291,
+  "sem_contexto": 277,
+  "possivel": 35,
   "generico_sem_ancora": 3,
-  "oficial_sem_tema": 3,
-  "veiculo_excluido": 41,
-  "excluir": 36,
-  "veiculo_outra_praca": 5,
-  "outro_estado": 23,
-  "sem_contexto_com_tema": 5,
+  "oficial_sem_tema": 2,
+  "veiculo_excluido": 30,
+  "excluir": 35,
+  "veiculo_outra_praca": 4,
+  "sem_contexto_com_tema": 6,
+  "outro_estado": 18,
   "exterior_sem_ancora": 3,
   "caixa_alta": 2,
-  "sigla_sem_ancora": 5
+  "sigla_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "9e262761db7a",
+   "titulo": "Governo detalha contenção de R$ 12,6 bilhões no Orçamento de 2026",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvV1ZZSXdYMGVvcE9nbFpGYmg2TEh0SEFjU2xSamVucnhqQWs3YlZxVVNDMlBGa2tJVFo4YXRBbkJsZ1lVX1BlOWs5OU9ZdkdpdU1kdk4xemp1VlVHeW16ZUVPQmZuZ2FpYnBoTldvUDBpMHhCLVJhc3VSV2pLdw?oc=5",
+   "data": "2026-12-01T13:00:21Z",
+   "coletado_em": "2026-12-01T13:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "298941ad0715",
+   "titulo": "17 máquinas: Governo do ES reforça infraestrutura rural",
+   "veiculo": "ES Brasil",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lUFN1aGhUVkN3VzJWREtiODBWWE13bWpxOU9uSXRXOXMwVFA3aDhrU2k0VTBEUm1WN1lRUndsMlIwMWxIZHM1MHhqYXExdTJ3SFduSTlWT0RWQW5aOXpPVUFKb2JySVV1QVphZjVQeW1kQ1Y3?oc=5",
+   "data": "2026-12-01T12:13:45Z",
+   "coletado_em": "2026-12-01T13:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "8990c228f284",
    "titulo": "Supermercados do ES pedem adiamento de novo imposto e alertam para alta nos preços dos alimentos",
@@ -979,6 +1007,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "14f2e95424db",
+   "titulo": "Governo do Estado entrega 17 máquinas para reforçar infraestrutura e serviços no meio rural",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb01QU0NzNkFwbktlaXZoWnpaTVZ6aFR2d3QwdXBEMHdPdXhER0VyWWN6azgzRVJJSG91VkVhZjdLajFDUnRZaE5Ba3E3eWx3dTFfQ1VEWnE5eXBJcEM0SUNkbWFJQm5jbW9NTVZxcDhKcGlmUllHVzNqNlBxMDRrMHFkM19oNnROd1k1UGN1cWVYcTlUQlFOV3BkR1Y0bVNXUEVOcWlqelpFcjdWamNSLVI0OA?oc=5",
+   "data": "2026-11-30T18:21:00Z",
+   "coletado_em": "2026-12-01T13:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
   },
   {
    "id": "c200c77cec07",
