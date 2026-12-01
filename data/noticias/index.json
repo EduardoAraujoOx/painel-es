@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-01",
- "gerado_em": "2026-12-01T10:17:14Z",
+ "gerado_em": "2026-12-01T11:17:24Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 25,
-   "aceitos": 8,
-   "possiveis": 7
+   "lidos": 48,
+   "aceitos": 11,
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -51,7 +51,7 @@
    "ok": true,
    "lidos": 15,
    "aceitos": 3,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -81,9 +81,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 15,
+   "lidos": 14,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 61,
    "aceitos": 4,
    "possiveis": 10
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 12,
+   "lidos": 11,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 24,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -153,15 +153,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 48,
+   "lidos": 47,
    "aceitos": 2,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 100,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 3
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 2,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 3
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -278,22 +278,62 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "possivel": 34,
-  "sem_contexto": 279,
+  "possivel": 35,
+  "sem_contexto": 300,
   "generico_sem_ancora": 3,
-  "oficial_sem_tema": 2,
-  "veiculo_excluido": 38,
-  "excluir": 33,
-  "veiculo_outra_praca": 8,
-  "sem_contexto_com_tema": 4,
-  "outro_estado": 19,
+  "oficial_sem_tema": 3,
+  "veiculo_excluido": 39,
+  "excluir": 30,
+  "veiculo_outra_praca": 7,
+  "outro_estado": 21,
+  "sem_contexto_com_tema": 5,
   "exterior_sem_ancora": 3,
   "caixa_alta": 2,
-  "sigla_sem_ancora": 5
+  "sigla_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "7caf53e4bbde",
+   "titulo": "Rodoviários do Transcol fazem novo ato no Terminal de Carapina nesta terça-feira",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/rodoviarios-do-transcol-fazem-novo-ato-no-terminal-de-carapina-nesta-terca-feira/",
+   "data": "2026-12-01T11:15:13Z",
+   "coletado_em": "2026-12-01T11:17:24Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "22420b5e05c5",
+   "titulo": "A homenagem a Pazolini na terra de Ricardo e Theodorico Ferraço",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/leticia-goncalves/a-homenagem-a-pazolini-na-terra-de-ricardo-e-theodorico-ferraco-1226",
+   "data": "2026-12-01T10:44:00Z",
+   "coletado_em": "2026-12-01T11:17:24Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "481e71ae069f",
+   "titulo": "Setor público registra superávit primário de R$ 49,1 bi em outubro",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX0c4SWg2YlJ1b1dUaW9LMExzUW9kSTl4SDdwSHREdmNERklLeUxueHBYeE9oZ3VUaG1IaklvR1Fpb2Rfcm9rdU1IbnhWd1RMWWhseTVsYmRCcGt2eFdPZ1BsdXdVeklKZTJGLXJ1SVRMYUZuSjdaZzV4d3AtU3RwbTd0b1FIem1RaVU0QjNQNHl4LWZON3c?oc=5",
+   "data": "2026-12-01T10:29:58Z",
+   "coletado_em": "2026-12-01T11:17:24Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "e828e14e9139",
    "titulo": "Transcol: liminar impede paralisação surpresa de rodoviários na Grande Vitória",
@@ -878,12 +918,17 @@
   {
    "id": "ec61bce9698c",
    "titulo": "Grupo de Saxofones da Fames apresenta concerto dedicado ao universo do tango",
-   "veiculo": "Governo ES",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWpsTUVoZkJlY0VvcUJ3YXFRVnVTMDB0UjBENlBnb1BuSGE2N0podDdFT2VadFVfdV94ckdlVURVRF93TDVyM2k3cU9hcWI4MFNKaTQ4a1lHbXJjTmNPSm9wVkNaREVia1hHWWJSYk9BZEhITGJMcGxGdW8tUkNqbzhkVW5za29oRHM0c2NEX3NEM0tQVGN4YU1sQndIaTA?oc=5",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/entretenimento/cultura/2026/12/grupo-de-saxofones-tango/",
    "data": "2026-11-30T18:23:00Z",
-   "coletado_em": "2026-11-30T22:17:13Z",
-   "outras": [],
-   "possivel": true,
+   "coletado_em": "2026-12-01T11:17:24Z",
+   "outras": [
+    {
+     "veiculo": "Governo ES",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWpsTUVoZkJlY0VvcUJ3YXFRVnVTMDB0UjBENlBnb1BuSGE2N0podDdFT2VadFVfdV94ckdlVURVRF93TDVyM2k3cU9hcWI4MFNKaTQ4a1lHbXJjTmNPSm9wVkNaREVia1hHWWJSYk9BZEhITGJMcGxGdW8tUkNqbzhkVW5za29oRHM0c2NEX3NEM0tQVGN4YU1sQndIaTA?oc=5"
+    }
+   ],
+   "possivel": false,
    "triagem": 9,
    "temas": []
   },
