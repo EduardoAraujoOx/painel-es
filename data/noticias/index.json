@@ -1,6 +1,6 @@
 {
- "ref": "2026-12-01",
- "gerado_em": "2026-12-01T23:17:15Z",
+ "ref": "2026-12-02",
+ "gerado_em": "2026-12-02T01:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 20,
+   "lidos": 21,
    "aceitos": 8,
    "possiveis": 3
   },
@@ -25,33 +25,33 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 25,
-   "aceitos": 13,
-   "possiveis": 6
+   "lidos": 49,
+   "aceitos": 19,
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 6,
+   "lidos": 9,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 7,
+   "lidos": 8,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 16,
+   "lidos": 15,
    "aceitos": 3,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 11,
+   "lidos": 12,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 32,
+   "lidos": 30,
    "aceitos": 7,
    "possiveis": 2
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 85,
+   "lidos": 81,
    "aceitos": 4,
    "possiveis": 13
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 19,
-   "aceitos": 4,
+   "lidos": 15,
+   "aceitos": 1,
    "possiveis": 3
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
-   "aceitos": 0,
-   "possiveis": 3
+   "lidos": 56,
+   "aceitos": 1,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 28,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 27,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 0,
-   "aceitos": 0,
+   "lidos": 10,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -278,20 +278,20 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 313,
-  "possivel": 46,
-  "generico_sem_ancora": 4,
+  "sem_contexto": 321,
+  "possivel": 48,
+  "generico_sem_ancora": 5,
   "oficial_sem_tema": 2,
-  "outro_estado": 29,
-  "sem_contexto_com_tema": 12,
+  "veiculo_excluido": 56,
   "excluir": 33,
-  "exterior_sem_ancora": 2,
-  "veiculo_excluido": 53,
+  "sem_contexto_com_tema": 13,
+  "outro_estado": 26,
+  "exterior_sem_ancora": 3,
+  "veiculo_outra_praca": 11,
   "caixa_alta": 2,
-  "sigla_sem_ancora": 7,
-  "veiculo_outra_praca": 6
+  "sigla_sem_ancora": 8
  },
  "itens": [
   {
@@ -605,6 +605,18 @@
    "temas": [
     "pessoal"
    ]
+  },
+  {
+   "id": "9be8a1334226",
+   "titulo": "Detran leiloa 637 lotes em oito municípios da Bahia",
+   "veiculo": "Itamaraju Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVlhfWTM0QkpKZWhuTklxcEZ2QVphVThTS25NMXNMdm1TekZEbmJPSHNoc19XTTl4QUVlVWVlUElCcjNlVEdfRThWQUxZb3pjSl94TkNic3VaOWtHYklrTE1nTGR0dzhfMnBPZWFGTHowYTlyclhvMjQwcjZDdVlUbnVtVlRkcHVZVi1ESlBsdnFSSjMtN21ucVZKVG4ycWh6bENj?oc=5",
+   "data": "2026-12-01T17:33:36Z",
+   "coletado_em": "2026-12-02T01:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "73255a8c273b",
