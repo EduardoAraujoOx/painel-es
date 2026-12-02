@@ -167,7 +167,7 @@ class ItensDoDetalhe(unittest.TestCase):
     def test_processos_citados_um_a_um(self):
         self.assertEqual(M._rotulo_processos(["2026-B", "2026-A"]), "processos e-Docs 2026-A, 2026-B")
         self.assertEqual(M._rotulo_processos(["2026-A"]), "processo e-Docs 2026-A")
-        self.assertIn("e outros 2", M._rotulo_processos([f"2026-{c}" for c in "ABCDEFGH"]))
+        self.assertIn("e outros 4", M._rotulo_processos([f"2026-{c}" for c in "ABCDEFGH"]))
 
     def test_aspas_perdidas_e_sufixo_do_cadastro(self):
         self.assertEqual(M.limpa_objeto("Realização do ?Festival Guarapari de Inverno 2026?. Data do Registro: 10/05/2026"), "Realização do “Festival Guarapari de Inverno 2026”")

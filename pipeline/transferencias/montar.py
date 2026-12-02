@@ -666,11 +666,11 @@ def _titulo_iniciativa(ed, objeto_siga, acao, historicos=()):
 
 
 def _rotulo_processos(protocolos):
-    """Processos do e-Docs citados um a um (até seis), para o leitor consultar."""
+    """Processos do e-Docs citados um a um (até quatro), para o leitor consultar."""
     ps = sorted(set(protocolos))
     if not ps:
         return ""
-    txt = ", ".join(ps[:6]) + (f" e outros {len(ps) - 6}" if len(ps) > 6 else "")
+    txt = ", ".join(ps[:4]) + (f" e outros {len(ps) - 4}" if len(ps) > 4 else "")
     return f"{'processo' if len(ps) == 1 else 'processos'} e-Docs {txt}"
 
 

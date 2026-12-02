@@ -19,7 +19,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import BaseDocTemplate, Flowable, Frame, KeepTogether, NextPageTemplate, PageBreak, PageTemplate, Paragraph, Spacer, Table, TableStyle
+from reportlab.platypus import BaseDocTemplate, CondPageBreak, Flowable, Frame, KeepTogether, NextPageTemplate, PageBreak, PageTemplate, Paragraph, Spacer, Table, TableStyle
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DADOS = os.path.join(RAIZ, "data", "transferencias")
@@ -50,14 +50,19 @@ ST = {
     "obs": ParagraphStyle("obs", fontName=FONTE, fontSize=8, leading=10.6, spaceAfter=4, alignment=TA_LEFT),
     "obsh": ParagraphStyle("obsh", fontName=NEGRITO, fontSize=11, leading=14, spaceAfter=6),
     # retrato: letra maior, para leitura no celular
-    "celp": ParagraphStyle("celp", fontName=FONTE, fontSize=8.4, leading=10.5),
-    "celdp": ParagraphStyle("celdp", fontName=FONTE, fontSize=8.4, leading=10.5, alignment=TA_RIGHT),
+    "celp": ParagraphStyle("celp", fontName=FONTE, fontSize=8.1, leading=9.9),
+    "celdp": ParagraphStyle("celdp", fontName=FONTE, fontSize=8.1, leading=9.9, alignment=TA_RIGHT),
     "cabp": ParagraphStyle("cabp", fontName=NEGRITO, fontSize=8.2, leading=10),
     "cabdp": ParagraphStyle("cabdp", fontName=NEGRITO, fontSize=8.2, leading=10, alignment=TA_RIGHT),
     "ttp": ParagraphStyle("ttp", fontName=FONTE, fontSize=9.6, leading=12.4, spaceBefore=8, spaceAfter=3),
     "notap": ParagraphStyle("notap", fontName=FONTE, fontSize=7.6, leading=9.8, textColor=CINZA, spaceAfter=1.5),
     "obsp": ParagraphStyle("obsp", fontName=FONTE, fontSize=8.8, leading=11.8, spaceAfter=5, alignment=TA_LEFT),
     "tituloc": ParagraphStyle("tituloc", fontName=NEGRITO, fontSize=17, leading=20),
+    "capa": ParagraphStyle("capa", fontName=NEGRITO, fontSize=23, leading=27, spaceAfter=3),
+    "capasub": ParagraphStyle("capasub", fontName=FONTE, fontSize=10, leading=13.5, textColor=CINZA),
+    "indh": ParagraphStyle("indh", fontName=NEGRITO, fontSize=10.5, leading=13, spaceBefore=11, spaceAfter=4),
+    "indl": ParagraphStyle("indl", fontName=FONTE, fontSize=9.4, leading=12.2),
+    "indd": ParagraphStyle("indd", fontName=FONTE, fontSize=9.4, leading=12.2, alignment=TA_RIGHT, textColor=CINZA),
 }
 
 NOME_TIPO = {"conv": "Convênio, acordo ou ajuste", "aux": "Auxílio ou subvenção", "rep": "Repasse ao município sem convênio (apoio e programas)",
@@ -177,7 +182,7 @@ def tabela(cabecalho, linhas, larguras, direita=(), negrito=(), duplo=None, com_
     t = Table(dados, colWidths=larguras, repeatRows=n_topo)
     pad = 3.2 if retrato else 3
     est = [("VALIGN", (0, 0), (-1, -1), "TOP"),
-           ("LEFTPADDING", (0, 0), (-1, -1), pad), ("RIGHTPADDING", (0, 0), (-1, -1), pad), ("TOPPADDING", (0, 0), (-1, -1), 2.6 if retrato else 2.1), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.6 if retrato else 2.1)]
+           ("LEFTPADDING", (0, 0), (-1, -1), pad), ("RIGHTPADDING", (0, 0), (-1, -1), pad), ("TOPPADDING", (0, 0), (-1, -1), 2.0 if retrato else 2.1), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.0 if retrato else 2.1)]
     if com_cabecalho:
         est += [("LINEABOVE", (0, 0), (-1, 0), 1.0, colors.black), ("LINEBELOW", (0, n_topo - 1), (-1, n_topo - 1), 0.6, colors.black)]
     if finas:
@@ -230,7 +235,10 @@ class Ancora(Flowable):
         self.chave, self.titulo, self.nivel = chave, titulo, nivel
         self.width = self.height = 0
 
+    PAGINAS = {}                                            # chave -> página, preenchido na primeira passagem para montar o índice
+
     def draw(self):
+        Ancora.PAGINAS[self.chave] = self.canv.getPageNumber()
         self.canv.bookmarkPage(self.chave)
         self.canv.addOutlineEntry(self.titulo, self.chave, self.nivel, closed=False)
 
@@ -299,6 +307,42 @@ def libera_apos(itens, tipos, ano):
     return sum((i.get("a_liberar") or 0) for i in itens if i["tipo"] in tipos and i.get("situacao") in ("Vigente", "A iniciar") and i.get("fim") and int(i["fim"][:4]) > ano)
 
 
+# ---------------------------------------------------------------- primeira página: índice navegável
+def pagina_indice(est, ms, paginas):
+    """Título do levantamento, as partes do documento e os 78 municípios em ordem alfabética, todos com link e número de página."""
+    pag = lambda chave: str(paginas.get(chave, ""))
+    link = lambda chave, texto: Paragraph(f'<link href="#{chave}" color="{LINK}">{esc(texto)}</link>', ST["indl"])
+    h = [Ancora("indice", "Índice", 0), Spacer(1, 6 * mm), Paragraph("Levantamento das transferências do Estado aos municípios capixabas", ST["capa"]),
+         Paragraph(f"Recursos que o Governo do Estado do Espírito Santo destinou, de forma discricionária, a cada um dos 78 municípios em {est['ano']} · posição em {data_br(est)} · valores em R$ milhões", ST["capasub"]),
+         Paragraph("Conteúdo", ST["indh"])]
+    partes = [("visao", "Visão geral por tipo de instrumento (Tabela 1)"), ("ranking", "Levantamento consolidado por município (Tabela 2)"),
+              ("municipios", "Detalhamento de cada município, em ordem alfabética"), ("observacoes", "Notas metodológicas"), ("anexos", "Anexo A, classificação das ações de repasse, e Anexo B, perspectivas orçamentárias")]
+    t = Table([[link(c, f"{n}. {x}"), Paragraph(pag(c), ST["indd"])] for n, (c, x) in enumerate(partes, 1)], colWidths=[165 * mm, 17 * mm])
+    t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0), ("TOPPADDING", (0, 0), (-1, -1), 2.2), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.2),
+                           ("LINEBELOW", (0, 0), (-1, -1), 0.25, colors.HexColor("#BDBDBD"))]))
+    h += [t, Paragraph("Municípios", ST["indh"])]
+    ordem = sorted(ms, key=lambda x: chave_alfabetica(x["nome"]))
+    n_col = 3
+    por_col = -(-len(ordem) // n_col)
+    colunas = [ordem[i * por_col:(i + 1) * por_col] for i in range(n_col)]
+    linhas = []
+    for k in range(por_col):
+        linha = []
+        for col in colunas:
+            if k < len(col):
+                x = col[k]
+                linha += [link(f"m_{x['ibge']}", x["nome"]), Paragraph(pag(f"m_{x['ibge']}"), ST["indd"])]
+            else:
+                linha += ["", ""]
+        linhas.append(linha)
+    tm = Table(linhas, colWidths=[46 * mm, 9 * mm] * n_col)
+    tm.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("LEFTPADDING", (2, 0), (2, -1), 9), ("LEFTPADDING", (4, 0), (4, -1), 9), ("RIGHTPADDING", (0, 0), (-1, -1), 2), ("TOPPADDING", (0, 0), (-1, -1), 1.6), ("BOTTOMPADDING", (0, 0), (-1, -1), 1.6),
+                            ("LINEBELOW", (0, 0), (-1, -1), 0.25, colors.HexColor("#E0E0E0"))]))
+    h += [tm, Spacer(1, 6 * mm), Paragraph("Clique em um título ou em um município para ir à página. Em cada página de município, os links no alto levam de volta ao índice ou à tabela consolidada. "
+                                           "Os tipos de instrumento são identificados pelas letras A a G, explicadas na Tabela 1.", ST["nota"])]
+    return h
+
+
 # ---------------------------------------------------------------- Tabela 1: visão geral
 def pagina_visao_geral(est, det):
     ano = est["ano"]
@@ -318,9 +362,9 @@ def pagina_visao_geral(est, det):
     sub_pago, sub_lib = sum(l["pago"] for l in disc), sum((l["a_liberar"] or 0) for l in disc)
     neg.append(len(linhas))
     linhas.append([Paragraph(f"<b>Total do levantamento (A a G)</b>{sup(12)}", ST["celp"]), "", "", mi(sub_pago), mi(sub_lib), mi(sum(apos.values())), ""])
-    larg = [64 * mm, 10 * mm, 23 * mm, 25 * mm, 24 * mm, 24 * mm, 12 * mm]
-    cab = ["Tipo de instrumento"] + [Paragraph(f"{esc(t)}{sup(n)}", ST["cabdp"]) for t, n in (("Qtd", 8), ("Pactuado (R$ milhões)", 8), (f"Pago em {ano} (R$ milhões)", 9), ("A liberar (R$ milhões)", 10),
-                                                                                              (f"Dos quais com vigência após {ano} (R$ milhões)", 10), ("Mun.", 11))]
+    larg = [72 * mm, 11 * mm, 21 * mm, 21 * mm, 21 * mm, 24 * mm, 12 * mm]
+    cab = ["Tipo de instrumento"] + [Paragraph(f"{esc(t)}{sup(n)}", ST["cabdp"]) for t, n in (("Qtd", 8), ("Pactuado", 8), (f"Pago em {ano}", 9), ("A liberar", 10),
+                                                                                              (f"Dos quais com vigência após {ano}", 10), ("Mun.", 11))]
     tab = tabela(cab, linhas, larg, direita=(1, 2, 3, 4, 5, 6), negrito=neg, retrato=True, finas=True)
     h = [Paragraph("Transferências do Estado aos municípios capixabas", ST["titulo"]),
          Paragraph(f"Levantamento consolidado por tipo de instrumento · posição em {data_br(est)}", ST["sub"]), Spacer(1, 3 * mm)]
@@ -335,7 +379,7 @@ def pagina_visao_geral(est, det):
         "Mun.: número de municípios com valor no tipo.",
         esc(nota_fora(est)),
         f"Valores em R$ milhões, arredondados em duas casas: a soma das parcelas pode diferir do total por arredondamento. Critérios de coleta e de atribuição ao município nas Notas metodológicas, ao final do documento."]
-    h += tabela_abnt(f"Recursos do Estado destinados aos municípios em {ano}, por tipo de instrumento", tab, FONTE_GERAL, notas, retrato=True)
+    h += tabela_abnt(f"Recursos do Estado destinados aos municípios em {ano}, por tipo de instrumento (R$ milhões)", tab, FONTE_GERAL, notas, retrato=True)
     return h
 
 
@@ -378,7 +422,7 @@ def _desc_item(i, rotulo_origem):
     origem_txt = f"{rotulo_origem} {origem(i['origem'])}" if i.get("origem") else ""
     partes = [origem_txt, "vigência encerrada" if i.get("situacao") == "Vigência encerrada" else "", i.get("detalhe") or ""]
     sec = " · ".join(x for x in partes if x)
-    return Paragraph(desc + (f'<br/><font size="7.1" color="#555555">{esc(sec)}</font>' if sec else ""), ST["celp"])
+    return Paragraph(desc + (f'<br/><font size="6.8" color="#555555">{esc(sec)}</font>' if sec else ""), ST["celp"])
 
 
 def _tabela_com_cauda(cab, rows, larg, grupos, direita):
@@ -398,8 +442,9 @@ def secao_municipio(m, est, com_link):
     ano = est["ano"]
     canais, itens, ibge = m["canais"], m["detalhe"], m["ibge"]
     topo = Table([[Paragraph(f'<a name="m_{ibge}"/>{esc(m["nome"])}', ST["tituloc"]),
-                   Paragraph(f'<link href="#ranking" color="{LINK}">voltar à lista de municípios</link>' if com_link else "", ST["voltar"])]], colWidths=[122 * mm, 60 * mm])
+                   Paragraph(f'<link href="#indice" color="{LINK}">voltar ao índice</link> · <link href="#ranking" color="{LINK}">tabela consolidada</link>' if com_link else "", ST["voltar"])]], colWidths=[112 * mm, 70 * mm])
     topo.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0), ("VALIGN", (0, 0), (-1, -1), "BOTTOM")]))
+    topo.spaceBefore = 9 * mm                                # quando o município começa no meio da página
     h = [Ancora(f"m_{ibge}", m["nome"], 1 if com_link else 0), topo, Paragraph(f"{esc(m['micro'])} · posição em {data_br(est)} · valores em R$ milhões", ST["sub"]), Spacer(1, 2 * mm)]
     presentes = tipos_presentes(canais)
     onde = "na Tabela 1 e nas Notas metodológicas" if com_link else "nas Notas metodológicas"
@@ -413,9 +458,9 @@ def secao_municipio(m, est, com_link):
     linhas = [lin(k) for k in presentes]
     neg = [len(linhas)]
     linhas.append(["Total do levantamento (A a G)", "", "", mi(total_disc(m, "pago")), mi(total_disc(m, "a_liberar")), mi(sum(apos.values()))])
-    tab = tabela(["Tipo de instrumento", "Qtd", "Pactuado (R$ milhões)", f"Pago em {ano} (R$ milhões)", "A liberar (R$ milhões)", f"Dos quais com vigência após {ano}"], linhas,
-                 [62 * mm, 11 * mm, 27 * mm, 28 * mm, 27 * mm, 27 * mm], direita=(1, 2, 3, 4, 5), negrito=neg, retrato=True, finas=True)
-    h += tabela_abnt(f"Resumo dos recursos do Estado em {m['nome']}, por tipo de instrumento", tab, None, [
+    tab = tabela(["Tipo de instrumento", "Qtd", "Pactuado", f"Pago em {ano}", "A liberar", f"Dos quais com vigência após {ano}"], linhas,
+                 [72 * mm, 11 * mm, 21 * mm, 21 * mm, 21 * mm, 36 * mm], direita=(1, 2, 3, 4, 5), negrito=neg, retrato=True, finas=True)
+    h += tabela_abnt(f"Resumo dos recursos do Estado em {m['nome']}, por tipo de instrumento (R$ milhões)", tab, None, [
         f"Qtd e pactuado só existem para convênios e auxílios (A e B). A explicação de cada tipo e de cada coluna está {onde}.",
         f"A liberar: nos tipos A e B, é o saldo do pactuado ainda não pago, que pode ser pago também nos anos seguintes, até o fim da vigência; nos demais tipos, é o valor de {ano} ainda não pago ou não empenhado. "
         f"Dos quais com vigência após {ano}: parte do saldo de A e B em instrumentos que terminam depois de {ano}. <0,01 indica valor positivo abaixo de R$ 5 mil."], retrato=True, numerar=False)
@@ -436,14 +481,14 @@ def secao_municipio(m, est, com_link):
                 sem_saldo = i.get("a_liberar") is None
                 libera = "" if (sem_saldo and i.get("situacao") == "Vigência encerrada") else ("n/d" if sem_saldo else mi(i["a_liberar"]))
                 rows.append([_desc_item(i, "Concedente:"), dt(i.get("inicio")), dt(i.get("fim")), "" if i.get("pactuado") is None else mi(i["pactuado"]), mi(i["pago"]), libera])
-        cab = ["Instrumento", "Início", "Fim", "Pactuado (R$ milhões)", f"Pago em {ano} (R$ milhões)", "A liberar (R$ milhões)"]
-        larg = [64 * mm, 17 * mm, 17 * mm, 27 * mm, 29 * mm, 28 * mm]
+        cab = ["Instrumento", "Início", "Fim", "Pactuado", f"Pago em {ano}", "A liberar"]
+        larg = [88 * mm, 16 * mm, 16 * mm, 20 * mm, 22 * mm, 20 * mm]
         tab, resto = _tabela_com_cauda(cab, rows, larg, grupos, (3, 4, 5))
         notas = ["Início e Fim: período de vigência do instrumento, com aditivos de prazo, no formato dd/mm/aa. Linhas com fundo cinza: subtotal do tipo, igual ao do resumo. Abaixo do título aparece o concedente, o órgão do Estado que firmou o instrumento. "
                  "† emenda parlamentar estadual. n/d: instrumento anterior a 2021, sem pagamento nos dados abertos, ou saldo não rastreável."]
         if not demais:
             notas.append(f"Siglas: {siglas}")
-        h += tabela_abnt("Detalhamento por instrumento: convênios, acordos, ajustes e auxílios (A e B), do maior para o menor valor", tab, None if demais else FONTE_GERAL, notas, resto=resto, retrato=True, numerar=False)
+        h += tabela_abnt("Detalhamento por instrumento: convênios, acordos, ajustes e auxílios (A e B), do maior para o menor valor (R$ milhões)", tab, None if demais else FONTE_GERAL, notas, resto=resto, retrato=True, numerar=False)
         h.append(Spacer(1, 7 * mm))
 
     # demais recursos (C a G)
@@ -455,13 +500,13 @@ def secao_municipio(m, est, com_link):
             rows.append([rot(k), mi(c["pago"]), mi(c["a_liberar"])])
             for i in _ordenados(itens, k):
                 rows.append([_desc_item(i, "Pago por:"), mi(i["pago"]), "n/d" if i.get("a_liberar") is None else mi(i["a_liberar"])])
-        cab = ["Iniciativa ou ação orçamentária", f"Pago em {ano} (R$ milhões)", "A liberar (R$ milhões)"]
-        tab, resto = _tabela_com_cauda(cab, rows, [114 * mm, 35 * mm, 33 * mm], grupos, (1, 2))
+        cab = ["Iniciativa ou ação orçamentária", f"Pago em {ano}", "A liberar"]
+        tab, resto = _tabela_com_cauda(cab, rows, [134 * mm, 24 * mm, 24 * mm], grupos, (1, 2))
         notas = ["Linhas com fundo cinza: subtotal do tipo, igual ao do resumo. Abaixo de cada título aparecem o órgão ou fundo do Estado que paga (Pago por), a empresa ou entidade, o contrato e os processos do e-Docs, o sistema de processos do Estado, para consulta.",
                  "Pagamentos de valor pequeno foram reunidos numa linha, sem mudar a soma. * classificação como discricionário ainda a confirmar (Anexo A). n/d: sem valor a liberar associado. "
                  "Os tipos D a G são localizados no município pelo orçamento ou pelo contrato e não são repasses ao município.",
                  f"Siglas: {siglas}"]
-        h += tabela_abnt("Detalhamento por instrumento: demais recursos (C a G), do maior para o menor valor", tab, FONTE_GERAL, notas, resto=resto, retrato=True, numerar=False)
+        h += tabela_abnt("Detalhamento por instrumento: demais recursos (C a G), do maior para o menor valor (R$ milhões)", tab, FONTE_GERAL, notas, resto=resto, retrato=True, numerar=False)
     return h
 
 
@@ -533,6 +578,9 @@ def carregar():
     return est, ms, det
 
 
+COMECO_MUNICIPIO = 100 * mm      # o município só começa no meio da página se sobrar ao menos este espaço
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     so = sys.argv[sys.argv.index("--so") + 1] if "--so" in sys.argv else None
@@ -542,20 +590,27 @@ def main():
     rodape = f"Transferências do Estado aos municípios do ES · posição em {data_br(est)} · fonte: Portal de Dados Abertos do ES (SIGEFES)"
     ordem = sorted(ms, key=lambda x: chave_alfabetica(x["nome"]))
     if not so:
-        reinicia()
-        doc = doc_base(os.path.join(saida, "00-levantamento-transferencias.pdf"), "Transferências do Estado aos municípios do ES: levantamento", rodape)
-        h = pagina_visao_geral(est, det)
-        h += [NextPageTemplate("P"), PageBreak(), Ancora("ranking", "Levantamento consolidado por município", 0)]
-        h += pagina_ranking(est, ms)
-        for i, r in enumerate(ordem):
-            h += [NextPageTemplate("R"), PageBreak()] if i == 0 else [PageBreak()]
-            if i == 0:
-                h.append(Ancora("municipios", "Municípios, em ordem alfabética", 0))
-            h += secao_municipio(det[r["ibge"]], est, True)
-        h += [PageBreak(), Ancora("observacoes", "Notas metodológicas", 0)] + observacoes(est)
-        h += [NextPageTemplate("P"), PageBreak(), Ancora("anexos", "Anexos", 0), Paragraph("Anexo A", ST["obsh"])] + anexo_classificacao(est)
-        h += [Paragraph("Anexo B", ST["obsh"])] + anexo_perspectivas(est)
-        doc.build(h)
+        def historia(paginas):
+            reinicia()
+            h = pagina_indice(est, ms, paginas)
+            h += [PageBreak(), Ancora("visao", "Visão geral por tipo de instrumento", 0)] + pagina_visao_geral(est, det)
+            h += [NextPageTemplate("P"), PageBreak(), Ancora("ranking", "Levantamento consolidado por município", 0)]
+            h += pagina_ranking(est, ms)
+            for i, r in enumerate(ordem):
+                h += [NextPageTemplate("R"), PageBreak()] if i == 0 else [CondPageBreak(COMECO_MUNICIPIO)]
+                if i == 0:
+                    h.append(Ancora("municipios", "Municípios, em ordem alfabética", 0))
+                h += secao_municipio(det[r["ibge"]], est, True)
+            h += [PageBreak(), Ancora("observacoes", "Notas metodológicas", 0)] + observacoes(est)
+            h += [NextPageTemplate("P"), PageBreak(), Ancora("anexos", "Anexos", 0), Paragraph("Anexo A", ST["obsh"])] + anexo_classificacao(est)
+            h += [Paragraph("Anexo B", ST["obsh"])] + anexo_perspectivas(est)
+            return h
+        caminho = os.path.join(saida, "00-levantamento-transferencias.pdf")
+        titulo_doc = "Levantamento das transferências do Estado aos municípios do ES"
+        Ancora.PAGINAS.clear()
+        doc_base(caminho, titulo_doc, rodape).build(historia({}))                   # 1ª passagem: descobre a página de cada parte
+        paginas = dict(Ancora.PAGINAS)
+        doc_base(caminho, titulo_doc, rodape).build(historia(paginas))              # 2ª passagem: o índice já leva os números de página
         reinicia()
         doc_base(os.path.join(saida, "00-visao-geral.pdf"), "Visão geral por tipo de instrumento", rodape).build(pagina_visao_geral(est, det) + [PageBreak()] + observacoes(est))
     for r in ordem:
