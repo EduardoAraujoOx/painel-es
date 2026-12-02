@@ -217,7 +217,9 @@ def texto_resumo(m, est):
         if a["saldo_a_liberar"]:
             t = a["saldo_por_termino"]
             frase = (f"O saldo a liberar se distribui no tempo conforme o fim da vigência de cada instrumento: {mi(t['ate_' + str(ano)])} em instrumentos que terminam em {ano}, "
-                     f"{mi(t[str(ano + 1)])} em instrumentos que terminam em {ano + 1} e {mi(t['depois'])} em instrumentos com prazo mais longo. ")
+                     f"{mi(t[str(ano + 1)])} em {ano + 1}, {mi(t[str(ano + 2)])} em {ano + 2} e {mi(t['depois'])} depois disso. "
+                     f"Como {pct(a['saldo_alem_do_exercicio'], a['saldo_a_liberar'])} do saldo ({mi(a['saldo_alem_do_exercicio'])}) está em instrumentos que ultrapassam {ano}, "
+                     f"a liberação dependerá dos orçamentos de {ano + 1} em diante, já na próxima gestão estadual. ")
             n90, v90 = vencimento_proximo(m, est)
             if n90:
                 frase += (f"Atenção a prazo: {plural(n90, 'instrumento termina', 'instrumentos terminam')} em até 90 dias com mais da metade do valor ainda por pagar ({mi(v90)}); "
@@ -241,8 +243,13 @@ def texto_resumo(m, est):
     if not partes:
         ps.append(f"Em {ano}, até a data da base, o Estado não registrou pagamentos a esse município nas modalidades de transferência a municípios ou fundo a fundo.")
     else:
-        ps.append(f"Em {ano}, até a data da base, o Estado pagou ao município " + " e ".join(partes) + f". Isso soma {mi(pago_ano)}"
-                  + (f", o equivalente a {pct(pago_ano, k['total'])} das transferências constitucionais do mesmo período (ICMS, IPVA, IPI e Fundo de Redução das Desigualdades), que somaram {mi(k['total'])} de janeiro a {MESES[k['ate_mes'] - 1]}." if k["total"] else "."))
+        ref = (f"o equivalente a {pct(pago_ano, k['total'])} das transferências constitucionais do mesmo período (ICMS, IPVA, IPI e Fundo de Redução das Desigualdades), "
+               f"que somaram {mi(k['total'])} de janeiro a {MESES[k['ate_mes'] - 1]}") if k["total"] else ""
+        if len(partes) > 1:
+            cauda = f". Isso soma {mi(pago_ano)}" + (f", {ref}." if ref else ".")
+        else:
+            cauda = (f", {ref}." if ref else ".")
+        ps.append(f"Em {ano}, até a data da base, o Estado pagou ao município " + " e ".join(partes) + cauda)
     return ps
 
 
@@ -333,15 +340,56 @@ def relatorio_municipio(m, est, caminho):
     if b["pago_emendas_ano"]:
         h.append(Paragraph(f"Dos pagamentos de {ano} (blocos A e B), {mi(b['pago_emendas_ano'])} vieram de empenhos identificados como emenda parlamentar estadual.", ST["p"]))
 
+    # --- C. visão do município
+    c_ = bloco_tce(m, est)
+    if c_:
+        h.append(Spacer(1, 4 * mm))
+        h.append(KeepTogether(c_[:3]))
+        h.extend(c_[3:])
+
     # --- notas
     h.append(Spacer(1, 4 * mm))
     h.append(KeepTogether([Paragraph("Como ler os números", ST["h2"])] + [Paragraph(t, ST["nota"]) for t in NOTAS]))
     doc.build(h)
 
 
+def bloco_tce(m, est):
+    t = m.get("tce")
+    if not t:
+        return []
+    ano, ate = est["ano"], MESES[t["ate_mes"] - 1]
+    h = [Paragraph(f"C. O que o município declarou ao TCE-ES (CidadES), janeiro a {ate} de {ano}", ST["h2"]),
+         Paragraph("Receitas de transferências dos Estados declaradas pelo próprio município na prestação de contas mensal ao Tribunal de Contas (dado declaratório). "
+                   "É o outro lado dos blocos A e B: serve para conferir os pagamentos do Estado e para ver o que o município esperava receber.", ST["nota"])]
+    linhas = [
+        ["Convênios do Estado (corrente e capital)", brl(t["convenios"]), brl(t["convenios_ant"]), brl(t["convenios_prev"]), brl(t["convenios_nao_arrecadado"])],
+        ["Outras transferências do Estado, inclusive repasses do SUS estadual", brl(t["outras"]), brl(t["outras_ant"]), "–", "–"],
+        ["Participação na receita do Estado (ICMS, IPVA; só referência)", brl(t["participacao"]), "–", "–", "–"],
+    ]
+    h.append(tabela(["Receita declarada", f"Arrecadado {ano} (R$)", f"Mesmo período de {ano - 1} (R$)", f"Previsão atualizada {ano} (R$)", "Previsto e não arrecadado (R$)"], linhas,
+                    [100 * mm, 36 * mm, 36 * mm, 38 * mm, 38 * mm], direita=(1, 2, 3, 4)))
+    b, a = m["regulares"], m["convenios"]
+    pago_est_a = a["pago_ano"] or 0
+    pago_est_b = (b["pago"] or 0) + (b["pago_rap"] or 0)
+    txt = (f"O município registrou {mi(t['convenios'])} de convênios do Estado até {ate}, contra {mi(pago_est_a)} pagos pelo Estado em {ano} por instrumentos formais até a data da base; "
+           f"em outras transferências, {mi(t['outras'])} contra {mi(pago_est_b)} nos repasses sem instrumento. As diferenças vêm do período (o município declara até {ate}), da data de contabilização e da classificação da receita.")
+    if t["convenios_prev"] and t["convenios_nao_arrecadado"] > 0.2 * t["convenios_prev"]:
+        txt += (f" O orçamento municipal de {ano} previa {mi(t['convenios_prev'])} em convênios do Estado e {mi(t['convenios_nao_arrecadado'])} não tinham sido arrecadados: "
+                "é receita esperada que, não realizada neste exercício, tende a ser transferida para o seguinte.")
+    h.append(Paragraph(txt, ST["p"]))
+    if t.get("pago_estado_sobre_rcl") is not None:
+        h.append(Paragraph(
+            f"Os pagamentos do Estado em {ano} (blocos A e B) equivalem a {brl(100 * t['pago_estado_sobre_rcl'], 1)}% da receita corrente líquida do município, "
+            f"que foi de {mi(t['rcl'])} nos 12 meses até {t['rcl_ate'][5:]}/{t['rcl_ate'][:4]} (série do Índice de Vulnerabilidade Fiscal do TCE-ES).", ST["p"]))
+    if m.get("dotacao_nao_empenhada"):
+        h.append(Paragraph(f"Do orçamento estadual de {ano}, há ainda {mi(m['dotacao_nao_empenhada'])} de dotação localizada neste município, nas modalidades de transferência a municípios e fundo a fundo, sem empenho até a data da base.", ST["p"]))
+    return h
+
+
 NOTAS = [
     "<b>Fonte e data.</b> Portal de Dados Abertos do Governo do ES (SEFAZ): Convênios do Estado (cadastro, aditivos e execução por convênio), Despesas (execução orçamentária e financeira, modalidades 40 e 41), "
-    "Emendas parlamentares estaduais, cofinanciamento da assistência social (SETADES) e transferências constitucionais. A base de despesas é atualizada diariamente; a posição é a da data indicada no rodapé.",
+    "Emendas parlamentares estaduais, cofinanciamento da assistência social (SETADES), transferências constitucionais e, para o lado do município, as receitas declaradas ao TCE-ES (CidadES) e a receita corrente líquida do Índice de Vulnerabilidade Fiscal. A base de despesas é atualizada diariamente; a posição é a da data indicada no rodapé. "
+    "O SIGA (sistema de contratos e compras do Estado) não traz transferências a municípios: o número do convênio é gerado nele, mas os valores e pagamentos estão no SIGEFES.",
     "<b>Quem é “município”.</b> O cadastro de convênios não informa o município do convenente. Foram tratados como municipais os convenentes cujos pagamentos o Estado classificou como Transferências a Municípios ou Fundo a Fundo, "
     "ou cujo nome é de ente da administração municipal (prefeitura, fundo municipal, secretaria municipal, serviço autônomo de água e esgoto). Entidades privadas que levam o nome da cidade (APAE, santas casas, ligas) ficam de fora, assim como consórcios intermunicipais, que não são atribuíveis a um só município.",
     "<b>Valor pactuado e saldo.</b> Pactuado é o valor original (valorConcessao) mais os aditivos de valor; a contrapartida do município não entra. Saldo a liberar é o pactuado menos o pago acumulado, só para instrumentos vigentes ou a iniciar. "
@@ -392,9 +440,65 @@ def relatorio_estado(idx, caminho):
     tot = ["Estado", str(est["n_vigentes"]), brl(t["pactuado_vigentes"]), brl(t["pago_acum_vigentes"]), brl(t["saldo_a_liberar"]), brl(t["pago_ano"]), brl(t["b_pago"] + t["b_pago_rap"]), brl(t["b_a_pagar"])]
     h.append(tabela(["Município", "Instr. vigentes", "Pactuado (R$)", "Pago acum. (R$)", "Saldo a liberar (R$)", f"A: pago {ano} (R$)", f"B: pago {ano} (R$)", "B: empenhado a pagar (R$)"], linhas,
                     [52 * mm, 20 * mm, 32 * mm, 32 * mm, 32 * mm, 30 * mm, 30 * mm, 30 * mm], direita=(1, 2, 3, 4, 5, 6, 7), rodape=tot))
+    h.append(PageBreak())
+    h.extend(pagina_perspectivas(est))
     h.append(Spacer(1, 4 * mm))
     h.append(KeepTogether([Paragraph("Como ler os números", ST["h2"])] + [Paragraph(tx, ST["nota"]) for tx in NOTAS]))
     doc.build(h)
+
+
+def pagina_perspectivas(est):
+    ano = est["ano"]
+    pe, t = est["perspectivas"], est["totais"]
+    tot, term, em = pe["total"], est["saldo_por_termino"], pe["emendas"]
+    prox = ano + 1
+    var_ini = 100 * (tot["ploa"] / tot["loa_inicial"] - 1)
+    var_atu = 100 * (tot["ploa"] / tot["loa_atualizada"] - 1)
+    h = [Paragraph("Perspectivas orçamentárias", ST["h2"])]
+    h.append(Paragraph(
+        f"O saldo a liberar dos instrumentos vigentes ({mi(t['saldo_a_liberar'])}) tem calendário longo: {mi(term['ate_' + str(ano)])} em instrumentos que terminam em {ano}, "
+        f"{mi(term[str(prox)])} em {prox}, {mi(term[str(ano + 2)])} em {ano + 2} e {mi(term['depois'])} depois disso. Ou seja, {pct(t['saldo_alem_do_exercicio'], t['saldo_a_liberar'])} do saldo "
+        f"({mi(t['saldo_alem_do_exercicio'])}) só pode ser liberado a partir do orçamento de {prox}, o primeiro da próxima gestão estadual, que também elaborará o PPA 2028-2031 (o PPA vigente, Lei 11.955/2023, cobre 2024-2027).", ST["p"]))
+    h.append(Paragraph(
+        f"A PLOA {prox} (PL 525/2026, dados de 25/09/2026) propõe {mi(tot['ploa'])} nas modalidades Transferências a Municípios e Fundo a Fundo, "
+        f"{brl(var_ini, 0)}% a mais que a dotação inicial de {ano} ({mi(tot['loa_inicial'])}), mas {brl(abs(var_atu), 0)}% a menos que a dotação atualizada de {ano} ({mi(tot['loa_atualizada'])}) "
+        f"e que o empenhado ({mi(tot['empenhado'])}). A diferença entre a inicial e a atualizada de {ano} mostra que a maior parte das transferências entra no orçamento ao longo do ano, por créditos adicionais; "
+        f"por isso a PLOA deve ser lida como piso e não como previsão do que será repassado. Ela também não inclui as alterações da votação, entre elas as emendas individuais.", ST["p"]))
+    rows = []
+    for g in pe["por_grupo"]:
+        rows.append([g["grupo"], brl(g["loa_inicial"]), brl(g["loa_atualizada"]), brl(g["empenhado"]), brl(g["ploa"]),
+                     f"{brl(100 * (g['ploa'] / g['loa_inicial'] - 1), 0)}%" if g["loa_inicial"] else "–", brl(g["saldo_instrumentos_ate_prox"]), brl(g["saldo_instrumentos"])])
+    rod = ["Total", brl(tot["loa_inicial"]), brl(tot["loa_atualizada"]), brl(tot["empenhado"]), brl(tot["ploa"]), f"{brl(var_ini, 0)}%",
+           brl(sum(g["saldo_instrumentos_ate_prox"] for g in pe["por_grupo"])), brl(sum(g["saldo_instrumentos"] for g in pe["por_grupo"]))]
+    h.append(tabela(["Grupo de unidades orçamentárias", f"LOA {ano} inicial (R$)", f"LOA {ano} atualizada (R$)", f"Empenhado {ano} (R$)", f"PLOA {prox} (R$)", f"PLOA {prox} sobre inicial",
+                     f"Saldo de instrumentos até {prox} (R$)", "Saldo de instrumentos, total (R$)"], rows,
+                    [66 * mm, 25 * mm, 25 * mm, 25 * mm, 25 * mm, 20 * mm, 30 * mm, 30 * mm], direita=(1, 2, 3, 4, 5, 6, 7), rodape=rod))
+    h.append(Paragraph("Valores nas modalidades 40 e 41. O saldo dos instrumentos é associado ao grupo pelo nome do concedente, o que é uma aproximação: um órgão pode executar dotação de outra unidade orçamentária.", ST["nota"]))
+    dem = next((g for g in pe["por_grupo"] if g["grupo"].startswith("Demais")), None)
+    inf = next((g for g in pe["por_grupo"] if g["grupo"].startswith("Infra")), None)
+    txt = ""
+    if dem and dem["ploa"] and dem["saldo_instrumentos_ate_prox"] > dem["ploa"]:
+        txt += (f"A comparação mais sensível está nas unidades que celebram convênios com municípios fora de infraestrutura, saúde, educação e assistência (esporte, turismo, cultura, agricultura, meio ambiente, DER e outras): "
+                f"os instrumentos que terminam até {prox} têm {mi(dem['saldo_instrumentos_ate_prox'])} a liberar, enquanto a PLOA {prox} propõe {mi(dem['ploa'])} para essas unidades, "
+                f"{brl(dem['ploa'] / dem['saldo_instrumentos_ate_prox'] * 100, 0)}% do saldo. ")
+    if inf:
+        txt += (f"Em infraestrutura, habitação e Rio Doce a dotação proposta é {mi(inf['ploa'])}, acima da inicial de {ano} ({mi(inf['loa_inicial'])}) e abaixo da atualizada ({mi(inf['loa_atualizada'])}); "
+                f"o saldo de instrumentos que terminam até {prox} é {mi(inf['saldo_instrumentos_ate_prox'])}, e o saldo total, {mi(inf['saldo_instrumentos'])}. ")
+    h.append(Paragraph(txt, ST["p"]))
+    rows = [[g["unidade"], g["acao"], brl(g["loa_inicial"]), brl(g["loa_atualizada"]), brl(g["empenhado"]), brl(g["ploa"])] for g in pe["principais_acoes"]]
+    h.append(KeepTogether([Paragraph(f"Principais ações da PLOA {prox} nas modalidades 40 e 41", ST["h2"]),
+                           tabela(["Unidade", "Ação", f"LOA {ano} inicial (R$)", f"LOA {ano} atualizada (R$)", f"Empenhado {ano} (R$)", f"PLOA {prox} (R$)"], rows,
+                                  [62 * mm, 100 * mm, 25 * mm, 25 * mm, 25 * mm, 25 * mm], direita=(2, 3, 4, 5))]))
+    h.append(Spacer(1, 2 * mm))
+    h.append(Paragraph(
+        f"Emendas parlamentares. As {em['n']} emendas individuais de {ano} somam {mi(em['previsto'])} previstos, dos quais só {mi(em['previsto_municipios'])} "
+        f"({pct(em['previsto_municipios'], em['previsto'])}) vão a municípios nas modalidades de transferência; {mi(em['previsto_entidades_privadas'])} vão a entidades privadas e o restante é execução direta do Estado. "
+        f"Entre os instrumentos vigentes com municípios, apenas {mi(t['emenda_pactuado_vigentes'])} vêm de emenda. Assim, as emendas de {prox} (limite de 1,55% da receita corrente líquida de 2025, LDO 2027, art. 24) "
+        "tendem a alterar pouco o quadro municipal se mantido o padrão de {0}; a LDO exige plano de trabalho e conta específica por emenda nas transferências a municípios (art. 26).".format(ano), ST["p"]))
+    h.append(Paragraph(
+        "Regras da LDO 2027 (Lei 12.967/2026) que condicionam a liberação: transferência voluntária a município exige comprovação, na assinatura, de regularidade com o art. 25 da Lei de Responsabilidade Fiscal (art. 48), "
+        "e transferências por meio de fundos municipais, quando autorizadas por lei específica, dispensam convênio (art. 49), o que explica o peso do bloco B.", ST["p"]))
+    return h
 
 
 def main():

@@ -7,7 +7,10 @@
    "Portal de Dados Abertos do ES: Despesas, execução orçamentária e financeira (SIGEFES), modalidades 40 e 41",
    "Portal de Dados Abertos do ES: Emendas parlamentares do Estado (convênios)",
    "Portal de Dados Abertos do ES: Cofinanciamento estadual (SETADES)",
-   "Portal de Dados Abertos do ES: Transferências para municípios (constitucionais)"
+   "Portal de Dados Abertos do ES: Transferências para municípios (constitucionais)",
+   "Portal de Dados Abertos do ES: receitas dos municípios (TCE-ES, CidadES) e Índice de Vulnerabilidade Fiscal (receita corrente líquida)",
+   "Portal de Dados Abertos do ES: orçamento da despesa 2026 (dotação por ação e município)",
+   "PLOA 2027 (PL 525/2026), detalhamento por elemento de despesa; LDO 2027 (Lei 12.967/2026); PPA 2024-2027 (Lei 11.955/2023)"
   ],
   "totais": {
    "pactuado_vigentes": 2513338497.57,
@@ -23,7 +26,13 @@
    "b_a_pagar": 23968622.23,
    "suas_plano": 103067084.0,
    "pago_emendas_ano": 32460769.52,
-   "constitucionais": 5989216667.57
+   "constitucionais": 5989216667.57,
+   "dotacao_nao_empenhada": 40854228.72,
+   "tce_convenios": 565667439.25,
+   "tce_convenios_prev": 1056018223.33,
+   "tce_outras": 1104907330.94,
+   "saldo_alem_do_exercicio": 1099777787.71,
+   "emenda_pactuado_vigentes": 4407841.73
   },
   "n_vigentes": 428,
   "sem_municipio_b": {
@@ -34,7 +43,195 @@
    "n": 3,
    "pactuado": 1664054.52,
    "pago_ano": 284080.0
-  }
+  },
+  "perspectivas": {
+   "fonte_ploa": "Assembleia Legislativa do ES, PL 525/2026: Detalhamento das Dotações por Elemento de Despesa, PLOA 2027 (124 páginas; dados de 25/09/2026), proposta e não a LOA",
+   "total": {
+    "loa_inicial": 928862699.0,
+    "loa_atualizada": 1576284995.98,
+    "empenhado": 1466432559.24,
+    "ploa": 1043101163.0
+   },
+   "por_grupo": [
+    {
+     "grupo": "Infraestrutura, habitação e Rio Doce",
+     "loa_inicial": 148736764.0,
+     "loa_atualizada": 577546424.61,
+     "empenhado": 510420228.74,
+     "ploa": 454022596.0,
+     "saldo_instrumentos": 963775154.49,
+     "saldo_instrumentos_ate_prox": 326796182.74
+    },
+    {
+     "grupo": "Saúde (Fundo Estadual de Saúde)",
+     "loa_inicial": 209687705.0,
+     "loa_atualizada": 304522994.02,
+     "empenhado": 303131532.97,
+     "ploa": 213467680.0,
+     "saldo_instrumentos": 11596732.99,
+     "saldo_instrumentos_ate_prox": 1774665.26
+    },
+    {
+     "grupo": "Educação (cooperação com municípios)",
+     "loa_inicial": 171046847.0,
+     "loa_atualizada": 201322021.07,
+     "empenhado": 199611400.39,
+     "ploa": 127085002.0,
+     "saldo_instrumentos": 33950522.09,
+     "saldo_instrumentos_ate_prox": 14631112.45
+    },
+    {
+     "grupo": "Assistência social (Fundo Estadual)",
+     "loa_inicial": 114895514.0,
+     "loa_atualizada": 134776310.23,
+     "empenhado": 131673389.64,
+     "ploa": 125160273.0,
+     "saldo_instrumentos": 30000.0,
+     "saldo_instrumentos_ate_prox": 30000.0
+    },
+    {
+     "grupo": "Apoio ao desenvolvimento municipal",
+     "loa_inicial": 136255332.0,
+     "loa_atualizada": 214194603.25,
+     "empenhado": 193429735.98,
+     "ploa": 64255000.0,
+     "saldo_instrumentos": 0.0,
+     "saldo_instrumentos_ate_prox": 0.0
+    },
+    {
+     "grupo": "Demais unidades (esporte, turismo, cultura, agricultura, meio ambiente e outras)",
+     "loa_inicial": 137956434.0,
+     "loa_atualizada": 121808539.8,
+     "empenhado": 107502990.55,
+     "ploa": 46110612.0,
+     "saldo_instrumentos": 200461867.58,
+     "saldo_instrumentos_ate_prox": 150590309.19
+    },
+    {
+     "grupo": "Defesa civil",
+     "loa_inicial": 10284103.0,
+     "loa_atualizada": 22114103.0,
+     "empenhado": 20663280.97,
+     "ploa": 13000000.0,
+     "saldo_instrumentos": 0.0,
+     "saldo_instrumentos_ate_prox": 0.0
+    }
+   ],
+   "principais_acoes": [
+    {
+     "unidade": "Sec. Recuperação do Rio Doce",
+     "acao": "Apoio e Execução de Projetos e Ações Integradas para Cumprimento do Acordo Judicial para Reparação Integral e Definitiva Relativa ao Rompimento da Barragem de Fundão - Mariana/Mg",
+     "loa_inicial": 24582934.0,
+     "loa_atualizada": 176427279.8,
+     "empenhado": 149349341.84,
+     "ploa": 230676483.0
+    },
+    {
+     "unidade": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "acao": "Implementação e Apoio À Construção e Adequação de Infraestrutura e Urbanização de Espaços Públicos",
+     "loa_inicial": 98224830.0,
+     "loa_atualizada": 363014900.31,
+     "empenhado": 325651102.81,
+     "ploa": 187454886.0
+    },
+    {
+     "unidade": "Fundo Estadual de Saúde",
+     "acao": "Contratualização de Serviços de Saúde Complementar",
+     "loa_inicial": 71100000.0,
+     "loa_atualizada": 164436589.87,
+     "empenhado": 164436589.83,
+     "ploa": 103635202.0
+    },
+    {
+     "unidade": "Fundo Estadual de Assistência Social",
+     "acao": "Proteção Social",
+     "loa_inicial": 97725284.0,
+     "loa_atualizada": 97003164.0,
+     "empenhado": 96867084.0,
+     "ploa": 101997999.0
+    },
+    {
+     "unidade": "Fundo Estadual de Apoio ao Desenvolvimento Municipal",
+     "acao": "Apoio Financeiro aos Municípios",
+     "loa_inicial": 136255332.0,
+     "loa_atualizada": 214194603.25,
+     "empenhado": 193429735.98,
+     "ploa": 64255000.0
+    },
+    {
+     "unidade": "Fundo Estadual de Saúde",
+     "acao": "Serviço de Atendimento Móvel de Urgência - SAMU",
+     "loa_inicial": 57010000.0,
+     "loa_atualizada": 63916425.63,
+     "empenhado": 63916425.63,
+     "ploa": 58308000.0
+    },
+    {
+     "unidade": "Fundo Estadual de Apoio À Ampliação e Melhoria das Condições de Oferta da Educação Infantil e do Ensino Fundamental no Espírito Santo",
+     "acao": "Cooperação Estado/Municípios na Implementação de Políticas de Educação - Ensino Fundamental",
+     "loa_inicial": 75000000.0,
+     "loa_atualizada": 123523911.28,
+     "empenhado": 123119123.67,
+     "ploa": 52890304.0
+    },
+    {
+     "unidade": "Fundo Estadual de Apoio À Ampliação e Melhoria das Condições de Oferta da Educação Infantil e do Ensino Fundamental no Espírito Santo",
+     "acao": "Cooperação Estado/Municípios na Implementação de Políticas de Educação - Ensino Infantil",
+     "loa_inicial": 39322560.0,
+     "loa_atualizada": 58327012.29,
+     "empenhado": 57627055.9,
+     "ploa": 50000000.0
+    },
+    {
+     "unidade": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "acao": "Planos, Projetos e Obras de Redução de Riscos e Intervenções em Áreas Inundáveis",
+     "loa_inicial": 15600000.0,
+     "loa_atualizada": 31149017.78,
+     "empenhado": 31148464.77,
+     "ploa": 34000000.0
+    },
+    {
+     "unidade": "Fundo Estadual de Saúde",
+     "acao": "Cofinanciamento do Subsistema de Atenção Ambulatorial e Hospitalar",
+     "loa_inicial": 30200000.0,
+     "loa_atualizada": 21431341.37,
+     "empenhado": 21316141.37,
+     "ploa": 24937690.0
+    },
+    {
+     "unidade": "Fundo Estadual de Saúde",
+     "acao": "Gestão para Fortalecimento da Atenção Básica",
+     "loa_inicial": 47875905.0,
+     "loa_atualizada": 35499677.34,
+     "empenhado": 35375483.2,
+     "ploa": 18593547.0
+    },
+    {
+     "unidade": "Sec. Educação",
+     "acao": "Cooperação Estado/Municípios na Implementação de Políticas de Educação - Ensino Fundamental",
+     "loa_inicial": 42910798.0,
+     "loa_atualizada": 10306069.43,
+     "empenhado": 9931504.67,
+     "ploa": 18492450.0
+    }
+   ],
+   "saldo_a_liberar_instrumentos": 1209814277.15,
+   "emendas": {
+    "n": 1738,
+    "previsto": 305895800.0,
+    "previsto_municipios": 3080000.0,
+    "previsto_entidades_privadas": 90319000.0,
+    "empenhado": 116444938.96,
+    "pago": 110033407.42
+   }
+  },
+  "saldo_por_termino": {
+   "ate_2026": 110036489.44,
+   "2027": 383785780.2,
+   "2028": 512718369.87,
+   "depois": 203273637.64
+  },
+  "tce_ate_mes": 10
  },
  "municipios": [
   {
@@ -53,12 +250,14 @@
    "pactuado_novos_ano": 2332564.57,
    "n_sem_vigencia": 4,
    "saldo_sem_vigencia": 312794.37,
+   "saldo_alem_do_exercicio": 3085245.52,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 2363230.32,
-    "depois": 722015.2
+    "2028": 722015.2,
+    "depois": 0.0
    },
    "b_pago": 5631757.1,
    "b_pago_rap": 1614303.63,
@@ -66,7 +265,12 @@
    "b_a_pagar": 43200.0,
    "suas_plano": 957524.21,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 38897616.28
+   "constitucionais": 38897616.28,
+   "dotacao_nao_empenhada": 300000.0,
+   "tce_convenios": 1169000.0,
+   "tce_convenios_prev": 1099006.0,
+   "tce_outras": 11056164.0,
+   "pago_estado_sobre_rcl": 0.0509
   },
   {
    "ibge": 3200201,
@@ -84,11 +288,13 @@
    "pactuado_novos_ano": 31305761.39,
    "n_sem_vigencia": 5,
    "saldo_sem_vigencia": 3138737.24,
+   "saldo_alem_do_exercicio": 27528808.84,
    "emenda_pactuado_vigentes": 30000.0,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 445466.92,
     "2027": 27528808.84,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 5472961.96,
@@ -97,7 +303,12 @@
    "b_a_pagar": 2537895.31,
    "suas_plano": 1193723.42,
    "pago_emendas_ano": 380384.89,
-   "constitucionais": 27861455.6
+   "constitucionais": 27861455.6,
+   "dotacao_nao_empenhada": 180000.0,
+   "tce_convenios": 2823748.41,
+   "tce_convenios_prev": 376567.95,
+   "tce_outras": 9683496.88,
+   "pago_estado_sobre_rcl": 0.0601
   },
   {
    "ibge": 3200300,
@@ -115,12 +326,14 @@
    "pactuado_novos_ano": 24972913.22,
    "n_sem_vigencia": 2,
    "saldo_sem_vigencia": 1333040.6,
+   "saldo_alem_do_exercicio": 21477828.67,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 1100.32,
     "2027": 11655760.94,
-    "depois": 9822067.73
+    "2028": 9822067.73,
+    "depois": 0.0
    },
    "b_pago": 3657942.36,
    "b_pago_rap": 332960.0,
@@ -128,7 +341,12 @@
    "b_a_pagar": 4275.79,
    "suas_plano": 715053.83,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 27597665.53
+   "constitucionais": 27597665.53,
+   "dotacao_nao_empenhada": 350000.0,
+   "tce_convenios": 3295084.55,
+   "tce_convenios_prev": 1300048.55,
+   "tce_outras": 5834921.06,
+   "pago_estado_sobre_rcl": 0.0665
   },
   {
    "ibge": 3200359,
@@ -146,11 +364,13 @@
    "pactuado_novos_ano": 8432156.55,
    "n_sem_vigencia": 2,
    "saldo_sem_vigencia": 181667.88,
+   "saldo_alem_do_exercicio": 16983786.67,
    "emenda_pactuado_vigentes": 49839.62,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 16983786.67,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 955143.92,
@@ -159,7 +379,12 @@
    "b_a_pagar": 0.0,
    "suas_plano": 279507.76,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 16274304.43
+   "constitucionais": 16274304.43,
+   "dotacao_nao_empenhada": 168000.0,
+   "tce_convenios": 624757.94,
+   "tce_convenios_prev": 3089500.0,
+   "tce_outras": 4777039.62,
+   "pago_estado_sobre_rcl": 0.0602
   },
   {
    "ibge": 3200409,
@@ -177,12 +402,14 @@
    "pactuado_novos_ano": 2317594.47,
    "n_sem_vigencia": 2,
    "saldo_sem_vigencia": 2536398.7,
+   "saldo_alem_do_exercicio": 10734890.35,
    "emenda_pactuado_vigentes": 39632.23,
    "emenda_n_vigentes": 2,
    "saldo_por_termino": {
     "ate_2026": 79959.81,
     "2027": 9417295.88,
-    "depois": 1317594.47
+    "2028": 1317594.47,
+    "depois": 0.0
    },
    "b_pago": 7202070.27,
    "b_pago_rap": 1999072.0,
@@ -190,7 +417,12 @@
    "b_a_pagar": 20714.8,
    "suas_plano": 1057549.91,
    "pago_emendas_ano": 39632.23,
-   "constitucionais": 181275278.87
+   "constitucionais": 181275278.87,
+   "dotacao_nao_empenhada": 630000.0,
+   "tce_convenios": 8773149.2,
+   "tce_convenios_prev": 11270177.68,
+   "tce_outras": 9191340.24,
+   "pago_estado_sobre_rcl": 0.0341
   },
   {
    "ibge": 3200508,
@@ -208,12 +440,14 @@
    "pactuado_novos_ano": 20000.0,
    "n_sem_vigencia": 4,
    "saldo_sem_vigencia": 943082.22,
+   "saldo_alem_do_exercicio": 1932568.63,
    "emenda_pactuado_vigentes": 20000.0,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 3435731.21,
     "2027": 0.0,
-    "depois": 1932568.63
+    "2028": 1932568.63,
+    "depois": 0.0
    },
    "b_pago": 10709529.1,
    "b_pago_rap": 755976.0,
@@ -221,7 +455,12 @@
    "b_a_pagar": 593575.8,
    "suas_plano": 246654.09,
    "pago_emendas_ano": 20000.0,
-   "constitucionais": 15340204.56
+   "constitucionais": 15340204.56,
+   "dotacao_nao_empenhada": 150000.0,
+   "tce_convenios": 12747560.58,
+   "tce_convenios_prev": 8898294.09,
+   "tce_outras": 2562856.44,
+   "pago_estado_sobre_rcl": 0.2807
   },
   {
    "ibge": 3200607,
@@ -239,12 +478,14 @@
    "pactuado_novos_ano": 22469169.57,
    "n_sem_vigencia": 8,
    "saldo_sem_vigencia": 10087487.66,
+   "saldo_alem_do_exercicio": 16814943.06,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 2584713.02,
     "2027": 2624992.81,
-    "depois": 14189950.25
+    "2028": 14189950.25,
+    "depois": 0.0
    },
    "b_pago": 45411995.24,
    "b_pago_rap": 4003072.0,
@@ -252,7 +493,12 @@
    "b_a_pagar": 3130132.13,
    "suas_plano": 3190941.03,
    "pago_emendas_ano": 860000.0,
-   "constitucionais": 209041618.33
+   "constitucionais": 209041618.33,
+   "dotacao_nao_empenhada": 1517000.0,
+   "tce_convenios": 7071335.95,
+   "tce_convenios_prev": 23000000.0,
+   "tce_outras": 50557472.77,
+   "pago_estado_sobre_rcl": 0.0606
   },
   {
    "ibge": 3200706,
@@ -270,11 +516,13 @@
    "pactuado_novos_ano": 15000.0,
    "n_sem_vigencia": 3,
    "saldo_sem_vigencia": 325594.63,
+   "saldo_alem_do_exercicio": 10003161.17,
    "emenda_pactuado_vigentes": 69075.7,
    "emenda_n_vigentes": 3,
    "saldo_por_termino": {
     "ate_2026": 0.01,
     "2027": 10003161.17,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 4696758.16,
@@ -283,7 +531,12 @@
    "b_a_pagar": 22514.84,
    "suas_plano": 483785.75,
    "pago_emendas_ano": 102834.59,
-   "constitucionais": 18725256.81
+   "constitucionais": 18725256.81,
+   "dotacao_nao_empenhada": 201025.0,
+   "tce_convenios": 10676755.7,
+   "tce_convenios_prev": 2644100.0,
+   "tce_outras": 971321.39,
+   "pago_estado_sobre_rcl": 0.1161
   },
   {
    "ibge": 3200805,
@@ -301,12 +554,14 @@
    "pactuado_novos_ano": 56558161.71,
    "n_sem_vigencia": 4,
    "saldo_sem_vigencia": 1011344.38,
+   "saldo_alem_do_exercicio": 53508161.71,
    "emenda_pactuado_vigentes": 50000.0,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 4181340.0,
-    "depois": 49326821.71
+    "2028": 49326821.71,
+    "depois": 0.0
    },
    "b_pago": 2275749.74,
    "b_pago_rap": 4382144.34,
@@ -314,7 +569,12 @@
    "b_a_pagar": 50431.08,
    "suas_plano": 909151.71,
    "pago_emendas_ano": 308189.95,
-   "constitucionais": 35732395.87
+   "constitucionais": 35732395.87,
+   "dotacao_nao_empenhada": 0.0,
+   "tce_convenios": 1304334.48,
+   "tce_convenios_prev": 100000.0,
+   "tce_outras": 8184016.66,
+   "pago_estado_sobre_rcl": 0.05
   },
   {
    "ibge": 3200904,
@@ -332,12 +592,14 @@
    "pactuado_novos_ano": 16733453.25,
    "n_sem_vigencia": 3,
    "saldo_sem_vigencia": 4444169.99,
+   "saldo_alem_do_exercicio": 33051870.85,
    "emenda_pactuado_vigentes": 175000.0,
    "emenda_n_vigentes": 3,
    "saldo_por_termino": {
     "ate_2026": 85312.2,
     "2027": 5721979.24,
-    "depois": 27329891.61
+    "2028": 27329891.61,
+    "depois": 0.0
    },
    "b_pago": 6926623.98,
    "b_pago_rap": 504904.08,
@@ -345,7 +607,12 @@
    "b_a_pagar": 71212.69,
    "suas_plano": 897045.88,
    "pago_emendas_ano": 160000.0,
-   "constitucionais": 50675168.04
+   "constitucionais": 50675168.04,
+   "dotacao_nao_empenhada": 150000.0,
+   "tce_convenios": 18924673.57,
+   "tce_convenios_prev": 39356296.24,
+   "tce_outras": 8410230.29,
+   "pago_estado_sobre_rcl": 0.1247
   },
   {
    "ibge": 3201001,
@@ -363,12 +630,14 @@
    "pactuado_novos_ano": 8121457.52,
    "n_sem_vigencia": 1,
    "saldo_sem_vigencia": 40000.0,
+   "saldo_alem_do_exercicio": 12697840.48,
    "emenda_pactuado_vigentes": 35000.0,
    "emenda_n_vigentes": 2,
    "saldo_por_termino": {
     "ate_2026": 999266.56,
     "2027": 5734599.29,
-    "depois": 6963241.19
+    "2028": 6963241.19,
+    "depois": 0.0
    },
    "b_pago": 2935525.3,
    "b_pago_rap": 3724711.8,
@@ -376,7 +645,12 @@
    "b_a_pagar": 4235.46,
    "suas_plano": 508959.36,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 30729207.5
+   "constitucionais": 30729207.5,
+   "dotacao_nao_empenhada": 1260000.0,
+   "tce_convenios": 5759650.27,
+   "tce_convenios_prev": 6420000.0,
+   "tce_outras": 5031459.96,
+   "pago_estado_sobre_rcl": 0.0756
   },
   {
    "ibge": 3201100,
@@ -394,12 +668,14 @@
    "pactuado_novos_ano": 1815247.63,
    "n_sem_vigencia": 0,
    "saldo_sem_vigencia": 0.0,
+   "saldo_alem_do_exercicio": 4395493.55,
    "emenda_pactuado_vigentes": 20000.0,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 2780245.92,
-    "depois": 1615247.63
+    "2028": 1615247.63,
+    "depois": 0.0
    },
    "b_pago": 8049658.38,
    "b_pago_rap": 5082297.05,
@@ -407,7 +683,12 @@
    "b_a_pagar": 3238.17,
    "suas_plano": 562677.51,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 18850875.01
+   "constitucionais": 18850875.01,
+   "dotacao_nao_empenhada": 150000.0,
+   "tce_convenios": 10774485.9,
+   "tce_convenios_prev": 7431255.17,
+   "tce_outras": 716593.64,
+   "pago_estado_sobre_rcl": 0.1809
   },
   {
    "ibge": 3201159,
@@ -425,11 +706,13 @@
    "pactuado_novos_ano": 0.0,
    "n_sem_vigencia": 0,
    "saldo_sem_vigencia": 0.0,
+   "saldo_alem_do_exercicio": 5850491.94,
    "emenda_pactuado_vigentes": 19198.7,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 5850491.94,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 4124435.36,
@@ -438,7 +721,12 @@
    "b_a_pagar": 0.0,
    "suas_plano": 480155.89,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 24782721.57
+   "constitucionais": 24782721.57,
+   "dotacao_nao_empenhada": 300000.0,
+   "tce_convenios": 4544523.41,
+   "tce_convenios_prev": 799500.0,
+   "tce_outras": 5899886.76,
+   "pago_estado_sobre_rcl": 0.0895
   },
   {
    "ibge": 3201209,
@@ -456,12 +744,14 @@
    "pactuado_novos_ano": 15286063.54,
    "n_sem_vigencia": 8,
    "saldo_sem_vigencia": 15432092.01,
+   "saldo_alem_do_exercicio": 52479462.2,
    "emenda_pactuado_vigentes": 199343.23,
    "emenda_n_vigentes": 2,
    "saldo_por_termino": {
     "ate_2026": 896207.47,
     "2027": 43607267.18,
-    "depois": 8872195.02
+    "2028": 8872195.02,
+    "depois": 0.0
    },
    "b_pago": 11933725.1,
    "b_pago_rap": 2812648.77,
@@ -469,7 +759,12 @@
    "b_a_pagar": 59662.16,
    "suas_plano": 4997296.94,
    "pago_emendas_ano": 443583.75,
-   "constitucionais": 166847182.18
+   "constitucionais": 166847182.18,
+   "dotacao_nao_empenhada": 243397.71,
+   "tce_convenios": 25836462.96,
+   "tce_convenios_prev": 94152194.25,
+   "tce_outras": 7353352.22,
+   "pago_estado_sobre_rcl": 0.0327
   },
   {
    "ibge": 3201308,
@@ -487,12 +782,14 @@
    "pactuado_novos_ano": 254389803.79,
    "n_sem_vigencia": 17,
    "saldo_sem_vigencia": 8008409.68,
+   "saldo_alem_do_exercicio": 227106308.51,
    "emenda_pactuado_vigentes": 29908.37,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 2739770.49,
     "2027": 42493643.02,
-    "depois": 184612665.49
+    "2028": 25333079.85,
+    "depois": 159279585.64
    },
    "b_pago": 22924571.27,
    "b_pago_rap": 16947819.0,
@@ -500,7 +797,12 @@
    "b_a_pagar": 608000.16,
    "suas_plano": 5328082.86,
    "pago_emendas_ano": 160000.0,
-   "constitucionais": 579353869.11
+   "constitucionais": 579353869.11,
+   "dotacao_nao_empenhada": 544407.74,
+   "tce_convenios": 50577367.56,
+   "tce_convenios_prev": 59249084.97,
+   "tce_outras": 47695158.5,
+   "pago_estado_sobre_rcl": 0.062
   },
   {
    "ibge": 3201407,
@@ -518,11 +820,13 @@
    "pactuado_novos_ano": 450000.0,
    "n_sem_vigencia": 1,
    "saldo_sem_vigencia": 201477.62,
+   "saldo_alem_do_exercicio": 2043702.46,
    "emenda_pactuado_vigentes": 945880.76,
    "emenda_n_vigentes": 2,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 2043702.46,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 6063921.66,
@@ -531,7 +835,12 @@
    "b_a_pagar": 11851.63,
    "suas_plano": 1327153.73,
    "pago_emendas_ano": 450000.0,
-   "constitucionais": 55222864.06
+   "constitucionais": 55222864.06,
+   "dotacao_nao_empenhada": 182338.85,
+   "tce_convenios": 495880.76,
+   "tce_convenios_prev": 0.0,
+   "tce_outras": 4052070.11,
+   "pago_estado_sobre_rcl": 0.028
   },
   {
    "ibge": 3201506,
@@ -549,12 +858,14 @@
    "pactuado_novos_ano": 38125941.08,
    "n_sem_vigencia": 5,
    "saldo_sem_vigencia": 1062770.29,
+   "saldo_alem_do_exercicio": 45757589.94,
    "emenda_pactuado_vigentes": 150000.0,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 60656581.18,
     "2027": 32560900.64,
-    "depois": 13196689.3
+    "2028": 13196689.3,
+    "depois": 0.0
    },
    "b_pago": 75509533.66,
    "b_pago_rap": 2240000.0,
@@ -562,7 +873,12 @@
    "b_a_pagar": 6557941.8,
    "suas_plano": 3902445.98,
    "pago_emendas_ano": 3400000.0,
-   "constitucionais": 132882041.21
+   "constitucionais": 132882041.21,
+   "dotacao_nao_empenhada": 165875.06,
+   "tce_convenios": 14666910.32,
+   "tce_convenios_prev": 126079225.24,
+   "tce_outras": 69833990.88,
+   "pago_estado_sobre_rcl": 0.0922
   },
   {
    "ibge": 3201605,
@@ -580,11 +896,13 @@
    "pactuado_novos_ano": 30000.0,
    "n_sem_vigencia": 3,
    "saldo_sem_vigencia": 0.02,
+   "saldo_alem_do_exercicio": 0.0,
    "emenda_pactuado_vigentes": 30000.0,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 6914468.69,
@@ -593,7 +911,12 @@
    "b_a_pagar": 159851.46,
    "suas_plano": 900376.98,
    "pago_emendas_ano": 30000.0,
-   "constitucionais": 33763982.26
+   "constitucionais": 33763982.26,
+   "dotacao_nao_empenhada": 250000.0,
+   "tce_convenios": 6911060.63,
+   "tce_convenios_prev": 4000500.0,
+   "tce_outras": 10635153.49,
+   "pago_estado_sobre_rcl": 0.0558
   },
   {
    "ibge": 3201704,
@@ -611,12 +934,14 @@
    "pactuado_novos_ano": 2672323.26,
    "n_sem_vigencia": 3,
    "saldo_sem_vigencia": 133103.64,
+   "saldo_alem_do_exercicio": 1681444.82,
    "emenda_pactuado_vigentes": 47098.22,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 9121.56,
-    "depois": 1672323.26
+    "2028": 1672323.26,
+    "depois": 0.0
    },
    "b_pago": 3431326.33,
    "b_pago_rap": 1357197.11,
@@ -624,7 +949,12 @@
    "b_a_pagar": 0.0,
    "suas_plano": 501577.84,
    "pago_emendas_ano": 457936.95,
-   "constitucionais": 22786364.43
+   "constitucionais": 22786364.43,
+   "dotacao_nao_empenhada": 70000.0,
+   "tce_convenios": 1000000.0,
+   "tce_convenios_prev": 9999.0,
+   "tce_outras": 7365771.42,
+   "pago_estado_sobre_rcl": 0.0658
   },
   {
    "ibge": 3201803,
@@ -642,12 +972,14 @@
    "pactuado_novos_ano": 4252593.42,
    "n_sem_vigencia": 1,
    "saldo_sem_vigencia": 43981.0,
+   "saldo_alem_do_exercicio": 3422593.42,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
-    "depois": 3422593.42
+    "2028": 3422593.42,
+    "depois": 0.0
    },
    "b_pago": 5044964.46,
    "b_pago_rap": 900000.0,
@@ -655,7 +987,12 @@
    "b_a_pagar": 0.0,
    "suas_plano": 238232.01,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 16323777.8
+   "constitucionais": 16323777.8,
+   "dotacao_nao_empenhada": 48792.0,
+   "tce_convenios": 5952361.6,
+   "tce_convenios_prev": 3225678.37,
+   "tce_outras": 2692373.34,
+   "pago_estado_sobre_rcl": 0.1274
   },
   {
    "ibge": 3201902,
@@ -673,11 +1010,13 @@
    "pactuado_novos_ano": 1289232.1,
    "n_sem_vigencia": 0,
    "saldo_sem_vigencia": 0.0,
+   "saldo_alem_do_exercicio": 1671981.38,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 1671981.38,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 7690625.64,
@@ -686,7 +1025,12 @@
    "b_a_pagar": 11423.28,
    "suas_plano": 701236.45,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 55067398.13
+   "constitucionais": 55067398.13,
+   "dotacao_nao_empenhada": 90050.19,
+   "tce_convenios": 11447484.92,
+   "tce_convenios_prev": 9105000.0,
+   "tce_outras": 4432600.92,
+   "pago_estado_sobre_rcl": 0.0361
   },
   {
    "ibge": 3202009,
@@ -704,12 +1048,14 @@
    "pactuado_novos_ano": 11201414.17,
    "n_sem_vigencia": 2,
    "saldo_sem_vigencia": 1086327.2,
+   "saldo_alem_do_exercicio": 11463881.51,
    "emenda_pactuado_vigentes": 115000.0,
    "emenda_n_vigentes": 2,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 2979068.32,
-    "depois": 8484813.19
+    "2028": 8484813.19,
+    "depois": 0.0
    },
    "b_pago": 5979776.18,
    "b_pago_rap": 1470000.0,
@@ -717,7 +1063,12 @@
    "b_a_pagar": 14400.0,
    "suas_plano": 487972.59,
    "pago_emendas_ano": 80000.0,
-   "constitucionais": 23805461.32
+   "constitucionais": 23805461.32,
+   "dotacao_nao_empenhada": 312580.89,
+   "tce_convenios": 4541263.75,
+   "tce_convenios_prev": 2913139.97,
+   "tce_outras": 5403063.18,
+   "pago_estado_sobre_rcl": 0.1476
   },
   {
    "ibge": 3202108,
@@ -735,12 +1086,14 @@
    "pactuado_novos_ano": 13945190.85,
    "n_sem_vigencia": 5,
    "saldo_sem_vigencia": 2570831.54,
+   "saldo_alem_do_exercicio": 5856160.2,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 1110949.13,
     "2027": 0.0,
-    "depois": 5856160.2
+    "2028": 5856160.2,
+    "depois": 0.0
    },
    "b_pago": 4378429.25,
    "b_pago_rap": 1587870.0,
@@ -748,7 +1101,12 @@
    "b_a_pagar": 6819.91,
    "suas_plano": 810028.9,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 32804755.77
+   "constitucionais": 32804755.77,
+   "dotacao_nao_empenhada": 2800000.0,
+   "tce_convenios": 0.0,
+   "tce_convenios_prev": 11000.0,
+   "tce_outras": 21961602.55,
+   "pago_estado_sobre_rcl": 0.0944
   },
   {
    "ibge": 3202207,
@@ -766,12 +1124,14 @@
    "pactuado_novos_ano": 13923931.83,
    "n_sem_vigencia": 4,
    "saldo_sem_vigencia": 3357280.14,
+   "saldo_alem_do_exercicio": 14270424.22,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 2360134.49,
     "2027": 0.0,
-    "depois": 14270424.22
+    "2028": 14270424.22,
+    "depois": 0.0
    },
    "b_pago": 4437467.79,
    "b_pago_rap": 62057.85,
@@ -779,7 +1139,12 @@
    "b_a_pagar": 0.0,
    "suas_plano": 500265.2,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 23351334.25
+   "constitucionais": 23351334.25,
+   "dotacao_nao_empenhada": 138474.79,
+   "tce_convenios": 5616673.87,
+   "tce_convenios_prev": 5051470.38,
+   "tce_outras": 2649583.86,
+   "pago_estado_sobre_rcl": 0.0599
   },
   {
    "ibge": 3202256,
@@ -797,12 +1162,14 @@
    "pactuado_novos_ano": 0.0,
    "n_sem_vigencia": 6,
    "saldo_sem_vigencia": 58348.65,
+   "saldo_alem_do_exercicio": 4563312.0,
    "emenda_pactuado_vigentes": 45863.2,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 233779.96,
     "2027": 1095372.57,
-    "depois": 3467939.43
+    "2028": 3467939.43,
+    "depois": 0.0
    },
    "b_pago": 4721758.13,
    "b_pago_rap": 3200000.0,
@@ -810,7 +1177,12 @@
    "b_a_pagar": 3449.61,
    "suas_plano": 390952.44,
    "pago_emendas_ano": 35000.0,
-   "constitucionais": 27691426.07
+   "constitucionais": 27691426.07,
+   "dotacao_nao_empenhada": 222434.41,
+   "tce_convenios": 0.0,
+   "tce_convenios_prev": 8873146.0,
+   "tce_outras": 9352130.98,
+   "pago_estado_sobre_rcl": 0.0877
   },
   {
    "ibge": 3202405,
@@ -828,12 +1200,14 @@
    "pactuado_novos_ano": 26628080.14,
    "n_sem_vigencia": 0,
    "saldo_sem_vigencia": 0.0,
+   "saldo_alem_do_exercicio": 35473693.68,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 79995.0,
     "2027": 15906495.94,
-    "depois": 19567197.74
+    "2028": 19567197.74,
+    "depois": 0.0
    },
    "b_pago": 13483711.25,
    "b_pago_rap": 2883664.0,
@@ -841,7 +1215,12 @@
    "b_a_pagar": 15000.0,
    "suas_plano": 3022159.11,
    "pago_emendas_ano": 40000.0,
-   "constitucionais": 81923527.87
+   "constitucionais": 81923527.87,
+   "dotacao_nao_empenhada": 30000.0,
+   "tce_convenios": 4862088.24,
+   "tce_convenios_prev": 15517000.0,
+   "tce_outras": 7012234.85,
+   "pago_estado_sobre_rcl": 0.0281
   },
   {
    "ibge": 3202306,
@@ -859,12 +1238,14 @@
    "pactuado_novos_ano": 10804934.79,
    "n_sem_vigencia": 2,
    "saldo_sem_vigencia": 1031562.54,
+   "saldo_alem_do_exercicio": 9256317.33,
    "emenda_pactuado_vigentes": 89645.86,
    "emenda_n_vigentes": 3,
    "saldo_por_termino": {
     "ate_2026": 498080.07,
     "2027": 4633471.68,
-    "depois": 4622845.65
+    "2028": 4622845.65,
+    "depois": 0.0
    },
    "b_pago": 6011075.88,
    "b_pago_rap": 2590000.0,
@@ -872,7 +1253,12 @@
    "b_a_pagar": 45293.02,
    "suas_plano": 1206238.56,
    "pago_emendas_ano": 40000.0,
-   "constitucionais": 27529784.1
+   "constitucionais": 27529784.1,
+   "dotacao_nao_empenhada": 300000.0,
+   "tce_convenios": 0.0,
+   "tce_convenios_prev": 14451516.52,
+   "tce_outras": 11922344.55,
+   "pago_estado_sobre_rcl": 0.0827
   },
   {
    "ibge": 3202454,
@@ -890,11 +1276,13 @@
    "pactuado_novos_ano": 0.0,
    "n_sem_vigencia": 5,
    "saldo_sem_vigencia": 2717284.68,
+   "saldo_alem_do_exercicio": 0.0,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 2316454.28,
@@ -903,7 +1291,12 @@
    "b_a_pagar": 78632.73,
    "suas_plano": 572572.52,
    "pago_emendas_ano": 75554.11,
-   "constitucionais": 28044914.66
+   "constitucionais": 28044914.66,
+   "dotacao_nao_empenhada": 470495.31,
+   "tce_convenios": 0.0,
+   "tce_convenios_prev": 0.0,
+   "tce_outras": 5128695.01,
+   "pago_estado_sobre_rcl": 0.0287
   },
   {
    "ibge": 3202504,
@@ -921,11 +1314,13 @@
    "pactuado_novos_ano": 0.0,
    "n_sem_vigencia": 2,
    "saldo_sem_vigencia": 167374.45,
+   "saldo_alem_do_exercicio": 0.0,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 677490.95,
     "2027": 0.0,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 5464787.75,
@@ -934,7 +1329,12 @@
    "b_a_pagar": 3688.49,
    "suas_plano": 465765.36,
    "pago_emendas_ano": 182056.62,
-   "constitucionais": 18592908.71
+   "constitucionais": 18592908.71,
+   "dotacao_nao_empenhada": 360373.1,
+   "tce_convenios": 1187528.43,
+   "tce_convenios_prev": 4585489.77,
+   "tce_outras": 6213558.34,
+   "pago_estado_sobre_rcl": 0.0748
   },
   {
    "ibge": 3202553,
@@ -952,12 +1352,14 @@
    "pactuado_novos_ano": 22553557.11,
    "n_sem_vigencia": 0,
    "saldo_sem_vigencia": 0.0,
+   "saldo_alem_do_exercicio": 20298202.01,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
-    "depois": 20298202.01
+    "2028": 20298202.01,
+    "depois": 0.0
    },
    "b_pago": 8061238.16,
    "b_pago_rap": 1014569.54,
@@ -965,7 +1367,12 @@
    "b_a_pagar": 17197.13,
    "suas_plano": 233569.6,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 15563197.82
+   "constitucionais": 15563197.82,
+   "dotacao_nao_empenhada": 70000.0,
+   "tce_convenios": 2405355.1,
+   "tce_convenios_prev": 62971.26,
+   "tce_outras": 3535636.82,
+   "pago_estado_sobre_rcl": 0.1401
   },
   {
    "ibge": 3202603,
@@ -983,12 +1390,14 @@
    "pactuado_novos_ano": 3286973.96,
    "n_sem_vigencia": 2,
    "saldo_sem_vigencia": 88298.92,
+   "saldo_alem_do_exercicio": 5685104.98,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 2726828.41,
-    "depois": 2958276.57
+    "2028": 2958276.57,
+    "depois": 0.0
    },
    "b_pago": 18381038.06,
    "b_pago_rap": 2160000.0,
@@ -996,7 +1405,12 @@
    "b_a_pagar": 1994606.09,
    "suas_plano": 802035.69,
    "pago_emendas_ano": 1750199.4,
-   "constitucionais": 22008335.16
+   "constitucionais": 22008335.16,
+   "dotacao_nao_empenhada": 94818.58,
+   "tce_convenios": 328697.39,
+   "tce_convenios_prev": 27190.52,
+   "tce_outras": 19846114.81,
+   "pago_estado_sobre_rcl": 0.1761
   },
   {
    "ibge": 3202652,
@@ -1014,11 +1428,13 @@
    "pactuado_novos_ano": 130722.0,
    "n_sem_vigencia": 11,
    "saldo_sem_vigencia": 584605.23,
+   "saldo_alem_do_exercicio": 0.0,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 10907548.25,
@@ -1027,7 +1443,12 @@
    "b_a_pagar": 0.0,
    "suas_plano": 487119.56,
    "pago_emendas_ano": 119099.98,
-   "constitucionais": 23804053.31
+   "constitucionais": 23804053.31,
+   "dotacao_nao_empenhada": 43780.0,
+   "tce_convenios": 4023418.59,
+   "tce_convenios_prev": 4943414.53,
+   "tce_outras": 11693061.01,
+   "pago_estado_sobre_rcl": 0.1308
   },
   {
    "ibge": 3202702,
@@ -1045,12 +1466,14 @@
    "pactuado_novos_ano": 19512522.79,
    "n_sem_vigencia": 1,
    "saldo_sem_vigencia": 183355.12,
+   "saldo_alem_do_exercicio": 16400522.79,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
-    "depois": 16400522.79
+    "2028": 16400522.79,
+    "depois": 0.0
    },
    "b_pago": 2109842.42,
    "b_pago_rap": 2782559.6,
@@ -1058,7 +1481,12 @@
    "b_a_pagar": 8335.18,
    "suas_plano": 270177.6,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 24946586.22
+   "constitucionais": 24946586.22,
+   "dotacao_nao_empenhada": 150000.0,
+   "tce_convenios": 3030000.0,
+   "tce_convenios_prev": 109700.0,
+   "tce_outras": 7145860.68,
+   "pago_estado_sobre_rcl": 0.0783
   },
   {
    "ibge": 3202801,
@@ -1076,12 +1504,14 @@
    "pactuado_novos_ano": 23610732.4,
    "n_sem_vigencia": 0,
    "saldo_sem_vigencia": 0.0,
+   "saldo_alem_do_exercicio": 17514891.13,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
-    "depois": 17514891.13
+    "2028": 17514891.13,
+    "depois": 0.0
    },
    "b_pago": 2804083.48,
    "b_pago_rap": 2266395.0,
@@ -1089,7 +1519,12 @@
    "b_a_pagar": 0.0,
    "suas_plano": 663787.0,
    "pago_emendas_ano": 80000.0,
-   "constitucionais": 116911692.89
+   "constitucionais": 116911692.89,
+   "dotacao_nao_empenhada": 210000.0,
+   "tce_convenios": 14993254.12,
+   "tce_convenios_prev": 12742018.55,
+   "tce_outras": 7247324.92,
+   "pago_estado_sobre_rcl": 0.0376
   },
   {
    "ibge": 3202900,
@@ -1107,12 +1542,14 @@
    "pactuado_novos_ano": 3232682.09,
    "n_sem_vigencia": 0,
    "saldo_sem_vigencia": 0.0,
+   "saldo_alem_do_exercicio": 2201682.09,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 522901.09,
     "2027": 518712.49,
-    "depois": 1682969.6
+    "2028": 1682969.6,
+    "depois": 0.0
    },
    "b_pago": 4293708.41,
    "b_pago_rap": 3453621.0,
@@ -1120,7 +1557,12 @@
    "b_a_pagar": 6938.11,
    "suas_plano": 478772.39,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 23281556.08
+   "constitucionais": 23281556.08,
+   "dotacao_nao_empenhada": 277269.25,
+   "tce_convenios": 1181256.09,
+   "tce_convenios_prev": 3242682.09,
+   "tce_outras": 10080009.56,
+   "pago_estado_sobre_rcl": 0.1073
   },
   {
    "ibge": 3203007,
@@ -1138,12 +1580,14 @@
    "pactuado_novos_ano": 9920053.49,
    "n_sem_vigencia": 2,
    "saldo_sem_vigencia": 1947681.91,
+   "saldo_alem_do_exercicio": 8920053.49,
    "emenda_pactuado_vigentes": 25000.0,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
-    "depois": 8920053.49
+    "2028": 8920053.49,
+    "depois": 0.0
    },
    "b_pago": 10329326.78,
    "b_pago_rap": 1880704.37,
@@ -1151,7 +1595,12 @@
    "b_a_pagar": 12903.38,
    "suas_plano": 885761.05,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 31535642.72
+   "constitucionais": 31535642.72,
+   "dotacao_nao_empenhada": 139525.21,
+   "tce_convenios": 2438196.95,
+   "tce_convenios_prev": 4014000.0,
+   "tce_outras": 22981121.22,
+   "pago_estado_sobre_rcl": 0.084
   },
   {
    "ibge": 3203056,
@@ -1169,12 +1618,14 @@
    "pactuado_novos_ano": 9635148.82,
    "n_sem_vigencia": 3,
    "saldo_sem_vigencia": 618771.56,
+   "saldo_alem_do_exercicio": 8407192.33,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 538992.75,
     "2027": 6959228.33,
-    "depois": 1447964.0
+    "2028": 1447964.0,
+    "depois": 0.0
    },
    "b_pago": 4953990.62,
    "b_pago_rap": 1379193.0,
@@ -1182,7 +1633,12 @@
    "b_a_pagar": 16648.41,
    "suas_plano": 960462.27,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 70429843.66
+   "constitucionais": 70429843.66,
+   "dotacao_nao_empenhada": 1420526.57,
+   "tce_convenios": 4709970.66,
+   "tce_convenios_prev": 1573207.4,
+   "tce_outras": 11476838.46,
+   "pago_estado_sobre_rcl": 0.0502
   },
   {
    "ibge": 3203106,
@@ -1200,11 +1656,13 @@
    "pactuado_novos_ano": 0.0,
    "n_sem_vigencia": 3,
    "saldo_sem_vigencia": 2473300.42,
+   "saldo_alem_do_exercicio": 32987.57,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 32987.57,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 27621516.7,
@@ -1213,7 +1671,12 @@
    "b_a_pagar": 0.0,
    "suas_plano": 704361.03,
    "pago_emendas_ano": 347361.03,
-   "constitucionais": 15996469.14
+   "constitucionais": 15996469.14,
+   "dotacao_nao_empenhada": 232209.86,
+   "tce_convenios": 0.0,
+   "tce_convenios_prev": 0.0,
+   "tce_outras": 28692527.75,
+   "pago_estado_sobre_rcl": 0.3159
   },
   {
    "ibge": 3203130,
@@ -1231,11 +1694,13 @@
    "pactuado_novos_ano": 8697781.4,
    "n_sem_vigencia": 7,
    "saldo_sem_vigencia": 1600195.26,
+   "saldo_alem_do_exercicio": 5775223.11,
    "emenda_pactuado_vigentes": 69946.74,
    "emenda_n_vigentes": 2,
    "saldo_por_termino": {
     "ate_2026": 6123353.41,
     "2027": 5775223.11,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 5411627.16,
@@ -1244,7 +1709,12 @@
    "b_a_pagar": 4329.32,
    "suas_plano": 372918.62,
    "pago_emendas_ano": 69946.74,
-   "constitucionais": 23114029.44
+   "constitucionais": 23114029.44,
+   "dotacao_nao_empenhada": 3022611.55,
+   "tce_convenios": 2872611.55,
+   "tce_convenios_prev": 16322829.56,
+   "tce_outras": 6612353.18,
+   "pago_estado_sobre_rcl": 0.1086
   },
   {
    "ibge": 3203163,
@@ -1262,11 +1732,13 @@
    "pactuado_novos_ano": 0.0,
    "n_sem_vigencia": 1,
    "saldo_sem_vigencia": 32379.4,
+   "saldo_alem_do_exercicio": 0.0,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 3012835.26,
@@ -1275,7 +1747,12 @@
    "b_a_pagar": 17463.94,
    "suas_plano": 505274.24,
    "pago_emendas_ano": 314790.88,
-   "constitucionais": 24500333.87
+   "constitucionais": 24500333.87,
+   "dotacao_nao_empenhada": 335000.0,
+   "tce_convenios": 1560714.58,
+   "tce_convenios_prev": 1560714.58,
+   "tce_outras": 4363140.41,
+   "pago_estado_sobre_rcl": 0.0581
   },
   {
    "ibge": 3203205,
@@ -1293,12 +1770,14 @@
    "pactuado_novos_ano": 58332082.25,
    "n_sem_vigencia": 1,
    "saldo_sem_vigencia": 0.01,
+   "saldo_alem_do_exercicio": 79191752.06,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
-    "depois": 79191752.06
+    "2028": 52188711.71,
+    "depois": 27003040.35
    },
    "b_pago": 15051124.12,
    "b_pago_rap": 4353403.21,
@@ -1306,7 +1785,12 @@
    "b_a_pagar": 15000.0,
    "suas_plano": 4118190.58,
    "pago_emendas_ano": 1540000.0,
-   "constitucionais": 290754803.43
+   "constitucionais": 290754803.43,
+   "dotacao_nao_empenhada": 944254.71,
+   "tce_convenios": 46507053.31,
+   "tce_convenios_prev": 53291168.0,
+   "tce_outras": 28622288.92,
+   "pago_estado_sobre_rcl": 0.062
   },
   {
    "ibge": 3203304,
@@ -1324,11 +1808,13 @@
    "pactuado_novos_ano": 0.0,
    "n_sem_vigencia": 0,
    "saldo_sem_vigencia": 0.0,
+   "saldo_alem_do_exercicio": 0.0,
    "emenda_pactuado_vigentes": 49839.62,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 3491636.11,
@@ -1337,7 +1823,12 @@
    "b_a_pagar": 7366.26,
    "suas_plano": 717286.98,
    "pago_emendas_ano": 200000.0,
-   "constitucionais": 18911484.06
+   "constitucionais": 18911484.06,
+   "dotacao_nao_empenhada": 122000.0,
+   "tce_convenios": 89468.42,
+   "tce_convenios_prev": 627000.0,
+   "tce_outras": 6103125.41,
+   "pago_estado_sobre_rcl": 0.0454
   },
   {
    "ibge": 3203320,
@@ -1355,12 +1846,14 @@
    "pactuado_novos_ano": 565977.64,
    "n_sem_vigencia": 2,
    "saldo_sem_vigencia": 2035598.42,
+   "saldo_alem_do_exercicio": 9071358.46,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
-    "depois": 9071358.46
+    "2028": 9071358.46,
+    "depois": 0.0
    },
    "b_pago": 3099255.42,
    "b_pago_rap": 2056345.12,
@@ -1368,7 +1861,12 @@
    "b_a_pagar": 0.0,
    "suas_plano": 833960.9,
    "pago_emendas_ano": 500000.0,
-   "constitucionais": 35919887.6
+   "constitucionais": 35919887.6,
+   "dotacao_nao_empenhada": 750000.13,
+   "tce_convenios": 4043810.46,
+   "tce_convenios_prev": 1613452.13,
+   "tce_outras": 5628421.79,
+   "pago_estado_sobre_rcl": 0.0159
   },
   {
    "ibge": 3203346,
@@ -1386,11 +1884,13 @@
    "pactuado_novos_ano": 50000.0,
    "n_sem_vigencia": 5,
    "saldo_sem_vigencia": 575082.47,
+   "saldo_alem_do_exercicio": 0.0,
    "emenda_pactuado_vigentes": 480382.0,
    "emenda_n_vigentes": 2,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 1967788.35,
@@ -1399,7 +1899,12 @@
    "b_a_pagar": 5638.51,
    "suas_plano": 746861.39,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 34697600.33
+   "constitucionais": 34697600.33,
+   "dotacao_nao_empenhada": 130000.0,
+   "tce_convenios": 0.0,
+   "tce_convenios_prev": 2376000.0,
+   "tce_outras": 5765200.19,
+   "pago_estado_sobre_rcl": 0.0176
   },
   {
    "ibge": 3203353,
@@ -1417,12 +1922,14 @@
    "pactuado_novos_ano": 33152673.38,
    "n_sem_vigencia": 6,
    "saldo_sem_vigencia": 588148.8,
+   "saldo_alem_do_exercicio": 19612325.35,
    "emenda_pactuado_vigentes": 29994.1,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 5917137.95,
-    "depois": 13695187.4
+    "2028": 13695187.4,
+    "depois": 0.0
    },
    "b_pago": 8555698.08,
    "b_pago_rap": 1094807.53,
@@ -1430,7 +1937,12 @@
    "b_a_pagar": 0.0,
    "suas_plano": 284478.34,
    "pago_emendas_ano": 362149.18,
-   "constitucionais": 29459799.72
+   "constitucionais": 29459799.72,
+   "dotacao_nao_empenhada": 1825310.56,
+   "tce_convenios": 6839391.55,
+   "tce_convenios_prev": 32841000.0,
+   "tce_outras": 18161430.05,
+   "pago_estado_sobre_rcl": 0.2443
   },
   {
    "ibge": 3203403,
@@ -1448,12 +1960,14 @@
    "pactuado_novos_ano": 16882790.1,
    "n_sem_vigencia": 6,
    "saldo_sem_vigencia": 3083224.44,
+   "saldo_alem_do_exercicio": 10101544.76,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 793737.14,
     "2027": 0.0,
-    "depois": 10101544.76
+    "2028": 10101544.76,
+    "depois": 0.0
    },
    "b_pago": 7794486.92,
    "b_pago_rap": 215794.74,
@@ -1461,7 +1975,12 @@
    "b_a_pagar": 351447.51,
    "suas_plano": 3158905.0,
    "pago_emendas_ano": 499800.0,
-   "constitucionais": 29589018.26
+   "constitucionais": 29589018.26,
+   "dotacao_nao_empenhada": 4152253.15,
+   "tce_convenios": 2502000.0,
+   "tce_convenios_prev": 50100.0,
+   "tce_outras": 21505722.32,
+   "pago_estado_sobre_rcl": 0.1106
   },
   {
    "ibge": 3203502,
@@ -1479,12 +1998,14 @@
    "pactuado_novos_ano": 7219929.37,
    "n_sem_vigencia": 3,
    "saldo_sem_vigencia": 3443209.43,
+   "saldo_alem_do_exercicio": 6430553.62,
    "emenda_pactuado_vigentes": 30000.0,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 420783.34,
-    "depois": 6009770.28
+    "2028": 6009770.28,
+    "depois": 0.0
    },
    "b_pago": 5417409.27,
    "b_pago_rap": 0.0,
@@ -1492,7 +2013,12 @@
    "b_a_pagar": 277444.68,
    "suas_plano": 792027.61,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 33987816.56
+   "constitucionais": 33987816.56,
+   "dotacao_nao_empenhada": 45001.62,
+   "tce_convenios": 1693303.78,
+   "tce_convenios_prev": 14943745.79,
+   "tce_outras": 9658379.74,
+   "pago_estado_sobre_rcl": 0.0467
   },
   {
    "ibge": 3203601,
@@ -1510,12 +2036,14 @@
    "pactuado_novos_ano": 10398727.96,
    "n_sem_vigencia": 0,
    "saldo_sem_vigencia": 0.0,
+   "saldo_alem_do_exercicio": 6905926.43,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 323.37,
-    "depois": 6905603.06
+    "2028": 6905603.06,
+    "depois": 0.0
    },
    "b_pago": 6574444.85,
    "b_pago_rap": 0.0,
@@ -1523,7 +2051,12 @@
    "b_a_pagar": 1702.68,
    "suas_plano": 252631.32,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 19144650.55
+   "constitucionais": 19144650.55,
+   "dotacao_nao_empenhada": 3514801.53,
+   "tce_convenios": 0.0,
+   "tce_convenios_prev": 0.0,
+   "tce_outras": 11183706.89,
+   "pago_estado_sobre_rcl": 0.165
   },
   {
    "ibge": 3203700,
@@ -1541,12 +2074,14 @@
    "pactuado_novos_ano": 16463382.47,
    "n_sem_vigencia": 1,
    "saldo_sem_vigencia": 244704.3,
+   "saldo_alem_do_exercicio": 10567226.86,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 6891973.92,
-    "depois": 3675252.94
+    "2028": 3675252.94,
+    "depois": 0.0
    },
    "b_pago": 7736597.66,
    "b_pago_rap": 1764950.0,
@@ -1554,7 +2089,12 @@
    "b_a_pagar": 30808.36,
    "suas_plano": 571894.66,
    "pago_emendas_ano": 3445986.98,
-   "constitucionais": 28157061.42
+   "constitucionais": 28157061.42,
+   "dotacao_nao_empenhada": 270000.0,
+   "tce_convenios": 1060794.73,
+   "tce_convenios_prev": 125605.9,
+   "tce_outras": 16507867.3,
+   "pago_estado_sobre_rcl": 0.1127
   },
   {
    "ibge": 3203809,
@@ -1572,12 +2112,14 @@
    "pactuado_novos_ano": 1150570.35,
    "n_sem_vigencia": 4,
    "saldo_sem_vigencia": 494685.99,
+   "saldo_alem_do_exercicio": 1398654.01,
    "emenda_pactuado_vigentes": 19859.0,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 146716.01,
     "2027": 398654.01,
-    "depois": 1000000.0
+    "2028": 1000000.0,
+    "depois": 0.0
    },
    "b_pago": 8204035.46,
    "b_pago_rap": 3026990.98,
@@ -1585,7 +2127,12 @@
    "b_a_pagar": 0.0,
    "suas_plano": 741276.36,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 17877648.95
+   "constitucionais": 17877648.95,
+   "dotacao_nao_empenhada": 0.0,
+   "tce_convenios": 150570.35,
+   "tce_convenios_prev": 600000.0,
+   "tce_outras": 13416817.28,
+   "pago_estado_sobre_rcl": 0.1222
   },
   {
    "ibge": 3203908,
@@ -1603,11 +2150,13 @@
    "pactuado_novos_ano": 16526409.46,
    "n_sem_vigencia": 5,
    "saldo_sem_vigencia": 2150031.78,
+   "saldo_alem_do_exercicio": 26580035.77,
    "emenda_pactuado_vigentes": 70000.0,
    "emenda_n_vigentes": 2,
    "saldo_por_termino": {
     "ate_2026": 6787076.61,
     "2027": 11688187.32,
+    "2028": 0.0,
     "depois": 14891848.45
    },
    "b_pago": 18760700.61,
@@ -1616,7 +2165,12 @@
    "b_a_pagar": 1554247.36,
    "suas_plano": 912699.1,
    "pago_emendas_ano": 5449140.8,
-   "constitucionais": 80409402.32
+   "constitucionais": 80409402.32,
+   "dotacao_nao_empenhada": 289930.27,
+   "tce_convenios": 1676171.49,
+   "tce_convenios_prev": 24943357.7,
+   "tce_outras": 39208657.78,
+   "pago_estado_sobre_rcl": 0.0988
   },
   {
    "ibge": 3204005,
@@ -1634,11 +2188,13 @@
    "pactuado_novos_ano": 383639.89,
    "n_sem_vigencia": 3,
    "saldo_sem_vigencia": 177710.96,
+   "saldo_alem_do_exercicio": 0.0,
    "emenda_pactuado_vigentes": 114645.98,
    "emenda_n_vigentes": 3,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 16752762.89,
@@ -1647,7 +2203,12 @@
    "b_a_pagar": 1051327.11,
    "suas_plano": 495573.97,
    "pago_emendas_ano": 451003.95,
-   "constitucionais": 26320246.85
+   "constitucionais": 26320246.85,
+   "dotacao_nao_empenhada": 354.42,
+   "tce_convenios": 926581.23,
+   "tce_convenios_prev": 499361.79,
+   "tce_outras": 17957654.36,
+   "pago_estado_sobre_rcl": 0.1337
   },
   {
    "ibge": 3204054,
@@ -1665,11 +2226,13 @@
    "pactuado_novos_ano": 0.0,
    "n_sem_vigencia": 3,
    "saldo_sem_vigencia": 98975.25,
+   "saldo_alem_do_exercicio": 8597565.47,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 243741.71,
     "2027": 8597565.47,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 3699464.57,
@@ -1678,7 +2241,12 @@
    "b_a_pagar": 10547.8,
    "suas_plano": 1107087.29,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 23435002.28
+   "constitucionais": 23435002.28,
+   "dotacao_nao_empenhada": 40000.0,
+   "tce_convenios": 11800631.32,
+   "tce_convenios_prev": 10390431.87,
+   "tce_outras": 9825878.82,
+   "pago_estado_sobre_rcl": 0.1329
   },
   {
    "ibge": 3204104,
@@ -1696,11 +2264,13 @@
    "pactuado_novos_ano": 455161.29,
    "n_sem_vigencia": 1,
    "saldo_sem_vigencia": 174450.79,
+   "saldo_alem_do_exercicio": 261043.31,
    "emenda_pactuado_vigentes": 133985.74,
    "emenda_n_vigentes": 3,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 261043.31,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 13085892.55,
@@ -1709,7 +2279,12 @@
    "b_a_pagar": 0.0,
    "suas_plano": 848040.05,
    "pago_emendas_ano": 94117.98,
-   "constitucionais": 43442308.44
+   "constitucionais": 43442308.44,
+   "dotacao_nao_empenhada": 225882.02,
+   "tce_convenios": 100000.0,
+   "tce_convenios_prev": 4765687.73,
+   "tce_outras": 15029146.73,
+   "pago_estado_sobre_rcl": 0.0767
   },
   {
    "ibge": 3204203,
@@ -1727,11 +2302,13 @@
    "pactuado_novos_ano": 49694.45,
    "n_sem_vigencia": 2,
    "saldo_sem_vigencia": 212948.06,
+   "saldo_alem_do_exercicio": 0.0,
    "emenda_pactuado_vigentes": 49694.45,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 3214124.1,
@@ -1740,7 +2317,12 @@
    "b_a_pagar": 27795.96,
    "suas_plano": 803534.76,
    "pago_emendas_ano": 49694.45,
-   "constitucionais": 25670583.95
+   "constitucionais": 25670583.95,
+   "dotacao_nao_empenhada": 0.02,
+   "tce_convenios": 49694.45,
+   "tce_convenios_prev": 1213000.0,
+   "tce_outras": 6652142.77,
+   "pago_estado_sobre_rcl": 0.0325
   },
   {
    "ibge": 3204252,
@@ -1758,12 +2340,14 @@
    "pactuado_novos_ano": 13476720.56,
    "n_sem_vigencia": 8,
    "saldo_sem_vigencia": 184594.04,
+   "saldo_alem_do_exercicio": 10076720.56,
    "emenda_pactuado_vigentes": 101594.64,
    "emenda_n_vigentes": 3,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
-    "depois": 10076720.56
+    "2028": 10076720.56,
+    "depois": 0.0
    },
    "b_pago": 9611054.95,
    "b_pago_rap": 2021110.4,
@@ -1771,7 +2355,12 @@
    "b_a_pagar": 12305.87,
    "suas_plano": 470833.0,
    "pago_emendas_ano": 69689.64,
-   "constitucionais": 14439693.42
+   "constitucionais": 14439693.42,
+   "dotacao_nao_empenhada": 430000.0,
+   "tce_convenios": 0.0,
+   "tce_convenios_prev": 0.0,
+   "tce_outras": 19494347.13,
+   "pago_estado_sobre_rcl": 0.3059
   },
   {
    "ibge": 3204302,
@@ -1789,11 +2378,13 @@
    "pactuado_novos_ano": 0.0,
    "n_sem_vigencia": 0,
    "saldo_sem_vigencia": 0.0,
+   "saldo_alem_do_exercicio": 0.0,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 1435553.43,
@@ -1802,7 +2393,12 @@
    "b_a_pagar": 4406.26,
    "suas_plano": 737084.02,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 17651823.11
+   "constitucionais": 17651823.11,
+   "dotacao_nao_empenhada": 0.0,
+   "tce_convenios": 0.0,
+   "tce_convenios_prev": 0.0,
+   "tce_outras": 3181950.95,
+   "pago_estado_sobre_rcl": 0.0031
   },
   {
    "ibge": 3204351,
@@ -1820,11 +2416,13 @@
    "pactuado_novos_ano": 0.0,
    "n_sem_vigencia": 3,
    "saldo_sem_vigencia": 17284.45,
+   "saldo_alem_do_exercicio": 0.0,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 3801009.71,
@@ -1833,7 +2431,12 @@
    "b_a_pagar": 0.0,
    "suas_plano": 485356.54,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 50120415.55
+   "constitucionais": 50120415.55,
+   "dotacao_nao_empenhada": 150000.0,
+   "tce_convenios": 115050.0,
+   "tce_convenios_prev": 16477000.0,
+   "tce_outras": 8477043.96,
+   "pago_estado_sobre_rcl": 0.0335
   },
   {
    "ibge": 3204401,
@@ -1851,11 +2454,13 @@
    "pactuado_novos_ano": 7438682.16,
    "n_sem_vigencia": 1,
    "saldo_sem_vigencia": 39829.0,
+   "saldo_alem_do_exercicio": 6676993.94,
    "emenda_pactuado_vigentes": 47690.3,
    "emenda_n_vigentes": 2,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 6676993.94,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 3580176.32,
@@ -1864,7 +2469,12 @@
    "b_a_pagar": 21600.0,
    "suas_plano": 480116.53,
    "pago_emendas_ano": 47690.3,
-   "constitucionais": 17994599.83
+   "constitucionais": 17994599.83,
+   "dotacao_nao_empenhada": 150200.0,
+   "tce_convenios": 5608802.49,
+   "tce_convenios_prev": 3129433.19,
+   "tce_outras": 1091878.51,
+   "pago_estado_sobre_rcl": 0.069
   },
   {
    "ibge": 3204500,
@@ -1882,11 +2492,13 @@
    "pactuado_novos_ano": 509783.87,
    "n_sem_vigencia": 1,
    "saldo_sem_vigencia": 882898.88,
+   "saldo_alem_do_exercicio": 380000.0,
    "emenda_pactuado_vigentes": 370000.0,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 380000.0,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 2480856.91,
@@ -1895,7 +2507,12 @@
    "b_a_pagar": 40118.86,
    "suas_plano": 251693.56,
    "pago_emendas_ano": 257666.67,
-   "constitucionais": 27878254.93
+   "constitucionais": 27878254.93,
+   "dotacao_nao_empenhada": 91874.58,
+   "tce_convenios": 424801.97,
+   "tce_convenios_prev": 629783.87,
+   "tce_outras": 8966312.75,
+   "pago_estado_sobre_rcl": 0.0652
   },
   {
    "ibge": 3204559,
@@ -1913,11 +2530,13 @@
    "pactuado_novos_ano": 1284067.65,
    "n_sem_vigencia": 10,
    "saldo_sem_vigencia": 3473542.82,
+   "saldo_alem_do_exercicio": 200541.71,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 180677.94,
     "2027": 200541.71,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 7866837.21,
@@ -1926,7 +2545,12 @@
    "b_a_pagar": 462569.11,
    "suas_plano": 810974.06,
    "pago_emendas_ano": 120000.0,
-   "constitucionais": 126355660.42
+   "constitucionais": 126355660.42,
+   "dotacao_nao_empenhada": 250000.0,
+   "tce_convenios": 1904686.55,
+   "tce_convenios_prev": 2177127.76,
+   "tce_outras": 17725463.33,
+   "pago_estado_sobre_rcl": 0.045
   },
   {
    "ibge": 3204609,
@@ -1944,12 +2568,14 @@
    "pactuado_novos_ano": 5385261.09,
    "n_sem_vigencia": 0,
    "saldo_sem_vigencia": 0.0,
+   "saldo_alem_do_exercicio": 4779234.98,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
-    "depois": 4779234.98
+    "2028": 4779234.98,
+    "depois": 0.0
    },
    "b_pago": 12828104.95,
    "b_pago_rap": 1904507.04,
@@ -1957,7 +2583,12 @@
    "b_a_pagar": 1800774.66,
    "suas_plano": 566628.42,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 38094120.94
+   "constitucionais": 38094120.94,
+   "dotacao_nao_empenhada": 150000.0,
+   "tce_convenios": 531026.11,
+   "tce_convenios_prev": 1522.5,
+   "tce_outras": 16274352.17,
+   "pago_estado_sobre_rcl": 0.0853
   },
   {
    "ibge": 3205002,
@@ -1975,12 +2606,14 @@
    "pactuado_novos_ano": 56471249.36,
    "n_sem_vigencia": 9,
    "saldo_sem_vigencia": 13248956.75,
+   "saldo_alem_do_exercicio": 3370800.53,
    "emenda_pactuado_vigentes": 150000.0,
    "emenda_n_vigentes": 3,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 1254136.74,
-    "depois": 2116663.79
+    "2028": 2116663.79,
+    "depois": 0.0
    },
    "b_pago": 105004115.92,
    "b_pago_rap": 17614656.0,
@@ -1988,7 +2621,12 @@
    "b_a_pagar": 172159.04,
    "suas_plano": 11018284.17,
    "pago_emendas_ano": 150000.0,
-   "constitucionais": 833263595.99
+   "constitucionais": 833263595.99,
+   "dotacao_nao_empenhada": 30000.4,
+   "tce_convenios": 104614157.5,
+   "tce_convenios_prev": 194458067.0,
+   "tce_outras": 93556330.55,
+   "pago_estado_sobre_rcl": 0.0703
   },
   {
    "ibge": 3205010,
@@ -2006,12 +2644,14 @@
    "pactuado_novos_ano": 6894532.97,
    "n_sem_vigencia": 1,
    "saldo_sem_vigencia": 7362.09,
+   "saldo_alem_do_exercicio": 6205079.67,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
-    "depois": 6205079.67
+    "2028": 6205079.67,
+    "depois": 0.0
    },
    "b_pago": 11654668.56,
    "b_pago_rap": 2751104.0,
@@ -2019,7 +2659,12 @@
    "b_a_pagar": 300027.16,
    "suas_plano": 708489.37,
    "pago_emendas_ano": 363888.0,
-   "constitucionais": 48971488.49
+   "constitucionais": 48971488.49,
+   "dotacao_nao_empenhada": 0.0,
+   "tce_convenios": 709453.3,
+   "tce_convenios_prev": 80000.0,
+   "tce_outras": 15847763.46,
+   "pago_estado_sobre_rcl": 0.0638
   },
   {
    "ibge": 3204658,
@@ -2037,12 +2682,14 @@
    "pactuado_novos_ano": 11927917.73,
    "n_sem_vigencia": 1,
    "saldo_sem_vigencia": 2237.58,
+   "saldo_alem_do_exercicio": 4338138.49,
    "emenda_pactuado_vigentes": 20000.0,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 357363.0,
     "2027": 1798924.18,
-    "depois": 2539214.31
+    "2028": 2539214.31,
+    "depois": 0.0
    },
    "b_pago": 10262674.62,
    "b_pago_rap": 1440000.0,
@@ -2050,7 +2697,12 @@
    "b_a_pagar": 6122.87,
    "suas_plano": 500314.63,
    "pago_emendas_ano": 1620000.0,
-   "constitucionais": 24790428.58
+   "constitucionais": 24790428.58,
+   "dotacao_nao_empenhada": 172540.86,
+   "tce_convenios": 8985578.74,
+   "tce_convenios_prev": 9620687.44,
+   "tce_outras": 10845663.27,
+   "pago_estado_sobre_rcl": 0.2519
   },
   {
    "ibge": 3204708,
@@ -2068,12 +2720,14 @@
    "pactuado_novos_ano": 9885383.63,
    "n_sem_vigencia": 8,
    "saldo_sem_vigencia": 6883279.31,
+   "saldo_alem_do_exercicio": 8897457.73,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
-    "depois": 8897457.73
+    "2028": 6798294.53,
+    "depois": 2099163.2
    },
    "b_pago": 9756869.31,
    "b_pago_rap": 5972717.34,
@@ -2081,7 +2735,12 @@
    "b_a_pagar": 188800.0,
    "suas_plano": 865919.83,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 45970062.57
+   "constitucionais": 45970062.57,
+   "dotacao_nao_empenhada": 286080.0,
+   "tce_convenios": 4455921.59,
+   "tce_convenios_prev": 12803034.75,
+   "tce_outras": 18806434.58,
+   "pago_estado_sobre_rcl": 0.1157
   },
   {
    "ibge": 3204807,
@@ -2099,11 +2758,13 @@
    "pactuado_novos_ano": 0.0,
    "n_sem_vigencia": 1,
    "saldo_sem_vigencia": 44107.68,
+   "saldo_alem_do_exercicio": 6911558.45,
    "emenda_pactuado_vigentes": 49626.88,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 6911558.45,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 2810457.09,
@@ -2112,7 +2773,12 @@
    "b_a_pagar": 15213.36,
    "suas_plano": 712821.91,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 16853077.83
+   "constitucionais": 16853077.83,
+   "dotacao_nao_empenhada": 1729.47,
+   "tce_convenios": 0.0,
+   "tce_convenios_prev": 20499.0,
+   "tce_outras": 16118400.33,
+   "pago_estado_sobre_rcl": 0.1334
   },
   {
    "ibge": 3204906,
@@ -2130,11 +2796,13 @@
    "pactuado_novos_ano": 39557916.9,
    "n_sem_vigencia": 7,
    "saldo_sem_vigencia": 2352581.62,
+   "saldo_alem_do_exercicio": 31529220.26,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 1122689.25,
     "2027": 31529220.26,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 8817284.13,
@@ -2143,7 +2811,12 @@
    "b_a_pagar": 57600.0,
    "suas_plano": 2193528.6,
    "pago_emendas_ano": 36487.23,
-   "constitucionais": 142158989.01
+   "constitucionais": 142158989.01,
+   "dotacao_nao_empenhada": 4897902.2,
+   "tce_convenios": 10262565.9,
+   "tce_convenios_prev": 6423000.0,
+   "tce_outras": 26989561.93,
+   "pago_estado_sobre_rcl": 0.0395
   },
   {
    "ibge": 3204955,
@@ -2161,12 +2834,14 @@
    "pactuado_novos_ano": 12241299.34,
    "n_sem_vigencia": 3,
    "saldo_sem_vigencia": 1426004.48,
+   "saldo_alem_do_exercicio": 4461132.13,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
-    "depois": 4461132.13
+    "2028": 4461132.13,
+    "depois": 0.0
    },
    "b_pago": 9934437.98,
    "b_pago_rap": 1650000.0,
@@ -2174,7 +2849,12 @@
    "b_a_pagar": 903882.19,
    "suas_plano": 470622.57,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 22319816.2
+   "constitucionais": 22319816.2,
+   "dotacao_nao_empenhada": 2150000.0,
+   "tce_convenios": 9537124.35,
+   "tce_convenios_prev": 7870164.86,
+   "tce_outras": 13325751.07,
+   "pago_estado_sobre_rcl": 0.2303
   },
   {
    "ibge": 3205036,
@@ -2192,11 +2872,13 @@
    "pactuado_novos_ano": 354354.29,
    "n_sem_vigencia": 6,
    "saldo_sem_vigencia": 1385466.9,
+   "saldo_alem_do_exercicio": 254354.29,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 254354.29,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 5792702.82,
@@ -2205,7 +2887,12 @@
    "b_a_pagar": 2709.87,
    "suas_plano": 523618.04,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 28533326.63
+   "constitucionais": 28533326.63,
+   "dotacao_nao_empenhada": 9755.44,
+   "tce_convenios": 100000.0,
+   "tce_convenios_prev": 11000.0,
+   "tce_outras": 13716081.15,
+   "pago_estado_sobre_rcl": 0.0656
   },
   {
    "ibge": 3205069,
@@ -2223,12 +2910,14 @@
    "pactuado_novos_ano": 5131764.32,
    "n_sem_vigencia": 1,
    "saldo_sem_vigencia": 0.02,
+   "saldo_alem_do_exercicio": 5465289.74,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 8412095.7,
     "2027": 1465289.74,
-    "depois": 4000000.0
+    "2028": 4000000.0,
+    "depois": 0.0
    },
    "b_pago": 4434965.63,
    "b_pago_rap": 930000.0,
@@ -2236,7 +2925,12 @@
    "b_a_pagar": 17571.41,
    "suas_plano": 695920.29,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 38593858.88
+   "constitucionais": 38593858.88,
+   "dotacao_nao_empenhada": 30000.0,
+   "tce_convenios": 7355152.12,
+   "tce_convenios_prev": 5614000.0,
+   "tce_outras": 2245804.79,
+   "pago_estado_sobre_rcl": 0.0508
   },
   {
    "ibge": 3205101,
@@ -2254,11 +2948,13 @@
    "pactuado_novos_ano": 0.0,
    "n_sem_vigencia": 2,
    "saldo_sem_vigencia": 700000.0,
+   "saldo_alem_do_exercicio": 0.0,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 8236988.41,
@@ -2267,7 +2963,12 @@
    "b_a_pagar": 19341.14,
    "suas_plano": 2362608.72,
    "pago_emendas_ano": 4476614.83,
-   "constitucionais": 215183805.68
+   "constitucionais": 215183805.68,
+   "dotacao_nao_empenhada": 138214.27,
+   "tce_convenios": 10532864.83,
+   "tce_convenios_prev": 10500000.0,
+   "tce_outras": 14328815.04,
+   "pago_estado_sobre_rcl": 0.0437
   },
   {
    "ibge": 3205150,
@@ -2285,12 +2986,14 @@
    "pactuado_novos_ano": 44399.02,
    "n_sem_vigencia": 5,
    "saldo_sem_vigencia": 1324852.87,
+   "saldo_alem_do_exercicio": 2497348.15,
    "emenda_pactuado_vigentes": 153268.39,
    "emenda_n_vigentes": 4,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 2032419.78,
-    "depois": 464928.37
+    "2028": 464928.37,
+    "depois": 0.0
    },
    "b_pago": 2980270.85,
    "b_pago_rap": 803424.77,
@@ -2298,7 +3001,12 @@
    "b_a_pagar": 8559.62,
    "suas_plano": 479124.8,
    "pago_emendas_ano": 73321.17,
-   "constitucionais": 20330995.11
+   "constitucionais": 20330995.11,
+   "dotacao_nao_empenhada": 130398.08,
+   "tce_convenios": 73321.17,
+   "tce_convenios_prev": 4225455.46,
+   "tce_outras": 5298994.56,
+   "pago_estado_sobre_rcl": 0.0478
   },
   {
    "ibge": 3205176,
@@ -2316,12 +3024,14 @@
    "pactuado_novos_ano": 8330824.17,
    "n_sem_vigencia": 2,
    "saldo_sem_vigencia": 398798.93,
+   "saldo_alem_do_exercicio": 1263489.01,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
-    "depois": 1263489.01
+    "2028": 1263489.01,
+    "depois": 0.0
    },
    "b_pago": 5118049.55,
    "b_pago_rap": 2303400.0,
@@ -2329,7 +3039,12 @@
    "b_a_pagar": 5902.86,
    "suas_plano": 490490.86,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 45068418.56
+   "constitucionais": 45068418.56,
+   "dotacao_nao_empenhada": 180000.0,
+   "tce_convenios": 20285002.21,
+   "tce_convenios_prev": 71680824.17,
+   "tce_outras": 533398.83,
+   "pago_estado_sobre_rcl": 0.1089
   },
   {
    "ibge": 3205200,
@@ -2347,12 +3062,14 @@
    "pactuado_novos_ano": 63719840.68,
    "n_sem_vigencia": 8,
    "saldo_sem_vigencia": 12603935.28,
+   "saldo_alem_do_exercicio": 85764905.81,
    "emenda_pactuado_vigentes": 100000.0,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 7621600.68,
     "2027": 29246963.52,
-    "depois": 56517942.29
+    "2028": 56517942.29,
+    "depois": 0.0
    },
    "b_pago": 44573308.33,
    "b_pago_rap": 16677540.0,
@@ -2360,7 +3077,12 @@
    "b_a_pagar": 342244.21,
    "suas_plano": 6833733.74,
    "pago_emendas_ano": 1865540.0,
-   "constitucionais": 382936811.45
+   "constitucionais": 382936811.45,
+   "dotacao_nao_empenhada": 190000.0,
+   "tce_convenios": 35196972.31,
+   "tce_convenios_prev": 52597112.11,
+   "tce_outras": 40429194.51,
+   "pago_estado_sobre_rcl": 0.0378
   },
   {
    "ibge": 3205309,
@@ -2378,11 +3100,13 @@
    "pactuado_novos_ano": 0.0,
    "n_sem_vigencia": 0,
    "saldo_sem_vigencia": 0.0,
+   "saldo_alem_do_exercicio": 0.0,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 0.0,
+    "2028": 0.0,
     "depois": 0.0
    },
    "b_pago": 12964978.68,
@@ -2391,7 +3115,12 @@
    "b_a_pagar": 103125.63,
    "suas_plano": 10855596.31,
    "pago_emendas_ano": 0.0,
-   "constitucionais": 632536727.89
+   "constitucionais": 632536727.89,
+   "dotacao_nao_empenhada": 1261575.7,
+   "tce_convenios": 1665632.0,
+   "tce_convenios_prev": 4120194.0,
+   "tce_outras": 12861854.0,
+   "pago_estado_sobre_rcl": 0.0041
   },
   {
    "ibge": 3200169,
@@ -2409,12 +3138,14 @@
    "pactuado_novos_ano": 14081623.29,
    "n_sem_vigencia": 5,
    "saldo_sem_vigencia": 2493609.7,
+   "saldo_alem_do_exercicio": 11398797.62,
    "emenda_pactuado_vigentes": 100000.0,
    "emenda_n_vigentes": 1,
    "saldo_por_termino": {
     "ate_2026": 301005.36,
     "2027": 0.0,
-    "depois": 11398797.62
+    "2028": 11398797.62,
+    "depois": 0.0
    },
    "b_pago": 2855055.54,
    "b_pago_rap": 782057.98,
@@ -2422,7 +3153,12 @@
    "b_a_pagar": 0.0,
    "suas_plano": 495495.89,
    "pago_emendas_ano": 319579.22,
-   "constitucionais": 18198023.63
+   "constitucionais": 18198023.63,
+   "dotacao_nao_empenhada": 150000.0,
+   "tce_convenios": 3237546.61,
+   "tce_convenios_prev": 4694552.12,
+   "tce_outras": 7015284.47,
+   "pago_estado_sobre_rcl": 0.0824
   },
   {
    "ibge": 3200136,
@@ -2440,12 +3176,14 @@
    "pactuado_novos_ano": 9700725.77,
    "n_sem_vigencia": 5,
    "saldo_sem_vigencia": 483733.02,
+   "saldo_alem_do_exercicio": 8240915.93,
    "emenda_pactuado_vigentes": 81828.0,
    "emenda_n_vigentes": 3,
    "saldo_por_termino": {
     "ate_2026": 0.0,
     "2027": 11.22,
-    "depois": 8240904.71
+    "2028": 8240904.71,
+    "depois": 0.0
    },
    "b_pago": 26978296.67,
    "b_pago_rap": 2611132.0,
@@ -2453,7 +3191,12 @@
    "b_a_pagar": 14400.0,
    "suas_plano": 474052.96,
    "pago_emendas_ano": 521828.0,
-   "constitucionais": 29328257.51
+   "constitucionais": 29328257.51,
+   "dotacao_nao_empenhada": 113183.22,
+   "tce_convenios": 3504690.38,
+   "tce_convenios_prev": 2996935.55,
+   "tce_outras": 32295736.52,
+   "pago_estado_sobre_rcl": 0.3635
   }
  ]
 }

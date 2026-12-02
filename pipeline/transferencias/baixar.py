@@ -8,7 +8,10 @@ Fontes (todas SIGEFES/SEFAZ, exceto o cofinanciamento, que é da SETADES):
   - Despesas-AAAA (execução geral), lida em fluxo (1,4 GB por ano) e reduzida às linhas de transferência a
     municípios (modalidades 40 e 41), que trazem o empenhado, o liquidado e o pago por fundo e por programa;
   - Cofinanciamento estadual da assistência social (fundo a fundo, SETADES);
-  - Transferências constitucionais (ICMS, IPVA, IPI, Fundo de Redução das Desigualdades), só como referência de escala.
+  - Transferências constitucionais (ICMS, IPVA, IPI, Fundo de Redução das Desigualdades), só como referência de escala;
+  - Receitas dos municípios declaradas ao TCE-ES (CidadES), o lado do município das transferências recebidas do Estado;
+  - Índice de Vulnerabilidade Fiscal do TCE-ES (só a receita corrente líquida, usada como denominador);
+  - Orçamento da despesa do exercício (OrcamentosDespesa-AAAA): dotação por ação e município localizado.
 
 Resultado em .cache/transferencias/. Uso: python3 -I pipeline/transferencias/baixar.py [--sem-despesas]
 """
@@ -27,6 +30,8 @@ PACOTES = {
     "cofin": "cofinanciamento-estadual",
     "despesas": "portal-da-transparencia-despesas-execucao-orcamentaria-e-financeira",
     "constitucionais": "portal-da-transparencia-transferencias-para-municipios",
+    "receitas_municipios": "receitas-municipios",
+    "ivf": "indice-vulnerabilidade-fiscal",
 }
 ANOS = range(2013, 2027)
 
@@ -48,9 +53,14 @@ def recursos(chave):
 
 def baixar_simples(par):
     nome, url = par
-    destino = os.path.join(CACHE, nome if nome.endswith(".csv") else nome + ".csv")
+    destino = os.path.join(CACHE, nome if nome.endswith((".csv", ".zip")) else nome + ".csv")
     curl(url, destino)
-    return nome, os.path.getsize(destino)
+    if destino.endswith(".zip"):
+        import zipfile
+        with zipfile.ZipFile(destino) as z:
+            z.extractall(CACHE)
+        os.remove(destino)
+    return nome, os.path.getsize(destino) if os.path.exists(destino) else 0
 
 
 def despesas_municipais(ano, url):
@@ -84,6 +94,7 @@ def main():
                 tarefas.append((f"{nome}-{ano}", r[k]))
     re_ = recursos("emendas")
     tarefas.append(("emendas-convenios", re_["Emendas-Estaduais-Convenios.csv"]))
+    tarefas.append(("emendas-2026", re_["Emendas-Estaduais-2026.csv"]))
     rc = recursos("cofin")
     for k, u in rc.items():
         tarefas.append(("cofinanciamento-" + k.split("_")[-1].replace(".csv", ""), u))
@@ -93,6 +104,11 @@ def main():
     rk = recursos("constitucionais")
     for ano in (2025, 2026):
         tarefas.append((f"constitucionais-{ano}", rk[f"TransfEstadoMunicipios-{ano}.csv"]))
+    for ano in (2025, 2026):
+        tarefas.append((f"tce-receitas-{ano}.zip", recursos("receitas_municipios")[f"municipios-receitas-{ano}.zip"]))
+    tarefas.append(("tce-ivf", next(iter(recursos("ivf").values()))))
+    ro = recursos("despesas")
+    tarefas.append(("orcamento-despesa-2026", ro["OrcamentosDespesa-2026.csv"]))
     if "--sem-despesas" not in sys.argv:
         rd = recursos("despesas")
         anos = [a for a in (2025, 2026) if f"Despesas-{a}.csv" in rd]

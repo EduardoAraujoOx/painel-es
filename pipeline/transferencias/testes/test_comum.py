@@ -87,5 +87,13 @@ class TextoDoObjeto(unittest.TestCase):
                          "Obras de Urbanização no Município de Cariacica/ES")
 
 
+class Grupos(unittest.TestCase):
+    def test_concedente_para_grupo_da_ploa(self):
+        g = M.grupo_do_concedente
+        self.assertEqual(g("SECRETARIA DE  ESTADO DE SANEAMENTO, HABITAÇÃO E DESENVOLVIMENTO URBANO"), "Infraestrutura, habitação e Rio Doce")
+        self.assertEqual(g("FUNDO ESTADUAL DE SAÚDE"), "Saúde (Fundo Estadual de Saúde)")
+        self.assertEqual(g("SECRETARIA DE ESTADO DE ESPORTES E LAZER"), M.GRUPO_DEMAIS)
+
+
 if __name__ == "__main__":
     unittest.main()
