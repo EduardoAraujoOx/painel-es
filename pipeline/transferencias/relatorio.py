@@ -397,6 +397,7 @@ def pagina_visao_geral(est, det):
         "Mun.: número de municípios com valor no tipo.",
         esc(nota_fora(est)),
         f"Valores em R$ milhões, arredondados em duas casas: a soma das parcelas pode diferir do total por arredondamento.",
+        "Valor relevante: nas páginas dos municípios, itens abaixo de R$ 100 mil de cada tipo são reunidos numa linha Outros, que cita os maiores, e os totais não mudam; os demais limites estão na página de notas.",
         "Método: nos tipos A a C, o beneficiário é município se o Estado classificou o pagamento nas modalidades 40, 41 ou 42 do orçamento ou se o nome é de ente municipal; nos tipos D e F, o município é o que o orçamento informa; "
         "no tipo E, é o município citado pelo nome inteiro no contrato ou no histórico do pagamento (estimativa). Dados de convênios e pagamentos de 2021 em diante; os anteriores aparecem como n/d. Detalhes no arquivo 00-notas-e-anexos.pdf."]
     h += tabela_abnt(f"Recursos do Estado destinados aos municípios em {ano}, por tipo de instrumento (R$ milhões)", tab, FONTE_GERAL, notas, retrato=True)
@@ -649,6 +650,13 @@ def notas_municipios(est, com_link=True):
     tipos = "As letras A a F identificam os tipos de instrumento, e o que é cada tipo está explicado nas observações 1 a 6 da Tabela 1." if com_link else \
         "As letras A a F identificam os tipos de instrumento, explicados nas notas ao final deste arquivo."
     itens = [
+        ("Valor relevante.", f"Para o detalhamento não ficar poluído, o documento só mostra uma linha por si quando o valor é relevante, e a soma nunca muda: o que é reunido ou omitido continua nos totais. Os limites são estes. "
+         "Em cada município e em cada tipo de C a F, os itens com menos de R$ 100 mil (pago mais a pagar) são reunidos numa só linha, \"Outros\", que cita os quatro maiores; um item pequeno sozinho continua aparecendo. "
+         "Dentro do investimento localizado pelo orçamento (tipo D), pagamentos de uma iniciativa abaixo de R$ 10 mil no ano não aparecem isolados e entram na linha da ação. "
+         "Convênios e auxílios vigentes ou a iniciar sempre aparecem, mesmo sem pagamento no ano, e os que já terminaram sem nenhum valor são omitidos. "
+         "Valores positivos abaixo de R$ 5 mil aparecem como menos de 0,01, para não virarem zero. O aviso Atenção sobre saldo que vence no ano só aparece a partir de R$ 50 mil. "
+         "Na Tabela 3, a variação só é calculada quando a dotação de 2026 passa de R$ 1 milhão, e a tabela traz as seis ações de repasse e as oito de investimento que mais pagaram. "
+         "A descrição vem do e-Docs para os processos de pagamento acima de R$ 150 mil no ano. Não há corte por valor nos totais: nada que entrou no levantamento deixa de somar."),
         ("Faixa do município.", f"Abaixo do nome aparece o total pago em {ano} nos tipos A a F por habitante, a posição do município entre os 78 (1º é o maior valor por habitante) e o peso desse total na receita corrente líquida, que vem do TCE-ES e cobre os 12 meses até outubro de {ano}. "
          "A população é a média de 2019 a 2026 do IBGE. Quando a página traz o aviso Atenção, parte do saldo a liberar está em instrumentos que vencem no próprio ano."),
         ("Tipos.", tipos + " O convênio vem primeiro, e os tipos aparecem sempre na mesma ordem. Dentro de cada tipo, as linhas vão do maior para o menor valor."),

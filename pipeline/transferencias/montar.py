@@ -714,6 +714,8 @@ def objeto_do_resumo(resumo):
 def tira_prefixos_pagamento(t):
     """Tira do começo do texto os prefixos de ato de pagamento ("Empenho para cobrir despesa com", "NL Complementar.", "Liquidado nesta data, ..."), que escondem o objeto."""
     t = re.sub(r"^[^A-Za-zÀ-ú0-9]+", "", " ".join(str(t).split()))
+    t = re.sub(r"^(?=[A-Za-z]*\d)[A-Za-z0-9]{2,6}\s*-\s+", "", t)                              # código do processo antes do texto (P19NB - ..., VN5 - ...)
+    t = re.sub(r"^processo\s+de\s+pagamento\s*[:\-–]\s*", "", t, flags=re.I)
     t = re.sub(r"^liquidado nesta data[^.]*\.\s*", "", t, flags=re.I)                       # frase padrão de fechamento do período contábil
     t = re.sub(r"^nl\s*(complement\w*|parcial)?\.?\s*", "", t, flags=re.I)                 # "NL Complementar." (nota de lançamento)
     t = re.sub(r"^(pagamento|empenho|liquida[cç][aã]o)\s+referente\s+(a|à|ao|aos|às)\s+(?=aquisi|desapropria|obra|constru|reforma)", "", t, flags=re.I)
@@ -934,7 +936,10 @@ def enxuga_itens(itens, minimo=100000.0):
         if len(lista) == 1:
             out.append(lista[0])
             continue
-        out.append({"tipo": tipo, "titulo": f"Outros {len(lista)} itens, cada um com menos de R$ 100 mil", "detalhe": "", "ref": "", "origem": "", "pactuado": None,
+        maiores = sorted(lista, key=lambda i: -((i.get("pago") or 0) + (i.get("a_liberar") or 0)))[:4]
+        incl = "; ".join(f"{corta(i['titulo'], 55)} (R$ {((i.get('pago') or 0) + (i.get('a_liberar') or 0)) / 1e3:,.0f} mil)".replace(",", ".") for i in maiores)
+        out.append({"tipo": tipo, "titulo": f"Outros {len(lista)} itens, cada um com menos de R$ 100 mil",
+                    "detalhe": f"Reunidos por valor pequeno, sem mudar a soma (critério nas notas). Maiores: {incl}" + (f"; e mais {len(lista) - 4}" if len(lista) > 4 else ""), "ref": "", "origem": "", "pactuado": None,
                     "pago": sum(i.get("pago") or 0.0 for i in lista), "a_liberar": (sum(i.get("a_liberar") or 0.0 for i in lista) if tipo != "inf" else None)})
     return out
 
