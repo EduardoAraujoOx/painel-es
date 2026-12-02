@@ -101,5 +101,19 @@ class Grupos(unittest.TestCase):
         self.assertEqual(g("SECRETARIA DE ESTADO DE ESPORTES E LAZER"), M.GRUPO_DEMAIS)
 
 
+class Conciliacao(unittest.TestCase):
+    def test_natureza_das_acoes(self):
+        self.assertEqual(M.natureza_acao("TRASPORTE ESCOLAR")[0], "reg")
+        self.assertEqual(M.natureza_acao("SERVIÇO DE ATENDIMENTO MÓVEL DE URGÊNCIA - SAMU")[0], "reg")
+        self.assertEqual(M.natureza_acao("APOIO FINANCEIRO AOS MUNICÍPIOS")[0], "disc")
+        self.assertTrue(M.natureza_acao("COOPERAÇÃO ESTADO/MUNICÍPIOS NA IMPLEMENTAÇÃO DE POLÍTICAS DE EDUCAÇÃO")[1])
+
+    def test_sem_travessao(self):
+        R = carrega("relatorio")
+        self.assertEqual(R.semtravessao("BR-259 \u2013 Km 44"), "BR-259, Km 44")
+        self.assertEqual(R.semtravessao("2024\u20132027"), "2024-2027")
+        self.assertNotIn("\u2013", R.esc("a \u2013 b \u2014 c"))
+
+
 if __name__ == "__main__":
     unittest.main()

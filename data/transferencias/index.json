@@ -45,6 +45,263 @@
    "pactuado": 1664054.52,
    "pago_ano": 284080.0
   },
+  "visao_geral": {
+   "linhas": [
+    {
+     "tipo": "conv",
+     "nome": "Convênio, acordo ou ajuste",
+     "natureza": "disc",
+     "qtd": 396,
+     "pactuado": 2461709636.22,
+     "pago": 562222037.02,
+     "a_liberar": 1176092544.53,
+     "municipios": 76
+    },
+    {
+     "tipo": "aux",
+     "nome": "Auxílio ou subvenção",
+     "natureza": "disc",
+     "qtd": 32,
+     "pactuado": 51628861.35,
+     "pago": 17637128.73,
+     "a_liberar": 33721732.62,
+     "municipios": 24
+    },
+    {
+     "tipo": "rep",
+     "nome": "Repasse a município sem convênio: apoio e programas",
+     "natureza": "disc",
+     "qtd": null,
+     "pactuado": null,
+     "pago": 308263176.35,
+     "a_liberar": 622347.76,
+     "municipios": 77
+    },
+    {
+     "tipo": "inv",
+     "nome": "Investimento direto do Estado no município",
+     "natureza": "disc",
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1356232224.61,
+     "a_liberar": 556224236.18,
+     "municipios": 65
+    },
+    {
+     "tipo": "ent",
+     "nome": "Apoio a entidades privadas no município",
+     "natureza": "disc",
+     "qtd": null,
+     "pactuado": null,
+     "pago": 84693382.29,
+     "a_liberar": 24208457.09,
+     "municipios": 75
+    },
+    {
+     "tipo": "ppp",
+     "nome": "Contrato de PPP no município",
+     "natureza": "disc",
+     "qtd": null,
+     "pactuado": null,
+     "pago": 14485677.67,
+     "a_liberar": 0.0,
+     "municipios": 1
+    },
+    {
+     "tipo": "reg",
+     "nome": "Repasses regulares e vinculados (fora do total)",
+     "natureza": "reg",
+     "qtd": null,
+     "pactuado": null,
+     "pago": 963182492.12,
+     "a_liberar": 23346274.47,
+     "municipios": 78
+    }
+   ],
+   "fora": [
+    {
+     "nome": "Aplicação direta de custeio, pessoal, dívida e demais despesas do Estado (modalidade 90, exceto investimentos localizados)",
+     "pago": 20073941281.78
+    },
+    {
+     "nome": "Investimentos diretos que o orçamento não localiza em município (modalidade 90, grupo 4)",
+     "pago": 2143711734.47
+    },
+    {
+     "nome": "Entidades privadas: manutenção da rede hospitalar e contratos de saúde (modalidade 50)",
+     "pago": 2478691364.22
+    },
+    {
+     "nome": "Entidades privadas sem município no orçamento, demais ações (modalidade 50)",
+     "pago": 693801404.16
+    },
+    {
+     "nome": "Empresas privadas (modalidade 60) e PPP sem município (67)",
+     "pago": 426172545.05
+    },
+    {
+     "nome": "Consórcios públicos (modalidade 71)",
+     "pago": 0.0
+    },
+    {
+     "nome": "Transferências à União, a Estados e ao exterior (modalidades 20, 22, 30 e 80)",
+     "pago": 22163870.95
+    },
+    {
+     "nome": "Aplicação entre órgãos e com recursos de outros entes (modalidades 91 e 92)",
+     "pago": 405520430.27
+    },
+    {
+     "nome": "Reservas e dotações a definir (modalidade 99)",
+     "pago": 0.0
+    }
+   ],
+   "diferenca_fontes": 1852817.81,
+   "total_orcamento": 29552571567.5,
+   "residuo": 0.0
+  },
+  "classificacao_acoes": [
+   {
+    "unidade": "Sec. Educação",
+    "acao": "Trasporte Escolar",
+    "natureza": "reg",
+    "a_confirmar": true,
+    "pago": 223106251.1
+   },
+   {
+    "unidade": "Fundo Estadual de Apoio ao Desenvolvimento Municipal",
+    "acao": "Apoio Financeiro aos Municípios",
+    "natureza": "disc",
+    "a_confirmar": false,
+    "pago": 219854135.25
+   },
+   {
+    "unidade": "Fundo de Apoio à Educação Infantil e ao Ensino Fundamental",
+    "acao": "Cooperação Estado/Municípios na Implementação de Políticas de Educação - Ensino Fundamental",
+    "natureza": "reg",
+    "a_confirmar": true,
+    "pago": 211872153.29
+   },
+   {
+    "unidade": "Fundo de Apoio à Educação Infantil e ao Ensino Fundamental",
+    "acao": "Cooperação Estado/Municípios na Implementação de Políticas de Educação - Ensino Infantil",
+    "natureza": "reg",
+    "a_confirmar": true,
+    "pago": 159758141.1
+   },
+   {
+    "unidade": "Fundo Estadual de Saúde",
+    "acao": "Contratualização de Serviços de Saúde Complementar",
+    "natureza": "reg",
+    "a_confirmar": false,
+    "pago": 148515164.68
+   },
+   {
+    "unidade": "Fundo Estadual de Assistência Social",
+    "acao": "Proteção Social",
+    "natureza": "reg",
+    "a_confirmar": false,
+    "pago": 96867084.0
+   },
+   {
+    "unidade": "Fundo Estadual de Saúde",
+    "acao": "Serviço de Atendimento Móvel de Urgência - SAMU",
+    "natureza": "reg",
+    "a_confirmar": false,
+    "pago": 59057631.2
+   },
+   {
+    "unidade": "Fundo Estadual de Saúde",
+    "acao": "Implementação das Ações e Serviços da Atenção Básica",
+    "natureza": "reg",
+    "a_confirmar": false,
+    "pago": 34033183.33
+   },
+   {
+    "unidade": "Fundo Estadual de Assistência Social",
+    "acao": "Ampliação e Adequação da Rede de Equipamentos de Assistência Social",
+    "natureza": "disc",
+    "a_confirmar": false,
+    "pago": 28241635.9
+   },
+   {
+    "unidade": "Fundo Estadual de Saúde",
+    "acao": "Cofinanciamento dos Centros de Consultas e Exames Especializados",
+    "natureza": "reg",
+    "a_confirmar": false,
+    "pago": 20862541.37
+   },
+   {
+    "unidade": "Fundo de Proteção e Defesa Civil do Estado",
+    "acao": "Atendimento À População Residente em Áreas de Risco",
+    "natureza": "disc",
+    "a_confirmar": true,
+    "pago": 20823480.53
+   },
+   {
+    "unidade": "Fundo Estadual de Combate e Erradicação da Pobreza",
+    "acao": "Apoio a Entes e Instituições Parceiras na Promoção da Redução da Pobreza",
+    "natureza": "disc",
+    "a_confirmar": false,
+    "pago": 19488723.65
+   },
+   {
+    "unidade": "Fundo Estadual de Saúde",
+    "acao": "Apoio e Execução de Projetos e Ações Integradas para Cumprimento do Acordo Judicial para Reparação Integral e Definitiva Relativa ao Rompimento da Barragem de Fundão - Mariana/Mg",
+    "natureza": "disc",
+    "a_confirmar": false,
+    "pago": 15265091.12
+   },
+   {
+    "unidade": "Fundo Estadual de Assistência Social",
+    "acao": "Benefícios Eventuais",
+    "natureza": "reg",
+    "a_confirmar": false,
+    "pago": 6280000.0
+   },
+   {
+    "unidade": "Fundo Estadual de Assistência Social",
+    "acao": "Apoio a Entes e Instituições Parceiras na Promoção da Redução da Pobreza",
+    "natureza": "disc",
+    "a_confirmar": false,
+    "pago": 3884748.12
+   },
+   {
+    "unidade": "Fundo Estadual de Saúde",
+    "acao": "Administração da Unidade",
+    "natureza": "reg",
+    "a_confirmar": false,
+    "pago": 1449942.05
+   },
+   {
+    "unidade": "Fundo Estadual de Saúde",
+    "acao": "Manutenção das Farmácias Cidadãs Estaduais",
+    "natureza": "reg",
+    "a_confirmar": false,
+    "pago": 1380400.0
+   },
+   {
+    "unidade": "Fundo de Cultura do Estado do Espírito Santo",
+    "acao": "Financiamento e Incentivo ao Patrimônio Cultural",
+    "natureza": "disc",
+    "a_confirmar": false,
+    "pago": 1101904.73
+   },
+   {
+    "unidade": "Fundo de Cultura do Estado do Espírito Santo",
+    "acao": "Apoio, Financiamento e Incentivo À Produção Cultural",
+    "natureza": "disc",
+    "a_confirmar": false,
+    "pago": 723457.05
+   },
+   {
+    "unidade": "Fundo Estadual de Assistência Social",
+    "acao": "Apoio e Execução de Projetos e Ações Integradas para Cumprimento do Acordo Judicial para Reparação Integral e Definitiva Relativa ao Rompimento da Barragem de Fundão - Mariana/Mg",
+    "natureza": "disc",
+    "a_confirmar": false,
+    "pago": 340000.0
+   }
+  ],
   "escopo": {
    "linhas": [
     {
@@ -475,6 +732,50 @@
    "ibge": 3200102,
    "nome": "Afonso Cláudio",
    "micro": "Afonso Cláudio",
+   "canais": {
+    "conv": {
+     "qtd": 6,
+     "pactuado": 9214245.52,
+     "pago": 2279000.0,
+     "a_liberar": 3085245.52
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 40000.0,
+     "pago": 40000.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1260000.0,
+     "a_liberar": 43200.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 495599.78,
+     "a_liberar": 50000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 264997.5,
+     "a_liberar": 285002.5
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 10006159.78,
+     "a_liberar": 0.0
+    }
+   },
    "n_vigentes": 7,
    "pactuado_vigentes": 9254245.52,
    "pago_acum_vigentes": 6169000.0,
@@ -514,6 +815,50 @@
    "ibge": 3200201,
    "nome": "Alegre",
    "micro": "Alegre",
+   "canais": {
+    "conv": {
+     "qtd": 11,
+     "pactuado": 35902514.17,
+     "pago": 4362636.65,
+     "a_liberar": 27974275.76
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 150111.76,
+     "pago": 150111.76,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1750949.32,
+     "a_liberar": 2330.51
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5657026.24,
+     "a_liberar": 275000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 199845.62,
+     "a_liberar": 379004.25
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 10057189.17,
+     "a_liberar": 2535564.8
+    }
+   },
    "n_vigentes": 12,
    "pactuado_vigentes": 36052625.93,
    "pago_acum_vigentes": 8078350.17,
@@ -553,6 +898,50 @@
    "ibge": 3200300,
    "nome": "Alfredo Chaves",
    "micro": "Guarapari",
+   "canais": {
+    "conv": {
+     "qtd": 4,
+     "pactuado": 27009151.9,
+     "pago": 4530222.91,
+     "a_liberar": 21478928.99
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1597625.85,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 894819.26,
+     "a_liberar": 429852.9
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1270536.0,
+     "a_liberar": 35000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3967813.5,
+     "a_liberar": 4275.79
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 27009151.9,
    "pago_acum_vigentes": 5530222.91,
@@ -592,6 +981,50 @@
    "ibge": 3200359,
    "nome": "Alto Rio Novo",
    "micro": "Colatina",
+   "canais": {
+    "conv": {
+     "qtd": 5,
+     "pactuado": 22566494.88,
+     "pago": 832868.59,
+     "a_liberar": 16983786.67
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 650000.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 31190.0,
+     "a_liberar": 19000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 520372.0,
+     "a_liberar": 80000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3851324.68,
+     "a_liberar": 0.0
+    }
+   },
    "n_vigentes": 5,
    "pactuado_vigentes": 22566494.88,
    "pago_acum_vigentes": 5582708.21,
@@ -631,6 +1064,50 @@
    "ibge": 3200409,
    "nome": "Anchieta",
    "micro": "Guarapari",
+   "canais": {
+    "conv": {
+     "qtd": 7,
+     "pactuado": 32549326.09,
+     "pago": 7234475.93,
+     "a_liberar": 10734890.35
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 79959.81,
+     "pago": 0.0,
+     "a_liberar": 79959.81
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3812175.84,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5055459.64,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 298940.0,
+     "a_liberar": 159730.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 6927639.7,
+     "a_liberar": 20714.8
+    }
+   },
    "n_vigentes": 8,
    "pactuado_vigentes": 32629285.9,
    "pago_acum_vigentes": 21814435.74,
@@ -670,6 +1147,50 @@
    "ibge": 3200508,
    "nome": "Apiacá",
    "micro": "Cachoeiro de Itapemirim",
+   "canais": {
+    "conv": {
+     "qtd": 2,
+     "pactuado": 28236626.92,
+     "pago": 10768327.08,
+     "a_liberar": 5368299.84
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 20000.0,
+     "pago": 20000.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 535000.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 27010.0,
+     "a_liberar": 7154.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 35000.0,
+     "a_liberar": 60000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 11600965.45,
+     "a_liberar": 593575.8
+    }
+   },
    "n_vigentes": 3,
    "pactuado_vigentes": 28256626.92,
    "pago_acum_vigentes": 22888327.08,
@@ -709,6 +1230,50 @@
    "ibge": 3200607,
    "nome": "Aracruz",
    "micro": "Linhares",
+   "canais": {
+    "conv": {
+     "qtd": 6,
+     "pactuado": 93964931.67,
+     "pago": 11350555.27,
+     "a_liberar": 19399656.08
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3270000.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 126107020.87,
+     "a_liberar": 31828554.59
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 899990.66,
+     "a_liberar": 469100.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 52270388.57,
+     "a_liberar": 3130132.13
+    }
+   },
    "n_vigentes": 6,
    "pactuado_vigentes": 93964931.67,
    "pago_acum_vigentes": 74565275.59,
@@ -748,6 +1313,50 @@
    "ibge": 3200706,
    "nome": "Atílio Vivácqua",
    "micro": "Cachoeiro de Itapemirim",
+   "canais": {
+    "conv": {
+     "qtd": 6,
+     "pactuado": 15847814.39,
+     "pago": 3982228.69,
+     "a_liberar": 10003161.18
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 90000.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3012027.0,
+     "a_liberar": 13538.94
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 70000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 645905.84,
+     "a_liberar": 90000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 4976291.54,
+     "a_liberar": 8975.9
+    }
+   },
    "n_vigentes": 7,
    "pactuado_vigentes": 15937814.39,
    "pago_acum_vigentes": 5934653.21,
@@ -787,6 +1396,50 @@
    "ibge": 3200805,
    "nome": "Baixo Guandu",
    "micro": "Colatina",
+   "canais": {
+    "conv": {
+     "qtd": 7,
+     "pactuado": 71534276.24,
+     "pago": 4304334.48,
+     "a_liberar": 53508161.71
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1417939.62,
+     "a_liberar": 40595.69
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 6505315.64,
+     "a_liberar": 591152.06
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 154970.01,
+     "a_liberar": 212004.19
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 6475912.49,
+     "a_liberar": 9835.39
+    }
+   },
    "n_vigentes": 7,
    "pactuado_vigentes": 71534276.24,
    "pago_acum_vigentes": 18084863.05,
@@ -826,6 +1479,50 @@
    "ibge": 3200904,
    "nome": "Barra de São Francisco",
    "micro": "Barra de São Francisco",
+   "canais": {
+    "conv": {
+     "qtd": 16,
+     "pactuado": 87205671.56,
+     "pago": 23448210.57,
+     "a_liberar": 33137183.05
+    },
+    "aux": {
+     "qtd": 2,
+     "pactuado": 135000.0,
+     "pago": 120000.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 2901213.29,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 31905320.07,
+     "a_liberar": 1077000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 251984.3,
+     "a_liberar": 73015.7
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 4530314.77,
+     "a_liberar": 71212.69
+    }
+   },
    "n_vigentes": 18,
    "pactuado_vigentes": 87340671.56,
    "pago_acum_vigentes": 54203488.51,
@@ -865,6 +1562,50 @@
    "ibge": 3201001,
    "nome": "Boa Esperança",
    "micro": "Nova Venécia",
+   "canais": {
+    "conv": {
+     "qtd": 9,
+     "pactuado": 34109446.6,
+     "pago": 2089020.6,
+     "a_liberar": 13697107.04
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 638614.21,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 97000.0,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 15000.0,
+     "a_liberar": 59049.55
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 9185757.09,
+     "a_liberar": 4235.46
+    }
+   },
    "n_vigentes": 9,
    "pactuado_vigentes": 34109446.6,
    "pago_acum_vigentes": 20412339.56,
@@ -904,6 +1645,50 @@
    "ibge": 3201100,
    "nome": "Bom Jesus do Norte",
    "micro": "Cachoeiro de Itapemirim",
+   "canais": {
+    "conv": {
+     "qtd": 6,
+     "pactuado": 13704579.21,
+     "pago": 428954.65,
+     "a_liberar": 4395493.55
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 8448276.39,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 97000.0,
+     "a_liberar": 3000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 20000.0,
+     "a_liberar": 170000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 4780822.17,
+     "a_liberar": 3238.17
+    }
+   },
    "n_vigentes": 6,
    "pactuado_vigentes": 13704579.21,
    "pago_acum_vigentes": 9309085.66,
@@ -943,6 +1728,50 @@
    "ibge": 3201159,
    "nome": "Brejetuba",
    "micro": "Afonso Cláudio",
+   "canais": {
+    "conv": {
+     "qtd": 3,
+     "pactuado": 15264214.05,
+     "pago": 4544523.41,
+     "a_liberar": 5850491.94
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 808915.8,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 43210.0,
+     "a_liberar": 4360.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 926772.0,
+     "a_liberar": 15000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 8386594.58,
+     "a_liberar": 0.0
+    }
+   },
    "n_vigentes": 3,
    "pactuado_vigentes": 15264214.05,
    "pago_acum_vigentes": 9413722.11,
@@ -982,6 +1811,50 @@
    "ibge": 3201209,
    "nome": "Cachoeiro de Itapemirim",
    "micro": "Cachoeiro de Itapemirim",
+   "canais": {
+    "conv": {
+     "qtd": 14,
+     "pactuado": 162166284.78,
+     "pago": 16230913.54,
+     "a_liberar": 53260218.71
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 808156.66,
+     "pago": 692705.7,
+     "a_liberar": 115450.96
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 2882319.05,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 130022151.64,
+     "a_liberar": 5919263.47
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 4185836.64,
+     "a_liberar": 1245227.58
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 16236956.31,
+     "a_liberar": 59662.16
+    }
+   },
    "n_vigentes": 15,
    "pactuado_vigentes": 162974441.44,
    "pago_acum_vigentes": 109776852.83,
@@ -1021,6 +1894,50 @@
    "ibge": 3201308,
    "nome": "Cariacica",
    "micro": "Vitória",
+   "canais": {
+    "conv": {
+     "qtd": 24,
+     "pactuado": 372512533.06,
+     "pago": 72192673.65,
+     "a_liberar": 217689597.27
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 14541175.64,
+     "pago": 2384693.91,
+     "a_liberar": 12156481.73
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 6534492.95,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 73134838.74,
+     "a_liberar": 63831548.24
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 7664297.91,
+     "a_liberar": 965046.41
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 14485677.67,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 33337897.32,
+     "a_liberar": 608000.16
+    }
+   },
    "n_vigentes": 25,
    "pactuado_vigentes": 387053708.7,
    "pago_acum_vigentes": 161354342.24,
@@ -1060,6 +1977,50 @@
    "ibge": 3201407,
    "nome": "Castelo",
    "micro": "Cachoeiro de Itapemirim",
+   "canais": {
+    "conv": {
+     "qtd": 3,
+     "pactuado": 4989583.22,
+     "pago": 450000.0,
+     "a_liberar": 2043702.46
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 14601637.3,
+     "a_liberar": 10630000.02
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 632799.39,
+     "a_liberar": 653005.07
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 6063921.66,
+     "a_liberar": 11851.63
+    }
+   },
    "n_vigentes": 3,
    "pactuado_vigentes": 4989583.22,
    "pago_acum_vigentes": 2945880.76,
@@ -1099,6 +2060,50 @@
    "ibge": 3201506,
    "nome": "Colatina",
    "micro": "Colatina",
+   "canais": {
+    "conv": {
+     "qtd": 10,
+     "pactuado": 129537679.65,
+     "pago": 11645104.38,
+     "a_liberar": 106358450.73
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 390042.72,
+     "pago": 334322.33,
+     "a_liberar": 55720.39
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3500000.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 11395131.91,
+     "a_liberar": 36196721.1
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3480100.97,
+     "a_liberar": 545066.38
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 77001439.74,
+     "a_liberar": 6557941.8
+    }
+   },
    "n_vigentes": 11,
    "pactuado_vigentes": 129927722.37,
    "pago_acum_vigentes": 23895098.39,
@@ -1138,6 +2143,50 @@
    "ibge": 3201605,
    "nome": "Conceição da Barra",
    "micro": "São Mateus",
+   "canais": {
+    "conv": {
+     "qtd": 2,
+     "pactuado": 7644126.12,
+     "pago": 2644126.12,
+     "a_liberar": 0.0
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 6619081.38,
+     "a_liberar": 151141.46
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 13592413.92,
+     "a_liberar": 3209747.75
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1217971.98,
+     "a_liberar": 220000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 6741773.11,
+     "a_liberar": 8710.0
+    }
+   },
    "n_vigentes": 2,
    "pactuado_vigentes": 7644126.12,
    "pago_acum_vigentes": 7644126.12,
@@ -1177,6 +2226,50 @@
    "ibge": 3201704,
    "nome": "Conceição do Castelo",
    "micro": "Afonso Cláudio",
+   "canais": {
+    "conv": {
+     "qtd": 2,
+     "pactuado": 2719421.48,
+     "pago": 1000000.0,
+     "a_liberar": 1681444.82
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 647546.02,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5389775.49,
+     "a_liberar": 20000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 110000.0,
+     "a_liberar": 165000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 7395433.25,
+     "a_liberar": 0.0
+    }
+   },
    "n_vigentes": 2,
    "pactuado_vigentes": 2719421.48,
    "pago_acum_vigentes": 1037976.66,
@@ -1216,6 +2309,50 @@
    "ibge": 3201803,
    "nome": "Divino de São Lourenço",
    "micro": "Alegre",
+   "canais": {
+    "conv": {
+     "qtd": 3,
+     "pactuado": 4566797.0,
+     "pago": 830000.0,
+     "a_liberar": 3422593.42
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 2751607.67,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 7577251.08,
+     "a_liberar": 1414036.73
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 140000.0,
+     "a_liberar": 90000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5996360.29,
+     "a_liberar": 0.0
+    }
+   },
    "n_vigentes": 3,
    "pactuado_vigentes": 4566797.0,
    "pago_acum_vigentes": 1299056.04,
@@ -1255,6 +2392,50 @@
    "ibge": 3201902,
    "nome": "Domingos Martins",
    "micro": "Afonso Cláudio",
+   "canais": {
+    "conv": {
+     "qtd": 4,
+     "pactuado": 2660396.37,
+     "pago": 66000.0,
+     "a_liberar": 1671981.38
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5101058.75,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 61138775.96,
+     "a_liberar": 509374.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 395208.26,
+     "a_liberar": 155067.74
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 11582388.72,
+     "a_liberar": 11423.28
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 2660396.37,
    "pago_acum_vigentes": 988414.99,
@@ -1294,6 +2475,50 @@
    "ibge": 3202009,
    "nome": "Dores do Rio Preto",
    "micro": "Alegre",
+   "canais": {
+    "conv": {
+     "qtd": 8,
+     "pactuado": 15321755.26,
+     "pago": 2861263.75,
+     "a_liberar": 11463881.51
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 2531380.1,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 3500.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 165000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 6153064.42,
+     "a_liberar": 0.0
+    }
+   },
    "n_vigentes": 8,
    "pactuado_vigentes": 15321755.26,
    "pago_acum_vigentes": 3857873.75,
@@ -1333,6 +2558,50 @@
    "ibge": 3202108,
    "nome": "Ecoporanga",
    "micro": "Barra de São Francisco",
+   "canais": {
+    "conv": {
+     "qtd": 3,
+     "pactuado": 17747247.82,
+     "pago": 8150000.0,
+     "a_liberar": 6897247.82
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 489030.65,
+     "pago": 419169.14,
+     "a_liberar": 69861.51
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 2173343.17,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 2199396.8,
+     "a_liberar": 610000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 513577.58,
+     "a_liberar": 117323.51
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 11774193.64,
+     "a_liberar": 6819.91
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 18236278.47,
    "pago_acum_vigentes": 11269169.14,
@@ -1372,6 +2641,50 @@
    "ibge": 3202207,
    "nome": "Fundão",
    "micro": "Linhares",
+   "canais": {
+    "conv": {
+     "qtd": 7,
+     "pactuado": 30409882.37,
+     "pago": 5616673.87,
+     "a_liberar": 16630558.71
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 262057.85,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 7607777.81,
+     "a_liberar": 1994681.34
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 164976.37,
+     "a_liberar": 85000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 6113402.78,
+     "a_liberar": 0.0
+    }
+   },
    "n_vigentes": 7,
    "pactuado_vigentes": 30409882.37,
    "pago_acum_vigentes": 13779323.66,
@@ -1411,6 +2724,50 @@
    "ibge": 3202256,
    "nome": "Governador Lindenberg",
    "micro": "Colatina",
+   "canais": {
+    "conv": {
+     "qtd": 6,
+     "pactuado": 7970831.42,
+     "pago": 715516.9,
+     "a_liberar": 4797091.96
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3301885.83,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 15025000.0,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 14995.78,
+     "a_liberar": 40000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 7413250.79,
+     "a_liberar": 3449.61
+    }
+   },
    "n_vigentes": 6,
    "pactuado_vigentes": 7970831.42,
    "pago_acum_vigentes": 3173739.46,
@@ -1450,6 +2807,50 @@
    "ibge": 3202405,
    "nome": "Guarapari",
    "micro": "Guarapari",
+   "canais": {
+    "conv": {
+     "qtd": 9,
+     "pactuado": 41353183.24,
+     "pago": 5129499.56,
+     "a_liberar": 35553688.68
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 319999.99,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 23440448.57,
+     "a_liberar": 8561417.83
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1745455.1,
+     "a_liberar": 557743.78
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 16047375.26,
+     "a_liberar": 15000.0
+    }
+   },
    "n_vigentes": 9,
    "pactuado_vigentes": 41353183.24,
    "pago_acum_vigentes": 5799494.56,
@@ -1489,6 +2890,50 @@
    "ibge": 3202306,
    "nome": "Guaçuí",
    "micro": "Alegre",
+   "canais": {
+    "conv": {
+     "qtd": 9,
+     "pactuado": 20619557.59,
+     "pago": 5648594.4,
+     "a_liberar": 9256317.33
+    },
+    "aux": {
+     "qtd": 3,
+     "pactuado": 2027320.31,
+     "pago": 1514240.24,
+     "a_liberar": 498080.07
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 574580.45,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 13965.0,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1207771.72,
+     "a_liberar": 350000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 12060238.94,
+     "a_liberar": 45293.02
+    }
+   },
    "n_vigentes": 12,
    "pactuado_vigentes": 22646877.9,
    "pago_acum_vigentes": 12892480.5,
@@ -1528,6 +2973,50 @@
    "ibge": 3202454,
    "nome": "Ibatiba",
    "micro": "Alegre",
+   "canais": {
+    "conv": {
+     "qtd": 1,
+     "pactuado": 400000.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 325000.0,
+     "a_liberar": 3848.57
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 44000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 75000.0,
+     "a_liberar": 171404.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5371067.06,
+     "a_liberar": 74784.16
+    }
+   },
    "n_vigentes": 1,
    "pactuado_vigentes": 400000.0,
    "pago_acum_vigentes": 400000.0,
@@ -1567,6 +3056,50 @@
    "ibge": 3202504,
    "nome": "Ibiraçu",
    "micro": "Linhares",
+   "canais": {
+    "conv": {
+     "qtd": 3,
+     "pactuado": 3812460.2,
+     "pago": 389332.43,
+     "a_liberar": 677490.95
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 2886070.27,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3360397.94,
+     "a_liberar": 143945.88
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1199294.32,
+     "a_liberar": 166679.53
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5773737.43,
+     "a_liberar": 3688.49
+    }
+   },
    "n_vigentes": 3,
    "pactuado_vigentes": 3812460.2,
    "pago_acum_vigentes": 1083811.15,
@@ -1606,6 +3139,50 @@
    "ibge": 3202553,
    "nome": "Ibitirama",
    "micro": "Alegre",
+   "canais": {
+    "conv": {
+     "qtd": 2,
+     "pactuado": 22553557.11,
+     "pago": 2255355.1,
+     "a_liberar": 20298202.01
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5503003.79,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 2960407.91,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 133270.58,
+     "a_liberar": 80000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 6816069.03,
+     "a_liberar": 17197.13
+    }
+   },
    "n_vigentes": 2,
    "pactuado_vigentes": 22553557.11,
    "pago_acum_vigentes": 2255355.1,
@@ -1645,6 +3222,50 @@
    "ibge": 3202603,
    "nome": "Iconha",
    "micro": "Guarapari",
+   "canais": {
+    "conv": {
+     "qtd": 4,
+     "pactuado": 12998931.24,
+     "pago": 328697.39,
+     "a_liberar": 5685104.98
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1520000.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 30000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 264810.0,
+     "a_liberar": 35003.86
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 20781759.96,
+     "a_liberar": 1994606.09
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 12998931.24,
    "pago_acum_vigentes": 7313826.26,
@@ -1684,6 +3305,50 @@
    "ibge": 3202652,
    "nome": "Irupi",
    "micro": "Alegre",
+   "canais": {
+    "conv": {
+     "qtd": 1,
+     "pactuado": 130722.0,
+     "pago": 130722.0,
+     "a_liberar": 0.0
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 9016978.45,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 224999.63,
+     "a_liberar": 195000.37
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 8490252.79,
+     "a_liberar": 0.0
+    }
+   },
    "n_vigentes": 1,
    "pactuado_vigentes": 130722.0,
    "pago_acum_vigentes": 130722.0,
@@ -1723,6 +3388,50 @@
    "ibge": 3202702,
    "nome": "Itaguaçu",
    "micro": "Santa Teresa",
+   "canais": {
+    "conv": {
+     "qtd": 4,
+     "pactuado": 19542522.79,
+     "pago": 3142000.0,
+     "a_liberar": 16400522.79
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 420000.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 8178256.54,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 140000.0,
+     "a_liberar": 10000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 7663111.1,
+     "a_liberar": 8335.18
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 19542522.79,
    "pago_acum_vigentes": 3142000.0,
@@ -1762,6 +3471,50 @@
    "ibge": 3202801,
    "nome": "Itapemirim",
    "micro": "Itapemirim",
+   "canais": {
+    "conv": {
+     "qtd": 2,
+     "pactuado": 16177818.12,
+     "pago": 14993254.12,
+     "a_liberar": 1870734.43
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 19869263.53,
+     "pago": 4225106.83,
+     "a_liberar": 15644156.7
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 937921.49,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 789186.53,
+     "a_liberar": 40000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1437846.71,
+     "a_liberar": 450379.63
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5573590.05,
+     "a_liberar": 0.0
+    }
+   },
    "n_vigentes": 3,
    "pactuado_vigentes": 36047081.65,
    "pago_acum_vigentes": 18532190.52,
@@ -1801,6 +3554,50 @@
    "ibge": 3202900,
    "nome": "Itarana",
    "micro": "Santa Teresa",
+   "canais": {
+    "conv": {
+     "qtd": 4,
+     "pactuado": 5640365.0,
+     "pago": 1315781.82,
+     "a_liberar": 2724583.18
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 267598.0,
+     "a_liberar": 3633.72
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 716667.42,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 110402.11,
+     "a_liberar": 60000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 9814928.15,
+     "a_liberar": 3304.39
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 5640365.0,
    "pago_acum_vigentes": 2915781.82,
@@ -1840,6 +3637,50 @@
    "ibge": 3203007,
    "nome": "Iúna",
    "micro": "Alegre",
+   "canais": {
+    "conv": {
+     "qtd": 2,
+     "pactuado": 9945053.49,
+     "pago": 1000000.0,
+     "a_liberar": 8920053.49
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 620792.85,
+     "a_liberar": 3744.81
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 400000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 160000.0,
+     "a_liberar": 300003.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 23857683.84,
+     "a_liberar": 9158.57
+    }
+   },
    "n_vigentes": 2,
    "pactuado_vigentes": 9945053.49,
    "pago_acum_vigentes": 1025000.0,
@@ -1879,6 +3720,50 @@
    "ibge": 3203056,
    "nome": "Jaguaré",
    "micro": "São Mateus",
+   "canais": {
+    "conv": {
+     "qtd": 9,
+     "pactuado": 14717083.85,
+     "pago": 7375788.03,
+     "a_liberar": 8946185.08
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 809399.67,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 9890.0,
+     "a_liberar": 40000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 239999.82,
+     "a_liberar": 170000.18
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 7979192.58,
+     "a_liberar": 16648.41
+    }
+   },
    "n_vigentes": 9,
    "pactuado_vigentes": 14717083.85,
    "pago_acum_vigentes": 5770898.77,
@@ -1918,6 +3803,50 @@
    "ibge": 3203106,
    "nome": "Jerônimo Monteiro",
    "micro": "Cachoeiro de Itapemirim",
+   "canais": {
+    "conv": {
+     "qtd": 2,
+     "pactuado": 1060289.02,
+     "pago": 149000.0,
+     "a_liberar": 32987.57
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 17318396.7,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 198149.0,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 124996.01,
+     "a_liberar": 205000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 16276140.2,
+     "a_liberar": 0.0
+    }
+   },
    "n_vigentes": 2,
    "pactuado_vigentes": 1060289.02,
    "pago_acum_vigentes": 1027301.45,
@@ -1957,6 +3886,50 @@
    "ibge": 3203130,
    "nome": "João Neiva",
    "micro": "Linhares",
+   "canais": {
+    "conv": {
+     "qtd": 4,
+     "pactuado": 25851444.61,
+     "pago": 8561155.05,
+     "a_liberar": 11898576.52
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3541325.78,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1872530.71,
+     "a_liberar": 261496.79
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 564480.01,
+     "a_liberar": 100820.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 2899839.5,
+     "a_liberar": 4329.32
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 25851444.61,
    "pago_acum_vigentes": 13952868.09,
@@ -1996,6 +3969,50 @@
    "ibge": 3203163,
    "nome": "Laranja da Terra",
    "micro": "Afonso Cláudio",
+   "canais": {
+    "conv": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 1560714.58,
+     "a_liberar": 0.0
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1213817.38,
+     "a_liberar": 9248.82
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 161250.0,
+     "a_liberar": 6390.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 117000.0,
+     "a_liberar": 37360.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 4722727.0,
+     "a_liberar": 8215.12
+    }
+   },
    "n_vigentes": 0,
    "pactuado_vigentes": 0.0,
    "pago_acum_vigentes": 0.0,
@@ -2035,6 +4052,50 @@
    "ibge": 3203205,
    "nome": "Linhares",
    "micro": "Linhares",
+   "canais": {
+    "conv": {
+     "qtd": 9,
+     "pactuado": 153245710.97,
+     "pago": 65157489.0,
+     "a_liberar": 79191752.06
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3850000.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 98587075.6,
+     "a_liberar": 83074681.34
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1454145.09,
+     "a_liberar": 218781.29
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 31240877.73,
+     "a_liberar": 15000.0
+    }
+   },
    "n_vigentes": 9,
    "pactuado_vigentes": 153245710.97,
    "pago_acum_vigentes": 74053958.91,
@@ -2074,6 +4135,50 @@
    "ibge": 3203304,
    "nome": "Mantenópolis",
    "micro": "Barra de São Francisco",
+   "canais": {
+    "conv": {
+     "qtd": 1,
+     "pactuado": 49839.62,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 829705.09,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 16077987.47,
+     "a_liberar": 30056000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 229996.56,
+     "a_liberar": 100000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5817012.0,
+     "a_liberar": 7366.26
+    }
+   },
    "n_vigentes": 1,
    "pactuado_vigentes": 49839.62,
    "pago_acum_vigentes": 49839.62,
@@ -2113,6 +4218,50 @@
    "ibge": 3203320,
    "nome": "Marataízes",
    "micro": "Itapemirim",
+   "canais": {
+    "conv": {
+     "qtd": 4,
+     "pactuado": 16637336.1,
+     "pago": 4065977.64,
+     "a_liberar": 9071358.46
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 56345.12,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 2789772.2,
+     "a_liberar": 2800000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 279980.65,
+     "a_liberar": 190000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5563572.68,
+     "a_liberar": 0.0
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 16637336.1,
    "pago_acum_vigentes": 7565977.64,
@@ -2152,6 +4301,50 @@
    "ibge": 3203346,
    "nome": "Marechal Floriano",
    "micro": "Afonso Cláudio",
+   "canais": {
+    "conv": {
+     "qtd": 4,
+     "pactuado": 560382.0,
+     "pago": 50000.0,
+     "a_liberar": 0.0
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1003981.27,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 414676.44,
+     "a_liberar": 35313.8
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5331632.26,
+     "a_liberar": 5638.51
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 560382.0,
    "pago_acum_vigentes": 560382.0,
@@ -2191,6 +4384,50 @@
    "ibge": 3203353,
    "nome": "Marilândia",
    "micro": "Colatina",
+   "canais": {
+    "conv": {
+     "qtd": 10,
+     "pactuado": 39934147.47,
+     "pago": 14863047.92,
+     "a_liberar": 19612325.35
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 4421266.21,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 12746273.22,
+     "a_liberar": 5274651.25
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 198469.43,
+     "a_liberar": 16229.6
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 6776054.35,
+     "a_liberar": 0.0
+    }
+   },
    "n_vigentes": 10,
    "pactuado_vigentes": 39934147.47,
    "pago_acum_vigentes": 20321822.15,
@@ -2230,6 +4467,50 @@
    "ibge": 3203403,
    "nome": "Mimoso do Sul",
    "micro": "Cachoeiro de Itapemirim",
+   "canais": {
+    "conv": {
+     "qtd": 7,
+     "pactuado": 21857414.03,
+     "pago": 9971876.73,
+     "a_liberar": 10895281.9
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 2022490.18,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 17747135.68,
+     "a_liberar": 2840000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 369765.32,
+     "a_liberar": 290010.5
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 10293139.69,
+     "a_liberar": 351447.51
+    }
+   },
    "n_vigentes": 7,
    "pactuado_vigentes": 21857414.03,
    "pago_acum_vigentes": 10962132.13,
@@ -2269,6 +4550,50 @@
    "ibge": 3203502,
    "nome": "Montanha",
    "micro": "Montanha",
+   "canais": {
+    "conv": {
+     "qtd": 5,
+     "pactuado": 7189929.37,
+     "pago": 1392756.18,
+     "a_liberar": 6400553.62
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 30000.0,
+     "pago": 0.0,
+     "a_liberar": 30000.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3422452.29,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3848752.12,
+     "a_liberar": 151247.88
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1134747.08,
+     "a_liberar": 50375.61
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5605368.47,
+     "a_liberar": 277444.68
+    }
+   },
    "n_vigentes": 6,
    "pactuado_vigentes": 7219929.37,
    "pago_acum_vigentes": 789375.75,
@@ -2308,6 +4633,50 @@
    "ibge": 3203601,
    "nome": "Mucurici",
    "micro": "Montanha",
+   "canais": {
+    "conv": {
+     "qtd": 2,
+     "pactuado": 10398727.96,
+     "pago": 3649640.69,
+     "a_liberar": 6905926.43
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1194523.61,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 40000.0,
+     "a_liberar": 0.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 6415572.65,
+     "a_liberar": 1702.68
+    }
+   },
    "n_vigentes": 2,
    "pactuado_vigentes": 10398727.96,
    "pago_acum_vigentes": 3492801.53,
@@ -2347,6 +4716,50 @@
    "ibge": 3203700,
    "nome": "Muniz Freire",
    "micro": "Alegre",
+   "canais": {
+    "conv": {
+     "qtd": 3,
+     "pactuado": 19559944.27,
+     "pago": 3445986.98,
+     "a_liberar": 6891973.92
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 6125421.57,
+     "pago": 2450168.63,
+     "a_liberar": 3675252.94
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3073799.22,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 444520.0,
+     "a_liberar": 114820.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1148181.28,
+     "a_liberar": 545000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 11078823.48,
+     "a_liberar": 30808.36
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 25685365.84,
    "pago_acum_vigentes": 15118138.98,
@@ -2386,6 +4799,50 @@
    "ibge": 3203809,
    "nome": "Muqui",
    "micro": "Cachoeiro de Itapemirim",
+   "canais": {
+    "conv": {
+     "qtd": 6,
+     "pactuado": 3997909.53,
+     "pago": 150570.35,
+     "a_liberar": 1545370.02
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5930132.9,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 11195985.91,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 215000.0,
+     "a_liberar": 525000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 8159886.71,
+     "a_liberar": 0.0
+    }
+   },
    "n_vigentes": 6,
    "pactuado_vigentes": 3997909.53,
    "pago_acum_vigentes": 766915.77,
@@ -2425,6 +4882,50 @@
    "ibge": 3203908,
    "nome": "Nova Venécia",
    "micro": "Nova Venécia",
+   "canais": {
+    "conv": {
+     "qtd": 7,
+     "pactuado": 112904996.52,
+     "pago": 10034450.33,
+     "a_liberar": 33367112.38
+    },
+    "aux": {
+     "qtd": 2,
+     "pactuado": 70000.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 300000.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 12622606.55,
+     "a_liberar": 100000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 239997.75,
+     "a_liberar": 706000.19
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 33467425.87,
+     "a_liberar": 1554247.36
+    }
+   },
    "n_vigentes": 9,
    "pactuado_vigentes": 112974996.52,
    "pago_acum_vigentes": 79607884.14,
@@ -2464,6 +4965,50 @@
    "ibge": 3204005,
    "nome": "Pancas",
    "micro": "Colatina",
+   "canais": {
+    "conv": {
+     "qtd": 2,
+     "pactuado": 308639.89,
+     "pago": 526453.02,
+     "a_liberar": 0.0
+    },
+    "aux": {
+     "qtd": 2,
+     "pactuado": 75000.0,
+     "pago": 75000.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1000000.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 49836348.36,
+     "a_liberar": 6015000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 299526.22,
+     "a_liberar": 300027.5
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 20342198.02,
+     "a_liberar": 1051327.11
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 383639.89,
    "pago_acum_vigentes": 383639.89,
@@ -2503,6 +5048,50 @@
    "ibge": 3204054,
    "nome": "Pedro Canário",
    "micro": "São Mateus",
+   "canais": {
+    "conv": {
+     "qtd": 4,
+     "pactuado": 26301449.49,
+     "pago": 9292044.15,
+     "a_liberar": 8841307.18
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 7295872.79,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 6000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 349811.58,
+     "a_liberar": 85000.34
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5545225.93,
+     "a_liberar": 10547.8
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 26301449.49,
    "pago_acum_vigentes": 17460142.31,
@@ -2542,6 +5131,50 @@
    "ibge": 3204104,
    "nome": "Pinheiros",
    "micro": "Montanha",
+   "canais": {
+    "conv": {
+     "qtd": 5,
+     "pactuado": 6341453.04,
+     "pago": 179560.0,
+     "a_liberar": 261043.31
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 14557.98,
+     "pago": 14557.98,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 10440000.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 25110665.2,
+     "a_liberar": 6140000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 214850.0,
+     "a_liberar": 325000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 6202056.94,
+     "a_liberar": 14400.0
+    }
+   },
    "n_vigentes": 6,
    "pactuado_vigentes": 6356011.02,
    "pago_acum_vigentes": 6094967.71,
@@ -2581,6 +5214,50 @@
    "ibge": 3204203,
    "nome": "Piúma",
    "micro": "Guarapari",
+   "canais": {
+    "conv": {
+     "qtd": 2,
+     "pactuado": 129295.13,
+     "pago": 49694.45,
+     "a_liberar": 0.0
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 150000.0,
+     "a_liberar": 3045.6
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 12833073.06,
+     "a_liberar": 927174.23
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 519469.74,
+     "a_liberar": 220530.26
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 6709882.99,
+     "a_liberar": 24750.36
+    }
+   },
    "n_vigentes": 2,
    "pactuado_vigentes": 129295.13,
    "pago_acum_vigentes": 129295.13,
@@ -2620,6 +5297,50 @@
    "ibge": 3204252,
    "nome": "Ponto Belo",
    "micro": "Montanha",
+   "canais": {
+    "conv": {
+     "qtd": 5,
+     "pactuado": 13578315.2,
+     "pago": 7469689.64,
+     "a_liberar": 10076720.56
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5916218.59,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 110000.0,
+     "a_liberar": 35000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 7345085.7,
+     "a_liberar": 12305.87
+    }
+   },
    "n_vigentes": 5,
    "pactuado_vigentes": 13578315.2,
    "pago_acum_vigentes": 3501594.64,
@@ -2659,6 +5380,50 @@
    "ibge": 3204302,
    "nome": "Presidente Kennedy",
    "micro": "Itapemirim",
+   "canais": {
+    "conv": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 650000.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 12082510.09,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 20000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3025720.14,
+     "a_liberar": 4406.26
+    }
+   },
    "n_vigentes": 0,
    "pactuado_vigentes": 0.0,
    "pago_acum_vigentes": 0.0,
@@ -2698,6 +5463,50 @@
    "ibge": 3204351,
    "nome": "Rio Bananal",
    "micro": "Linhares",
+   "canais": {
+    "conv": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 115050.0,
+     "a_liberar": 0.0
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 953962.01,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 14564980.48,
+     "a_liberar": 4000000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 89992.14,
+     "a_liberar": 20007.86
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 7523747.35,
+     "a_liberar": 0.0
+    }
+   },
    "n_vigentes": 0,
    "pactuado_vigentes": 0.0,
    "pago_acum_vigentes": 0.0,
@@ -2737,6 +5546,50 @@
    "ibge": 3204401,
    "nome": "Rio Novo do Sul",
    "micro": "Guarapari",
+   "canais": {
+    "conv": {
+     "qtd": 4,
+     "pactuado": 11466987.88,
+     "pago": 1396083.8,
+     "a_liberar": 6676993.94
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 774418.42,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 50000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 374897.65,
+     "a_liberar": 85102.35
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 6813973.54,
+     "a_liberar": 21600.0
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 11466987.88,
    "pago_acum_vigentes": 4789993.94,
@@ -2776,6 +5629,50 @@
    "ibge": 3204500,
    "nome": "Santa Leopoldina",
    "micro": "Santa Teresa",
+   "canais": {
+    "conv": {
+     "qtd": 5,
+     "pactuado": 1937197.3,
+     "pago": 629783.87,
+     "a_liberar": 380000.0
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 310199.56,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1429179.84,
+     "a_liberar": 19000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 249335.8,
+     "a_liberar": 50131.96
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 8332293.27,
+     "a_liberar": 40118.86
+    }
+   },
    "n_vigentes": 5,
    "pactuado_vigentes": 1937197.3,
    "pago_acum_vigentes": 2048763.78,
@@ -2815,6 +5712,50 @@
    "ibge": 3204559,
    "nome": "Santa Maria de Jetibá",
    "micro": "Santa Teresa",
+   "canais": {
+    "conv": {
+     "qtd": 2,
+     "pactuado": 608876.09,
+     "pago": 1904686.55,
+     "a_liberar": 200541.71
+    },
+    "aux": {
+     "qtd": 2,
+     "pactuado": 1284067.65,
+     "pago": 1103389.71,
+     "a_liberar": 180677.94
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1150000.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 19919440.54,
+     "a_liberar": 797358.72
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 690190.06,
+     "a_liberar": 555020.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 17509109.21,
+     "a_liberar": 462569.11
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 1892943.74,
    "pago_acum_vigentes": 1511724.09,
@@ -2854,6 +5795,50 @@
    "ibge": 3204609,
    "nome": "Santa Teresa",
    "micro": "Santa Teresa",
+   "canais": {
+    "conv": {
+     "qtd": 2,
+     "pactuado": 5310261.09,
+     "pago": 531026.11,
+     "a_liberar": 4779234.98
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 75000.0,
+     "pago": 75000.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 2329971.52,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 15833904.04,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 105000.0,
+     "a_liberar": 155500.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 15187158.58,
+     "a_liberar": 1800774.66
+    }
+   },
    "n_vigentes": 3,
    "pactuado_vigentes": 5385261.09,
    "pago_acum_vigentes": 606026.11,
@@ -2893,6 +5878,50 @@
    "ibge": 3205002,
    "nome": "Serra",
    "micro": "Vitória",
+   "canais": {
+    "conv": {
+     "qtd": 7,
+     "pactuado": 175042132.63,
+     "pago": 76752283.67,
+     "a_liberar": 3370800.53
+    },
+    "aux": {
+     "qtd": 2,
+     "pactuado": 100000.0,
+     "pago": 100000.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 55336468.85,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 8704232.13,
+     "a_liberar": 2994681.34
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 8626121.87,
+     "a_liberar": 1090587.52
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 67282303.07,
+     "a_liberar": 172159.04
+    }
+   },
    "n_vigentes": 9,
    "pactuado_vigentes": 175142132.63,
    "pago_acum_vigentes": 172783274.92,
@@ -2932,6 +5961,50 @@
    "ibge": 3205010,
    "nome": "Sooretama",
    "micro": "Linhares",
+   "canais": {
+    "conv": {
+     "qtd": 4,
+     "pactuado": 17423861.94,
+     "pago": 709453.3,
+     "a_liberar": 6205079.67
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1644044.15,
+     "a_liberar": 300000.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 130000.0,
+     "a_liberar": 110000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 15429369.69,
+     "a_liberar": 27.16
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 17423861.94,
    "pago_acum_vigentes": 12819649.44,
@@ -2971,6 +6044,50 @@
    "ibge": 3204658,
    "nome": "São Domingos do Norte",
    "micro": "Colatina",
+   "canais": {
+    "conv": {
+     "qtd": 8,
+     "pactuado": 24510985.84,
+     "pago": 8464043.04,
+     "a_liberar": 4149427.28
+    },
+    "aux": {
+     "qtd": 2,
+     "pactuado": 1067609.91,
+     "pago": 521535.7,
+     "a_liberar": 546074.21
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 8132550.98,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 161440.0,
+     "a_liberar": 3560.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 60000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 4435822.16,
+     "a_liberar": 6122.87
+    }
+   },
    "n_vigentes": 10,
    "pactuado_vigentes": 25578595.75,
    "pago_acum_vigentes": 20883094.26,
@@ -3010,6 +6127,50 @@
    "ibge": 3204708,
    "nome": "São Gabriel da Palha",
    "micro": "Nova Venécia",
+   "canais": {
+    "conv": {
+     "qtd": 4,
+     "pactuado": 9965383.63,
+     "pago": 4593777.2,
+     "a_liberar": 8897457.73
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 9649919.77,
+     "a_liberar": 28800.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 12786578.71,
+     "a_liberar": 19730.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 384990.78,
+     "a_liberar": 151000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 9396806.25,
+     "a_liberar": 160000.0
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 9965383.63,
    "pago_acum_vigentes": 1067925.9,
@@ -3049,6 +6210,50 @@
    "ibge": 3204807,
    "nome": "São José do Calçado",
    "micro": "Cachoeiro de Itapemirim",
+   "canais": {
+    "conv": {
+     "qtd": 3,
+     "pactuado": 15690003.72,
+     "pago": 8601763.85,
+     "a_liberar": 6911558.45
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1520000.0,
+     "a_liberar": 4323.85
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 188169.0,
+     "a_liberar": 2921.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 380000.0,
+     "a_liberar": 35000.49
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 4752180.89,
+     "a_liberar": 10889.51
+    }
+   },
    "n_vigentes": 3,
    "pactuado_vigentes": 15690003.72,
    "pago_acum_vigentes": 8778445.27,
@@ -3088,6 +6293,50 @@
    "ibge": 3204906,
    "nome": "São Mateus",
    "micro": "São Mateus",
+   "canais": {
+    "conv": {
+     "qtd": 9,
+     "pactuado": 54166773.4,
+     "pago": 7582500.46,
+     "a_liberar": 31981893.15
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 4020098.16,
+     "pago": 3350081.8,
+     "a_liberar": 670016.36
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 2057781.11,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 275892131.87,
+     "a_liberar": 224026772.15
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 566000.0,
+     "a_liberar": 330000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 15569472.4,
+     "a_liberar": 57600.0
+    }
+   },
    "n_vigentes": 10,
    "pactuado_vigentes": 58186871.56,
    "pago_acum_vigentes": 25534962.05,
@@ -3127,6 +6376,50 @@
    "ibge": 3204955,
    "nome": "São Roque do Canaã",
    "micro": "Santa Teresa",
+   "canais": {
+    "conv": {
+     "qtd": 4,
+     "pactuado": 17526084.97,
+     "pago": 9537124.35,
+     "a_liberar": 4461132.13
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 3963083.78,
+     "a_liberar": 3481.28
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 236000.0,
+     "a_liberar": 33000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 199539.02,
+     "a_liberar": 20000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 10173169.36,
+     "a_liberar": 900400.91
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 17526084.97,
    "pago_acum_vigentes": 13064952.84,
@@ -3166,6 +6459,50 @@
    "ibge": 3205036,
    "nome": "Vargem Alta",
    "micro": "Cachoeiro de Itapemirim",
+   "canais": {
+    "conv": {
+     "qtd": 3,
+     "pactuado": 1285153.65,
+     "pago": 100000.0,
+     "a_liberar": 254354.29
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1493663.33,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 25510892.46,
+     "a_liberar": 169.35
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 124874.82,
+     "a_liberar": 145000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 11079923.9,
+     "a_liberar": 2709.87
+    }
+   },
    "n_vigentes": 3,
    "pactuado_vigentes": 1285153.65,
    "pago_acum_vigentes": 1030799.36,
@@ -3205,6 +6542,50 @@
    "ibge": 3205069,
    "nome": "Venda Nova do Imigrante",
    "micro": "Afonso Cláudio",
+   "canais": {
+    "conv": {
+     "qtd": 4,
+     "pactuado": 25788149.74,
+     "pago": 3510764.32,
+     "a_liberar": 13877385.44
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 1627960.27,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 209994.89,
+     "a_liberar": 50002.08
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 8025200.85,
+     "a_liberar": 17571.41
+    }
+   },
    "n_vigentes": 4,
    "pactuado_vigentes": 25788149.74,
    "pago_acum_vigentes": 11910764.3,
@@ -3244,6 +6625,50 @@
    "ibge": 3205101,
    "nome": "Viana",
    "micro": "Vitória",
+   "canais": {
+    "conv": {
+     "qtd": 3,
+     "pactuado": 11482864.83,
+     "pago": 10532864.83,
+     "a_liberar": 0.0
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 7449243.64,
+     "a_liberar": 9802.39
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 14694942.36,
+     "a_liberar": 1980274.5
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 580000.0,
+     "a_liberar": 140000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 7697529.39,
+     "a_liberar": 9538.75
+    }
+   },
    "n_vigentes": 3,
    "pactuado_vigentes": 11482864.83,
    "pago_acum_vigentes": 11482864.83,
@@ -3283,6 +6708,50 @@
    "ibge": 3205150,
    "nome": "Vila Pavão",
    "micro": "Nova Venécia",
+   "canais": {
+    "conv": {
+     "qtd": 6,
+     "pactuado": 5308491.47,
+     "pago": 73321.17,
+     "a_liberar": 2497348.15
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 150000.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 299000.0,
+     "a_liberar": 15000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 690171.49,
+     "a_liberar": 100005.52
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 5133037.41,
+     "a_liberar": 8559.62
+    }
+   },
    "n_vigentes": 6,
    "pactuado_vigentes": 5308491.47,
    "pago_acum_vigentes": 2811143.32,
@@ -3322,6 +6791,50 @@
    "ibge": 3205176,
    "nome": "Vila Valério",
    "micro": "Nova Venécia",
+   "canais": {
+    "conv": {
+     "qtd": 1,
+     "pactuado": 8330824.17,
+     "pago": 7067335.16,
+     "a_liberar": 1263489.01
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 2938000.0,
+     "a_liberar": 1612.12
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 40198699.08,
+     "a_liberar": 150000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 269727.71,
+     "a_liberar": 45000.0
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 9197356.6,
+     "a_liberar": 4290.74
+    }
+   },
    "n_vigentes": 1,
    "pactuado_vigentes": 8330824.17,
    "pago_acum_vigentes": 7067335.16,
@@ -3361,6 +6874,50 @@
    "ibge": 3205200,
    "nome": "Vila Velha",
    "micro": "Vitória",
+   "canais": {
+    "conv": {
+     "qtd": 8,
+     "pactuado": 166553833.33,
+     "pago": 28462723.11,
+     "a_liberar": 93386506.49
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 100000.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 15595657.11,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 17658438.4,
+     "a_liberar": 2469536.89
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 7054152.22,
+     "a_liberar": 2000455.48
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 45655191.22,
+     "a_liberar": 342244.21
+    }
+   },
    "n_vigentes": 9,
    "pactuado_vigentes": 166653833.33,
    "pago_acum_vigentes": 75779510.09,
@@ -3400,6 +6957,50 @@
    "ibge": 3205309,
    "nome": "Vitória",
    "micro": "Vitória",
+   "canais": {
+    "conv": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 975000.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 71318456.47,
+     "a_liberar": 13877776.83
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 24072019.92,
+     "a_liberar": 5826316.98
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 13655610.68,
+     "a_liberar": 103125.63
+    }
+   },
    "n_vigentes": 0,
    "pactuado_vigentes": 0.0,
    "pago_acum_vigentes": 0.0,
@@ -3439,6 +7040,50 @@
    "ibge": 3200169,
    "nome": "Água Doce do Norte",
    "micro": "Barra de São Francisco",
+   "canais": {
+    "conv": {
+     "qtd": 6,
+     "pactuado": 19336350.99,
+     "pago": 3237546.61,
+     "a_liberar": 11699802.98
+    },
+    "aux": {
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 930000.0,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 194000.0,
+     "a_liberar": 6000.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 264994.64,
+     "a_liberar": 100003.67
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 7194320.05,
+     "a_liberar": 0.0
+    }
+   },
    "n_vigentes": 6,
    "pactuado_vigentes": 19336350.99,
    "pago_acum_vigentes": 7636548.01,
@@ -3478,6 +7123,50 @@
    "ibge": 3200136,
    "nome": "Águia Branca",
    "micro": "Nova Venécia",
+   "canais": {
+    "conv": {
+     "qtd": 7,
+     "pactuado": 16821108.95,
+     "pago": 3583143.02,
+     "a_liberar": 8240915.93
+    },
+    "aux": {
+     "qtd": 1,
+     "pactuado": 27045.0,
+     "pago": 47045.0,
+     "a_liberar": 0.0
+    },
+    "rep": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 26042069.67,
+     "a_liberar": 0.0
+    },
+    "inv": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 417762.0,
+     "a_liberar": 57684.0
+    },
+    "ent": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 643357.32,
+     "a_liberar": 55016.86
+    },
+    "ppp": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 0.0,
+     "a_liberar": 0.0
+    },
+    "reg": {
+     "qtd": null,
+     "pactuado": null,
+     "pago": 7264412.23,
+     "a_liberar": 14400.0
+    }
+   },
    "n_vigentes": 8,
    "pactuado_vigentes": 16848153.95,
    "pago_acum_vigentes": 8607238.02,
