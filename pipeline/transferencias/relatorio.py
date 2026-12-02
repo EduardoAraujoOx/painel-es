@@ -289,9 +289,9 @@ DEF_TIPOS = {
     "conv": "Convênio, acordo ou ajuste: instrumento formal firmado entre o Estado e a prefeitura, com objeto, prazo e valor definidos, em geral para uma obra ou um projeto específico. O Estado paga conforme o cronograma e a execução.",
     "aux": "Auxílio ou subvenção: ajuda financeira concedida pelo Estado ao município para uma finalidade determinada, formalizada em termo próprio e sujeita a prestação de contas.",
     "rep": "Repasse ao município sem convênio: transferência do Estado ao município por ações e programas do orçamento, sem um instrumento formal para cada repasse (por exemplo, apoio financeiro aos municípios e programas de assistência social). Entram apenas as ações em que o Estado decide o valor.",
-    "inv": "Investimento direto do Estado, localizado pelo orçamento: obras e aquisições que o próprio Estado contrata e paga (hospitais, escolas, estradas) e que o orçamento localiza no município. Não é repasse ao município.",
+    "inv": "Investimento direto do Estado, localizado pelo orçamento: obras e aquisições que o próprio Estado contrata e paga (hospitais, escolas, estradas) e que o orçamento localiza no município. Não é repasse ao município. Ficam de fora as obras em sedes e na estrutura administrativa do próprio Estado e de outros Poderes e o que é pago com emendas parlamentares.",
     "inf": "Investimento direto do Estado, município identificado pelo contrato: mesma natureza do tipo D (obras e aquisições de imóveis), mas o orçamento não informa a cidade. Ela foi identificada pelo nome citado no objeto do contrato ou no histórico do pagamento. É uma estimativa e não tem valor a liberar (n/d).",
-    "ent": "Apoio a entidades privadas no município: recursos pagos pelo Estado a entidades privadas sem fins lucrativos, como associações e hospitais filantrópicos, em ações que o orçamento localiza no município.",
+    "ent": "Apoio a entidades privadas no município: recursos pagos pelo Estado a entidades privadas sem fins lucrativos, como associações e hospitais filantrópicos, em ações que o orçamento localiza no município. Ficam de fora os pagamentos de emendas parlamentares, que são executados em um só ano.",
     "ppp": "Parceria público-privada (PPP): contrato em que o Estado paga a uma empresa privada por obra ou serviço realizado no município. Foi mantida no levantamento porque beneficia a cidade, embora o pagamento seja feito à empresa.",
 }
 def nota_fora(est):
@@ -303,10 +303,14 @@ def nota_fora(est):
     sem_id = pega("Investimentos diretos sem município identificado")
     inter = pega("Investimentos diretos intermunicipais")
     privados = pega("Entidades privadas") + pega("Empresas privadas")
+    emendas = pega("Investimentos, PPP e apoio a entidades pagos com emendas")
+    sedes = pega("Investimentos em sedes e estrutura administrativa")
     return (f"O total do levantamento (A a G) não inclui: (i) repasses obrigatórios aos municípios, feitos por força de lei, critério legal ou contrato, como o cofinanciamento da saúde e da assistência social "
-            f"e o transporte escolar, em que o Estado não decide o valor ({valor_txt(reg)} pagos em {ano}; a lista das ações está no arquivo 00-notas-e-anexos.pdf); (ii) investimentos diretos do Estado cujo município não foi identificado, "
-            f"porque nem o orçamento nem o texto do contrato permitem saber a cidade ({valor_txt(sem_id)}); (iii) investimentos diretos que atendem a mais de um município, sem critério para ratear entre as cidades ({valor_txt(inter)}); "
-            f"e (iv) pagamentos a hospitais, entidades e empresas privadas que o orçamento não vincula a um município ({valor_txt(privados)}).")
+            f"e o transporte escolar, em que o Estado não decide o valor ({valor_txt(reg)} pagos em {ano}; a lista das ações está no arquivo 00-notas-e-anexos.pdf); (ii) pagamentos de emendas parlamentares estaduais a entidades, "
+            f"investimentos e PPP, que são executados em um só ano e não deixam compromisso para os seguintes ({valor_txt(emendas)}); (iii) obras em sedes e na estrutura administrativa do próprio Estado e de outros Poderes ({valor_txt(sedes)}); "
+            f"(iv) investimentos diretos do Estado cujo município não foi identificado, porque nem o orçamento nem o texto do contrato permitem saber a cidade ({valor_txt(sem_id)}); "
+            f"(v) investimentos diretos que atendem a mais de um município, sem critério para ratear entre as cidades ({valor_txt(inter)}); "
+            f"e (vi) pagamentos a hospitais, entidades e empresas privadas que o orçamento não vincula a um município ({valor_txt(privados)}).")
 
 
 def libera_apos(itens, tipos, ano):
@@ -380,7 +384,7 @@ def pagina_visao_geral(est, det):
         f"Qtd: instrumentos vigentes ou a iniciar em {data_br(est)}. Pactuado: valor original do instrumento mais os aditivos de valor, dos instrumentos vigentes. Os dois só existem para os tipos A e B.",
         f"Pago: valor pago em {ano}, incluindo restos a pagar de anos anteriores pagos no ano.",
         f"A liberar: nos tipos A e B, é o saldo do pactuado ainda não pago, que pode ser pago também nos anos seguintes, até o fim da vigência; no tipo C, é o valor empenhado em {ano} e ainda não pago; "
-        f"nos tipos D, F e G, é a dotação de {ano} ainda não empenhada; no tipo E, não há valor associado (n/d). "
+        f"nos tipos D, F e G, é o valor já empenhado em {ano} e ainda não pago, isto é, compromisso a desembolsar; a dotação sem empenho não conta, porque ao fim do ano não é compromisso; no tipo E, não há valor associado (n/d). "
         f"Dos quais com vigência após {ano}: parte do saldo dos tipos A e B que pertence a instrumentos que terminam depois de {ano} e, portanto, pode ser paga nos anos seguintes; é uma aproximação, pois o instrumento pode receber o saldo ainda em {ano}. "
         f"O orçamento de {ano + 1} (PLOA) não informa o município e, por isso, não há outra projeção por município para os anos seguintes (arquivo 00-notas-e-anexos.pdf).",
         "Mun.: número de municípios com valor no tipo.",
@@ -594,7 +598,7 @@ def notas_municipios(est, com_link=True):
          "até quatro, para consulta. Quando o mesmo contratado atende mais de uma obra e o texto não diz qual é a do município, a linha mostra o contratado e os contratos. "
          "Pagamentos de valor pequeno foram reunidos numa linha, e desapropriações e indenizações a pessoas físicas aparecem juntas, sem o nome do proprietário. Os tipos D a G são localizados no município pelo orçamento ou pelo contrato e não são repasses ao município."),
         ("Pago, a liberar e vigência.", f"Pago é o valor pago em {ano}, com restos a pagar de anos anteriores pagos no ano. A liberar, nos tipos A e B, é o saldo do pactuado ainda não pago, que pode ser pago também nos anos seguintes, até o fim da vigência; "
-         f"nos demais tipos, é o valor de {ano} ainda não pago ou não empenhado. Dos quais com vigência após {ano}: parte do saldo de A e B em instrumentos que terminam depois de {ano}, uma aproximação."),
+         f"nos demais tipos, é o valor já empenhado em {ano} e ainda não pago. Dos quais com vigência após {ano}: parte do saldo de A e B em instrumentos que terminam depois de {ano}, uma aproximação."),
         ("Símbolos.", "† emenda parlamentar estadual. * classificação como discricionário ainda a confirmar. n/d: sem informação, por exemplo instrumento anterior a 2021 sem pagamento nos dados abertos, saldo não rastreável ou, no tipo E, sem valor a liberar. "
          "<0,01: valor positivo abaixo de R$ 5 mil. Os valores estão em R$ milhões, arredondados em duas casas, e a soma das parcelas pode diferir do total por arredondamento."),
         ("Siglas.", SIGLAS_TXT),
@@ -627,7 +631,7 @@ def observacoes(est, com_tipos=False):
          f"Texto que cita mais de um município é registrado como intermunicipal, sem rateio; texto sem município ou com nome ambíguo permanece sem identificação. Em {ano}, {pct_atr} dessas obras e aquisições ({valor_txt(atr)} de {valor_txt(tot)}) foram atribuídos por esse critério, e {valor_txt(inf.get("intermunicipal") or 0)} foram registrados como intermunicipais. Equipamentos, bens para distribuição e serviços não foram inferidos. "
          "A atribuição é estimativa e está marcada como inferida."),
         ("Definições.", "Pactuado é o valor original do instrumento mais os aditivos de valor, para instrumentos vigentes ou a iniciar. Pago inclui restos a pagar de exercícios anteriores pagos no ano. A liberar é o saldo do pactuado, nos convênios e auxílios; "
-         "o valor empenhado e ainda não pago, nos repasses; e a dotação ainda não empenhada, nos investimentos, nas parcerias público-privadas e no apoio a entidades. Vigência é a efetiva, considerados os aditivos de prazo."),
+         "o valor empenhado e ainda não pago, nos repasses, nos investimentos, nas parcerias público-privadas e no apoio a entidades. Vigência é a efetiva, considerados os aditivos de prazo."),
         ("Obrigatório e discricionário.", "A classificação das ações de repasse é proposta, sujeita a confirmação (Anexo A do arquivo de notas e anexos). O critério é o Estado não ter controle sobre o valor: cofinanciamento obrigatório, serviço contratado ou repasse por critério legal."),
         ("Limitações.", "Os pagamentos por instrumento só constam dos dados abertos de forma contínua a partir de 2021; instrumentos anteriores aparecem como n/d. O saldo é contratual e depende de cronograma, prestação de contas e empenho. "
          "A localização do orçamento indica onde a ação é executada, não o endereço do beneficiário. A PLOA do exercício seguinte não traz município e figura apenas no Anexo B do arquivo de notas e anexos."),

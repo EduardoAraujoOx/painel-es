@@ -155,13 +155,13 @@ class ObjetoDoResumo(unittest.TestCase):
 class ItensDoDetalhe(unittest.TestCase):
     def test_enxuga_remove_zerados_e_junta_pequenos(self):
         itens = [{"tipo": "ent", "titulo": "A", "pago": 0.0, "a_liberar": 0.0}, {"tipo": "ent", "titulo": "B", "pago": 10.0, "a_liberar": 5.0},
-                 {"tipo": "ent", "titulo": "C", "pago": 0.0, "a_liberar": 2.5}, {"tipo": "ent", "titulo": "D", "pago": 5000.0, "a_liberar": 0.0},
+                 {"tipo": "ent", "titulo": "C", "pago": 0.0, "a_liberar": 2.5}, {"tipo": "ent", "titulo": "D", "pago": 500000.0, "a_liberar": 0.0},
                  {"tipo": "conv", "titulo": "E", "situacao": "Vigente", "pactuado": 100.0, "pago": 0.0, "a_liberar": None},
                  {"tipo": "conv", "titulo": "F", "situacao": "Vigência encerrada", "pactuado": None, "pago": 0.0, "a_liberar": None}]
         r = M.enxuga_itens(itens)
         self.assertEqual({i["titulo"] for i in r if i["tipo"] == "conv"}, {"E"})
         self.assertEqual(len([i for i in r if i["tipo"] == "ent"]), 2)
-        self.assertAlmostEqual(sum(i["pago"] for i in r if i["tipo"] == "ent"), 5010.0)
+        self.assertAlmostEqual(sum(i["pago"] for i in r if i["tipo"] == "ent"), 500010.0)
         self.assertAlmostEqual(sum(i["a_liberar"] for i in r if i["tipo"] == "ent"), 7.5)
 
     def test_processos_citados_um_a_um(self):
