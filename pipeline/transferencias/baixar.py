@@ -32,8 +32,10 @@ PACOTES = {
     "constitucionais": "portal-da-transparencia-transferencias-para-municipios",
     "receitas_municipios": "receitas-municipios",
     "ivf": "indice-vulnerabilidade-fiscal",
+    "contratos_siga": "portal-da-transparencia-contratos",
 }
 ANOS = range(2013, 2027)
+ANO_CORRENTE = 2026
 
 
 def curl(url, destino=None, extra=()):
@@ -83,6 +85,46 @@ def despesas_municipais(ano, url):
     return ano, n
 
 
+def despesas_investimentos(ano, url):
+    """Lê Despesas-AAAA em fluxo e guarda só as linhas de aplicação direta (modalidade 90) em investimentos (grupo de despesa 4),
+    que trazem empenho, histórico do pagamento e município do localizador (Subtitulo), para localizar pelo contrato do SIGA."""
+    import csv
+    destino = os.path.join(CACHE, f"despesas-investimentos-{ano}.csv")
+    p = subprocess.Popen(["curl", "-sSL", "--fail", "--retry", "4", url], stdout=subprocess.PIPE, bufsize=1 << 22)
+    n = 0
+    with open(destino, "w", encoding="utf-8-sig", newline="") as out:
+        w = csv.writer(out, delimiter=";")
+        cab = None
+        for i, linha in enumerate(p.stdout):
+            if i == 0:
+                cab = next(csv.reader([linha.decode("utf-8-sig")], delimiter=";"))
+                w.writerow(cab)
+                ig, im = cab.index("CodigoGrupoDespesa"), cab.index("CodigoModalidade")
+                continue
+            if b";90;" not in linha:
+                continue
+            try:
+                c = next(csv.reader([linha.decode("utf-8", "replace")], delimiter=";"))
+            except csv.Error:
+                continue
+            if len(c) == len(cab) and c[im] == "90" and c[ig] == "4":
+                w.writerow(c)
+                n += 1
+    if p.wait():
+        raise RuntimeError(f"fluxo interrompido em {url}")
+    return ano, n
+
+
+def siga(anos=range(2020, 2027)):
+    """Contratos e empenhos do SIGA (objeto do contrato e número do empenho), para ligar pagamento e objeto."""
+    rs = recursos("contratos_siga")
+    for a in anos:
+        for pref in ("Contratos", "Empenhos"):
+            k = f"{pref}-{a}.csv"
+            if k in rs:
+                curl(rs[k], os.path.join(CACHE, f"siga-{pref.lower()}-{a}.csv"))
+
+
 def main():
     os.makedirs(CACHE, exist_ok=True)
     tarefas = []
@@ -109,8 +151,10 @@ def main():
     tarefas.append(("tce-ivf", next(iter(recursos("ivf").values()))))
     ro = recursos("despesas")
     tarefas.append(("orcamento-despesa-2026", ro["OrcamentosDespesa-2026.csv"]))
+    siga()
     if "--sem-despesas" not in sys.argv:
         rd = recursos("despesas")
+        despesas_investimentos(ANO_CORRENTE, rd[f"Despesas-{ANO_CORRENTE}.csv"])
         anos = [a for a in (2025, 2026) if f"Despesas-{a}.csv" in rd]
         with ThreadPoolExecutor(2) as ex:
             for ano, n in ex.map(lambda a: despesas_municipais(a, rd[f"Despesas-{a}.csv"]), anos):

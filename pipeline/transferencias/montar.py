@@ -438,6 +438,52 @@ def nao_localizado(o):
     return out
 
 
+
+# ---------------------------------------------------------------------------------------------------------------
+# Localização inferida: investimentos diretos que o orçamento marca como Estado, ligados ao contrato do SIGA
+# ---------------------------------------------------------------------------------------------------------------
+def investimentos_inferidos():
+    """Atribui a município os pagamentos de investimento direto sem município no orçamento (localizador "Estado"), pelo município
+    citado no objeto do contrato do SIGA a que o empenho pertence (ou, na falta, no histórico do pagamento). Só vale o nome inteiro
+    do município; texto com mais de um município é intermunicipal; texto sem município, ou com dúvida, fica sem identificação."""
+    d = c.ler(C + f"despesas-investimentos-{ANO}.csv")
+    d["pago"] = c.numero(d.ValorPago) + c.numero(d.ValorRap)
+    sem = d[d.Subtitulo.str.upper().str.strip().eq("ESTADO")].copy()
+    emp = pd.concat([c.ler(f) for f in sorted(glob.glob(C + "siga-empenhos-*.csv"))])
+    con = pd.concat([c.ler(f) for f in sorted(glob.glob(C + "siga-contratos-*.csv"))])
+    con = con[con.Objeto.str.strip().ne("")].drop_duplicates(["NumeroProcesso", "NumeroDocumento"])
+    obj = dict(zip(zip(con.NumeroProcesso, con.NumeroDocumento), con.Objeto))
+    emp = emp[emp.NumeroEmpenho.str.contains("NE", na=False)]
+    ne2obj = {}
+    for ne, pr, doc in zip(emp.NumeroEmpenho, emp.NumeroProcesso, emp.NumeroDocumento):
+        o = obj.get((pr, doc))
+        if o and ne not in ne2obj:
+            ne2obj[ne] = o
+    sem["objeto"] = sem.DocumentoEmpenho.map(ne2obj).fillna("")
+    res = []
+    for objeto, hist in zip(sem.objeto, sem.HistoricoDocumento):
+        certos, duvida = c.municipios_no_texto(objeto, True) if objeto else (set(), set())
+        fonte = "contrato"
+        if not certos and not duvida:
+            certos, duvida = c.municipios_no_texto(hist, True)
+            fonte = "histórico"
+        if len(certos) == 1 and not duvida:
+            res.append(("unico", next(iter(certos)), fonte))
+        elif len(certos) >= 2:
+            res.append(("inter", None, fonte))
+        else:
+            res.append(("nao", None, fonte))
+    sem["cls"], sem["municipio"], sem["fonte_texto"] = zip(*res) if res else ([], [], [])
+    por_mun = {}
+    for (mun, acao, obj_txt), g in sem[sem.cls == "unico"].groupby(["municipio", "Acao", "objeto"]):
+        titulo_item = limpa_objeto(obj_txt, 200) if obj_txt else (titulo(acao) if acao.isupper() else acao)
+        por_mun.setdefault(mun, []).append({"titulo": titulo_item, "acao": titulo(acao) if acao.isupper() else acao, "origem": ug_curta(g.UnidadeGestora.iloc[0]),
+                                             "pago": float(g.pago.sum()), "fonte": g.fonte_texto.iloc[0]})
+    est = {"total_sem_municipio": float(sem.pago.sum()), "atribuido": float(sem[sem.cls == "unico"].pago.sum()),
+           "intermunicipal": float(sem[sem.cls == "inter"].pago.sum()), "sem_identificacao": float(sem[sem.cls == "nao"].pago.sum()),
+           "por_contrato": float(sem[(sem.cls == "unico") & (sem.fonte_texto == "contrato")].pago.sum())}
+    return por_mun, est
+
 # ---------------------------------------------------------------------------------------------------------------
 # Atlas: canais (tipos de instrumento) por município, que fecham com o total do Estado e com o orçamento
 # ---------------------------------------------------------------------------------------------------------------
@@ -446,6 +492,7 @@ TIPOS = [
     ("aux", "Auxílio ou subvenção", "disc"),
     ("rep", "Repasse a município sem convênio: apoio e programas", "disc"),
     ("inv", "Investimento direto do Estado no município", "disc"),
+    ("inf", "Investimento direto localizado pelo objeto do contrato (inferido)", "disc"),
     ("ent", "Apoio a entidades privadas no município", "disc"),
     ("ppp", "Contrato de PPP no município", "disc"),
     ("reg", "Repasses regulares e vinculados (fora do total)", "reg"),
@@ -470,7 +517,7 @@ def tipo_instrumento(nome_tipo):
     return "aux" if str(nome_tipo).upper().startswith("AUXILIO") else "conv"
 
 
-def canais_e_detalhe(nome, mm, inst, rg, loc_mun):
+def canais_e_detalhe(nome, mm, inst, rg, loc_mun, inferidos=()):
     """Canais do município (uma linha por tipo) e o detalhamento que os compõe. Soma do detalhe = canal, por construção."""
     canais = {k: {"qtd": None, "pactuado": None, "pago": 0.0, "a_liberar": 0.0} for k, _, _ in TIPOS}
     itens = []
@@ -506,6 +553,10 @@ def canais_e_detalhe(nome, mm, inst, rg, loc_mun):
         canais[k]["pago"] += it["pago"] or 0.0
         canais[k]["a_liberar"] += it["a_liberar"] or 0.0
         itens.append({"tipo": k, "titulo": it["acao"], "ref": "", "origem": it["unidade"], "pactuado": None, "pago": it["pago"] or 0.0, "a_liberar": it["a_liberar"] or 0.0})
+    for it in inferidos:
+        canais["inf"]["pago"] += it["pago"]
+        itens.append({"tipo": "inf", "titulo": it["titulo"], "ref": "", "origem": it["origem"], "pactuado": None, "pago": it["pago"], "a_liberar": None})
+    canais["inf"]["a_liberar"] = None
     out = {k: {kk: (r2(vv) if isinstance(vv, float) else vv) for kk, vv in v.items()} for k, v in canais.items()}
     for it in itens:
         for kk in ("pactuado", "pago", "a_liberar"):
@@ -533,7 +584,7 @@ def visao_geral(resumo_canais, o_todas, canais_a, canais_b_total):
         v = [rc[k] for rc in resumo_canais]
         linhas.append({"tipo": k, "nome": nome, "natureza": nat, "qtd": sum((x["qtd"] or 0) for x in v) if k in ("conv", "aux") else None,
                        "pactuado": r2(sum((x["pactuado"] or 0) for x in v)) if k in ("conv", "aux") else None,
-                       "pago": r2(sum(x["pago"] or 0 for x in v)), "a_liberar": r2(sum(x["a_liberar"] or 0 for x in v)),
+                       "pago": r2(sum(x["pago"] or 0 for x in v)), "a_liberar": (None if k == "inf" else r2(sum(x["a_liberar"] or 0 for x in v))),
                        "municipios": int(sum(1 for x in v if (x["pago"] or 0) > 0 or (x["qtd"] or 0) > 0))})
     o = o_todas.copy()
     for k in ("DespesaPaga",):
@@ -561,6 +612,18 @@ def visao_geral(resumo_canais, o_todas, canais_a, canais_b_total):
         f = filtro & resto & ~usado
         usado |= f
         fora.append({"nome": nome, "pago": r2(o[f].DespesaPaga.sum())})
+    # os investimentos diretos sem município são repartidos: o que foi atribuído a município (inferido) sai deste grupo;
+    # o intermunicipal e o sem identificação completam o valor do orçamento (o resíduo absorve a diferença entre a despesa e o orçamento)
+    inf_pago = r2(sum(l["pago"] for l in linhas if l["tipo"] == "inf"))
+    for f in fora:
+        if f["nome"].startswith("Investimentos diretos que o orçamento não localiza"):
+            total_sem = f["pago"]
+            inter = min(r2(canais_a["intermunicipal"]), max(total_sem - inf_pago, 0)) if canais_a else 0.0
+            sem_id = r2(max(total_sem - inf_pago - inter, 0))
+            f["nome"] = "Investimentos diretos intermunicipais, em mais de um município (modalidade 90, grupo 4)"
+            f["pago"] = inter
+            fora.append({"nome": "Investimentos diretos sem município identificado no contrato nem no pagamento (modalidade 90, grupo 4)", "pago": sem_id})
+            break
     soma_fora = sum(x["pago"] for x in fora)
     pago_mod = float(o[em_escopo].DespesaPaga.sum())
     dentro = sum(l["pago"] for l in linhas)
@@ -712,6 +775,7 @@ def principal():
     loc = localizados(o_todas)
     loc_est = resumo_localizados(loc)
     loc_fora = nao_localizado(o_todas)
+    inf_mun, inf_est = investimentos_inferidos()
     emp_np = emp_nao_pago_convenios(d)
     os.makedirs(os.path.join(SAIDA, "m"), exist_ok=True)
     mun = c.municipios()
@@ -767,7 +831,7 @@ def principal():
             c_tce["rcl_ate"] = f"{rcl[nome]['ano']}-{rcl[nome]['mes']:02d}" if nome in rcl else None
             c_tce["pago_estado_sobre_rcl"] = round(pago_estado / rcl[nome]["rcl"], 4) if nome in rcl and rcl[nome]["rcl"] else None
         loc_mun = localizados_do_municipio(loc, nome)
-        canais, detalhe = canais_e_detalhe(nome, mm, inst, rg, loc_mun)
+        canais, detalhe = canais_e_detalhe(nome, mm, inst, rg, loc_mun, inf_mun.get(nome, []))
         todos_canais.append(canais)
         det = {"ibge": info["ibge"], "nome": nome, "micro": info["micro"], "meso": info["meso"], "convenios": a, "instrumentos": inst, "canais": canais, "detalhe": detalhe,
                "regulares": b, "constitucionais": {"total": r2(cc.total) if cc is not None else None, "ate_mes": int(cc.mes) if cc is not None else None},
@@ -797,7 +861,8 @@ def principal():
         "sem_municipio_b": {"pago": r2(sem_mun.pago_total.sum()), "linhas": int(len(sem_mun))},
         "consorcios_vigentes": {"n": int(len(consorcios)), "pactuado": r2(consorcios.pactuado.sum()), "pago_ano": r2(consorcios.pago_ano.sum())},
     }
-    estado["visao_geral"] = visao_geral(todos_canais, o_todas, None, None)
+    estado["visao_geral"] = visao_geral(todos_canais, o_todas, inf_est, None)
+    estado["inferidos"] = {k: r2(v) for k, v in inf_est.items()}
     estado["classificacao_acoes"] = classificacao_acoes(reg)
     estado["escopo"] = escopo_modalidades(o_todas, d)
     estado["localizados"] = {"por_categoria": loc_est, "nao_localizado_pago": loc_fora, "categorias": CATEGORIAS_D}

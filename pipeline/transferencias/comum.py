@@ -173,3 +173,37 @@ def identifica_municipio(texto):
     if a and b and a != b:
         return b if _palavras(b) > _palavras(a) else a
     return a or b
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Municípios citados em texto livre (objeto de contrato, histórico de pagamento)
+# ---------------------------------------------------------------------------------------------------------------
+# Em texto livre só vale o nome inteiro. Nomes que também são palavra comum, bairro, rua ou região exigem contexto
+# ("município de", "cidade de", "sede de", ou seguido de /ES), e "Grande Vitória" e "barragem de Fundão" são descartados.
+ESTRITO = {"SERRA", "VITORIA", "FUNDAO", "ALEGRE", "CASTELO", "VIANA", "MONTANHA", "PINHEIROS"}      # palavra comum: exige contexto
+RISCO_RUA = {"SAO MATEUS", "SANTA TERESA", "ANCHIETA", "PRESIDENTE KENNEDY", "MARECHAL FLORIANO", "SANTA LEOPOLDINA", "SAO GABRIEL DA PALHA"}  # também nome de rua ou bairro
+CONTEXTO_ANTES = re.compile(r"(MUNICIPIO|CIDADE|PREFEITURA|SEDE|DISTRITO|REGIONAL|MUNICIPIOS)\s*(DE|DO|DA|DOS|DAS)?\s*$")
+CONTEXTO_DEPOIS = re.compile(r"^\s*[/(,\-]\s*ES\b|^\s*/\s*ES\b|^\s*\(ES\)")
+VIA_ANTES = re.compile(r"(RUA|AVENIDA|AV|BAIRRO|PRACA|TRAVESSA|ALAMEDA|PARQUE|LOTEAMENTO|CONJUNTO|ESTRADA|LARGO|VILA)\.?\s*(DR|DOUTOR|PRESIDENTE|PROFESSOR|PROF)?\.?\s*$")
+DESCARTAR = re.compile(r"GRANDE VITORIA|BARRAGEM (DE|DO) FUNDAO|REGIAO (METROPOLITANA|SERRANA)|RODOVIA DO SOL")
+
+
+def municipios_no_texto(texto, incertos=False):
+    """Municípios do ES citados pelo nome inteiro no texto. Vazio se nenhum; mais de um indica texto intermunicipal.
+    Com `incertos=True` devolve também os nomes que apareceram sem o contexto exigido (palavra comum, rua, bairro), para
+    que o chamador não tome por único um município quando o texto cita outro que a regra não aceitou."""
+    n = " " + norm(texto) + " "
+    n = DESCARTAR.sub(lambda m: " " * len(m.group(0)), n)
+    achados, duvida = set(), set()
+    for chave, nome in _tabela_nomes():
+        for m in re.finditer(r"(?<![A-Z])" + re.escape(chave) + r"(?![A-Z])", n):
+            antes, depois = n[max(0, m.start() - 28):m.start()], n[m.end():m.end() + 8]
+            if chave in ESTRITO:
+                if not (CONTEXTO_ANTES.search(antes) or CONTEXTO_DEPOIS.search(depois)):
+                    duvida.add(nome)
+                    continue
+            elif chave in RISCO_RUA and VIA_ANTES.search(antes):
+                continue
+            achados.add(nome)
+            n = n[:m.start()] + " " * (m.end() - m.start()) + n[m.end():]   # o nome já contado não vale de novo (Itapemirim em Cachoeiro de Itapemirim)
+    return (achados, duvida) if incertos else achados

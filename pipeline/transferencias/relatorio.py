@@ -52,9 +52,9 @@ ST = {
 }
 
 NOME_TIPO = {"conv": "Convênio, acordo ou ajuste", "aux": "Auxílio ou subvenção", "rep": "Repasse a município sem convênio: apoio e programas",
-             "inv": "Investimento direto do Estado no município", "ent": "Apoio a entidades privadas no município", "ppp": "Contrato de PPP no município",
+             "inv": "Investimento direto do Estado no município", "inf": "Investimento direto localizado pelo objeto do contrato (inferido)", "ent": "Apoio a entidades privadas no município", "ppp": "Contrato de PPP no município",
              "reg": "Repasses regulares e vinculados"}
-ORDEM_TIPOS_DISC = ["conv", "aux", "rep", "inv", "ent", "ppp"]
+ORDEM_TIPOS_DISC = ["conv", "aux", "rep", "inv", "inf", "ent", "ppp"]
 
 
 # ---------------------------------------------------------------- formatação
@@ -211,12 +211,12 @@ def pagina_visao_geral(est):
         if negrito:
             neg.append(len(linhas))
         linhas.append([rot, "" if qtd is None else str(qtd), "" if pact is None else brl(pact), "" if pago is None else brl(pago),
-                       "" if libera is None else brl(libera), "" if mun is None else str(mun)])
+                       "" if libera is None else (libera if isinstance(libera, str) else brl(libera)), "" if mun is None else str(mun)])
 
     add("Discricionários (dentro do total)", negrito=True)
     for l in disc:
-        add("   " + l["nome"], l["qtd"], l["pactuado"], l["pago"], l["a_liberar"], l["municipios"])
-    sub_pago, sub_lib = sum(l["pago"] for l in disc), sum(l["a_liberar"] for l in disc)
+        add("   " + l["nome"], l["qtd"], l["pactuado"], l["pago"], "n/d" if l["a_liberar"] is None else l["a_liberar"], l["municipios"])
+    sub_pago, sub_lib = sum(l["pago"] for l in disc), sum((l["a_liberar"] or 0) for l in disc)
     add("Subtotal dos discricionários", pago=sub_pago, libera=sub_lib, negrito=True)
     add("Regulares e vinculados (fora do total: força de lei, critério legal ou serviço contratado)", negrito=True)
     add("   Repasses regulares e vinculados", pago=reg["pago"], libera=reg["a_liberar"], mun=reg["municipios"])
@@ -242,8 +242,7 @@ def pagina_visao_geral(est):
         f"Fora do levantamento: {valor_txt(fora_total)} de {valor_txt(total)} pagos no orçamento estadual de {ano} ({100 * fora_total / total:.0f}%), a saber: {itens}; "
         f"e a diferença entre as fontes nas modalidades 40, 41 e 42 ({valor_txt(v['diferenca_fontes'])}). Entre os investimentos diretos sem município, parte é obra e equipamento que pode ser atribuída a uma cidade, o que ainda não foi feito.",
         "Cada tipo de instrumento é a soma dos 78 municípios das tabelas seguintes. O total do escopo mais o que ficou de fora fecha com o orçamento estadual pago.",
-        "Fontes e metodologia: Portal de Dados Abertos do ES, baixado em " + data_br(est) + ". Instrumentos: cadastro de convênios do SIGEFES, com aditivos e pagamentos por convênio, mantidos os de convenente municipal (prefeitura, fundo municipal, secretaria municipal, serviço de água e esgoto, ou pago em modalidade municipal). "
-        "Repasses: despesa do SIGEFES nas modalidades 40, 41 e 42 sem convênio, classificados em regulares ou discricionários por ação (Anexo A). Investimento, PPP e entidades: ações do orçamento da despesa com município informado no localizador de gasto. Detalhes na última página."])
+        "Fontes: Portal de Dados Abertos do Governo do Estado do Espírito Santo, obtidas em " + data_br(est) + ". Metodologia de coleta, critérios de atribuição ao município e definições nas Notas metodológicas, ao final deste documento."])
     return h
 
 
@@ -258,23 +257,23 @@ def pagina_ranking(est, ms):
         linhas.append([Paragraph(nome, ST["cel"]),
                        str(c["conv"]["qtd"] or 0), brl(c["conv"]["pago"]), brl(c["conv"]["a_liberar"]),
                        str(c["aux"]["qtd"] or 0), brl(c["aux"]["pago"]), brl(c["aux"]["a_liberar"]),
-                       brl(c["rep"]["pago"]), brl(c["inv"]["pago"]), brl((c["ent"]["pago"] or 0) + (c["ppp"]["pago"] or 0)),
+                       brl(c["rep"]["pago"]), brl(c["inv"]["pago"]), brl(c["inf"]["pago"]), brl((c["ent"]["pago"] or 0) + (c["ppp"]["pago"] or 0)),
                        brl(total_disc(x, "pago")), brl(total_disc(x, "a_liberar")), brl(c["reg"]["pago"])])
 
     def soma(campo, ks):
         return sum((m["canais"][k][campo] or 0) for m in ms for k in ks)
     linhas.append(["Estado", str(int(soma("qtd", ["conv"]))), brl(soma("pago", ["conv"])), brl(soma("a_liberar", ["conv"])),
                    str(int(soma("qtd", ["aux"]))), brl(soma("pago", ["aux"])), brl(soma("a_liberar", ["aux"])),
-                   brl(soma("pago", ["rep"])), brl(soma("pago", ["inv"])), brl(soma("pago", ["ent", "ppp"])),
+                   brl(soma("pago", ["rep"])), brl(soma("pago", ["inv"])), brl(soma("pago", ["inf"])), brl(soma("pago", ["ent", "ppp"])),
                    brl(soma("pago", ORDEM_TIPOS_DISC)), brl(soma("a_liberar", ORDEM_TIPOS_DISC)), brl(soma("pago", ["reg"]))])
-    larg = [40 * mm, 9 * mm, 21 * mm, 21 * mm, 8 * mm, 18 * mm, 18 * mm, 21 * mm, 22 * mm, 19 * mm, 24 * mm, 24 * mm, 22 * mm]
-    cab = ["Município", "Qtd", "Pago (R$)", "A liberar (R$)", "Qtd", "Pago (R$)", "A liberar (R$)", "Pago (R$)", "Pago (R$)", "Pago (R$)", "Pago (R$)", "A liberar (R$)", "Pago (R$)"]
+    larg = [36 * mm, 9 * mm, 20 * mm, 20 * mm, 8 * mm, 17 * mm, 17 * mm, 19 * mm, 20 * mm, 19 * mm, 17 * mm, 23 * mm, 23 * mm, 20 * mm]
+    cab = ["Município", "Qtd", "Pago (R$)", "A liberar (R$)", "Qtd", "Pago (R$)", "A liberar (R$)", "Pago (R$)", "Pago (R$)", "Pago (R$)", "Pago (R$)", "Pago (R$)", "A liberar (R$)", "Pago (R$)"]
     duplo = [("Convênio, acordo ou ajuste", 1, 3), ("Auxílio ou subvenção", 4, 6), ("Repasse sem convênio", 7, 7), ("Investimento direto", 8, 8),
-             ("Entidades e PPP", 9, 9), ("Total discricionário", 10, 11), ("Regular, fora do total", 12, 12)]
-    tab = tabela(cab, linhas, larg, direita=tuple(range(1, 13)), negrito=(len(linhas) - 1,), duplo=duplo)
+             ("Inv. inferido", 9, 9), ("Entidades e PPP", 10, 10), ("Total discricionário", 11, 12), ("Regular, fora do total", 13, 13)]
+    tab = tabela(cab, linhas, larg, direita=tuple(range(1, 14)), negrito=(len(linhas) - 1,), duplo=duplo)
     return tabela_abnt(f"Municípios capixabas por valor destinado em {ano} e a liberar, segundo o tipo de instrumento", tab, FONTE_GERAL, [
         f"Ordenado pela soma do pago em {ano} e do valor a liberar dos tipos discricionários. Clique no nome do município para ir ao detalhamento.",
-        "A última linha é igual à Tabela 1. Definições de pago e a liberar na nota da Tabela 1."])
+        "A última linha é igual à Tabela 1. Inv. inferido: investimento direto localizado pelo objeto do contrato do SIGA (Notas metodológicas)."])
 
 
 # ---------------------------------------------------------------- detalhamento de um município
@@ -322,25 +321,29 @@ def secao_municipio(m, est, com_link):
 
 # ---------------------------------------------------------------- observações e anexos
 def observacoes(est):
-    ano, v = est["ano"], est["visao_geral"]
-    nao_loc = next(f["pago"] for f in v["fora"] if f["nome"].startswith("Investimentos diretos"))
-    h = [Paragraph("Observações e metodologia", ST["obsh"])]
+    ano = est["ano"]
+    inf = est.get("inferidos") or {}
+    tot, atr = inf.get("total_sem_municipio") or 0, inf.get("atribuido") or 0
+    pct_atr = f"{100 * atr / tot:.0f}%" if tot else "n/d"
+    h = [Paragraph("Notas metodológicas", ST["obsh"])]
     notas = [
-        ("Objetivo e escopo.", "Catalogar o que o Estado destina a cada município de forma discricionária, para apoiar a conversa com o prefeito. Entram os instrumentos do cadastro de convênios "
-         "com ente municipal (convênios, acordos, ajustes e auxílios), os repasses a município sem convênio classificados como discricionários e o que o orçamento localiza no município: "
-         "investimentos diretos (modalidade 90, grupo 4), contratos de PPP (67, que podem ser rescindidos, com custos) e apoio a entidades privadas sem fins lucrativos (50), sem a manutenção da rede hospitalar. "
-         "Ficam fora do total, mas aparecem como informação, os repasses regulares e vinculados. Ficam fora do escopo as demais despesas do orçamento, listadas na visão geral do atlas."),
-        ("Fontes.", f"Portal de Dados Abertos do ES: Convênios do Estado (cadastro, aditivos e execução por convênio, SIGEFES), Despesas (execução orçamentária e financeira) e Orçamento da despesa de {ano}. "
-         f"O SIGA não traz transferências a municípios: o número do convênio nasce nele, mas valores e pagamentos estão no SIGEFES. Posição em {data_br(est)}."),
-        ("Município do convenente.", "O cadastro não informa o município. Conta como municipal o convenente cujos pagamentos o Estado classificou em Transferências a Municípios, Fundo a Fundo ou Execução Delegada, "
-         "ou cujo nome é de ente municipal (prefeitura, fundo municipal, secretaria municipal, serviço autônomo de água e esgoto). Entidades privadas com nome de cidade e consórcios intermunicipais ficam fora."),
-        ("Valores.", "Pactuado é o valor original mais os aditivos de valor. A vigência é a efetiva, com os aditivos de prazo. Pago inclui restos a pagar. A liberar é o saldo do pactuado para instrumentos vigentes ou a iniciar. "
-         "Instrumentos celebrados antes de 2021 não têm pagamento nos dados abertos e aparecem com n/d. O saldo é contratual: depende de cronograma, prestação de contas e empenho no orçamento do exercício."),
-        ("Localização.", f"Investimentos, PPP e apoio a entidades só entram quando o orçamento os localiza em município. Em {ano} o orçamento marca como Estado, sem município, R$ {brl(nao_loc)} de investimentos diretos pagos, "
-         "que não aparecem por cidade; os valores por município são, portanto, um piso."),
-        ("Regular e discricionário.", "A classificação das ações de repasse sem convênio é uma proposta, a confirmar (Anexo A). O critério é o Estado não ter controle sobre o valor: cofinanciamento obrigatório, "
-         "serviço contratado, repasse por critério legal."),
-        ("Conciliação.", "A visão geral do atlas soma os 78 municípios e fecha com o orçamento estadual pago. A diferença entre fontes (cadastro de convênios e orçamento nas modalidades 40, 41 e 42) é mostrada na própria tabela."),
+        ("Finalidade.", f"Este atlas reúne os recursos que o Estado do Espírito Santo destinou, em {ano}, a cada um dos 78 municípios capixabas de forma discricionária, para subsidiar o diálogo com os gestores municipais. "
+         f"Os valores referem-se à posição de {data_br(est)}."),
+        ("Escopo.", "Integram o levantamento: (i) os instrumentos de transferência celebrados com entes municipais, a saber, convênios, acordos, ajustes, auxílios e subvenções; (ii) os repasses a município sem instrumento formal, "
+         "classificados como discricionários; e (iii) as despesas do Estado localizadas no território do município, a saber, investimentos diretos, contratos de parceria público-privada e apoio a entidades privadas sem fins lucrativos. "
+         "Os repasses regulares e vinculados, executados por força de lei, de critério legal ou de contrato, são apresentados à parte e não compõem o total. As demais despesas do orçamento estadual estão fora do levantamento e são discriminadas na nota da Tabela 1."),
+        ("Fontes e coleta.", "Os dados são públicos e foram obtidos do Portal de Dados Abertos do Governo do Estado do Espírito Santo: cadastro de convênios do SIGEFES, com aditivos e pagamentos por instrumento; execução da despesa; orçamento da despesa de "
+         f"{ano}; e contratos e empenhos do SIGA. O SIGA registra contratos de aquisição, não transferências a municípios; é usado apenas para identificar o objeto das obras. A coleta é reprodutível por rotina própria, e o total apurado é conciliado com o orçamento estadual pago."),
+        ("Atribuição ao município.", "Instrumentos e repasses: o cadastro não informa o município do convenente, de modo que foi considerado municipal aquele cujo pagamento o Estado classificou nas modalidades de aplicação 40, 41 ou 42, ou cujo nome identifica ente da administração municipal; "
+         "entidades privadas e consórcios intermunicipais foram excluídos. Despesas localizadas: ações do orçamento com município informado no localizador de gasto. "
+         f"Localização inferida: investimentos diretos que o orçamento não localiza foram atribuídos ao município citado, pelo nome inteiro, no objeto do contrato do SIGA a que o empenho se vincula ou, subsidiariamente, no histórico do pagamento. "
+         f"Texto que cita mais de um município é registrado como intermunicipal, sem rateio; texto sem município ou com nome ambíguo permanece sem identificação. Em {ano}, {pct_atr} dos investimentos diretos sem município no orçamento ({valor_txt(atr)} de {valor_txt(tot)}) foram atribuídos por esse critério. "
+         "A atribuição é estimativa e está marcada como inferida."),
+        ("Definições.", "Pactuado é o valor original do instrumento mais os aditivos de valor, para instrumentos vigentes ou a iniciar. Pago inclui restos a pagar de exercícios anteriores pagos no ano. A liberar é o saldo do pactuado, nos convênios e auxílios; "
+         "o valor empenhado e ainda não pago, nos repasses; e a dotação ainda não empenhada, nos investimentos, nas parcerias público-privadas e no apoio a entidades. Vigência é a efetiva, considerados os aditivos de prazo."),
+        ("Regular e discricionário.", "A classificação das ações de repasse é proposta, sujeita a confirmação (Anexo A). O critério é o Estado não ter controle sobre o valor: cofinanciamento obrigatório, serviço contratado ou repasse por critério legal."),
+        ("Limitações.", "Os pagamentos por instrumento só constam dos dados abertos de forma contínua a partir de 2021; instrumentos anteriores aparecem como n/d. O saldo é contratual e depende de cronograma, prestação de contas e empenho. "
+         "A localização do orçamento indica onde a ação é executada, não o endereço do beneficiário. A PLOA do exercício seguinte não traz município e figura apenas no Anexo B."),
     ]
     for i, (rot, txt) in enumerate(notas, 1):
         h.append(Paragraph(f"<b>{i}. {rot}</b> {esc(txt)}", ST["obs"]))
