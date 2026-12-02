@@ -628,6 +628,8 @@ def objeto_do_resumo(resumo):
         t = m.group(1)
     t = re.sub(r"[\s,;-]*\b(NFS?-?e?|N\.?F\.?|NOTA FISCAL)\b[\s.:º°]*\d.*$", "", t, flags=re.I).strip(" -–:.)")     # sufixo de nota fiscal
     t = re.sub(r"^empresas?\s+(especializada|contratada)\w*\s+(na|em|para|no|de)\s+(execu[cç][aã]o|presta[cç][aã]o)?\s*(d[eao]s?\s+)?", "", t, flags=re.I)
+    if re.search(r"pagamento d[ao]s? (medi|nota)|processo exclusivo|^pd\b|^despesas? com contrata", t[:100], re.I):      # texto de pagamento, não de objeto
+        return ""
     if re.match(r"(reten[cç][aã]o|iss\b|(\d+[ºª]?\s*)?termo aditivo|aditivo|prorroga)", t, re.I):          # retenção de imposto e aditivo de prazo não descrevem a obra
         return ""
     if re.match(r"(empresa|contratada|construtora|consórcio|consorcio)\b", t, re.I) and not re.search(r"\b(obra|constru[cç][aã]o|reforma|pavimenta|ampliação|ampliacao|implanta)", t[:60], re.I):
