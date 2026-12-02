@@ -115,5 +115,25 @@ class Conciliacao(unittest.TestCase):
         self.assertNotIn("\u2013", R.esc("a \u2013 b \u2014 c"))
 
 
+class TextoLivre(unittest.TestCase):
+    def test_municipio_unico_e_intermunicipal(self):
+        f = C.municipios_no_texto
+        self.assertEqual(f("obras no município de Castelo/ES"), {"Castelo"})
+        self.assertEqual(f("Terceira Ponte de Colatina"), {"Colatina"})
+        self.assertEqual(f("rodovia ES-344, trecho Nova Venécia a Vila Valério"), {"Nova Venécia", "Vila Valério"})
+
+    def test_ambiguidades_nao_viram_municipio(self):
+        f = C.municipios_no_texto
+        self.assertEqual(f("rompimento da barragem de Fundão - Mariana/MG"), set())
+        self.assertEqual(f("Região Metropolitana da Grande Vitória"), set())
+        self.assertEqual(f("obras na Rua São Mateus"), set())
+        self.assertEqual(f("reforma no bairro São Mateus em Vila Velha"), {"Vila Velha"})
+
+    def test_duvida_impede_atribuicao_unica(self):
+        certos, duvida = C.municipios_no_texto("ligação entre Vitória e Vila Velha", True)
+        self.assertEqual(certos, {"Vila Velha"})
+        self.assertEqual(duvida, {"Vitória"})
+
+
 if __name__ == "__main__":
     unittest.main()
