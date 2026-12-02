@@ -409,10 +409,16 @@ def localizados_do_municipio(x, nome):
     out = {"itens": [], "totais": {}}
     g = g.assign(livre=(g.DotacaoAtualizada - g.DespesaEmpenhada).clip(lower=0))
     for cat, gg in g.groupby("categoria"):
-        for acao, ga in gg.groupby("Acao"):
-            out["itens"].append({"categoria": cat, "unidade": ug_curta(ga.UnidadeGestora.iloc[0]), "acao": titulo(acao) if acao.isupper() else acao,
-                                 "dotacao": r2(ga.DotacaoAtualizada.sum()), "empenhado": r2(ga.DespesaEmpenhada.sum()), "pago": r2(ga.DespesaPaga.sum()),
-                                 "a_liberar": r2(ga.livre.sum())})
+        chaves = ["Favorecido", "Acao"] if cat == "entidades" else ["Acao"]       # apoio a entidade: a entidade é o que identifica a iniciativa
+        for ch, ga in gg.groupby(chaves):
+            acao = ch[-1] if isinstance(ch, tuple) else ch
+            item = {"categoria": cat, "unidade": ug_curta(ga.UnidadeGestora.iloc[0]), "acao": titulo(acao) if acao.isupper() else acao,
+                    "dotacao": r2(ga.DotacaoAtualizada.sum()), "empenhado": r2(ga.DespesaEmpenhada.sum()), "pago": r2(ga.DespesaPaga.sum()), "a_liberar": r2(ga.livre.sum())}
+            if cat == "entidades" and isinstance(ch, tuple):
+                fav = re.sub(r"\s+", " ", str(ch[0])).strip()
+                item["titulo"] = titulo(fav) if fav.isupper() else fav
+                item["detalhe"] = item["acao"]
+            out["itens"].append(item)
         out["totais"][cat] = {"dotacao": r2(gg.DotacaoAtualizada.sum()), "empenhado": r2(gg.DespesaEmpenhada.sum()), "pago": r2(gg.DespesaPaga.sum()),
                               "a_liberar": r2(gg.livre.sum())}
     out["itens"].sort(key=lambda i: (i["categoria"], -(i["pago"] or 0)))
@@ -494,17 +500,122 @@ def investimentos_inferidos(o_todas):
         else:
             res.append(("nao", None, fonte))
     pot["cls"], pot["municipio"], pot["fonte_texto"] = zip(*res) if res else ([], [], [])
-    por_mun = {}
-    for (mun, acao, obj_txt), gg in pot[pot.cls == "unico"].groupby(["municipio", "Acao", "objeto"]):
-        acao_limpa = re.sub(r"^PPA DE RAP - ", "", acao.strip())
-        titulo_item = limpa_objeto(obj_txt, 200) if obj_txt else (titulo(acao_limpa) if acao_limpa.isupper() else acao_limpa)
-        por_mun.setdefault(mun, []).append({"titulo": titulo_item, "acao": titulo(acao_limpa) if acao_limpa.isupper() else acao_limpa, "origem": ug_curta(gg.UnidadeGestora.iloc[0]),
-                                             "pago": float(gg.pago.sum()), "fonte": gg.fonte_texto.iloc[0]})
+    por_mun = construir_itens(pot[pot.cls == "unico"], ne2obj)
+    # linhas localizadas pelo orçamento, ligadas a município por chave única (para detalhar o investimento localizado)
+    om = o.assign(mun=o.NomeMunicipio.map(c.identifica_municipio))
+    # uma chave (unidade, ação, elemento, fonte, favorecido) pode ter linhas de vários municípios e linhas sem município; a despesa fica com o município
+    # que concentra pelo menos 90% do que o orçamento pagou na chave (nas chaves sem pagamento, só vale o município único e sem linha avulsa)
+    pm = om[om.mun.notna()].groupby(["k", "mun"]).pago.sum().reset_index().sort_values("pago", ascending=False).drop_duplicates("k").set_index("k")
+    g2 = om.groupby("k").agg(muns=("mun", lambda s: {x for x in s if isinstance(x, str)}), nao=("loc", lambda s: (~s).any()), p_tot=("pago", "sum"))
+    g2 = g2.join(pm.rename(columns={"mun": "top", "pago": "p_top"}))
+    com_pago = g2.p_tot > 0
+    g2["unico"] = None
+    g2.loc[com_pago & (g2.p_top >= 0.9 * g2.p_tot), "unico"] = g2.top
+    sem_pago = ~com_pago & (g2.muns.map(len) == 1) & ~g2.nao
+    g2.loc[sem_pago, "unico"] = g2.muns[sem_pago].map(lambda m: next(iter(m)))
+    g2["ok"] = g2.unico.notna()
+    dl = d.drop(columns=[c_ for c_ in ("unico", "ok_l") if c_ in d.columns]).merge(g2[["unico", "ok"]].rename(columns={"ok": "ok_l"}), left_on="k", right_index=True, how="left")
+    dl = dl[dl.unico.notna() & dl.ok_l.fillna(False).astype(bool)].assign(municipio=lambda x: x.unico)
+    loc_mun = construir_itens(dl, ne2obj)
     est = {"total_sem_municipio": float(o[~o["loc"]].pago.sum()), "potencial": float(pot.pago.sum()), "atribuido": float(pot[pot.cls == "unico"].pago.sum()),
            "intermunicipal": float(pot[pot.cls == "inter"].pago.sum()),
            "por_contrato": float(pot[(pot.cls == "unico") & (pot.fonte_texto == "contrato")].pago.sum())}
-    return por_mun, est
+    return por_mun, est, loc_mun
 
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Iniciativas: o que é cada obra ou projeto do detalhamento (processo, contrato, favorecido e objeto)
+# ---------------------------------------------------------------------------------------------------------------
+PROTOCOLO = re.compile(r"\b(20\d{2}-[0-9A-Z]{5})\b")
+CONTRATO_NUM = re.compile(r"CONTRATO\s*(?:N[ºO°.]*\s*)?(\d{1,4}[/.-]\d{4}|20\d{2}\.\d{4,6}\.\d{4,5}\.\d{2}(?:/\d{4})?)", re.I)
+
+
+def _edocs():
+    p = os.path.join(C, "edocs.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+
+
+def _protocolo(processo, historico):
+    for t in (processo, historico):
+        m = PROTOCOLO.search(str(t))
+        if m:
+            return m.group(1)
+    return ""
+
+
+EMPRESA = re.compile(r"^(cons[oó]rcio\b|[A-Z0-9][\w .&'/-]*\b(LTDA|S/A|S\.A\.|EIRELI|EPP|ME)\b)", re.I)
+
+
+def objeto_do_resumo(resumo):
+    """Parte descritiva do resumo de um processo do e-Docs, sem o ruído de medição, período, número de contrato, sigla de secretaria e nome da
+    empresa; "" se não sobrar descrição."""
+    t = " ".join(str(resumo).split())
+    m = re.search(r"\bOBJETO\s*[:\-]\s*(.+)$", t, re.I)
+    if m:
+        t = m.group(1)
+    else:
+        t = re.sub(r"^abertura de processo (para|de) [^–\-]*?(?=contrato|cnt|medi)", "", t, flags=re.I)
+        for _ in range(8):
+            antes = t
+            t = re.sub(r"^\s*\d*\s*[ªºa]?\s*(medi[cç][aã]o( provis[oó]ria)?|medi[cç][oõ]es|mp)\b\s*((n[º°o.]*\s*)?\d+)?\s*(\([^)]*\))?\s*[–\-:]?\s*", "", t, flags=re.I)
+            t = re.sub(r"^\s*(do\s+)?(contrato|cnt)\s*(n[º°o.]*\s*)?[\d./-]+\s*[–\-]?\s*", "", t, flags=re.I)
+            t = re.sub(r"^\s*\(?(per[ií]odo:?\s*)?\d{1,2}[\d/ ]*([aà–-]\s*[\d/]+)?\s*\)?\s*[–\-]?\s*(?=[A-Za-zÀ-ú])", "", t, flags=re.I)
+            t = re.sub(r"^\s*(SESA|SEDU|SESP|SEDURB|SEINFRA|SEAG|SECULT|SESPORT|SEAMA|DER|DER-ES|IOPES)\s*[–\-]\s*", "", t)
+            if t == antes:
+                break
+    t = t.strip(" -–:.)")
+    if re.match(r"(empresa|contratada|construtora|consórcio|consorcio)\b", t, re.I) and not re.search(r"\b(obra|constru[cç][aã]o|reforma|pavimenta|ampliação|ampliacao|implanta)", t[:60], re.I):
+        return ""
+    if len(t) < 18 or (len(t) < 80 and EMPRESA.match(t)):
+        return ""
+    return t
+
+
+def _titulo_iniciativa(ed, objeto_siga, acao):
+    """Objeto da iniciativa: descrição do processo no e-Docs, senão objeto do contrato no SIGA, senão o nome da ação do orçamento."""
+    if ed and not ed.get("naoEncontrado"):
+        t = objeto_do_resumo(ed.get("resumo", ""))
+        if t:
+            return limpa_objeto(t, 210), "e-Docs"
+    if objeto_siga:
+        return limpa_objeto(objeto_siga, 210), "SIGA"
+    a = re.sub(r"^PPA DE RAP - ", "", acao.strip())
+    return (titulo(a) if a.isupper() else a), "orçamento"
+
+
+def construir_itens(df, ne2obj):
+    """Itens por município e iniciativa a partir de linhas de despesa já atribuídas a município (coluna `municipio`)."""
+    ed = _edocs()
+    out = {}
+    df = df.assign(prot=[_protocolo(a, b) for a, b in zip(df.CodigoProcesso, df.HistoricoDocumento)],
+                   objeto=[ne2obj.get((pr, ne), "") for pr, ne in zip(df.CodigoProcesso, df.DocumentoEmpenho)])
+    df["chave"] = [p if p else f"{a}|{f}" for p, a, f in zip(df.prot, df.Acao, df.Favorecido)]
+    for (mun, ch), g in df.groupby(["municipio", "chave"]):
+        r = g.iloc[0]
+        tit, fonte = _titulo_iniciativa(ed.get(r.prot) if r.prot else None, r.objeto, r.Acao)
+        fav = re.sub(r"\s+", " ", str(r.Favorecido)).strip()
+        fav = (titulo(fav) if fav.isupper() else fav)[:46]
+        ctr = next((m.group(1) for m in (CONTRATO_NUM.search(h) for h in g.HistoricoDocumento) if m), "")
+        ctr = "" if re.fullmatch(r"\d{4}\.0+", ctr) else ctr          # número truncado no histórico (2024.0000) não identifica o contrato
+        acao = re.sub(r"^PPA DE RAP - ", "", r.Acao.strip())
+        partes = [fav, f"contrato {ctr}" if ctr else "", (titulo(acao) if acao.isupper() else acao) if fonte != "orçamento" else ""]
+        out.setdefault(mun, []).append({"titulo": tit, "fav": fav, "ctr": ctr, "detalhe_base": " · ".join(p for p in partes if p), "prot": r.prot,
+                                         "origem": ug_curta(r.UnidadeGestora), "pago": float(g.pago.sum()), "fonte_titulo": fonte})
+    # o mesmo objeto, com o mesmo favorecido e contrato, aparece em vários processos (medições mensais): vira uma só iniciativa
+    for mun, lista in out.items():
+        jun = {}
+        for i in lista:
+            k = (c.norm(i["titulo"]), i["fav"], i["ctr"])
+            j = jun.setdefault(k, {**i, "protocolos": []})
+            if j is not i:
+                j["pago"] += i["pago"]
+            if i["prot"]:
+                j["protocolos"].append(i["prot"])
+        out[mun] = [{"titulo": j["titulo"], "origem": j["origem"], "pago": j["pago"], "fonte_titulo": j["fonte_titulo"],
+                     "detalhe": " · ".join(p for p in (j["detalhe_base"], (f"processo {j['protocolos'][0]}" if len(j["protocolos"]) == 1 else (f"{len(j['protocolos'])} processos" if j["protocolos"] else ""))) if p)}
+                    for j in sorted(jun.values(), key=lambda x: -x["pago"])]
+    return out
 
 # ---------------------------------------------------------------------------------------------------------------
 # Atlas: canais (tipos de instrumento) por município, que fecham com o total do Estado e com o orçamento
@@ -539,7 +650,7 @@ def tipo_instrumento(nome_tipo):
     return "aux" if str(nome_tipo).upper().startswith("AUXILIO") else "conv"
 
 
-def canais_e_detalhe(nome, mm, inst, rg, loc_mun, inferidos=()):
+def canais_e_detalhe(nome, mm, inst, rg, loc_mun, inferidos=(), inv_ini=()):
     """Canais do município (uma linha por tipo) e o detalhamento que os compõe. Soma do detalhe = canal, por construção."""
     canais = {k: {"qtd": None, "pactuado": None, "pago": 0.0, "a_liberar": 0.0} for k, _, _ in TIPOS}
     itens = []
@@ -570,14 +681,42 @@ def canais_e_detalhe(nome, mm, inst, rg, loc_mun, inferidos=()):
         itens.append({"tipo": k, "titulo": titulo(acao) if acao.isupper() else acao, "ref": "", "origem": ug_curta(ug), "pactuado": None,
                       "pago": pago, "a_liberar": livre, "a_confirmar": conf})
     # localizados no município pelo orçamento
+    inv_loc = [it for it in loc_mun["itens"] if it["categoria"] == "investimento"]
+    if inv_loc and inv_ini:
+        # detalha o investimento localizado por iniciativa (processo, contrato, favorecido); o que não foi identificado vira linha de resíduo,
+        # de modo que a soma das linhas continue igual ao valor do orçamento
+        tot_pago = sum(it["pago"] or 0.0 for it in inv_loc)
+        positivas = [i for i in inv_ini if i["pago"] > 0]                         # estornos e saldos negativos não formam iniciativa
+        ini_total = sum(i["pago"] for i in positivas)
+        fator = min(1.0, tot_pago / ini_total) if ini_total > 0 else 1.0
+        canais["inv"]["pago"] += tot_pago
+        canais["inv"]["a_liberar"] += sum(it["a_liberar"] or 0.0 for it in inv_loc)
+        grandes = [i for i in positivas if i["pago"] * fator >= 10000.0]            # pagamentos pequenos não aparecem um a um: vão para o resíduo
+        for i in sorted(grandes, key=lambda x: -x["pago"]):
+            itens.append({"tipo": "inv", "titulo": i["titulo"], "detalhe": i["detalhe"], "ref": "", "origem": i["origem"], "pactuado": None, "pago": i["pago"] * fator, "a_liberar": 0.0})
+        resid = tot_pago - sum(i["pago"] * fator for i in grandes)
+        if resid > max(1000.0, 0.005 * tot_pago) or (resid > 1.0 and not grandes):
+            acoes = ", ".join(it["acao"] for it in sorted(inv_loc, key=lambda x: -(x["pago"] or 0))[:2])
+            itens.append({"tipo": "inv", "titulo": "Demais pagamentos nas ações localizadas no município (valores pequenos ou sem processo identificado)", "detalhe": acoes, "ref": "", "origem": "",
+                          "pactuado": None, "pago": resid, "a_liberar": 0.0})
+        elif resid > 0 and grandes:
+            maior = max((it for it in itens if it["tipo"] == "inv" and it["pago"] > 0), key=lambda it: it["pago"])
+            maior["pago"] += resid
+        for it in inv_loc:
+            if (it["a_liberar"] or 0) > 0:
+                itens.append({"tipo": "inv", "titulo": f"{it['acao']}: dotação ainda não empenhada", "detalhe": "", "ref": "", "origem": it["unidade"], "pactuado": None,
+                              "pago": 0.0, "a_liberar": it["a_liberar"]})
     for it in loc_mun["itens"]:
+        if inv_loc and inv_ini and it["categoria"] == "investimento":
+            continue
         k = {"investimento": "inv", "entidades": "ent", "ppp": "ppp"}[it["categoria"]]
         canais[k]["pago"] += it["pago"] or 0.0
         canais[k]["a_liberar"] += it["a_liberar"] or 0.0
-        itens.append({"tipo": k, "titulo": it["acao"], "ref": "", "origem": it["unidade"], "pactuado": None, "pago": it["pago"] or 0.0, "a_liberar": it["a_liberar"] or 0.0})
+        itens.append({"tipo": k, "titulo": it.get("titulo") or it["acao"], "detalhe": it.get("detalhe", ""), "ref": "", "origem": it["unidade"], "pactuado": None,
+                      "pago": it["pago"] or 0.0, "a_liberar": it["a_liberar"] or 0.0})
     for it in inferidos:
         canais["inf"]["pago"] += it["pago"]
-        itens.append({"tipo": "inf", "titulo": it["titulo"], "ref": "", "origem": it["origem"], "pactuado": None, "pago": it["pago"], "a_liberar": None})
+        itens.append({"tipo": "inf", "titulo": it["titulo"], "detalhe": it.get("detalhe", ""), "ref": "", "origem": it["origem"], "pactuado": None, "pago": it["pago"], "a_liberar": None})
     canais["inf"]["a_liberar"] = None
     out = {k: {kk: (r2(vv) if isinstance(vv, float) else vv) for kk, vv in v.items()} for k, v in canais.items()}
     for it in itens:
@@ -797,7 +936,7 @@ def principal():
     loc = localizados(o_todas)
     loc_est = resumo_localizados(loc)
     loc_fora = nao_localizado(o_todas)
-    inf_mun, inf_est = investimentos_inferidos(o_todas)
+    inf_mun, inf_est, inv_ini = investimentos_inferidos(o_todas)
     emp_np = emp_nao_pago_convenios(d)
     os.makedirs(os.path.join(SAIDA, "m"), exist_ok=True)
     mun = c.municipios()
@@ -853,7 +992,7 @@ def principal():
             c_tce["rcl_ate"] = f"{rcl[nome]['ano']}-{rcl[nome]['mes']:02d}" if nome in rcl else None
             c_tce["pago_estado_sobre_rcl"] = round(pago_estado / rcl[nome]["rcl"], 4) if nome in rcl and rcl[nome]["rcl"] else None
         loc_mun = localizados_do_municipio(loc, nome)
-        canais, detalhe = canais_e_detalhe(nome, mm, inst, rg, loc_mun, inf_mun.get(nome, []))
+        canais, detalhe = canais_e_detalhe(nome, mm, inst, rg, loc_mun, inf_mun.get(nome, []), inv_ini.get(nome, []))
         todos_canais.append(canais)
         det = {"ibge": info["ibge"], "nome": nome, "micro": info["micro"], "meso": info["meso"], "convenios": a, "instrumentos": inst, "canais": canais, "detalhe": detalhe,
                "regulares": b, "constitucionais": {"total": r2(cc.total) if cc is not None else None, "ate_mes": int(cc.mes) if cc is not None else None},

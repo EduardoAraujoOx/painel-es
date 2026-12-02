@@ -135,5 +135,22 @@ class TextoLivre(unittest.TestCase):
         self.assertEqual(duvida, {"Vitória"})
 
 
+class ObjetoDoResumo(unittest.TestCase):
+    """Limpeza do resumo de processo do e-Docs: some o ruído de medição, período, contrato e empresa; sem descrição devolve vazio."""
+    def test_remove_medicao_periodo_e_contrato(self):
+        t = "34ª MEDIÇÃO (01/06/2026 - 30/06/2026) - CONTRATO 74/2023 - SESA – Remanescente Construção Hospital Cariacica"
+        self.assertEqual(M.objeto_do_resumo(t), "Remanescente Construção Hospital Cariacica")
+        self.assertEqual(M.objeto_do_resumo("Medição 44 (Período 01/06/2026 -30/06/2026) - Contrato 086/2022 – Complexo de Saúde São Mateus – RDCI"),
+                         "Complexo de Saúde São Mateus – RDCI")
+
+    def test_sem_descricao_devolve_vazio(self):
+        self.assertEqual(M.objeto_do_resumo("MEDIÇÕES - CONTRATO 2025.000021.36101.01 – Empresa: MONJARDIM CONSTRUÇ"), "")
+        self.assertEqual(M.objeto_do_resumo("6ª MEDIÇÃO PROVISÓRIA - CONTRATO 008/2026 - CONSTRUTORA SCHIMIDT LTDA"), "")
+
+    def test_objeto_explicito(self):
+        t = "13ª MP - Contrato N.º 099/2024 - Objeto: Elaboração de Projetos Básico e Executivo e Execução de Obras de Macrodrenagem"
+        self.assertTrue(M.objeto_do_resumo(t).startswith("Elaboração de Projetos Básico"))
+
+
 if __name__ == "__main__":
     unittest.main()
