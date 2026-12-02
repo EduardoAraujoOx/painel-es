@@ -73,7 +73,7 @@ ST = {
 NOME_TIPO = {"conv": "Convênio, acordo ou ajuste", "aux": "Auxílio ou subvenção", "rep": "Repasse ao município sem convênio (apoio e programas)",
              "inv": "Investimento direto do Estado, localizado no município pelo orçamento",
              "inf": "Investimento direto do Estado, município identificado pelo contrato (estimativa)",
-             "ent": "Apoio a entidades privadas no município", "ppp": "Parceria público-privada (PPP) no município",
+             "ppp": "Parceria público-privada (PPP) no município",
              "reg": "Repasses obrigatórios por lei, critério legal ou contrato (fora do total)"}
 FONTE_TIPO = {   # fonte de cada tipo, em frase curta (grupos da tabela de cada município) e por extenso (Tabela 1)
     "conv": ("SIGEFES, cadastro e pagamentos de convênios", "Convênios do Estado (SIGEFES): cadastro dos instrumentos e pagamentos por instrumento"),
@@ -81,11 +81,10 @@ FONTE_TIPO = {   # fonte de cada tipo, em frase curta (grupos da tabela de cada 
     "rep": ("SIGEFES, despesas", "Despesas do Estado (SIGEFES): pagamentos a prefeituras e fundos municipais sem convênio"),
     "inv": ("SIGEFES, orçamento e despesas; SIGA; e-Docs", "Orçamento da despesa e Despesas (SIGEFES), com contratos do SIGA e processos do e-Docs"),
     "inf": ("SIGEFES, despesas; SIGA", "Despesas (SIGEFES), com o município lido no contrato do SIGA ou no histórico do pagamento"),
-    "ent": ("SIGEFES, orçamento da despesa", "Orçamento da despesa (SIGEFES): modalidade 50, entidades sem fins lucrativos"),
     "ppp": ("SIGEFES, orçamento da despesa", "Orçamento da despesa (SIGEFES): modalidade 67, parcerias público-privadas"),
 }
-LETRA = {"conv": "A", "aux": "B", "rep": "C", "inv": "D", "inf": "E", "ent": "F", "ppp": "G", "reg": "H"}
-ORDEM_TIPOS_DISC = ["conv", "aux", "rep", "inv", "inf", "ent", "ppp"]      # ordem fixa: o convênio vem primeiro e a letra de cada tipo é a mesma em todo o documento
+LETRA = {"conv": "A", "aux": "B", "rep": "C", "inv": "D", "inf": "E", "ppp": "F", "reg": "H"}
+ORDEM_TIPOS_DISC = ["conv", "aux", "rep", "inv", "inf", "ppp"]      # ordem fixa: o convênio vem primeiro e a letra de cada tipo é a mesma em todo o documento
 
 
 def rot(k):
@@ -285,7 +284,7 @@ def magnitude(c):
 
 
 def tipos_presentes(canais):
-    """Tipos com valor ou instrumento no município, sempre na ordem fixa A a G."""
+    """Tipos com valor ou instrumento no município, sempre na ordem fixa A a F."""
     return [k for k in ORDEM_TIPOS_DISC if magnitude(canais[k]) > 0 or (canais[k].get("qtd") or 0) > 0]
 
 
@@ -300,7 +299,6 @@ DEF_TIPOS = {
     "rep": "Repasse ao município sem convênio: transferência do Estado ao município por ações e programas do orçamento, sem um instrumento formal para cada repasse (por exemplo, apoio financeiro aos municípios e programas de assistência social). Entram apenas as ações em que o Estado decide o valor, como o apoio financeiro aos municípios e o Funpaes, em que o Estado seleciona por edital os projetos de escolas dos municípios.",
     "inv": "Investimento direto do Estado, localizado pelo orçamento: obras e aquisições que o próprio Estado contrata e paga (hospitais, escolas, estradas) e que o orçamento localiza no município. Não é repasse ao município. Ficam de fora as obras em sedes e na estrutura administrativa do próprio Estado e de outros Poderes e o que é pago com emendas parlamentares.",
     "inf": "Investimento direto do Estado, município identificado pelo contrato: mesma natureza do tipo D (obras e aquisições de imóveis), mas o orçamento não informa a cidade. Ela foi identificada pelo nome citado no objeto do contrato ou no histórico do pagamento. É uma estimativa e não tem valor a liberar (n/d).",
-    "ent": "Apoio a entidades privadas no município: recursos pagos pelo Estado a entidades privadas sem fins lucrativos, como associações e hospitais filantrópicos, em ações que o orçamento localiza no município. Ficam de fora os pagamentos de emendas parlamentares, que são executados em um só ano.",
     "ppp": "Parceria público-privada (PPP): contrato em que o Estado paga a uma empresa privada por obra ou serviço realizado no município. Foi mantida no levantamento porque beneficia a cidade, embora o pagamento seja feito à empresa.",
 }
 def nota_fora(est):
@@ -311,15 +309,15 @@ def nota_fora(est):
     pega = lambda prefixo: sum(p for n, p in por.items() if n.startswith(prefixo))
     sem_id = pega("Investimentos diretos sem município identificado")
     inter = pega("Investimentos diretos intermunicipais")
-    privados = pega("Entidades privadas") + pega("Empresas privadas")
+    privados = pega("Entidades privadas") + pega("Empresas privadas") + pega("Apoio a entidades privadas")
     emendas = pega("Investimentos, PPP e apoio a entidades pagos com emendas") + pega("Convênios e auxílios financiados por emendas")
     sedes = pega("Investimentos em sedes e estrutura administrativa")
-    return (f"O total do levantamento (A a G) não inclui: (i) repasses obrigatórios aos municípios, feitos por força de lei, critério legal ou contrato, como o cofinanciamento da saúde e da assistência social "
+    return (f"O total do levantamento (A a F) não inclui: (i) repasses obrigatórios aos municípios, feitos por força de lei, critério legal ou contrato, como o cofinanciamento da saúde e da assistência social "
             f"e o transporte escolar, em que o Estado não decide o valor ({valor_txt(reg)} pagos em {ano}; a lista das ações está no arquivo 00-notas-e-anexos.pdf); (ii) pagamentos de emendas parlamentares estaduais a convênios, entidades, "
             f"investimentos e PPP, que são executados em um só ano e não deixam compromisso para os seguintes ({valor_txt(emendas)}); (iii) obras em sedes e na estrutura administrativa do próprio Estado e de outros Poderes ({valor_txt(sedes)}); "
             f"(iv) investimentos diretos do Estado cujo município não foi identificado, porque nem o orçamento nem o texto do contrato permitem saber a cidade ({valor_txt(sem_id)}); "
             f"(v) investimentos diretos que atendem a mais de um município, sem critério para ratear entre as cidades ({valor_txt(inter)}); "
-            f"e (vi) pagamentos a hospitais, entidades e empresas privadas que o orçamento não vincula a um município ({valor_txt(privados)}).")
+            f"e (vi) pagamentos a hospitais, entidades privadas e empresas, que não são recursos para a prefeitura ou que o orçamento não vincula a um município ({valor_txt(privados)}).")
 
 
 def libera_apos(itens, tipos, ano):
@@ -359,7 +357,7 @@ def pagina_indice(est, ms, paginas):
     t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0), ("TOPPADDING", (0, 0), (-1, -1), 2.2), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.2),
                            ("LINEBELOW", (0, 0), (-1, -1), 0.25, colors.HexColor("#BDBDBD"))]))
     h += [t, Spacer(1, 5 * mm), Paragraph("Clique em um município para ir à página. Na faixa de cada município, os links levam de volta ao índice, à tabela consolidada ou às notas sobre a página. "
-                                           "Os tipos de instrumento são identificados pelas letras A a G, explicadas na Tabela 1.", ST["nota"])]
+                                           "Os tipos de instrumento são identificados pelas letras A a F, explicadas na Tabela 1.", ST["nota"])]
     return h
 
 
@@ -381,10 +379,10 @@ def pagina_visao_geral(est, det):
                        mi(l["pago"]), "n/d" if l["a_liberar"] is None else mi(l["a_liberar"]), mi(apos[k]) if k in apos else "", str(l["municipios"])])
     sub_pago, sub_lib = sum(l["pago"] for l in disc), sum((l["a_liberar"] or 0) for l in disc)
     neg.append(len(linhas))
-    linhas.append([Paragraph(f"<b>Total do levantamento (A a G)</b>{sup(12)}", ST["celp"]), "", "", mi(sub_pago), mi(sub_lib), mi(sum(apos.values())), ""])
+    linhas.append([Paragraph(f"<b>Total do levantamento (A a F)</b>{sup(11)}", ST["celp"]), "", "", mi(sub_pago), mi(sub_lib), mi(sum(apos.values())), ""])
     larg = [72 * mm, 11 * mm, 21 * mm, 21 * mm, 21 * mm, 24 * mm, 12 * mm]
-    cab = ["Tipo de instrumento"] + [Paragraph(f"{esc(t)}{sup(n)}", ST["cabdp"]) for t, n in (("Qtd", 8), ("Pactuado", 8), (f"Pago em {ano}", 9), ("A liberar", 10),
-                                                                                              (f"Dos quais com vigência após {ano}", 10), ("Mun.", 11))]
+    cab = ["Tipo de instrumento"] + [Paragraph(f"{esc(t)}{sup(n)}", ST["cabdp"]) for t, n in (("Qtd", 7), ("Pactuado", 7), (f"Pago em {ano}", 8), ("A liberar", 9),
+                                                                                              (f"Dos quais com vigência após {ano}", 9), ("Mun.", 10))]
     tab = tabela(cab, linhas, larg, direita=(1, 2, 3, 4, 5, 6), negrito=neg, retrato=True, finas=True)
     h = [Paragraph("Transferências do Estado aos municípios capixabas", ST["titulo"]),
          Paragraph(f"Levantamento consolidado por tipo de instrumento · posição em {data_br(est)}", ST["sub"]), Spacer(1, 3 * mm)]
@@ -393,13 +391,13 @@ def pagina_visao_geral(est, det):
         f"Qtd: instrumentos vigentes ou a iniciar em {data_br(est)}. Pactuado: valor original do instrumento mais os aditivos de valor, dos instrumentos vigentes. Os dois só existem para os tipos A e B.",
         f"Pago: valor pago em {ano}, incluindo restos a pagar de anos anteriores pagos no ano.",
         f"A liberar: nos tipos A e B, é o saldo do pactuado ainda não pago, que pode ser pago também nos anos seguintes, até o fim da vigência; no tipo C, é o valor empenhado em {ano} e ainda não pago; "
-        f"nos tipos D, F e G, é o valor já empenhado em {ano} e ainda não pago, isto é, compromisso a desembolsar; a dotação sem empenho não conta, porque ao fim do ano não é compromisso; no tipo E, não há valor associado (n/d). "
+        f"nos tipos D e F, é o valor já empenhado em {ano} e ainda não pago, isto é, compromisso a desembolsar; a dotação sem empenho não conta, porque ao fim do ano não é compromisso; no tipo E, não há valor associado (n/d). "
         f"Dos quais com vigência após {ano}: parte do saldo dos tipos A e B que pertence a instrumentos que terminam depois de {ano} e, portanto, pode ser paga nos anos seguintes; é uma aproximação, pois o instrumento pode receber o saldo ainda em {ano}. "
         f"O orçamento de {ano + 1} (PLOA) não informa o município e, por isso, não há outra projeção por município para os anos seguintes (arquivo 00-notas-e-anexos.pdf).",
         "Mun.: número de municípios com valor no tipo.",
         esc(nota_fora(est)),
         f"Valores em R$ milhões, arredondados em duas casas: a soma das parcelas pode diferir do total por arredondamento.",
-        "Método: nos tipos A a C, o beneficiário é município se o Estado classificou o pagamento nas modalidades 40, 41 ou 42 do orçamento ou se o nome é de ente municipal; nos tipos D, F e G, o município é o que o orçamento informa; "
+        "Método: nos tipos A a C, o beneficiário é município se o Estado classificou o pagamento nas modalidades 40, 41 ou 42 do orçamento ou se o nome é de ente municipal; nos tipos D e F, o município é o que o orçamento informa; "
         "no tipo E, é o município citado pelo nome inteiro no contrato ou no histórico do pagamento (estimativa). Dados de convênios e pagamentos de 2021 em diante; os anteriores aparecem como n/d. Detalhes no arquivo 00-notas-e-anexos.pdf."]
     h += tabela_abnt(f"Recursos do Estado destinados aos municípios em {ano}, por tipo de instrumento (R$ milhões)", tab, FONTE_GERAL, notas, retrato=True)
     return h
@@ -416,23 +414,23 @@ def pagina_ranking(est, ms):
         linhas.append([Paragraph(nome, ST["cel"]),
                        str(c["conv"]["qtd"] or 0), mi(c["conv"]["pago"]), mi(c["conv"]["a_liberar"]),
                        str(c["aux"]["qtd"] or 0), mi(c["aux"]["pago"]), mi(c["aux"]["a_liberar"]),
-                       mi(c["rep"]["pago"]), mi(c["inv"]["pago"]), mi(c["inf"]["pago"]), mi((c["ent"]["pago"] or 0) + (c["ppp"]["pago"] or 0)),
+                       mi(c["rep"]["pago"]), mi(c["inv"]["pago"]), mi(c["inf"]["pago"]), mi(c["ppp"]["pago"]),
                        mi(total_disc(x, "pago")), mi(total_disc(x, "a_liberar"))])
 
     def soma(campo, ks):
         return sum((m["canais"][k][campo] or 0) for m in ms for k in ks)
     linhas.append(["Estado", str(int(soma("qtd", ["conv"]))), mi(soma("pago", ["conv"])), mi(soma("a_liberar", ["conv"])),
                    str(int(soma("qtd", ["aux"]))), mi(soma("pago", ["aux"])), mi(soma("a_liberar", ["aux"])),
-                   mi(soma("pago", ["rep"])), mi(soma("pago", ["inv"])), mi(soma("pago", ["inf"])), mi(soma("pago", ["ent", "ppp"])),
+                   mi(soma("pago", ["rep"])), mi(soma("pago", ["inv"])), mi(soma("pago", ["inf"])), mi(soma("pago", ["ppp"])),
                    mi(soma("pago", ORDEM_TIPOS_DISC)), mi(soma("a_liberar", ORDEM_TIPOS_DISC))])
     larg = [40 * mm, 10 * mm, 21 * mm, 21 * mm, 10 * mm, 19 * mm, 19 * mm, 21 * mm, 23 * mm, 21 * mm, 21 * mm, 25 * mm, 25 * mm]
     cab = ["Município", "Qtd", "Pago", "A liberar", "Qtd", "Pago", "A liberar", "Pago", "Pago", "Pago", "Pago", "Pago", "A liberar"]
     duplo = [("A. Convênio, acordo ou ajuste", 1, 3), ("B. Auxílio ou subvenção", 4, 6), ("C. Repasse sem convênio", 7, 7), ("D. Investimento direto", 8, 8),
-             ("E. Invest. pelo contrato", 9, 9), ("F e G. Entidades e PPP", 10, 10), ("Total (A a G)", 11, 12)]
+             ("E. Invest. pelo contrato", 9, 9), ("F. PPP", 10, 10), ("Total (A a F)", 11, 12)]
     tab = tabela(cab, linhas, larg, direita=tuple(range(1, 13)), negrito=(len(linhas) - 1,), duplo=duplo, finas=True, zebra=True)
     return tabela_abnt(f"Levantamento consolidado por município: valores pagos em {ano} e a liberar, por tipo de instrumento (R$ milhões)", tab, "Tabela 1 e suas fontes.", [
         "Os municípios estão em ordem alfabética. Clique no nome para ir ao resumo e ao detalhamento do município.",
-        "As letras e as colunas são as mesmas da Tabela 1, que explica cada tipo de instrumento (observações 1 a 7) e cada coluna (observações 8 a 11).",
+        "As letras e as colunas são as mesmas da Tabela 1, que explica cada tipo de instrumento (observações 1 a 6) e cada coluna (observações 7 a 10).",
         "Valores em R$ milhões, arredondados em duas casas; <0,01 indica valor positivo abaixo de R$ 5 mil. A soma das parcelas pode diferir do total por arredondamento. A última linha, Estado, é igual à Tabela 1."])
 
 
@@ -509,7 +507,7 @@ def _mapa(malha, valores, nomes, fmt, largura, altura, titulo, n_rotulos=9):
 
 
 def pagina_mapa(est, ms):
-    """Figura 1: dois mapas lado a lado, o valor pago em 2026 (tipos A a G) e o valor por habitante."""
+    """Figura 1: dois mapas lado a lado, o valor pago em 2026 (tipos A a F) e o valor por habitante."""
     malha, pop = _malha()
     nomes = {str(m["ibge"]): m["nome"] for m in ms}
     total = {str(m["ibge"]): total_disc(m, "pago") for m in ms}
@@ -517,14 +515,14 @@ def pagina_mapa(est, ms):
     fmt_mi = lambda v: f"{v / 1e6:,.1f}".replace(",", "X").replace(".", ",").replace("X", ".")
     fmt_pc = lambda v: f"{v:,.0f}".replace(",", ".")
     ano = est["ano"]
-    a = _mapa(malha, total, nomes, fmt_mi, 128 * mm, 156 * mm, f"Valor pago em {ano}, tipos A a G (R$ milhões)")
+    a = _mapa(malha, total, nomes, fmt_mi, 128 * mm, 156 * mm, f"Valor pago em {ano}, tipos A a F (R$ milhões)")
     b = _mapa(malha, per_capita, nomes, fmt_pc, 128 * mm, 156 * mm, f"Valor pago por habitante em {ano} (R$)")
     t = Table([[a, b]], colWidths=[133 * mm, 133 * mm])
     t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0), ("VALIGN", (0, 0), (-1, -1), "TOP")]))
     nota = [Paragraph(f"<b>Fonte:</b> {esc(FONTE_GERAL)} Malha municipal: IBGE. População: média de 2019 a 2026 (IBGE).", ST["nota"]),
-            Paragraph("<b>Observação 1:</b> As cores dividem os 78 municípios em cinco faixas com o mesmo número de municípios cada; os limites aparecem na legenda. Estão nomeados os maiores valores, quando cabem no mapa; os municípios da Grande Vitória são pequenos demais para o rótulo. Total dos tipos A a G, sem os repasses obrigatórios.", ST["nota"]),
+            Paragraph("<b>Observação 1:</b> As cores dividem os 78 municípios em cinco faixas com o mesmo número de municípios cada; os limites aparecem na legenda. Estão nomeados os maiores valores, quando cabem no mapa; os municípios da Grande Vitória são pequenos demais para o rótulo. Total dos tipos A a F, sem os repasses obrigatórios.", ST["nota"]),
             Paragraph("<b>Observação 2:</b> O valor total é muito influenciado por obras grandes de poucos municípios, e municípios pequenos com uma obra grande aparecem escuros no mapa por habitante. Os dois mapas se completam: o primeiro mostra onde o Estado mais gastou, o segundo, o peso por morador.", ST["nota"])]
-    return [Ancora("mapa", "Mapa do valor pago por município", 0), Paragraph(f"<b>Figura 1.</b> Valor pago pelo Estado em {ano} em cada município, tipos A a G", ST["tt"]), t] + nota
+    return [Ancora("mapa", "Mapa do valor pago por município", 0), Paragraph(f"<b>Figura 1.</b> Valor pago pelo Estado em {ano} em cada município, tipos A a F", ST["tt"]), t] + nota
 
 
 # ---------------------------------------------------------------- detalhamento de um município
@@ -546,7 +544,7 @@ SIGLAS_TXT = "DER-ES: Departamento de Edificações e de Rodovias; SEDURB: Sanea
 
 
 def secao_municipio(m, est, com_link):
-    """Faixa com o nome do município, detalhamento por instrumento numa só tabela (tipos A a G, convênios primeiro) e, no fim, o resumo por tipo."""
+    """Faixa com o nome do município, detalhamento por instrumento numa só tabela (tipos A a F, convênios primeiro) e, no fim, o resumo por tipo."""
     ano = est["ano"]
     canais, itens, ibge = m["canais"], m["detalhe"], m["ibge"]
     presentes = tipos_presentes(canais)
@@ -560,7 +558,7 @@ def secao_municipio(m, est, com_link):
     banda.spaceBefore = 9 * mm                                # quando o município começa no meio da página
     h = [Ancora(f"m_{ibge}", m["nome"], 1 if com_link else 0), banda, Paragraph("Detalhamento por instrumento", ST["subtit"])]
 
-    # detalhamento: uma tabela só, com os tipos na ordem A a G
+    # detalhamento: uma tabela só, com os tipos na ordem A a F
     apos = {k: libera_apos(itens, (k,), ano) for k in ("conv", "aux")}
     rows, grupos, spans = [], [], []
     for k in presentes:
@@ -587,7 +585,7 @@ def secao_municipio(m, est, com_link):
         return [rot(k), "" if c["qtd"] is None else str(c["qtd"]), "" if c["pactuado"] is None else mi(c["pactuado"]), mi(c["pago"]), mi(c["a_liberar"]), mi(apos[k]) if k in apos else ""]
     linhas = [lin(k) for k in presentes]
     neg = [len(linhas)]
-    linhas.append(["Total do levantamento (A a G)", "", "", mi(total_disc(m, "pago")), mi(total_disc(m, "a_liberar")), mi(sum(apos.values()))])
+    linhas.append(["Total do levantamento (A a F)", "", "", mi(total_disc(m, "pago")), mi(total_disc(m, "a_liberar")), mi(sum(apos.values()))])
     resumo = tabela(["Tipo de instrumento", "Qtd", "Pactuado", f"Pago em {ano}", "A liberar", f"Dos quais com vigência após {ano}"], linhas,
                     [72 * mm, 11 * mm, 21 * mm, 21 * mm, 21 * mm, 36 * mm], direita=(1, 2, 3, 4, 5), negrito=neg, retrato=True, finas=True)
     h += [Spacer(1, 4 * mm), KeepTogether([Paragraph(f"Resumo de {esc(m['nome'])}", ST["subtit"]), resumo])]
@@ -598,15 +596,15 @@ def secao_municipio(m, est, com_link):
 def notas_municipios(est, com_link=True):
     """As notas que valem para todas as páginas de município, reunidas numa página só; cada município aponta para ela."""
     ano = est["ano"]
-    tipos = "As letras A a G identificam os tipos de instrumento, e o que é cada tipo está explicado nas observações 1 a 7 da Tabela 1." if com_link else \
-        "As letras A a G identificam os tipos de instrumento, explicados nas notas ao final deste arquivo."
+    tipos = "As letras A a F identificam os tipos de instrumento, e o que é cada tipo está explicado nas observações 1 a 6 da Tabela 1." if com_link else \
+        "As letras A a F identificam os tipos de instrumento, explicados nas notas ao final deste arquivo."
     itens = [
         ("Tipos.", tipos + " O convênio vem primeiro, e os tipos aparecem sempre na mesma ordem. Dentro de cada tipo, as linhas vão do maior para o menor valor."),
         ("Convênios e auxílios (A e B).", "São os únicos com instrumento formal. Por isso só eles têm Início, Fim e Pactuado: o período de vigência, com aditivos de prazo, no formato dd/mm/aa, e o valor original mais aditivos de valor. "
          "Abaixo do título aparece o concedente, o órgão do Estado que firmou o instrumento. Nos demais tipos essas colunas não existem, e a descrição ocupa o espaço delas."),
-        ("Demais tipos (C a G).", "Abaixo de cada título aparecem o órgão ou fundo do Estado que paga (Pago por), a empresa ou entidade, o contrato e os processos do e-Docs, o sistema de processos do Estado, "
+        ("Demais tipos (C a F).", "Abaixo de cada título aparecem o órgão ou fundo do Estado que paga (Pago por), a empresa ou entidade, o contrato e os processos do e-Docs, o sistema de processos do Estado, "
          "até quatro, para consulta. Quando o mesmo contratado atende mais de uma obra e o texto não diz qual é a do município, a linha mostra o contratado e os contratos. "
-         "Pagamentos de valor pequeno foram reunidos numa linha, e desapropriações e indenizações a pessoas físicas aparecem juntas, sem o nome do proprietário. Os tipos D a G são localizados no município pelo orçamento ou pelo contrato e não são repasses ao município."),
+         "Pagamentos de valor pequeno foram reunidos numa linha, e desapropriações e indenizações a pessoas físicas aparecem juntas, sem o nome do proprietário. Os tipos D a F são localizados no município pelo orçamento ou pelo contrato e não são repasses ao município."),
         ("Pago, a liberar e vigência.", f"Pago é o valor pago em {ano}, com restos a pagar de anos anteriores pagos no ano. A liberar, nos tipos A e B, é o saldo do pactuado ainda não pago, que pode ser pago também nos anos seguintes, até o fim da vigência; "
          f"nos demais tipos, é o valor já empenhado em {ano} e ainda não pago. Dos quais com vigência após {ano}: parte do saldo de A e B em instrumentos que terminam depois de {ano}, uma aproximação."),
         ("Abreviações e expressões.", "n/d: sem informação, por exemplo instrumento anterior a 2021 sem pagamento nos dados abertos, saldo não rastreável ou, no tipo E, sem valor a liberar. "
@@ -630,8 +628,8 @@ def observacoes(est, com_tipos=False):
     notas = [
         ("Finalidade.", f"Este levantamento reúne os recursos que o Estado do Espírito Santo destinou, em {ano}, a cada um dos 78 municípios capixabas de forma discricionária, isto é, por decisão própria do Estado, para subsidiar o diálogo com os gestores municipais. "
          f"Os valores referem-se à posição de {data_br(est)}."),
-        ("Escopo.", "Integram o levantamento, nos tipos A a G: (i) os instrumentos de transferência celebrados com entes municipais, a saber, convênios, acordos, ajustes, auxílios e subvenções; (ii) os repasses a município sem instrumento formal, "
-         "classificados como discricionários; e (iii) as despesas do Estado localizadas no território do município, a saber, investimentos diretos, contratos de parceria público-privada e apoio a entidades privadas sem fins lucrativos. "
+        ("Escopo.", "Integram o levantamento, nos tipos A a F: (i) os instrumentos de transferência celebrados com entes municipais, a saber, convênios, acordos, ajustes, auxílios e subvenções; (ii) os repasses a município sem instrumento formal, "
+         "classificados como discricionários; e (iii) as despesas do Estado localizadas no território do município, a saber, investimentos diretos e contratos de parceria público-privada. O apoio a entidades privadas, embora seja informação útil, não é recurso para a prefeitura e ficou de fora. "
          "Os repasses obrigatórios, feitos por força de lei, de critério legal ou de contrato, e as demais despesas do orçamento estadual não compõem o total; a Tabela 1 explica o que ficou de fora e por quê."),
         ("Fontes e coleta.", "Os dados são públicos e foram obtidos do Portal de Dados Abertos do Governo do Estado do Espírito Santo: cadastro de convênios do SIGEFES, com aditivos e pagamentos por instrumento; execução da despesa; orçamento da despesa de "
          f"{ano}; e contratos e empenhos do SIGA. O SIGA registra contratos de aquisição, não transferências a municípios; é usado apenas para identificar o objeto das obras. A coleta é reprodutível por rotina própria, e o total apurado é conciliado com o orçamento estadual pago."),

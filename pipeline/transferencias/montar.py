@@ -438,7 +438,7 @@ def localizados(o):
     cat = pd.Series(None, index=x.index, dtype=object)
     cat[(x.CodigoModalidade == "90") & (x.CodigoGrupoDespesa == "4")] = "investimento"
     cat[x.CodigoModalidade == "67"] = "ppp"
-    cat[(x.CodigoModalidade == "50") & ~x.Acao.str.contains(CONTRATUAL_50)] = "entidades"
+    cat[(x.CodigoModalidade == "50") & ~x.Acao.str.contains(CONTRATUAL_50)] = None     # apoio a entidades privadas não é recurso para a prefeitura: fora do levantamento
     cat[cat.notna() & mascara_emenda(x)] = None                                    # emenda parlamentar: executada em um só ano
     cat[(cat == "investimento") & mascara_estrutura(x)] = None                     # sede e estrutura administrativa do Estado
     x["categoria"] = cat
@@ -686,6 +686,7 @@ def tira_prefixos_pagamento(t):
     t = re.sub(r"^[^A-Za-zÀ-ú0-9]+", "", " ".join(str(t).split()))
     t = re.sub(r"^liquidado nesta data[^.]*\.\s*", "", t, flags=re.I)                       # frase padrão de fechamento do período contábil
     t = re.sub(r"^nl\s*(complement\w*|parcial)?\.?\s*", "", t, flags=re.I)                 # "NL Complementar." (nota de lançamento)
+    t = re.sub(r"^(pagamento|empenho|liquida[cç][aã]o)\s+referente\s+(a|à|ao|aos|às)\s+(?=aquisi|desapropria|obra|constru|reforma)", "", t, flags=re.I)
     t = re.sub(r"^empenho(\s+de)?(\s+\d{4})?\s*[-–:]?\s*(?=empresa|despesa|contrata)", "", t, flags=re.I)
     t = re.sub(r"^empenho\s+(destinado\s+)?(para|ao)\s+(cobrir\s+)?(a\s+)?(despesas?\s+(no exerc[ií]cio de \d{4}\s+)?(com\s+)?)?(a\s+)?", "", t, flags=re.I)
     t = re.sub(r"^cobrir\s+(a\s+)?despesas?\s+(com\s+)?(a\s+)?", "", t, flags=re.I)
@@ -707,7 +708,7 @@ def titulo_do_historico(historico):
     return t if len(t) >= 25 else ""
 
 
-PAGAMENTO_NO_INICIO = re.compile(r"(?:[A-Za-z0-9]{1,6}\s*[-–]\s+)?(?:liquida|pagto|encaminha|cancelamento|anula[cç][aã]o|ateste|nl\.|despesas? com contrata|empenho destinado|2026OB|2026NE)", re.I)
+PAGAMENTO_NO_INICIO = re.compile(r"(?:[A-Za-z0-9]{1,6}\s*[-–]\s+)?(?:despesas?\s+(?:irrf|iss|inss)|irrf|dua\b|dam\b|liquida|pagto|encaminha|cancelamento|anula[cç][aã]o|ateste|nl\.|despesas? com contrata|empenho destinado|2026OB|2026NE)", re.I)
 
 
 def texto_de_pagamento(t):
@@ -715,20 +716,42 @@ def texto_de_pagamento(t):
     return bool(PAGAMENTO_NO_INICIO.match(" ".join(str(t).split()))) or bool(re.search(r"\bCNPJ\b|\bNFS?-?e\b|Peça #\d+", str(t), re.I))
 
 
+_CTR_OBJ = {}
+
+
+def contratos_siga():
+    """Objeto dos contratos do SIGA por (número do contrato, CNPJ do fornecedor): serve quando o empenho não casa com o contrato mas o histórico cita o número."""
+    if not _CTR_OBJ:
+        con = pd.concat([c.ler(f) for f in sorted(glob.glob(C + "siga-contratos-*.csv"))])
+        con = con[con.Objeto.str.strip().ne("")]
+
+        def nm(t):
+            m = re.search(r"(\d{1,6})[/.-](\d{4})\s*$", str(t).strip()) or re.search(r"(\d{1,6})[/.-](\d{4})", str(t))
+            return f"{int(m.group(1))}-{m.group(2)}" if m else ""
+        for k, o in zip(con.NumeroDocumento.map(nm) + "|" + con.CnpjFornecedor.map(_digitos), con.Objeto):
+            if not k.startswith("|") and k not in _CTR_OBJ:
+                _CTR_OBJ[k] = o
+        _CTR_OBJ["_"] = ""
+    return _CTR_OBJ
+
+
 def _titulo_iniciativa(ed, objeto_siga, acao, historicos=()):
     """Objeto da iniciativa: descrição do processo no e-Docs, senão objeto do contrato no SIGA, senão a descrição no histórico dos pagamentos,
     senão o nome da ação do orçamento."""
+    desap = [t for t in (titulo_do_historico(h) for h in historicos) if t and re.search(r"desapropria", t, re.I) and not texto_de_pagamento(t)]
+    if desap:                                                  # aquisição por desapropriação: o histórico diz o que foi adquirido, melhor que o resumo do processo
+        return limpa_objeto(collections.Counter(desap).most_common(1)[0][0], 300), "histórico"
     if ed and not ed.get("naoEncontrado"):
         t = objeto_do_resumo(ed.get("resumo", ""))
         if t and not texto_de_pagamento(t):
-            return limpa_objeto(t, 210), "e-Docs"
+            return limpa_objeto(t, 300), "e-Docs"
     objeto_siga = tira_prefixos_pagamento(objeto_siga) if objeto_siga else objeto_siga
     if objeto_siga and not texto_de_pagamento(objeto_siga):
-        return limpa_objeto(objeto_siga, 210), "SIGA"
+        return limpa_objeto(objeto_siga, 300), "SIGA"
     cand = collections.Counter(t for t in (titulo_do_historico(h) for h in historicos) if t and not texto_de_pagamento(t))
     if cand:
         melhor = max(cand.items(), key=lambda kv: (kv[1], len(kv[0])))[0]
-        return limpa_objeto(melhor, 210), "histórico"
+        return limpa_objeto(melhor, 300), "histórico"
     a = re.sub(r"^PPA DE RAP - ", "", acao.strip())
     return (titulo(a) if a.isupper() else a), "orçamento"
 
@@ -760,7 +783,11 @@ def construir_itens(df, ne2obj):
     df["chave"] = [p or (f"proc{cp}" if str(cp).strip() else f"{a}|{f}") for p, cp, a, f in zip(df.prot, df.CodigoProcesso, df.Acao, df.Favorecido)]
     for (mun, ch), g in df.groupby(["municipio", "chave"]):
         r = g.iloc[0]
-        tit, fonte = _titulo_iniciativa(ed.get(r.prot) if r.prot else None, r.objeto, r.Acao, g.HistoricoDocumento.unique()[:40])
+        ctr0 = next((m.group(1) for m in (CONTRATO_NUM.search(h) for h in g.HistoricoDocumento) if m), "")
+        obj0 = next((o for o in g.objeto if o), "")
+        if not obj0 and ctr0 and len(re.findall(r"\d+", ctr0)) == 2:                  # empenho sem contrato no SIGA: tenta pelo número do contrato e o CNPJ
+            obj0 = contratos_siga().get(f"{_ctr_norm(ctr0)}|{_digitos(r.CpfCnpjNis)}", "")
+        tit, fonte = _titulo_iniciativa(ed.get(r.prot) if r.prot else None, obj0, r.Acao, g.HistoricoDocumento.unique()[:40])
         fav = re.sub(r"\s+", " ", str(r.Favorecido)).strip()
         fav = "Pessoa física" if str(r.get("TipoFavorecido", "")) == "1" else corta(titulo(fav) if fav.isupper() else fav, 60)
         if fav == "Pessoa física":                                       # desapropriações e indenizações: sem nome do proprietário, e numa só iniciativa
@@ -800,7 +827,6 @@ TIPOS = [
     ("rep", "Repasse a município sem convênio: apoio e programas", "disc"),
     ("inv", "Investimento direto do Estado no município", "disc"),
     ("inf", "Investimento direto localizado pelo objeto do contrato (inferido)", "disc"),
-    ("ent", "Apoio a entidades privadas no município", "disc"),
     ("ppp", "Contrato de PPP no município", "disc"),
     ("reg", "Repasses regulares e vinculados (fora do total)", "reg"),
 ]
@@ -869,7 +895,7 @@ def enxuga_itens(itens, minimo=100000.0):
         vigente = it.get("situacao") in ("Vigente", "A iniciar")
         if not any(v) and not vigente:
             continue
-        if it["tipo"] in ("rep", "inv", "inf", "ent", "ppp") and 0 < (v[1] + v[2]) < minimo:
+        if it["tipo"] in ("rep", "inv", "inf", "ppp") and 0 < (v[1] + v[2]) < minimo:
             pequenos.setdefault(it["tipo"], []).append(it)
             continue
         out.append(it)
@@ -948,7 +974,7 @@ def canais_e_detalhe(nome, mm, inst, rg, loc_mun, inferidos=(), inv_ini=()):
     for it in loc_mun["itens"]:
         if inv_loc and inv_ini and it["categoria"] == "investimento":
             continue
-        k = {"investimento": "inv", "entidades": "ent", "ppp": "ppp"}[it["categoria"]]
+        k = {"investimento": "inv", "ppp": "ppp"}[it["categoria"]]
         canais[k]["pago"] += it["pago"] or 0.0
         canais[k]["a_liberar"] += it["a_liberar"] or 0.0
         tit_ = it.get("titulo") or it["acao"]
@@ -1019,11 +1045,12 @@ def visao_geral(resumo_canais, o_todas, canais_a, canais_b_total):
     em_escopo = mod.isin(["40", "41", "42"])
     emenda, estr = mascara_emenda(o), mascara_estrutura(o)
     cand_inv, cand_ppp, cand_ent = (mod == "90") & (gnd == "4") & loc, (mod == "67") & loc, (mod == "50") & ~hosp & loc
-    d_inv, d_ppp, d_ent = cand_inv & ~emenda & ~estr, cand_ppp & ~emenda, cand_ent & ~emenda
+    d_inv, d_ppp, d_ent = cand_inv & ~emenda & ~estr, cand_ppp & ~emenda, pd.Series(False, index=o.index)
     resto = ~(em_escopo | d_inv | d_ppp | d_ent)
     regras = [
         ("Investimentos, PPP e apoio a entidades pagos com emendas parlamentares, localizados em município", (cand_inv | cand_ppp | cand_ent) & emenda),
         ("Investimentos em sedes e estrutura administrativa do Estado e de outros Poderes, localizados em município", cand_inv & estr & ~emenda),
+        ("Apoio a entidades privadas sem fins lucrativos, localizado em município (modalidade 50)", cand_ent & ~emenda),
         ("Aplicação direta de custeio, pessoal, dívida e demais despesas do Estado (modalidade 90, exceto investimentos localizados)", (mod == "90") & ~((gnd == "4") & loc) & ~((gnd == "4") & ~loc)),
         ("Investimentos diretos que o orçamento não localiza em município (modalidade 90, grupo 4)", (mod == "90") & (gnd == "4") & ~loc),
         ("Entidades privadas: manutenção da rede hospitalar e contratos de saúde (modalidade 50)", (mod == "50") & hosp),
@@ -1062,7 +1089,7 @@ def visao_geral(resumo_canais, o_todas, canais_a, canais_b_total):
     soma_fora = sum(x["pago"] for x in fora)
     pago_mod = float(o[em_escopo].DespesaPaga.sum())
     dentro = sum(l["pago"] for l in linhas)
-    pago_inv_ent_ppp = sum(l["pago"] for l in linhas if l["tipo"] in ("inv", "ent", "ppp"))
+    pago_inv_ent_ppp = sum(l["pago"] for l in linhas if l["tipo"] in ("inv", "ppp"))
     # diferença: o que o orçamento paga nas modalidades 40, 41 e 42 contra convênios (cadastro) mais repasses (despesa)
     dif = r2(pago_mod - sum(l["pago"] for l in linhas if l["tipo"] in ("conv", "aux", "rep", "reg")) - ex_conv)
     total = r2(float(o.DespesaPaga.sum()))
@@ -1142,8 +1169,9 @@ def corta(texto, n):
     return t[:n].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
 
 
-def limpa_objeto(txt, limite=240):
+def limpa_objeto(txt, limite=320):
     t = re.sub(r"\s+", " ", str(txt)).replace(" ? ", " – ").strip()
+    t = re.sub(r"\s*\|\s*(VIG[ÊE]NCIA|VALOR|PRAZO|PROCESSO|PRO\b|PROPOSTA|CONTRATO N).*$", "", t, flags=re.I)         # rodapé do objeto no SIGA: "| Vigência: ... | Valor global ..."
     t = re.sub(r"\?([^?]{2,90}?)\?", r"“\1”", t)    # a origem trocou as aspas por ?
     t = re.sub(r"\.?\s+Data d(o Registro.*)?$", "", t)         # sufixo do cadastro, às vezes cortado na origem
     t = re.sub(r"\s?\?(?=[A-Za-zÀ-ÿ])", " ", t).replace("?", "").strip()   # aspa aberta sem par, perdida na origem

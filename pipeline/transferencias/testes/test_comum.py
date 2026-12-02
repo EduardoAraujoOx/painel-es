@@ -157,15 +157,15 @@ class ObjetoDoResumo(unittest.TestCase):
 
 class ItensDoDetalhe(unittest.TestCase):
     def test_enxuga_remove_zerados_e_junta_pequenos(self):
-        itens = [{"tipo": "ent", "titulo": "A", "pago": 0.0, "a_liberar": 0.0}, {"tipo": "ent", "titulo": "B", "pago": 10.0, "a_liberar": 5.0},
-                 {"tipo": "ent", "titulo": "C", "pago": 0.0, "a_liberar": 2.5}, {"tipo": "ent", "titulo": "D", "pago": 500000.0, "a_liberar": 0.0},
+        itens = [{"tipo": "inv", "titulo": "A", "pago": 0.0, "a_liberar": 0.0}, {"tipo": "inv", "titulo": "B", "pago": 10.0, "a_liberar": 5.0},
+                 {"tipo": "inv", "titulo": "C", "pago": 0.0, "a_liberar": 2.5}, {"tipo": "inv", "titulo": "D", "pago": 500000.0, "a_liberar": 0.0},
                  {"tipo": "conv", "titulo": "E", "situacao": "Vigente", "pactuado": 100.0, "pago": 0.0, "a_liberar": None},
                  {"tipo": "conv", "titulo": "F", "situacao": "Vigência encerrada", "pactuado": None, "pago": 0.0, "a_liberar": None}]
         r = M.enxuga_itens(itens)
         self.assertEqual({i["titulo"] for i in r if i["tipo"] == "conv"}, {"E"})
-        self.assertEqual(len([i for i in r if i["tipo"] == "ent"]), 2)
-        self.assertAlmostEqual(sum(i["pago"] for i in r if i["tipo"] == "ent"), 500010.0)
-        self.assertAlmostEqual(sum(i["a_liberar"] for i in r if i["tipo"] == "ent"), 7.5)
+        self.assertEqual(len([i for i in r if i["tipo"] == "inv"]), 2)
+        self.assertAlmostEqual(sum(i["pago"] for i in r if i["tipo"] == "inv"), 500010.0)
+        self.assertAlmostEqual(sum(i["a_liberar"] for i in r if i["tipo"] == "inv"), 7.5)
 
     def test_processos_citados_um_a_um(self):
         self.assertEqual(M._rotulo_processos(["2026-B", "2026-A"]), "processos e-Docs 2026-A, 2026-B")
@@ -234,6 +234,12 @@ class FechamentoFinal(unittest.TestCase):
         self.assertEqual(M.corta("curto", 30), "curto")
         self.assertEqual(M.titulo("CONTEK ENGENHARIA S/A"), "Contek Engenharia S/A")
         self.assertEqual(M.titulo("BARRAGEM DE FUNDÃO - MARIANA/MG"), "Barragem de Fundão - Mariana/MG")
+
+
+    def test_imposto_retido_nao_vira_titulo(self):
+        self.assertTrue(M.texto_de_pagamento("Despesa Iss/Dam Relativa a"))
+        self.assertTrue(M.texto_de_pagamento("Despesa Irrf/Dua Relativa a"))
+        self.assertEqual(M.limpa_objeto("Implantação do Corredor Metropolitano Sul - CMS. | Vigência: 22/05/2025 a 22/11/2027. | Valor Global"), "Implantação do Corredor Metropolitano Sul - CMS")
 
 
 if __name__ == "__main__":

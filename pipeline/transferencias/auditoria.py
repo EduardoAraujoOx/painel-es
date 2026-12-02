@@ -45,7 +45,7 @@ def main():
             erros.append(f"visão geral, tipo {k}: quantidade difere")
     # 3 investimento localizado e inferido contra as fontes
     loc = est["localizados"]["por_categoria"]
-    for tipo, cat in (("inv", "investimento"), ("ent", "entidades"), ("ppp", "ppp")):
+    for tipo, cat in (("inv", "investimento"), ("ppp", "ppp")):
         soma = sum((m["canais"][tipo]["pago"] or 0) for m in ms)
         if abs(soma - loc[cat]["pago"]) > TOL:
             erros.append(f"tipo {tipo}: {soma:,.2f} nos municípios contra {loc[cat]['pago']:,.2f} no orçamento localizado")
