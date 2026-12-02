@@ -242,5 +242,15 @@ class FechamentoFinal(unittest.TestCase):
         self.assertEqual(M.limpa_objeto("Implantação do Corredor Metropolitano Sul - CMS. | Vigência: 22/05/2025 a 22/11/2027. | Valor Global"), "Implantação do Corredor Metropolitano Sul - CMS")
 
 
+    def test_radar_2027_compara_loa_inicial_com_ploa(self):
+        import pandas as pd
+        o = pd.DataFrame({"UnidadeOrcamentaria": ["42101", "42101"], "CodigoAcao": ["2014", "2014"], "CodigoModalidade": ["42", "42"], "CodigoGrupoDespesa": ["3", "3"], "Acao": ["COOPERAÇÃO ESTADO/MUNICÍPIOS NA IMPLEMENTAÇÃO DE POLÍTICAS DE EDUCAÇÃO"] * 2,
+                          "NomeUnidadeOrcamentaria": ["FUNDO X"] * 2, "UnidadeGestora": ["FUNDO X"] * 2, "DotacaoInicial": [60e6, 15e6], "DespesaPaga": [100e6, 30e6], "Emenda": ["", ""]})
+        r = M.radar_2027(o)
+        self.assertEqual(r["total_transferencias"]["loa_2026"], 75e6)
+        self.assertAlmostEqual(r["linhas"][0]["loa_2026"], 75e6)
+        self.assertTrue(r["linhas"][0]["ploa_2027"] > 0)
+
+
 if __name__ == "__main__":
     unittest.main()

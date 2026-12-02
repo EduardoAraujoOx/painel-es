@@ -363,10 +363,40 @@ def grupo_do_concedente(nome):
 GRUPO_DEMAIS = "Demais unidades (esporte, turismo, cultura, agricultura, meio ambiente e outras)"
 
 
+def radar_2027(o_todas, n_transf=6, n_inv=8):
+    """Ações que mais pagaram nos municípios em 2026 (repasses discricionários e investimento direto), com a LOA inicial de 2026 e a PLOA de 2027.
+    A PLOA não localiza município, então o radar é do Estado; compara-se dotação inicial com inicial, porque a de 2026 cresce com créditos ao longo do ano."""
+    p = json.load(open(os.path.join(c.AQUI, "ploa2027-transferencias.json"), encoding="utf-8"))
+    pl = pd.DataFrame(p["linhas"], columns=p["colunas"])
+    o = o_todas.copy()
+    for k in ("DotacaoInicial", "DespesaPaga"):
+        if not pd.api.types.is_numeric_dtype(o[k]):
+            o[k] = c.numero(o[k])
+    o["uo"], o["ac"], o["mod"] = o.UnidadeOrcamentaria.astype(str).str.zfill(5), o.CodigoAcao.astype(str).str.zfill(4), o.CodigoModalidade.astype(str)
+    transf = o[o["mod"].isin(["40", "41", "42"])]
+    inv = o[(o["mod"] == "90") & (o.CodigoGrupoDespesa.astype(str) == "4") & ~mascara_estrutura(o) & ~mascara_emenda(o)]
+
+    def bloco(df, mods, tipo, n, filtro=None):
+        g = df.groupby(["uo", "ac"]).agg(pago=("DespesaPaga", "sum"), loa=("DotacaoInicial", "sum"), acao=("Acao", "first"), unidade=("NomeUnidadeOrcamentaria", "first")).reset_index()
+        if filtro is not None:
+            g = g[g.acao.map(filtro)]
+        g = g.sort_values("pago", ascending=False).head(n)
+        out = []
+        for r in g.itertuples():
+            ploa = pl[(pl.uo == r.uo) & (pl.acao == r.ac) & pl.modalidade.isin(mods)].valor.sum()
+            out.append({"tipo": tipo, "acao": titulo(r.acao) if r.acao.isupper() else r.acao, "unidade": ug_curta(r.unidade), "pago": r2(float(r.pago)),
+                        "loa_2026": r2(float(r.loa)), "ploa_2027": r2(float(ploa))})
+        return out
+    linhas = bloco(transf, ["40", "41", "42"], "C", n_transf, lambda a: natureza_acao(a)[0] == "disc") + bloco(inv, ["90"], "D", n_inv)
+    tot = lambda df, mods: {"pago": r2(float(df.DespesaPaga.sum())), "loa_2026": r2(float(df.DotacaoInicial.sum())), "ploa_2027": r2(float(pl[pl.modalidade.isin(mods)].valor.sum()))}
+    return {"linhas": linhas, "total_transferencias": tot(transf, ["40", "41", "42"]), "total_investimento_direto": tot(o[(o["mod"] == "90") & (o.CodigoGrupoDespesa.astype(str) == "4")], ["90"])}
+
+
 def perspectivas(o26, saldo_total, vig):
     """PLOA 2027 contra a LOA 2026 nas modalidades 40, 41 e 42, por ação e por grupo de unidade orçamentária."""
     p = json.load(open(os.path.join(c.AQUI, "ploa2027-transferencias.json"), encoding="utf-8"))
     pl = pd.DataFrame(p["linhas"], columns=p["colunas"])
+    pl = pl[pl.modalidade.isin(["40", "41", "42"])]                      # o arquivo também traz o investimento direto (modalidade 90), usado no radar
     o = o26.assign(uo=o26.UnidadeOrcamentaria.str.zfill(5), acaoc=o26.CodigoAcao.str.zfill(4))
     b = o.groupby(["uo", "acaoc"]).agg(loa_inicial=("DotacaoInicial", "sum"), loa_atualizada=("DotacaoAtualizada", "sum"),
                                        empenhado=("DespesaEmpenhada", "sum"), acao=("Acao", "first"), unidade=("NomeUnidadeOrcamentaria", "first"))
@@ -1247,7 +1277,16 @@ def emp_nao_pago_convenios(d):
     return g.groupby("cod").a.sum().to_dict()
 
 
+POPULACAO = {}
+
+
+def carrega_populacao():
+    """População média de 2019 a 2026 (IBGE), copiada do site-eduardo para `populacao-es.json`."""
+    POPULACAO.update(json.load(open(os.path.join(c.AQUI, "populacao-es.json"), encoding="utf-8"))["pop_media"])
+
+
 def principal():
+    carrega_populacao()
     cv, ex = montar_convenios()
     d = carregar_despesas(cv)
     reg = montar_regulares(d)
@@ -1321,7 +1360,8 @@ def principal():
         todos_canais.append(canais)
         det = {"ibge": info["ibge"], "nome": nome, "micro": info["micro"], "meso": info["meso"], "convenios": a, "instrumentos": inst, "canais": canais, "detalhe": detalhe,
                "regulares": b, "constitucionais": {"total": r2(cc.total) if cc is not None else None, "ate_mes": int(cc.mes) if cc is not None else None},
-               "tce": c_tce, "dotacao_nao_empenhada": r2(livre.get(nome, 0.0)), "localizados": localizados_do_municipio(loc, nome)}
+               "tce": c_tce, "dotacao_nao_empenhada": r2(livre.get(nome, 0.0)), "localizados": localizados_do_municipio(loc, nome),
+               "contexto": {"rcl": r2(rcl[nome]["rcl"]) if nome in rcl else None, "rcl_ate_mes": int(rcl[nome]["mes"]) if nome in rcl else None, "populacao": POPULACAO.get(str(info["ibge"]))}}
         json.dump(det, open(os.path.join(SAIDA, "m", f"{info['ibge']}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         resumo.append({"ibge": info["ibge"], "nome": nome, "micro": info["micro"], "canais": canais, **{k: v for k, v in a.items() if not isinstance(v, (list, dict))},
                        "saldo_por_termino": a["saldo_por_termino"], "emenda_pactuado_vigentes": a["emenda_pactuado_vigentes"], "b_pago": b["pago"], "b_pago_rap": b["pago_rap"], "b_empenhado": b["empenhado"],
@@ -1353,6 +1393,7 @@ def principal():
     estado["classificacao_acoes"] = classificacao_acoes(reg)
     estado["escopo"] = escopo_modalidades(o_todas, d)
     estado["localizados"] = {"por_categoria": loc_est, "nao_localizado_pago": loc_fora, "categorias": CATEGORIAS_D}
+    estado["radar_2027"] = radar_2027(o_todas)
     estado["perspectivas"] = perspectivas(o26, estado["totais"]["saldo_a_liberar"], m[m.situacao.isin(["Vigente", "A iniciar"])])
     estado["saldo_por_termino"] = {k: r2(sum((x["saldo_por_termino"][k] or 0) for x in resumo)) for k in resumo[0]["saldo_por_termino"]}
     estado["tce_ate_mes"] = next(iter(tce.values()))["ate_mes"]

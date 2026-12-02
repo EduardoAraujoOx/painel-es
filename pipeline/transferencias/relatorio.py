@@ -352,7 +352,7 @@ def pagina_indice(est, ms, paginas):
                             ("TOPPADDING", (0, 0), (-1, -1), 1.6), ("BOTTOMPADDING", (0, 0), (-1, -1), 1.6), ("LINEBELOW", (0, 0), (-1, -1), 0.25, colors.HexColor("#E0E0E0"))]))
     h += [tm, Paragraph("Outras visões, nas últimas páginas", ST["indh"])]
     outras = [("notas_municipios", "Notas sobre as páginas dos municípios"), ("visao", "Visão geral por tipo de instrumento (Tabela 1)"), ("ranking", "Levantamento consolidado por município (Tabela 2)"),
-              ("mapa", "Mapa do valor pago por município (Figura 1)")]
+              ("mapa", "Mapa do valor pago por município (Figura 1)"), ("radar", "Perspectiva para 2027 (Tabela 3)")]
     t = Table([[link(c, x), Paragraph(pag(c), ST["indd"])] for c, x in outras], colWidths=[165 * mm, 17 * mm])
     t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0), ("TOPPADDING", (0, 0), (-1, -1), 2.2), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.2),
                            ("LINEBELOW", (0, 0), (-1, -1), 0.25, colors.HexColor("#BDBDBD"))]))
@@ -525,6 +525,35 @@ def pagina_mapa(est, ms):
     return [Ancora("mapa", "Mapa do valor pago por município", 0), Paragraph(f"<b>Figura 1.</b> Valor pago pelo Estado em {ano} em cada município, tipos A a F", ST["tt"]), t] + nota
 
 
+# ---------------------------------------------------------------- perspectiva para o ano seguinte (Estado)
+def pagina_radar(est):
+    ano, prox, rd = est["ano"], est["ano"] + 1, est["radar_2027"]
+
+    def variacao(loa, ploa):
+        return "n/d" if loa < 1e6 else f"{100 * (ploa / loa - 1):+.0f}%"
+
+    def bi(v):
+        return f"{v / 1e9:.2f}".replace(".", ",")
+
+    linhas = []
+    for l in rd["linhas"]:
+        linhas.append([l["tipo"], Paragraph(f"{esc(l['acao'])}<br/><font size=\"6.8\" color=\"#555555\">{esc(l['unidade'])}</font>", ST["celp"]), mi(l["pago"]), mi(l["loa_2026"]),
+                       mi(l["ploa_2027"]) if l["ploa_2027"] else "sem dotação", variacao(l["loa_2026"], l["ploa_2027"])])
+    t, d = rd["total_transferencias"], rd["total_investimento_direto"]
+    linhas.append(["", "Repasses a municípios, total das modalidades 40, 41 e 42", mi(t["pago"]), mi(t["loa_2026"]), mi(t["ploa_2027"]), variacao(t["loa_2026"], t["ploa_2027"])])
+    linhas.append(["", "Investimento direto do Estado, total da modalidade 90, grupo 4", mi(d["pago"]), mi(d["loa_2026"]), mi(d["ploa_2027"]), variacao(d["loa_2026"], d["ploa_2027"])])
+    tab = tabela(["Tipo", "Ação orçamentária", f"Pago em {ano}", f"LOA {ano}, dotação inicial", f"PLOA {prox}", f"Variação {prox} sobre {ano}"], linhas, [12 * mm, 84 * mm, 21 * mm, 24 * mm, 20 * mm, 21 * mm],
+                 direita=(2, 3, 4, 5), negrito=(len(linhas) - 2, len(linhas) - 1), retrato=True, finas=True)
+    return [Ancora("radar", f"Perspectiva para {prox}", 0)] + tabela_abnt(
+        f"Perspectiva para {prox}: ações que mais pagaram nos municípios em {ano} e a proposta orçamentária do ano seguinte (R$ milhões)", tab,
+        "Orçamento da despesa 2026 (SIGEFES) e PLOA 2027, PL 525/2026 (Assembleia Legislativa), dados de 25/09/2026. Elaboração própria.", [
+            f"O que é: a PLOA é a proposta que o Governo enviou à Assembleia, não a lei aprovada. Ela não informa o município, por isso esta tabela mostra o rumo do Estado e não quanto cada prefeitura vai receber. "
+            f"Os tipos C e D são os mesmos do levantamento: repasses sem convênio e investimento direto.",
+            f"Como comparar: a dotação inicial de {ano} cresce ao longo do ano com créditos adicionais. Em {ano}, os repasses a municípios começaram com R$ {bi(t['loa_2026'])} bilhão e chegaram a R$ {bi(t['pago'])} bilhão pagos. "
+            f"Por isso a proposta de {prox} deve ser lida contra a dotação inicial, e o valor final costuma ser maior que a proposta.",
+            f"Sem dotação: a ação não tem valor na proposta de {prox} sob a mesma unidade e o mesmo código; pode ter terminado ou mudado de código. As ações são identificadas pelo nome que tinham em {ano}. Variações muito grandes, para mais ou para menos, costumam refletir obra concluída, ação recodificada ou mudança de unidade, e não mudança de política; confirmar na LOA depois de aprovada."], retrato=True)
+
+
 # ---------------------------------------------------------------- detalhamento de um município
 def _desc_item(i, rotulo_origem):
     desc = esc(i["titulo"])
@@ -543,6 +572,22 @@ def _ordenados(itens, k):
 SIGLAS_TXT = "DER-ES: Departamento de Edificações e de Rodovias; SEDURB: Saneamento, Habitação e Desenvolvimento Urbano; SEAG: Agricultura; SESPORT: Esportes e Lazer."
 
 
+CONTEXTO = {}                        # ibge -> (R$ por habitante, posição entre os 78, % da receita corrente líquida), preenchido em main()
+
+
+def calcula_contexto(det):
+    """Valor pago em A a F por habitante e sua posição (1 é o maior) e o peso na receita corrente líquida de cada município."""
+    pc = {}
+    for ibge, m in det.items():
+        pop = (m.get("contexto") or {}).get("populacao")
+        if pop:
+            pc[ibge] = total_disc(m, "pago") / pop
+    ordem = sorted(pc, key=lambda k: -pc[k])
+    for pos, ibge in enumerate(ordem, 1):
+        rcl = (det[ibge].get("contexto") or {}).get("rcl")
+        CONTEXTO[ibge] = (pc[ibge], pos, (100 * total_disc(det[ibge], "pago") / rcl) if rcl else None, len(ordem))
+
+
 def secao_municipio(m, est, com_link):
     """Faixa com o nome do município, detalhamento por instrumento numa só tabela (tipos A a F, convênios primeiro) e, no fim, o resumo por tipo."""
     ano = est["ano"]
@@ -551,7 +596,10 @@ def secao_municipio(m, est, com_link):
     azul = colors.HexColor("#1F3A5F")
     links = (f'<link href="#indice" color="#FFFFFF"><u>índice</u></link> · <link href="#ranking" color="#FFFFFF"><u>consolidado</u></link> · <link href="#notas_municipios" color="#FFFFFF"><u>notas</u></link>'
              if com_link else "")
-    banda = Table([[[Paragraph(f'<a name="m_{ibge}"/>{esc(m["nome"])}', ST["banda"]), Paragraph(f"{esc(m['micro'])} · posição em {data_br(est)} · valores em R$ milhões", ST["bandas"])],
+    ctx = CONTEXTO.get(ibge)
+    linha_ctx = (f"R$ {ctx[0]:,.0f}".replace(",", ".") + f" por habitante ({ctx[1]}º entre {ctx[3]} municípios)" + (f" · {ctx[2]:.1f}% da receita corrente líquida".replace(".", ",") if ctx[2] is not None else "")) if ctx else ""
+    banda = Table([[[Paragraph(f'<a name="m_{ibge}"/>{esc(m["nome"])}', ST["banda"]), Paragraph(f"{esc(m['micro'])} · posição em {data_br(est)} · valores em R$ milhões", ST["bandas"]),
+                     Paragraph(f"Pago em {ano}, tipos A a F: {linha_ctx}", ST["bandas"]) if linha_ctx else Spacer(1, 0)],
                     Paragraph(links, ST["bandal"])]], colWidths=[122 * mm, 60 * mm])
     banda.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), azul), ("LEFTPADDING", (0, 0), (-1, -1), 6), ("RIGHTPADDING", (0, 0), (-1, -1), 6),
                                ("TOPPADDING", (0, 0), (-1, -1), 5), ("BOTTOMPADDING", (0, 0), (-1, -1), 5), ("VALIGN", (0, 0), (0, 0), "MIDDLE"), ("VALIGN", (1, 0), (1, 0), "TOP")]))
@@ -588,7 +636,9 @@ def secao_municipio(m, est, com_link):
     linhas.append(["Total do levantamento (A a F)", "", "", mi(total_disc(m, "pago")), mi(total_disc(m, "a_liberar")), mi(sum(apos.values()))])
     resumo = tabela(["Tipo de instrumento", "Qtd", "Pactuado", f"Pago em {ano}", "A liberar", f"Dos quais com vigência após {ano}"], linhas,
                     [72 * mm, 11 * mm, 21 * mm, 21 * mm, 21 * mm, 36 * mm], direita=(1, 2, 3, 4, 5), negrito=neg, retrato=True, finas=True)
-    h += [Spacer(1, 4 * mm), KeepTogether([Paragraph(f"Resumo de {esc(m['nome'])}", ST["subtit"]), resumo])]
+    vence = sum((i.get("a_liberar") or 0) for i in itens if i["tipo"] in ("conv", "aux") and i.get("situacao") in ("Vigente", "A iniciar") and i.get("fim") and int(i["fim"][:4]) <= ano)
+    aviso = [Paragraph(f"<b>Atenção:</b> {mi(vence)} milhões do saldo a liberar estão em instrumentos que vencem ainda em {ano}. Sem aditivo de prazo, esse saldo tende a não ser pago.", ST["nota"])] if vence >= 50000 else []
+    h += [Spacer(1, 4 * mm), KeepTogether([Paragraph(f"Resumo de {esc(m['nome'])}", ST["subtit"]), resumo] + aviso)]
     return h
 
 
@@ -599,6 +649,8 @@ def notas_municipios(est, com_link=True):
     tipos = "As letras A a F identificam os tipos de instrumento, e o que é cada tipo está explicado nas observações 1 a 6 da Tabela 1." if com_link else \
         "As letras A a F identificam os tipos de instrumento, explicados nas notas ao final deste arquivo."
     itens = [
+        ("Faixa do município.", f"Abaixo do nome aparece o total pago em {ano} nos tipos A a F por habitante, a posição do município entre os 78 (1º é o maior valor por habitante) e o peso desse total na receita corrente líquida, que vem do TCE-ES e cobre os 12 meses até outubro de {ano}. "
+         "A população é a média de 2019 a 2026 do IBGE. Quando a página traz o aviso Atenção, parte do saldo a liberar está em instrumentos que vencem no próprio ano."),
         ("Tipos.", tipos + " O convênio vem primeiro, e os tipos aparecem sempre na mesma ordem. Dentro de cada tipo, as linhas vão do maior para o menor valor."),
         ("Convênios e auxílios (A e B).", "São os únicos com instrumento formal. Por isso só eles têm Início, Fim e Pactuado: o período de vigência, com aditivos de prazo, no formato dd/mm/aa, e o valor original mais aditivos de valor. "
          "Abaixo do título aparece o concedente, o órgão do Estado que firmou o instrumento. Nos demais tipos essas colunas não existem, e a descrição ocupa o espaço delas."),
@@ -693,6 +745,7 @@ def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     so = sys.argv[sys.argv.index("--so") + 1] if "--so" in sys.argv else None
     est, ms, det = carregar()
+    calcula_contexto(det)
     saida = args[0] if args and args[0] != so else os.path.join(RAIZ, "relatorios", "transferencias", est["gerado_em"])
     os.makedirs(saida, exist_ok=True)
     rodape = f"Transferências do Estado aos municípios do ES · posição em {data_br(est)} · fonte: Portal de Dados Abertos do ES (SIGEFES)"
@@ -711,6 +764,7 @@ def main():
             h += [NextPageTemplate("P"), PageBreak(), Ancora("ranking", "Levantamento consolidado por município", 0)]
             h += pagina_ranking(est, ms)
             h += [PageBreak()] + pagina_mapa(est, ms)
+            h += [NextPageTemplate("R"), PageBreak()] + pagina_radar(est)
             return h
         caminho = os.path.join(saida, "00-levantamento-transferencias.pdf")
         titulo_doc = "Levantamento das transferências do Estado aos municípios do ES"

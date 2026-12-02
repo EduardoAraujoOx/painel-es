@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reduz o detalhamento por elemento da PLOA 2027 às dotações de transferência a municípios (modalidades 40, 41 e 42) e guarda o total de todas as modalidades, para a tabela de escopo.
+"""Reduz o detalhamento por elemento da PLOA 2027 às dotações de transferência a municípios (modalidades 40, 41 e 42) e de investimento direto (modalidade 90, grupo 4) e guarda o total de todas as modalidades, para a tabela de escopo.
 
 A fonte é o arquivo `data/ploa2027-elementos.json` do repositório `tesouro` (PL 525/2026, Detalhamento das Dotações por Elemento
 de Despesa, dados de 25/09/2026, lido por OCR e conferido por soma lá). A modalidade de aplicação são o 3º e o 4º dígitos da
@@ -27,14 +27,14 @@ def main():
     for l in d["linhas"]:
         mod = l[col["natureza"]][2:4]
         por_modalidade[mod] += l[col["valor"]]
-        if mod in ("40", "41", "42"):
+        if mod in ("40", "41", "42") or (mod == "90" and l[col["natureza"]][:2] == "44"):          # transferências a municípios e investimentos diretos (modalidade 90, grupo 4)
             soma[(l[col["uo"]], l[col["acao"]].zfill(4), mod)] += l[col["valor"]]
     saida = {"fonte": d["fonte"], "sha256_origem": hashlib.sha256(raw).hexdigest(), "extraido_em": d["extraido_em"],
              "total_geral_ploa": d["conferencia"]["total"], "total_por_modalidade": dict(sorted(por_modalidade.items())),
              "colunas": ["uo", "acao", "modalidade", "valor"],
              "linhas": [[u, a, m, v] for (u, a, m), v in sorted(soma.items())]}
     json.dump(saida, open(os.path.join(AQUI, "ploa2027-transferencias.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    print(len(saida["linhas"]), "linhas;", round(sum(v for *_, v in saida["linhas"]) / 1e6, 1), "milhões nas modalidades 40, 41 e 42")
+    print(len(saida["linhas"]), "linhas;", round(sum(v for _, _, m, v in saida["linhas"] if m != "90") / 1e6, 1), "milhões nas modalidades 40, 41 e 42;", round(sum(v for _, _, m, v in saida["linhas"] if m == "90") / 1e6, 1), "milhões em investimento direto")
 
 
 if __name__ == "__main__":
