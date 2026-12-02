@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-02",
- "gerado_em": "2026-12-02T17:17:19Z",
+ "gerado_em": "2026-12-02T18:17:31Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,24 +17,24 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 19,
-   "aceitos": 10,
+   "lidos": 20,
+   "aceitos": 11,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 52,
-   "aceitos": 23,
-   "possiveis": 10
+   "lidos": 53,
+   "aceitos": 26,
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 7,
+   "lidos": 9,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 14,
+   "lidos": 13,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -73,9 +73,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 6,
-   "possiveis": 0
+   "lidos": 10,
+   "aceitos": 7,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 46,
-   "aceitos": 7,
+   "lidos": 50,
+   "aceitos": 9,
    "possiveis": 1
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 16,
+   "lidos": 15,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 8,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
+   "lidos": 62,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -147,7 +147,7 @@
    "ok": true,
    "lidos": 29,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 10,
+   "lidos": 12,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -278,22 +278,118 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 12,
+ "novos_na_coleta": 6,
  "descartes_na_coleta": {
-  "sem_contexto": 370,
+  "sem_contexto": 377,
   "possivel": 35,
   "generico_sem_ancora": 7,
-  "veiculo_excluido": 51,
-  "oficial_sem_tema": 2,
+  "veiculo_excluido": 53,
+  "oficial_sem_tema": 1,
   "excluir": 32,
   "sem_contexto_com_tema": 10,
   "caixa_alta": 2,
-  "outro_estado": 28,
+  "outro_estado": 26,
   "exterior_sem_ancora": 3,
-  "veiculo_outra_praca": 15,
-  "sigla_sem_ancora": 5
+  "veiculo_outra_praca": 17,
+  "sigla_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "86ed1dbe331d",
+   "titulo": "Sedu divulga resultado da seleção para cursos técnicos do Ifes",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNDRMNnBMVWx0VXRoUU9Dbk1Yc2R1QnNKUVFvTU5VbXQzLXlrUG13cUpXaDZ2SURpVnl1OE1PaVVobDh6anQwdTNaQ3VvLXZSTTFIOWRqTm1oOXNOR3VwUi1fb0hQSEZLSVVRb29oRkNVQk9PczZOdWZTaEtmUjFYdkhrb1VzeGw3bWZFQm5B?oc=5",
+   "data": "2026-12-02T18:15:12Z",
+   "coletado_em": "2026-12-02T18:17:31Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "628c1ce2f7f7",
+   "titulo": "Governo do Estado anuncia pagamento de abono de R$ 1 mil para servidores do Executivo Estadual",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVG53RGNIS0lGcWUzUmZZbC1ZUGVFekdsdklBWEhEclR6TGxXbERjd3lPOTRSUG9mbndWWlRZTHRxempvRXRNeWRjZTQ5NzV3TTEwd1U0SlhYbTVCd0c5ZWQxX0VOT2ptaS14OG83SGtNcGo0a0h5aWM0MjhpUGs1WFRzeTZMdFdRRTV5X25Ed0lLQXVBQ2h1S0Q0MGcxSmtWQi1oX0YwRE5XQnNwbVZNVkQxZXI2ZDVnYWc?oc=5",
+   "data": "2026-12-02T18:04:52Z",
+   "coletado_em": "2026-12-02T18:17:31Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "pessoal"
+   ]
+  },
+  {
+   "id": "7c1a53de2f30",
+   "titulo": "Greve de rodoviários no ES será decidida em assembleia",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80QUE0YUxqRXZfOV8xa0NuR2hmU1BTZFFIWU52SnBObVM3c296NE1qLV94QTRwTktPMDBqcUNicXcyd082TDJTWXdHWHJPTThNS3RBMEE2Ql9sVzN5MmUtc1RIb0RVZGlmanlxOVQxVnhMMTFwZ2lrQ1YwMlQ3ck0?oc=5",
+   "data": "2026-12-02T18:01:38Z",
+   "coletado_em": "2026-12-02T18:17:31Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "7d7fac3f80b6",
+   "titulo": "Pazolini anuncia delegado Ícaro Ruginski para comandar a Segurança Pública do ES",
+   "veiculo": "ES Fala",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWFNibktOUmZXQkhma2ZPd2MwT2VPVU5pZnBmdWJCOGpNNlhwVjhfeG9fM3dld014MGdFTnBfTkdBZnlHbkhVRDlQdVd2cnBYRi1kV3pOR2hpbFpBakFOM2s5VmU1LUc1UjY2WTlMdk9hNG1oYnZpbDlZc05ZUGFxSEswbUdMNDdiZG10RVBKNlVUeWM2QzFTeFVpQ0w4a1BKUkRBZ0VlOHpyOW5kMGNLTjFn?oc=5",
+   "data": "2026-12-02T18:00:00Z",
+   "coletado_em": "2026-12-02T18:17:31Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "44e1a8b71a0d",
+   "titulo": "Governo do ES anuncia abono de R$ 1 mil com pagamento previsto até 24 de dezembro",
+   "veiculo": "ES Fala",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVWFqbXBHb2hadHZrVEVXXzRpQzFDbGxtY282UDZLVFhQVjBidm1NMVkzSlBTNm5CdTBCN25HMlpWSFRjd2ZTQ1JVUFl2aUxHR2tCVmI3YlQwU1cwb1JIakh2VXRSQ0ZSTGF1dXhMR08xWHBUb184LUdKX2Izd3JDWVF4V1VHWHB5TzN6akRvbm90VXBoZjUzaUVKUGZwOFFTb0dpdDBFTXl3QlVaa3c?oc=5",
+   "data": "2026-12-02T18:00:00Z",
+   "coletado_em": "2026-12-02T18:17:31Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "43c1bd2eff9a",
+   "titulo": "Governo do ES anuncia abono de R$ 1 mil para servidores estaduais",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZmpqeWtCOVJqV25odEhubnpFaTFBY1ozNGdKQTZ2NWJsQ3hXY3NBSnJoWDFmbFBGWi16dC1vOEFwNllwZ1hVSjJBTFRialM0M3A4bVlRXzhoeWRFNlZPWXUyZEJZT2xDUXkyRWI3YlFZNzA5RDJEalUwZ3M5N3BwWkM5QVp2TFVVZmhTRWFHQ0pucXkx?oc=5",
+   "data": "2026-12-02T17:54:36Z",
+   "coletado_em": "2026-12-02T18:17:31Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "pessoal"
+   ]
+  },
+  {
+   "id": "d6a3d906f1c3",
+   "titulo": "Ferraço reassume comando da Prefeitura de Cachoeiro e reforça parceria com o Legislativo",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGpuRFNVUGtiT0tNNlMzMjZka0labmU3WW90Snd2Y1BVOFJwRnRxNTZsY1otUUgyTVJVRFFjRWZpOFFZU0kxZGJUbWZyeXk3ZS1oSXNMbGs4RU1YaVJuNlN3TF9QOGt5X0FOOC1WQW8wYVRPUFI4UEx6MTFOMmZQbTI0OWNGTE1YVzJXVU5PRE5fNE5NYkJ1YTk3Z1lsZFRONERILXBfbnBrODZLMGRFVA?oc=5",
+   "data": "2026-12-02T17:48:45Z",
+   "coletado_em": "2026-12-02T18:17:31Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "fbcdd5e54d99",
    "titulo": "Governo do Estado anuncia pagamento de abono de R$ 1 mil",
@@ -2196,7 +2292,12 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcklrQXc0akZSN04zOFJyRFRHRVNuV3VJZ0FiNENkNHREemhRcE1BX0ZVd3pzbGJVb0pzT3hfYkZqSk9FNktLR0Y5UWRzQVpabnItY0MxcU1ZUmlpRWhCYXQyVlFKemJQRGFlSTRUUWVzaHRDZk9ucm43UDRWRUJwN2hXVlc0TTQxSXdZNkFxOUN0VDFTQlgxNmNKcHYxeFNublZUYXhybk9wdDkzYXpmWHE0RzdEUlUydkE?oc=5",
    "data": "2026-11-30T17:27:46Z",
    "coletado_em": "2026-11-30T18:26:52Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Jornal Espírito Santo Notícias",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc3IwVEc3VU9yY1hvVktiN0VEaU01OXlGR09yMjY5ankyNXczTmVfU01RQXFxX29odHpkSXlNeXZ6SWoyWkJLN1hYeU5qaF93cWFVMTNYWG4zX1o1WDBPTzVPQUVMOWZNRjVBcV90ZjRoUUhoelM0WFFZamc2WnRDdFJ6aDJNOVF5bVR2bWI5T19YQjAtaFZPOU9SM0txLV9KNXNjVklyVjVNNGYteDZ0T3NDMTdnVnkx?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": []
