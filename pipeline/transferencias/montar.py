@@ -7,7 +7,8 @@ Dois blocos, que não se somam por construção:
      com objeto, vigência (já com os aditivos de prazo), valor pactuado (concessão + aditivos), pago acumulado,
      pago em 2026 e saldo a liberar.
   B. Repasses sem instrumento no cadastro (CodigoConvenioConcedido = 0) classificados pelo orçamento como
-     Transferências a Municípios (modalidade 40) ou Fundo a Fundo (modalidade 41): empenhado e pago em 2026 por
+     Transferências a Municípios (modalidade 40), Fundo a Fundo (41) ou Execução Delegada a Municípios (42, o transporte
+     escolar): empenhado e pago em 2026 por
      fundo e ação, mais o cofinanciamento da assistência social (SETADES) e os restos a pagar.
 
 Regras que importam para ler os números (conferidas nos dados, ver README):
@@ -245,31 +246,79 @@ def rcl_municipios():
 
 
 def dotacao_nao_empenhada():
-    """Dotação do exercício, localizada em município, nas modalidades 40 e 41, ainda não empenhada."""
+    """Dotação do exercício, localizada em município, nas modalidades 40, 41 e 42, ainda não empenhada."""
     o = c.ler(C + f"orcamento-despesa-{ANO}.csv")
     for k in ("DotacaoInicial", "DotacaoAtualizada", "DespesaEmpenhada"):
         o[k] = c.numero(o[k])
-    o = o[o.CodigoModalidade.isin(["40", "41"])]
+    todas = o
+    o = o[o.CodigoModalidade.isin(["40", "41", "42"])]
     loc = o[o.Municipio != "999999"].copy()
     loc["municipio"] = loc.NomeMunicipio.map(c.identifica_municipio)
     loc["livre"] = (loc.DotacaoAtualizada - loc.DespesaEmpenhada).clip(lower=0)
     por_mun = loc.groupby("municipio").livre.sum().to_dict()
-    return o, por_mun
+    return o, por_mun, todas
 
 
 def emendas_ano():
-    """Emendas individuais do exercício: previsto no total e o que vai para município (modalidades 40 e 41)."""
+    """Emendas individuais do exercício: previsto no total e o que vai para município (modalidades 40, 41 e 42)."""
     e = c.ler(C + f"emendas-{ANO}.csv")
     for k in ("ValorPrevisto", "ValorEmpenho", "ValorPago"):
         e[k] = c.numero(e[k])
-    mun = e[e.CodigoModalidade.isin(["40", "41"])]
+    mun = e[e.CodigoModalidade.isin(["40", "41", "42"])]
     priv = e[e.CodigoModalidade.eq("50")]
     return {"n": int(len(e)), "previsto": r2(e.ValorPrevisto.sum()), "previsto_municipios": r2(mun.ValorPrevisto.sum()),
             "previsto_entidades_privadas": r2(priv.ValorPrevisto.sum()), "empenhado": r2(e.ValorEmpenho.sum()), "pago": r2(e.ValorPago.sum())}
 
 
+
+# nome curto, o que é, e se o levantamento cobre (e em qual bloco)
+MODALIDADES = {
+    "20": ("Transferências à União", "Repasse à União.", "Fora", "Destinatário não é município."),
+    "22": ("Execução orçamentária delegada à União", "Delegação de execução à União.", "Fora", "Destinatário não é município."),
+    "30": ("Transferências a Estados e ao DF", "Repasse a outros entes estaduais.", "Fora", "Destinatário não é município."),
+    "40": ("Transferências a Municípios", "Repasse a prefeituras e fundos municipais: convênios, auxílios e repasses por ação orçamentária.", "Dentro", "Bloco A (com convênio) e bloco B (sem convênio)."),
+    "41": ("Transferências a Municípios, fundo a fundo", "Repasse de fundo estadual a fundo municipal (saúde, assistência social e outros).", "Dentro", "Bloco B."),
+    "42": ("Execução orçamentária delegada a Municípios", "O Estado delega a execução ao município e repassa os recursos; hoje é o transporte escolar.", "Dentro", "Bloco B, rotulado à parte."),
+    "50": ("Transferências a instituições privadas sem fins lucrativos", "Subvenções, contribuições e termos de fomento a APAEs, santas casas, ligas e federações.", "Fora", "Destinatário privado, mesmo com nome de cidade."),
+    "60": ("Transferências a instituições privadas com fins lucrativos", "Repasse a empresas.", "Fora", "Destinatário privado."),
+    "67": ("Execução de contrato de PPP", "Pagamentos de parceria público-privada.", "Fora", "Não é transferência a município."),
+    "71": ("Transferências a consórcios públicos (contrato de rateio)", "Repasse a consórcios intermunicipais.", "Fora", "Não atribuível a um só município; valor pequeno."),
+    "80": ("Transferências ao exterior", "Repasse a organismos e governos estrangeiros.", "Fora", "Não é município."),
+    "90": ("Aplicações diretas", "O próprio Estado gasta (pessoal, contratos, obras).", "Fora", "Não é repasse."),
+    "91": ("Aplicação direta entre órgãos, fundos e entidades do orçamento", "Movimentação interna do orçamento estadual.", "Fora", "Não é repasse a município."),
+    "92": ("Aplicação direta de recursos recebidos de outros entes", "Gasto direto com recursos recebidos de outro ente.", "Fora", "Não é repasse."),
+    "99": ("A definir", "Reservas e dotações ainda sem destino definido.", "Fora", "Sem destinatário."),
+}
+
+
+def escopo_modalidades(o, d):
+    """Tabela de escopo: todas as modalidades de aplicação da despesa de ANO (dotação e execução) e da PLOA do ano seguinte."""
+    p = json.load(open(os.path.join(c.AQUI, "ploa2027-transferencias.json"), encoding="utf-8"))
+    for k in ("DotacaoInicial", "DotacaoAtualizada", "DespesaEmpenhada", "DespesaPaga"):
+        if o[k].dtype == object or str(o[k].dtype).startswith("str"):
+            o[k] = c.numero(o[k])
+    g = o.groupby("CodigoModalidade")[["DotacaoInicial", "DotacaoAtualizada", "DespesaEmpenhada", "DespesaPaga"]].sum()
+    dd = d[d.ano == ANO]
+    linhas = []
+    for cod, (nome, oque, cobre, onde) in MODALIDADES.items():
+        r = g.loc[cod] if cod in g.index else None
+        item = {"codigo": cod, "modalidade": nome, "o_que_e": oque, "cobertura": cobre, "onde": onde,
+                "loa_inicial": r2(r.DotacaoInicial) if r is not None else 0.0, "loa_atualizada": r2(r.DotacaoAtualizada) if r is not None else 0.0,
+                "empenhado": r2(r.DespesaEmpenhada) if r is not None else 0.0, "pago": r2(r.DespesaPaga) if r is not None else 0.0,
+                "ploa": r2(p["total_por_modalidade"].get(cod, 0))}
+        if cod in ("40", "41", "42"):
+            x = dd[dd.CodigoModalidade == cod]
+            item["pago_com_convenio"] = r2(x[~x.sem_convenio].pago_total.sum())
+            item["pago_sem_convenio"] = r2(x[x.sem_convenio].pago_total.sum())
+        linhas.append(item)
+    dentro = [l for l in linhas if l["cobertura"] == "Dentro"]
+    tot = {k: r2(sum(l[k] for l in linhas)) for k in ("loa_inicial", "loa_atualizada", "empenhado", "pago", "ploa")}
+    cob = {k: r2(sum(l[k] for l in dentro)) for k in ("loa_inicial", "loa_atualizada", "empenhado", "pago", "ploa")}
+    return {"linhas": linhas, "total": tot, "coberto": cob}
+
+
 GRUPOS_UO = {"44901": "Saúde (Fundo Estadual de Saúde)", "47901": "Assistência social (Fundo Estadual)",
-             "42901": "Educação (cooperação com municípios)", "42101": "Educação (cooperação com municípios)",
+             "42901": "Educação (cooperação com municípios e transporte escolar)", "42101": "Educação (cooperação com municípios e transporte escolar)",
              "10906": "Apoio ao desenvolvimento municipal", "45905": "Defesa civil",
              "36101": "Infraestrutura, habitação e Rio Doce", "36901": "Infraestrutura, habitação e Rio Doce",
              "51101": "Infraestrutura, habitação e Rio Doce"}
@@ -285,7 +334,7 @@ def grupo_do_concedente(nome):
     if "ASSISTENCIA SOCIAL" in n:
         return "Assistência social (Fundo Estadual)"
     if re.search(r"EDUCACAO|MANUT", n):
-        return "Educação (cooperação com municípios)"
+        return "Educação (cooperação com municípios e transporte escolar)"
     if "DESENVOLVIMENTO MUNICIPAL" in n:
         return "Apoio ao desenvolvimento municipal"
     if "DEFESA CIVIL" in n:
@@ -297,7 +346,7 @@ GRUPO_DEMAIS = "Demais unidades (esporte, turismo, cultura, agricultura, meio am
 
 
 def perspectivas(o26, saldo_total, vig):
-    """PLOA 2027 contra a LOA 2026 nas modalidades 40 e 41, por ação e por grupo de unidade orçamentária."""
+    """PLOA 2027 contra a LOA 2026 nas modalidades 40, 41 e 42, por ação e por grupo de unidade orçamentária."""
     p = json.load(open(os.path.join(c.AQUI, "ploa2027-transferencias.json"), encoding="utf-8"))
     pl = pd.DataFrame(p["linhas"], columns=p["colunas"])
     o = o26.assign(uo=o26.UnidadeOrcamentaria.str.zfill(5), acaoc=o26.CodigoAcao.str.zfill(4))
@@ -462,7 +511,7 @@ def principal():
     cons = constitucionais()
     tce = receitas_tce()
     rcl = rcl_municipios()
-    o26, livre = dotacao_nao_empenhada()
+    o26, livre, o_todas = dotacao_nao_empenhada()
     emp_np = emp_nao_pago_convenios(d)
     os.makedirs(os.path.join(SAIDA, "m"), exist_ok=True)
     mun = c.municipios()
@@ -498,7 +547,7 @@ def principal():
         linhas = []
         for (ug, acao, mod), g in rg.groupby(["ug", "acao", "Modalidade"]):
             linhas.append({"ug": ug_curta(ug), "acao": titulo(acao) if acao.isupper() else acao,
-                           "modalidade": "Fundo a fundo" if "FUNDO A FUNDO" in mod else "Transferência a município",
+                           "modalidade": "Fundo a fundo" if "FUNDO A FUNDO" in mod else ("Execução delegada (transporte escolar)" if "DELEGADA" in mod else "Transferência a município"),
                            "empenhado": r2(g.ValorEmpenho.sum()), "pago": r2(g.ValorPago.sum()), "pago_rap": r2(g.ValorRap.sum()),
                            "a_pagar": r2(g.a_pagar.sum())})
         linhas.sort(key=lambda x: -(x["pago"] + x["pago_rap"]))
@@ -532,7 +581,7 @@ def principal():
     estado = {
         "gerado_em": HOJE.strftime("%Y-%m-%d"), "ano": ANO,
         "fontes": ["Portal de Dados Abertos do ES: Convênios do Estado (SIGEFES): cadastro, aditivos e execução por convênio",
-                   "Portal de Dados Abertos do ES: Despesas, execução orçamentária e financeira (SIGEFES), modalidades 40 e 41",
+                   "Portal de Dados Abertos do ES: Despesas, execução orçamentária e financeira (SIGEFES), modalidades 40, 41 e 42",
                    "Portal de Dados Abertos do ES: Emendas parlamentares do Estado (convênios)",
                    "Portal de Dados Abertos do ES: Cofinanciamento estadual (SETADES)",
                    "Portal de Dados Abertos do ES: Transferências para municípios (constitucionais)"],
@@ -544,6 +593,7 @@ def principal():
         "sem_municipio_b": {"pago": r2(sem_mun.pago_total.sum()), "linhas": int(len(sem_mun))},
         "consorcios_vigentes": {"n": int(len(consorcios)), "pactuado": r2(consorcios.pactuado.sum()), "pago_ano": r2(consorcios.pago_ano.sum())},
     }
+    estado["escopo"] = escopo_modalidades(o_todas, d)
     estado["perspectivas"] = perspectivas(o26, estado["totais"]["saldo_a_liberar"], m[m.situacao.isin(["Vigente", "A iniciar"])])
     estado["saldo_por_termino"] = {k: r2(sum((x["saldo_por_termino"][k] or 0) for x in resumo)) for k in resumo[0]["saldo_por_termino"]}
     estado["tce_ate_mes"] = next(iter(tce.values()))["ate_mes"]

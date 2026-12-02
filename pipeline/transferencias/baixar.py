@@ -6,7 +6,7 @@ Fontes (todas SIGEFES/SEFAZ, exceto o cofinanciamento, que é da SETADES):
     ConveniosExecucaoOrcamentaria-AAAA (cada pagamento ligado ao convênio);
   - Emendas parlamentares estaduais: Emendas-Estaduais-Convenios (instrumentos que vieram de emenda);
   - Despesas-AAAA (execução geral), lida em fluxo (1,4 GB por ano) e reduzida às linhas de transferência a
-    municípios (modalidades 40 e 41), que trazem o empenhado, o liquidado e o pago por fundo e por programa;
+    municípios (modalidades 40, 41 e 42), que trazem o empenhado, o liquidado e o pago por fundo e por programa;
   - Cofinanciamento estadual da assistência social (fundo a fundo, SETADES);
   - Transferências constitucionais (ICMS, IPVA, IPI, Fundo de Redução das Desigualdades), só como referência de escala;
   - Receitas dos municípios declaradas ao TCE-ES (CidadES), o lado do município das transferências recebidas do Estado;
@@ -64,7 +64,7 @@ def baixar_simples(par):
 
 
 def despesas_municipais(ano, url):
-    """Lê Despesas-AAAA em fluxo e guarda só as linhas de transferência a municípios (modalidades 40 e 41)."""
+    """Lê Despesas-AAAA em fluxo e guarda só as linhas de transferência a municípios (modalidades 40, 41 e 42)."""
     destino = os.path.join(CACHE, f"despesas-municipios-{ano}.csv")
     cab = None
     n = 0
@@ -75,7 +75,7 @@ def despesas_municipais(ano, url):
                 cab = linha
                 out.write(linha)
                 continue
-            if b"TRANSFER\xc3\x8aNCIAS A MUNIC\xc3\x8dPIOS" in linha.upper():
+            if b"TRANSFER\xc3\x8aNCIAS A MUNIC\xc3\x8dPIOS" in linha or b"DELEGADA A MUNIC\xc3\x8dPIOS" in linha:
                 out.write(linha)
                 n += 1
     if p.wait():
