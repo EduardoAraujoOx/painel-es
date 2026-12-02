@@ -297,7 +297,7 @@ def total_disc(m, campo):
 DEF_TIPOS = {
     "conv": "Convênio, acordo ou ajuste: instrumento formal firmado entre o Estado e a prefeitura, com objeto, prazo e valor definidos, em geral para uma obra ou um projeto específico. O Estado paga conforme o cronograma e a execução. Ficam de fora os financiados por emenda parlamentar, que é executada em um só ano.",
     "aux": "Auxílio ou subvenção: ajuda financeira concedida pelo Estado ao município para uma finalidade determinada, formalizada em termo próprio e sujeita a prestação de contas. Ficam de fora os financiados por emenda parlamentar.",
-    "rep": "Repasse ao município sem convênio: transferência do Estado ao município por ações e programas do orçamento, sem um instrumento formal para cada repasse (por exemplo, apoio financeiro aos municípios e programas de assistência social). Entram apenas as ações em que o Estado decide o valor.",
+    "rep": "Repasse ao município sem convênio: transferência do Estado ao município por ações e programas do orçamento, sem um instrumento formal para cada repasse (por exemplo, apoio financeiro aos municípios e programas de assistência social). Entram apenas as ações em que o Estado decide o valor, como o apoio financeiro aos municípios e o Funpaes, em que o Estado seleciona por edital os projetos de escolas dos municípios.",
     "inv": "Investimento direto do Estado, localizado pelo orçamento: obras e aquisições que o próprio Estado contrata e paga (hospitais, escolas, estradas) e que o orçamento localiza no município. Não é repasse ao município. Ficam de fora as obras em sedes e na estrutura administrativa do próprio Estado e de outros Poderes e o que é pago com emendas parlamentares.",
     "inf": "Investimento direto do Estado, município identificado pelo contrato: mesma natureza do tipo D (obras e aquisições de imóveis), mas o orçamento não informa a cidade. Ela foi identificada pelo nome citado no objeto do contrato ou no histórico do pagamento. É uma estimativa e não tem valor a liberar (n/d).",
     "ent": "Apoio a entidades privadas no município: recursos pagos pelo Estado a entidades privadas sem fins lucrativos, como associações e hospitais filantrópicos, em ações que o orçamento localiza no município. Ficam de fora os pagamentos de emendas parlamentares, que são executados em um só ano.",
@@ -655,15 +655,15 @@ def observacoes(est, com_tipos=False):
 
 def anexo_classificacao(est):
     ano, ac = est["ano"], est["classificacao_acoes"]
-    rows = [[a["unidade"], a["acao"], "Obrigatório (fora do total)" if a["natureza"] == "reg" else "Discricionário", "Sim" if a["a_confirmar"] else "", mi(a["pago"])] for a in ac]
+    rows = [[a["unidade"], a["acao"], "Obrigatório (fora do total)" if a["natureza"] == "reg" else "Discricionário", "Sim" if a["a_confirmar"] else "", mi(a["pago"]), a.get("base", "")] for a in ac]
     reg = sum(a["pago"] for a in ac if a["natureza"] == "reg")
     dis = sum(a["pago"] for a in ac if a["natureza"] != "reg")
-    rows += [["Total obrigatório (fora do total)", "", "", "", mi(reg)], ["Total discricionário", "", "", "", mi(dis)]]
-    tab = tabela(["Unidade", "Ação orçamentária", "Natureza proposta", "A confirmar", f"Pago em {ano} (R$ milhões)"], rows, [60 * mm, 105 * mm, 45 * mm, 20 * mm, 37 * mm],
+    rows += [["Total obrigatório (fora do total)", "", "", "", mi(reg), ""], ["Total discricionário", "", "", "", mi(dis), ""]]
+    tab = tabela(["Unidade", "Ação orçamentária", "Natureza proposta", "A confirmar", f"Pago em {ano} (R$ milhões)", "Base da classificação"], rows, [38 * mm, 62 * mm, 30 * mm, 16 * mm, 22 * mm, 99 * mm],
                  direita=(4,), negrito=(len(rows) - 2, len(rows) - 1))
     return tabela_abnt("Proposta de classificação das ações de repasse sem convênio: obrigatórias ou discricionárias", tab,
                        "Portal de Dados Abertos do ES, Despesas (SIGEFES), modalidades 40, 41 e 42. Elaboração própria.",
-                       ["Proposta para revisão. Obrigatório: cofinanciamento obrigatório, serviço contratado ou repasse por critério legal, em que o Estado não decide o valor; fica fora do total do levantamento. A confirmar: depende da leitura da lei do fundo."])
+                       ["Obrigatório: cofinanciamento obrigatório, serviço contratado ou repasse por critério legal, em que o Estado não decide o valor; fica fora do total do levantamento. Discricionário: o Estado decide o valor ou escolhe os projetos. A base de cada ação foi conferida em páginas oficiais do Governo do Estado em 02/12/2026 (leis e portarias citadas na última coluna); onde a coluna A confirmar diz Sim, ainda falta confirmar a regra."])
 
 
 def anexo_perspectivas(est):

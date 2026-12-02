@@ -809,8 +809,8 @@ NATUREZA_TIPO = {k: nat for k, _, nat in TIPOS}
 
 # Proposta de classificação das ações de repasse sem convênio. É uma proposta para revisão: o critério é o Estado não ter
 # controle sobre o valor (cofinanciamento obrigatório e regular, serviço contratado, repasse por critério legal).
-REGULAR = re.compile(r"CONTRATUALIZA|SAMU|ATEN[CÇ][AÃ]O B[AÁ]SICA|PROTE[CÇ][AÃ]O SOCIAL|BENEF[IÍ]CIOS EVENTUAIS|COFINANCIAMENTO|COOPERA[CÇ][AÃ]O ESTADO/MUNIC|TRA?N?SPORTE ESCOLAR|FARM[AÁ]CIAS|ADMINISTRA[CÇ][AÃ]O DA UNIDADE", re.I)
-A_CONFIRMAR = re.compile(r"COOPERA[CÇ][AÃ]O ESTADO/MUNIC|TRA?N?SPORTE ESCOLAR|ATENDIMENTO [AÀ] POPULA", re.I)
+REGULAR = re.compile(r"CONTRATUALIZA|SAMU|ATEN[CÇ][AÃ]O B[AÁ]SICA|PROTE[CÇ][AÃ]O SOCIAL|BENEF[IÍ]CIOS EVENTUAIS|COFINANCIAMENTO|TRA?N?SPORTE ESCOLAR|FARM[AÁ]CIAS|ADMINISTRA[CÇ][AÃ]O DA UNIDADE", re.I)
+A_CONFIRMAR = re.compile(r"ATENDIMENTO [AÀ] POPULA", re.I)
 
 
 def natureza_grupo(acao, g):
@@ -822,19 +822,22 @@ def natureza_grupo(acao, g):
 
 
 def descricao_repasse(g):
-    """O que é o repasse, a partir do programa e do histórico mais frequente dos pagamentos (sem código de processo nem nome do município)."""
+    """O que é o repasse, a partir do programa e dos históricos mais frequentes dos pagamentos (sem rótulo de pagamento, código de processo nem o nome do município)."""
     prog = ""
     if "Programa" in g.columns and len(g):
         p = str(g.Programa.mode().iloc[0]).strip()
         prog = (titulo(p) if p.isupper() else p) if p and p.upper() not in ("NULL", "NAN") else ""
     cont = collections.Counter()
     for h in g.HistoricoDocumento:
-        t = re.sub(r"^\d{4}[-/]\w+\s*[-–]\s*", "", " ".join(str(h).split()))
+        t = re.sub(r"^\d{4}[-/]\w+\s*[-–]\s*", "", " ".join(str(h).replace(" ? ", " – ").split()))
         t = re.sub(r"^[A-Za-zÀ-ú ]{3,30}:\s*", "", t)
-        if len(t) >= 15 and not re.match(r"(pagamento|ref\b|referente|ordem banc)", t, re.I):
+        t = re.sub(r"^pagamento\s+para\s+cobrir\s+despesa\s+(com\s+)?(o\s+|a\s+)?(repasse\s+financeiro\s+)?(de\s+recursos\s+)?(do\s+|da\s+|para\s+)?", "", t, flags=re.I)
+        t = re.sub(r"[-–]?\s*acordo\s+com\s+o\s+munic[ií]pio\s+de\s+[A-Za-zÀ-ú' ]+/[A-Z]{2},?\s*", "", t, flags=re.I)
+        t = re.sub(r"\s*\d+[ªaº]?\s*parcela.*$", "", t, flags=re.I).strip(" ,.-–")
+        if len(t) >= 15 and not re.match(r"(pagamento|ref\b|referente|ordem banc|anula)", t, re.I):
             cont[corta(t, 150)] += 1
-    hist = cont.most_common(1)[0][0] if cont else ""
-    return " · ".join(x for x in ((f"Programa {prog}" if prog else ""), hist) if x)
+    hist = [t for t, _ in cont.most_common(2)]
+    return " · ".join(x for x in ((f"Programa {prog}" if prog else ""), "; ".join(hist)) if x)
 
 
 NATUREZA_ESTADO = {}                       # (unidade, ação) -> (natureza, a confirmar), decidida com todos os pagamentos do Estado, igual em todos os municípios
@@ -966,12 +969,33 @@ def canais_e_detalhe(nome, mm, inst, rg, loc_mun, inferidos=(), inv_ini=()):
     return out, itens
 
 
+# Base da classificação, por ação (conferida em fontes oficiais em 02/12/2026; ver o Anexo A)
+BASE_ACAO = [
+    (re.compile(r"TRA?N?SPORTE ESCOLAR"), "Obrigatório. Programa Estadual de Transporte Escolar (PETE/ES), Lei estadual 9.999/2013: o Estado repassa aos municípios o custo do transporte de alunos da rede estadual "
+     "pela quilometragem e capacidade dos veículos (Portaria SEDU 43-R/2016, valores de referência), com plano de aplicação aprovado pela Sedu."),
+    (re.compile(r"COOPERA[CÇ][AÃ]O ESTADO/MUNIC"), "Discricionário. Funpaes, fundo criado pela Lei estadual 10.787/2017 e reestruturado pela Lei 11.790/2023: edital de chamada pública, em que a Sedu seleciona e "
+     "dimensiona os projetos dos municípios por critérios técnicos e paga fundo a fundo, com recursos do Tesouro."),
+    (re.compile(r"ATENDIMENTO [AÀ] POPULA"), "Discricionário, a confirmar. Resposta a áreas de risco pela Defesa Civil; falta confirmar se há critério legal de rateio."),
+    (re.compile(r"REDU[CÇ][AÃ]O DA POBREZA"), "Obrigatório, a confirmar. O histórico dos pagamentos fala em cofinanciamento de equipes técnicas (Programa Incluir); falta confirmar a regra de rateio."),
+]
+
+
+def base_da_acao(acao, nat=None):
+    """Base da classificação; a de cofinanciamento só vale para o grupo de pagamentos classificado como obrigatório."""
+    for rx, b in BASE_ACAO:
+        if rx.search(c.norm(acao)):
+            if b.startswith("Obrigatório, a confirmar") and nat not in (None, "reg"):
+                return ""
+            return b
+    return ""
+
+
 def classificacao_acoes(reg):
     """Ações de repasse sem convênio do ano, com a natureza proposta (regular ou discricionária), para revisão."""
     out = []
     for (ug, acao), g in reg.groupby(["ug", "acao"]):
         nat, conf = NATUREZA_ESTADO.get((ug, acao)) or natureza_grupo(acao, g)
-        out.append({"unidade": ug_curta(ug), "acao": titulo(acao) if acao.isupper() else acao, "natureza": nat, "a_confirmar": conf,
+        out.append({"unidade": ug_curta(ug), "acao": titulo(acao) if acao.isupper() else acao, "natureza": nat, "a_confirmar": conf, "base": base_da_acao(acao, nat),
                     "pago": r2(float(g.ValorPago.sum() + g.ValorRap.sum()))})
     out.sort(key=lambda x: -x["pago"])
     return out

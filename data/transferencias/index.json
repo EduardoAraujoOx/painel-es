@@ -73,9 +73,9 @@
      "natureza": "disc",
      "qtd": null,
      "pactuado": null,
-     "pago": 304378428.23,
-     "a_liberar": 593547.76,
-     "municipios": 76
+     "pago": 676008722.62,
+     "a_liberar": 3554883.93,
+     "municipios": 78
     },
     {
      "tipo": "inv",
@@ -123,8 +123,8 @@
      "natureza": "reg",
      "qtd": null,
      "pactuado": null,
-     "pago": 967067240.24,
-     "a_liberar": 23375074.47,
+     "pago": 595436945.85,
+     "a_liberar": 20413738.3,
      "municipios": 78
     }
    ],
@@ -201,7 +201,8 @@
     "unidade": "Sec. Educação",
     "acao": "Trasporte Escolar",
     "natureza": "reg",
-    "a_confirmar": true,
+    "a_confirmar": false,
+    "base": "Obrigatório. Programa Estadual de Transporte Escolar (PETE/ES), Lei estadual 9.999/2013: o Estado repassa aos municípios o custo do transporte de alunos da rede estadual pela quilometragem e capacidade dos veículos (Portaria SEDU 43-R/2016, valores de referência), com plano de aplicação aprovado pela Sedu.",
     "pago": 223106251.1
    },
    {
@@ -209,20 +210,23 @@
     "acao": "Apoio Financeiro aos Municípios",
     "natureza": "disc",
     "a_confirmar": false,
+    "base": "",
     "pago": 219854135.25
    },
    {
     "unidade": "Fundo de Apoio à Educação Infantil e ao Ensino Fundamental",
     "acao": "Cooperação Estado/Municípios na Implementação de Políticas de Educação - Ensino Fundamental",
-    "natureza": "reg",
-    "a_confirmar": true,
+    "natureza": "disc",
+    "a_confirmar": false,
+    "base": "Discricionário. Funpaes, fundo criado pela Lei estadual 10.787/2017 e reestruturado pela Lei 11.790/2023: edital de chamada pública, em que a Sedu seleciona e dimensiona os projetos dos municípios por critérios técnicos e paga fundo a fundo, com recursos do Tesouro.",
     "pago": 211872153.29
    },
    {
     "unidade": "Fundo de Apoio à Educação Infantil e ao Ensino Fundamental",
     "acao": "Cooperação Estado/Municípios na Implementação de Políticas de Educação - Ensino Infantil",
-    "natureza": "reg",
-    "a_confirmar": true,
+    "natureza": "disc",
+    "a_confirmar": false,
+    "base": "Discricionário. Funpaes, fundo criado pela Lei estadual 10.787/2017 e reestruturado pela Lei 11.790/2023: edital de chamada pública, em que a Sedu seleciona e dimensiona os projetos dos municípios por critérios técnicos e paga fundo a fundo, com recursos do Tesouro.",
     "pago": 159758141.1
    },
    {
@@ -230,6 +234,7 @@
     "acao": "Contratualização de Serviços de Saúde Complementar",
     "natureza": "reg",
     "a_confirmar": false,
+    "base": "",
     "pago": 148515164.68
    },
    {
@@ -237,6 +242,7 @@
     "acao": "Proteção Social",
     "natureza": "reg",
     "a_confirmar": false,
+    "base": "",
     "pago": 96867084.0
    },
    {
@@ -244,6 +250,7 @@
     "acao": "Serviço de Atendimento Móvel de Urgência - SAMU",
     "natureza": "reg",
     "a_confirmar": false,
+    "base": "",
     "pago": 59057631.2
    },
    {
@@ -251,6 +258,7 @@
     "acao": "Implementação das Ações e Serviços da Atenção Básica",
     "natureza": "reg",
     "a_confirmar": false,
+    "base": "",
     "pago": 34033183.33
    },
    {
@@ -258,6 +266,7 @@
     "acao": "Ampliação e Adequação da Rede de Equipamentos de Assistência Social",
     "natureza": "disc",
     "a_confirmar": false,
+    "base": "",
     "pago": 28241635.9
    },
    {
@@ -265,6 +274,7 @@
     "acao": "Cofinanciamento dos Centros de Consultas e Exames Especializados",
     "natureza": "reg",
     "a_confirmar": false,
+    "base": "",
     "pago": 20862541.37
    },
    {
@@ -272,6 +282,7 @@
     "acao": "Atendimento À População Residente em Áreas de Risco",
     "natureza": "disc",
     "a_confirmar": true,
+    "base": "Discricionário, a confirmar. Resposta a áreas de risco pela Defesa Civil; falta confirmar se há critério legal de rateio.",
     "pago": 20823480.53
    },
    {
@@ -279,6 +290,7 @@
     "acao": "Apoio a Entes e Instituições Parceiras na Promoção da Redução da Pobreza",
     "natureza": "disc",
     "a_confirmar": false,
+    "base": "",
     "pago": 19488723.65
    },
    {
@@ -286,6 +298,7 @@
     "acao": "Apoio e Execução de Projetos e Ações Integradas para Cumprimento do Acordo Judicial para Reparação Integral e Definitiva Relativa ao Rompimento da Barragem de Fundão - Mariana/MG",
     "natureza": "disc",
     "a_confirmar": false,
+    "base": "",
     "pago": 15265091.12
    },
    {
@@ -293,6 +306,7 @@
     "acao": "Benefícios Eventuais",
     "natureza": "reg",
     "a_confirmar": false,
+    "base": "",
     "pago": 6280000.0
    },
    {
@@ -300,6 +314,7 @@
     "acao": "Apoio a Entes e Instituições Parceiras na Promoção da Redução da Pobreza",
     "natureza": "reg",
     "a_confirmar": true,
+    "base": "Obrigatório, a confirmar. O histórico dos pagamentos fala em cofinanciamento de equipes técnicas (Programa Incluir); falta confirmar a regra de rateio.",
     "pago": 3884748.12
    },
    {
@@ -307,6 +322,7 @@
     "acao": "Administração da Unidade",
     "natureza": "reg",
     "a_confirmar": false,
+    "base": "",
     "pago": 1449942.05
    },
    {
@@ -314,6 +330,7 @@
     "acao": "Manutenção das Farmácias Cidadãs Estaduais",
     "natureza": "reg",
     "a_confirmar": false,
+    "base": "",
     "pago": 1380400.0
    },
    {
@@ -321,6 +338,7 @@
     "acao": "Financiamento e Incentivo ao Patrimônio Cultural",
     "natureza": "disc",
     "a_confirmar": false,
+    "base": "",
     "pago": 1101904.73
    },
    {
@@ -328,6 +346,7 @@
     "acao": "Apoio, Financiamento e Incentivo À Produção Cultural",
     "natureza": "disc",
     "a_confirmar": false,
+    "base": "",
     "pago": 723457.05
    },
    {
@@ -335,6 +354,7 @@
     "acao": "Apoio e Execução de Projetos e Ações Integradas para Cumprimento do Acordo Judicial para Reparação Integral e Definitiva Relativa ao Rompimento da Barragem de Fundão - Mariana/MG",
     "natureza": "disc",
     "a_confirmar": false,
+    "base": "",
     "pago": 340000.0
    }
   ],
@@ -784,7 +804,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 1130000.0,
+     "pago": 5626561.54,
      "a_liberar": 43200.0
     },
     "inv": {
@@ -814,7 +834,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 10136159.78,
+     "pago": 5639598.24,
      "a_liberar": 0.0
     }
    },
@@ -873,8 +893,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 1628775.48,
-     "a_liberar": 2330.51
+     "pago": 3963779.97,
+     "a_liberar": 2537895.31
     },
     "inv": {
      "qtd": null,
@@ -903,8 +923,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 10179363.01,
-     "a_liberar": 2535564.8
+     "pago": 7844358.52,
+     "a_liberar": 0.0
     }
    },
    "n_vigentes": 12,
@@ -962,8 +982,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 1467625.85,
-     "a_liberar": 0.0
+     "pago": 2598285.85,
+     "a_liberar": 4275.79
     },
     "inv": {
      "qtd": null,
@@ -992,8 +1012,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 4097813.5,
-     "a_liberar": 4275.79
+     "pago": 2967153.5,
+     "a_liberar": 0.0
     }
    },
    "n_vigentes": 4,
@@ -1051,7 +1071,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 650000.0,
+     "pago": 2613695.0,
      "a_liberar": 0.0
     },
     "inv": {
@@ -1081,7 +1101,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 3851324.68,
+     "pago": 1887629.68,
      "a_liberar": 0.0
     }
    },
@@ -1140,8 +1160,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 3812175.84,
-     "a_liberar": 0.0
+     "pago": 7411395.84,
+     "a_liberar": 20714.8
     },
     "inv": {
      "qtd": null,
@@ -1170,8 +1190,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 6927639.7,
-     "a_liberar": 20714.8
+     "pago": 3328419.7,
+     "a_liberar": 0.0
     }
    },
    "n_vigentes": 7,
@@ -1229,7 +1249,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 470000.0,
+     "pago": 4599773.48,
      "a_liberar": 0.0
     },
     "inv": {
@@ -1259,7 +1279,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 11665965.45,
+     "pago": 7536191.97,
      "a_liberar": 593575.8
     }
    },
@@ -1318,7 +1338,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 3270000.0,
+     "pago": 9060896.7,
      "a_liberar": 0.0
     },
     "inv": {
@@ -1348,7 +1368,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 52270388.57,
+     "pago": 46479491.87,
      "a_liberar": 3130132.13
     }
    },
@@ -1407,8 +1427,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 2942197.3,
-     "a_liberar": 13538.94
+     "pago": 6542197.3,
+     "a_liberar": 19201.79
     },
     "inv": {
      "qtd": null,
@@ -1437,8 +1457,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 5046121.24,
-     "a_liberar": 8975.9
+     "pago": 1446121.24,
+     "a_liberar": 3313.05
     }
    },
    "n_vigentes": 7,
@@ -1496,7 +1516,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 1365438.07,
+     "pago": 5429650.87,
      "a_liberar": 40595.69
     },
     "inv": {
@@ -1526,7 +1546,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 6528414.04,
+     "pago": 2464201.24,
      "a_liberar": 9835.39
     }
    },
@@ -1585,7 +1605,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 2901213.29,
+     "pago": 5339213.29,
      "a_liberar": 0.0
     },
     "inv": {
@@ -1615,7 +1635,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 4530314.77,
+     "pago": 2092314.77,
      "a_liberar": 71212.69
     }
    },
@@ -1674,7 +1694,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 600000.0,
+     "pago": 6066073.8,
      "a_liberar": 0.0
     },
     "inv": {
@@ -1704,7 +1724,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 9224371.3,
+     "pago": 3758297.5,
      "a_liberar": 4235.46
     }
    },
@@ -1763,7 +1783,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 8423885.09,
+     "pago": 11657297.09,
      "a_liberar": 0.0
     },
     "inv": {
@@ -1793,7 +1813,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 4805213.47,
+     "pago": 1571801.47,
      "a_liberar": 3238.17
     }
    },
@@ -1852,7 +1872,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 808915.8,
+     "pago": 4016195.8,
      "a_liberar": 0.0
     },
     "inv": {
@@ -1882,7 +1902,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 8386594.58,
+     "pago": 5179314.58,
      "a_liberar": 0.0
     }
    },
@@ -1941,7 +1961,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 2882319.05,
+     "pago": 8616632.65,
      "a_liberar": 0.0
     },
     "inv": {
@@ -1971,7 +1991,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 16236956.31,
+     "pago": 10502642.71,
      "a_liberar": 59662.16
     }
    },
@@ -2030,7 +2050,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 6374793.63,
+     "pago": 32615959.63,
      "a_liberar": 0.0
     },
     "inv": {
@@ -2060,7 +2080,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 33497596.64,
+     "pago": 7256430.64,
      "a_liberar": 608000.16
     }
    },
@@ -2119,7 +2139,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 0.0,
+     "pago": 4606400.0,
      "a_liberar": 0.0
     },
     "inv": {
@@ -2149,7 +2169,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 6063921.66,
+     "pago": 1457521.66,
      "a_liberar": 11851.63
     }
    },
@@ -2208,7 +2228,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 3500000.0,
+     "pago": 6243204.0,
      "a_liberar": 0.0
     },
     "inv": {
@@ -2238,7 +2258,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 77001439.74,
+     "pago": 74258235.74,
      "a_liberar": 6557941.8
     }
    },
@@ -2297,7 +2317,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 6619081.38,
+     "pago": 9069304.05,
      "a_liberar": 151141.46
     },
     "inv": {
@@ -2327,7 +2347,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 6741773.11,
+     "pago": 4291550.44,
      "a_liberar": 8710.0
     }
    },
@@ -2386,7 +2406,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 647546.02,
+     "pago": 3951553.13,
      "a_liberar": 0.0
     },
     "inv": {
@@ -2416,7 +2436,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 7395433.25,
+     "pago": 4091426.14,
      "a_liberar": 0.0
     }
    },
@@ -2475,7 +2495,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 2751607.67,
+     "pago": 5473834.05,
      "a_liberar": 0.0
     },
     "inv": {
@@ -2505,7 +2525,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 5996360.29,
+     "pago": 3274133.91,
      "a_liberar": 0.0
     }
    },
@@ -2564,7 +2584,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 5101058.75,
+     "pago": 8498645.35,
      "a_liberar": 0.0
     },
     "inv": {
@@ -2594,7 +2614,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 11582388.72,
+     "pago": 8184802.12,
      "a_liberar": 11423.28
     }
    },
@@ -2653,7 +2673,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 2518716.44,
+     "pago": 5878716.44,
      "a_liberar": 0.0
     },
     "inv": {
@@ -2683,7 +2703,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 6165728.08,
+     "pago": 2805728.08,
      "a_liberar": 0.0
     }
    },
@@ -2742,7 +2762,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 2173343.17,
+     "pago": 3761213.17,
      "a_liberar": 0.0
     },
     "inv": {
@@ -2772,7 +2792,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 11774193.64,
+     "pago": 10186323.64,
      "a_liberar": 6819.91
     }
    },
@@ -2831,7 +2851,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 262057.85,
+     "pago": 3936968.65,
      "a_liberar": 0.0
     },
     "inv": {
@@ -2861,7 +2881,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 6113402.78,
+     "pago": 2438491.98,
      "a_liberar": 0.0
     }
    },
@@ -2920,7 +2940,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 3239091.94,
+     "pago": 7343665.54,
      "a_liberar": 0.0
     },
     "inv": {
@@ -2950,7 +2970,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 7476044.68,
+     "pago": 3371471.08,
      "a_liberar": 3449.61
     }
    },
@@ -3009,7 +3029,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 319999.99,
+     "pago": 12778663.99,
      "a_liberar": 0.0
     },
     "inv": {
@@ -3039,7 +3059,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 16047375.26,
+     "pago": 3588711.26,
      "a_liberar": 15000.0
     }
    },
@@ -3098,7 +3118,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 449999.79,
+     "pago": 4834942.79,
      "a_liberar": 0.0
     },
     "inv": {
@@ -3128,7 +3148,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 12184819.6,
+     "pago": 7799876.6,
      "a_liberar": 45293.02
     }
    },
@@ -3187,8 +3207,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 325000.0,
-     "a_liberar": 3848.57
+     "pago": 3749515.0,
+     "a_liberar": 78632.73
     },
     "inv": {
      "qtd": null,
@@ -3217,8 +3237,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 5371067.06,
-     "a_liberar": 74784.16
+     "pago": 1946552.06,
+     "a_liberar": 0.0
     }
    },
    "n_vigentes": 1,
@@ -3276,7 +3296,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 2886070.27,
+     "pago": 6291760.67,
      "a_liberar": 0.0
     },
     "inv": {
@@ -3306,7 +3326,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 5773737.43,
+     "pago": 2368047.03,
      "a_liberar": 3688.49
     }
    },
@@ -3365,8 +3385,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 5503003.79,
-     "a_liberar": 0.0
+     "pago": 8780435.79,
+     "a_liberar": 2797.13
     },
     "inv": {
      "qtd": null,
@@ -3395,8 +3415,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 6816069.03,
-     "a_liberar": 17197.13
+     "pago": 3538637.03,
+     "a_liberar": 14400.0
     }
    },
    "n_vigentes": 2,
@@ -3454,8 +3474,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 1520000.0,
-     "a_liberar": 0.0
+     "pago": 7870619.37,
+     "a_liberar": 23597.95
     },
     "inv": {
      "qtd": null,
@@ -3484,8 +3504,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 20781759.96,
-     "a_liberar": 1994606.09
+     "pago": 14431140.59,
+     "a_liberar": 1971008.14
     }
    },
    "n_vigentes": 4,
@@ -3543,7 +3563,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 8897878.47,
+     "pago": 12758281.67,
      "a_liberar": 0.0
     },
     "inv": {
@@ -3573,7 +3593,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 8609352.77,
+     "pago": 4748949.57,
      "a_liberar": 0.0
     }
    },
@@ -3632,8 +3652,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 420000.0,
-     "a_liberar": 0.0
+     "pago": 4575681.0,
+     "a_liberar": 4103.95
     },
     "inv": {
      "qtd": null,
@@ -3662,8 +3682,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 7663111.1,
-     "a_liberar": 8335.18
+     "pago": 3507430.1,
+     "a_liberar": 4231.23
     }
    },
    "n_vigentes": 4,
@@ -3721,7 +3741,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 937921.49,
+     "pago": 3761965.29,
      "a_liberar": 0.0
     },
     "inv": {
@@ -3751,7 +3771,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 5573590.05,
+     "pago": 2749546.25,
      "a_liberar": 0.0
     }
    },
@@ -3810,7 +3830,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 150000.0,
+     "pago": 7114611.17,
      "a_liberar": 3633.72
     },
     "inv": {
@@ -3840,7 +3860,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 9932526.15,
+     "pago": 2967914.98,
      "a_liberar": 3304.39
     }
    },
@@ -3899,7 +3919,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 500000.0,
+     "pago": 9491736.03,
      "a_liberar": 3744.81
     },
     "inv": {
@@ -3929,7 +3949,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 23978476.69,
+     "pago": 14986740.66,
      "a_liberar": 9158.57
     }
    },
@@ -3988,7 +4008,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 809399.67,
+     "pago": 2648323.67,
      "a_liberar": 0.0
     },
     "inv": {
@@ -4018,7 +4038,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 7979192.58,
+     "pago": 6140268.58,
      "a_liberar": 16648.41
     }
    },
@@ -4077,7 +4097,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 17318396.7,
+     "pago": 18812334.0,
      "a_liberar": 0.0
     },
     "inv": {
@@ -4107,7 +4127,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 16276140.2,
+     "pago": 14782202.9,
      "a_liberar": 0.0
     }
    },
@@ -4166,7 +4186,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 3541325.78,
+     "pago": 5135497.78,
      "a_liberar": 0.0
     },
     "inv": {
@@ -4196,7 +4216,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 2899839.5,
+     "pago": 1305667.5,
      "a_liberar": 4329.32
     }
    },
@@ -4255,8 +4275,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 1213817.38,
-     "a_liberar": 9248.82
+     "pago": 3129267.38,
+     "a_liberar": 17463.94
     },
     "inv": {
      "qtd": null,
@@ -4285,8 +4305,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 4722727.0,
-     "a_liberar": 8215.12
+     "pago": 2807277.0,
+     "a_liberar": 0.0
     }
    },
    "n_vigentes": 0,
@@ -4344,7 +4364,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 3850000.0,
+     "pago": 10027885.21,
      "a_liberar": 0.0
     },
     "inv": {
@@ -4374,7 +4394,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 31240877.73,
+     "pago": 25062992.52,
      "a_liberar": 15000.0
     }
    },
@@ -4433,8 +4453,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 829705.09,
-     "a_liberar": 0.0
+     "pago": 3281118.79,
+     "a_liberar": 7366.26
     },
     "inv": {
      "qtd": null,
@@ -4463,8 +4483,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 5817012.0,
-     "a_liberar": 7366.26
+     "pago": 3365598.3,
+     "a_liberar": 0.0
     }
    },
    "n_vigentes": 1,
@@ -4522,7 +4542,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 56345.12,
+     "pago": 3656345.12,
      "a_liberar": 0.0
     },
     "inv": {
@@ -4552,7 +4572,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 5563572.68,
+     "pago": 1963572.68,
      "a_liberar": 0.0
     }
    },
@@ -4611,7 +4631,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 902032.41,
+     "pago": 1521720.3,
      "a_liberar": 0.0
     },
     "inv": {
@@ -4641,7 +4661,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 5433581.12,
+     "pago": 4813893.23,
      "a_liberar": 5638.51
     }
    },
@@ -4700,7 +4720,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 4381266.21,
+     "pago": 9225361.72,
      "a_liberar": 0.0
     },
     "inv": {
@@ -4730,7 +4750,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 6816054.35,
+     "pago": 1971958.84,
      "a_liberar": 0.0
     }
    },
@@ -4789,8 +4809,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 1892490.18,
-     "a_liberar": 0.0
+     "pago": 2821495.18,
+     "a_liberar": 4135.51
     },
     "inv": {
      "qtd": null,
@@ -4819,8 +4839,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 10423139.69,
-     "a_liberar": 351447.51
+     "pago": 9494134.69,
+     "a_liberar": 347312.0
     }
    },
    "n_vigentes": 7,
@@ -4878,7 +4898,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 3374936.14,
+     "pago": 3602036.14,
      "a_liberar": 0.0
     },
     "inv": {
@@ -4908,7 +4928,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 5652884.62,
+     "pago": 5425784.62,
      "a_liberar": 277444.68
     }
    },
@@ -4967,7 +4987,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 1064523.61,
+     "pago": 6086683.61,
      "a_liberar": 0.0
     },
     "inv": {
@@ -4997,7 +5017,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 6545572.65,
+     "pago": 1523412.65,
      "a_liberar": 1702.68
     }
    },
@@ -5056,8 +5076,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 2987430.51,
-     "a_liberar": 0.0
+     "pago": 6477737.11,
+     "a_liberar": 30808.36
     },
     "inv": {
      "qtd": null,
@@ -5086,8 +5106,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 11165192.19,
-     "a_liberar": 30808.36
+     "pago": 7674885.59,
+     "a_liberar": 0.0
     }
    },
    "n_vigentes": 4,
@@ -5145,7 +5165,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 5930132.9,
+     "pago": 10356316.94,
      "a_liberar": 0.0
     },
     "inv": {
@@ -5175,7 +5195,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 8159886.71,
+     "pago": 3733702.67,
      "a_liberar": 0.0
     }
    },
@@ -5234,8 +5254,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 300000.0,
-     "a_liberar": 0.0
+     "pago": 9215961.5,
+     "a_liberar": 2071.21
     },
     "inv": {
      "qtd": null,
@@ -5264,8 +5284,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 33467425.87,
-     "a_liberar": 1554247.36
+     "pago": 24551464.37,
+     "a_liberar": 1552176.15
     }
    },
    "n_vigentes": 9,
@@ -5323,8 +5343,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 870000.0,
-     "a_liberar": 0.0
+     "pago": 4476990.13,
+     "a_liberar": 15337.65
     },
     "inv": {
      "qtd": null,
@@ -5353,8 +5373,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 20472198.02,
-     "a_liberar": 1051327.11
+     "pago": 16865207.89,
+     "a_liberar": 1035989.46
     }
    },
    "n_vigentes": 4,
@@ -5412,8 +5432,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 7295872.79,
-     "a_liberar": 0.0
+     "pago": 8766063.79,
+     "a_liberar": 3914.99
     },
     "inv": {
      "qtd": null,
@@ -5442,8 +5462,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 5545225.93,
-     "a_liberar": 10547.8
+     "pago": 4075034.93,
+     "a_liberar": 6632.81
     }
    },
    "n_vigentes": 4,
@@ -5501,7 +5521,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 10310000.0,
+     "pago": 11910000.0,
      "a_liberar": 0.0
     },
     "inv": {
@@ -5531,7 +5551,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 6332056.94,
+     "pago": 4732056.94,
      "a_liberar": 14400.0
     }
    },
@@ -5590,7 +5610,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 150000.0,
+     "pago": 5305016.4,
      "a_liberar": 3045.6
     },
     "inv": {
@@ -5620,7 +5640,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 6709882.99,
+     "pago": 1554866.59,
      "a_liberar": 24750.36
     }
    },
@@ -5679,8 +5699,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 5820446.0,
-     "a_liberar": 0.0
+     "pago": 9987757.6,
+     "a_liberar": 10291.49
     },
     "inv": {
      "qtd": null,
@@ -5709,8 +5729,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 7440858.29,
-     "a_liberar": 12305.87
+     "pago": 3273546.69,
+     "a_liberar": 2014.38
     }
    },
    "n_vigentes": 5,
@@ -5857,7 +5877,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 953962.01,
+     "pago": 4901247.01,
      "a_liberar": 0.0
     },
     "inv": {
@@ -5887,7 +5907,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 7523747.35,
+     "pago": 3576462.35,
      "a_liberar": 0.0
     }
    },
@@ -5946,7 +5966,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 774418.42,
+     "pago": 3589418.42,
      "a_liberar": 0.0
     },
     "inv": {
@@ -5976,7 +5996,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 6813973.54,
+     "pago": 3998973.54,
      "a_liberar": 21600.0
     }
    },
@@ -6035,7 +6055,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 310199.56,
+     "pago": 5617356.82,
      "a_liberar": 0.0
     },
     "inv": {
@@ -6065,7 +6085,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 8332293.27,
+     "pago": 3025136.01,
      "a_liberar": 40118.86
     }
    },
@@ -6124,8 +6144,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 1020000.0,
-     "a_liberar": 0.0
+     "pago": 5698859.1,
+     "a_liberar": 7200.0
     },
     "inv": {
      "qtd": null,
@@ -6154,8 +6174,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 17639109.21,
-     "a_liberar": 462569.11
+     "pago": 12960250.11,
+     "a_liberar": 455369.11
     }
    },
    "n_vigentes": 4,
@@ -6213,7 +6233,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 2227662.53,
+     "pago": 4675276.13,
      "a_liberar": 0.0
     },
     "inv": {
@@ -6243,7 +6263,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 15289467.57,
+     "pago": 12841853.97,
      "a_liberar": 1800774.66
     }
    },
@@ -6302,7 +6322,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 55336468.85,
+     "pago": 81315524.85,
      "a_liberar": 0.0
     },
     "inv": {
@@ -6332,7 +6352,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 67282303.07,
+     "pago": 41303247.07,
      "a_liberar": 172159.04
     }
    },
@@ -6391,7 +6411,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 1584772.78,
+     "pago": 6180257.08,
      "a_liberar": 300000.0
     },
     "inv": {
@@ -6421,7 +6441,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 15488641.06,
+     "pago": 10893156.76,
      "a_liberar": 27.16
     }
    },
@@ -6480,7 +6500,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 8004126.21,
+     "pago": 11044126.21,
      "a_liberar": 0.0
     },
     "inv": {
@@ -6510,7 +6530,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 4564246.93,
+     "pago": 1524246.93,
      "a_liberar": 6122.87
     }
    },
@@ -6569,7 +6589,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 9520851.25,
+     "pago": 13568591.69,
      "a_liberar": 0.0
     },
     "inv": {
@@ -6599,7 +6619,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 9525874.77,
+     "pago": 5478134.33,
      "a_liberar": 188800.0
     }
    },
@@ -6658,7 +6678,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 1520000.0,
+     "pago": 4865783.53,
      "a_liberar": 4323.85
     },
     "inv": {
@@ -6688,7 +6708,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 4752180.89,
+     "pago": 1406397.36,
      "a_liberar": 10889.51
     }
    },
@@ -6747,7 +6767,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 2020000.0,
+     "pago": 12920658.72,
      "a_liberar": 0.0
     },
     "inv": {
@@ -6777,7 +6797,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 15607253.51,
+     "pago": 4706594.79,
      "a_liberar": 57600.0
     }
    },
@@ -6836,7 +6856,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 3963083.78,
+     "pago": 7574339.78,
      "a_liberar": 3481.28
     },
     "inv": {
@@ -6866,7 +6886,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 10173169.36,
+     "pago": 6561913.36,
      "a_liberar": 900400.91
     }
    },
@@ -6925,7 +6945,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 1491999.68,
+     "pago": 8200069.67,
      "a_liberar": 0.0
     },
     "inv": {
@@ -6955,7 +6975,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 11081587.55,
+     "pago": 4373517.56,
      "a_liberar": 2709.87
     }
    },
@@ -7014,7 +7034,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 1548075.83,
+     "pago": 4193075.83,
      "a_liberar": 0.0
     },
     "inv": {
@@ -7044,7 +7064,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 8105085.29,
+     "pago": 5460085.29,
      "a_liberar": 17571.41
     }
    },
@@ -7103,8 +7123,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 7449243.64,
-     "a_liberar": 9802.39
+     "pago": 12524586.64,
+     "a_liberar": 19341.14
     },
     "inv": {
      "qtd": null,
@@ -7133,8 +7153,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 7697529.39,
-     "a_liberar": 9538.75
+     "pago": 2622186.39,
+     "a_liberar": 0.0
     }
    },
    "n_vigentes": 3,
@@ -7192,7 +7212,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 150000.0,
+     "pago": 3273802.17,
      "a_liberar": 0.0
     },
     "inv": {
@@ -7222,7 +7242,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 5133037.41,
+     "pago": 2009235.24,
      "a_liberar": 8559.62
     }
    },
@@ -7281,7 +7301,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 2938000.0,
+     "pago": 6883760.0,
      "a_liberar": 1612.12
     },
     "inv": {
@@ -7311,7 +7331,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 9197356.6,
+     "pago": 5251596.6,
      "a_liberar": 4290.74
     }
    },
@@ -7370,8 +7390,8 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 15595657.11,
-     "a_liberar": 0.0
+     "pago": 51430568.71,
+     "a_liberar": 190955.4
     },
     "inv": {
      "qtd": null,
@@ -7400,8 +7420,8 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 45655191.22,
-     "a_liberar": 342244.21
+     "pago": 9820279.62,
+     "a_liberar": 151288.81
     }
    },
    "n_vigentes": 9,
@@ -7459,7 +7479,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 0.0,
+     "pago": 1665632.0,
      "a_liberar": 0.0
     },
     "inv": {
@@ -7489,7 +7509,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 14630610.68,
+     "pago": 12964978.68,
      "a_liberar": 103125.63
     }
    },
@@ -7548,7 +7568,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 930000.0,
+     "pago": 2852676.26,
      "a_liberar": 0.0
     },
     "inv": {
@@ -7578,7 +7598,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 7194320.05,
+     "pago": 5271643.79,
      "a_liberar": 0.0
     }
    },
@@ -7637,7 +7657,7 @@
     "rep": {
      "qtd": null,
      "pactuado": null,
-     "pago": 26042069.67,
+     "pago": 29009873.67,
      "a_liberar": 0.0
     },
     "inv": {
@@ -7667,7 +7687,7 @@
     "reg": {
      "qtd": null,
      "pactuado": null,
-     "pago": 7264412.23,
+     "pago": 4296608.23,
      "a_liberar": 14400.0
     }
    },
