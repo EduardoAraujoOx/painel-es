@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-02",
- "gerado_em": "2026-12-02T22:17:14Z",
+ "gerado_em": "2026-12-02T23:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 54,
-   "aceitos": 24,
-   "possiveis": 11
+   "lidos": 27,
+   "aceitos": 18,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 20,
+   "lidos": 21,
    "aceitos": 2,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 10,
+   "lidos": 12,
+   "aceitos": 11,
    "possiveis": 0
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 14,
+   "lidos": 13,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
-   "possiveis": 7
+   "aceitos": 5,
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,25 +137,25 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
+   "lidos": 31,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 40,
+   "lidos": 29,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
-   "aceitos": 4,
-   "possiveis": 3
+   "lidos": 61,
+   "aceitos": 7,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -178,8 +178,8 @@
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
    "lidos": 9,
-   "aceitos": 3,
-   "possiveis": 2
+   "aceitos": 4,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 9,
+   "lidos": 7,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -201,9 +201,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 1,
-   "possiveis": 1
+   "lidos": 4,
+   "aceitos": 2,
+   "possiveis": 2
   },
   {
    "fonte": "A Gazeta",
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 8,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
@@ -250,15 +250,15 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
-   "possiveis": 1
+   "aceitos": 8,
+   "possiveis": 2
   },
   {
    "fonte": "A Gazeta",
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -278,22 +278,122 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 5,
  "descartes_na_coleta": {
-  "sem_contexto": 368,
-  "generico_sem_ancora": 11,
-  "possivel": 32,
-  "oficial_sem_tema": 3,
-  "excluir": 35,
-  "sem_contexto_com_tema": 15,
-  "veiculo_excluido": 55,
+  "sem_contexto": 350,
+  "generico_sem_ancora": 9,
+  "oficial_sem_tema": 1,
+  "possivel": 30,
+  "excluir": 34,
+  "sem_contexto_com_tema": 11,
   "caixa_alta": 1,
-  "outro_estado": 21,
+  "outro_estado": 22,
   "exterior_sem_ancora": 2,
-  "veiculo_outra_praca": 19,
-  "sigla_sem_ancora": 5
+  "veiculo_excluido": 60,
+  "veiculo_outra_praca": 8,
+  "sigla_sem_ancora": 8
  },
  "itens": [
+  {
+   "id": "a15a22ab791a",
+   "titulo": "CLDF aprova R$ 192 mi: 98% vai para FAC, SLU e Detran",
+   "veiculo": "Rádio Corredor",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44d05XanYyQklaaUozNGI4eWtWNmw5c3g2Q1ZXc1pGdVZfdUlmX2lSVWRRN0d5Qk1xTmNMVm5rbFhfT1RpRldleGlKZk1ZU1JjYjQ3aWY4MTlwSVdCVTJFVGdjMlpXbmRpOHlF?oc=5",
+   "data": "2026-12-02T23:03:45Z",
+   "coletado_em": "2026-12-02T23:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "49af87ee6f2b",
+   "titulo": "Governador anuncia abono de R$ 1 mil para os servidores do ES",
+   "veiculo": "tmc.com.br",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kMjZFWWRFNUR4Szhta0VwcDJhczJpZ2x0eDhCYXVrbnZqZHZYcWQ5SE4yWmQ3MUE3V01XZVlRWER1WVpWZFByaXFJT2VyV2plaFlmM3JZUG0wRkxCTVhxYkR2V3FENVBkeVFJbFJB?oc=5",
+   "data": "2026-12-02T22:57:55Z",
+   "coletado_em": "2026-12-02T23:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "655a1d3247c8",
+   "titulo": "Não houve “pressa” para criar comissionados, alega Francisco Berdeal",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/vitor-vogas/nao-houve-pressa-para-criar-comissionados-alega-francisco-berdeal-1226",
+   "data": "2026-12-02T22:53:07Z",
+   "coletado_em": "2026-12-02T23:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "b6c88d3748ef",
+   "titulo": "Por que o MPES cobra corte de comissionados dos outros, mas cria para si?",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/leticia-goncalves/por-que-o-mpes-cobra-corte-de-comissionados-dos-outros-mas-cria-para-si-1226",
+   "data": "2026-12-02T22:40:27Z",
+   "coletado_em": "2026-12-02T23:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal",
+    "controle"
+   ]
+  },
+  {
+   "id": "190d4d50de46",
+   "titulo": "Governo do ES confirma abono servidor ES 2026 de R$ 1 mil; veja quem recebe",
+   "veiculo": "FiiBrasil",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdFZPQzh6WUdiNWlZc3hvSDh0cmxSWTZaRHo4YmVETndHSWVFZnNPdUE0QmdiQ05YWHAtLXYwTlNQTlFQdzQ1bWRNVzVNMjdCZ2pJa1pmVVEtckltYkx4VEFGVHpzT09MZDdCNnlPMGhneEV6Wk5mbDZRRHhHRnpRV05ydF9namFONGpR?oc=5",
+   "data": "2026-12-02T22:40:13Z",
+   "coletado_em": "2026-12-02T23:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "pessoal"
+   ]
+  },
+  {
+   "id": "20dc33d634a0",
+   "titulo": "PEC do ajuste fiscal corta emendas e limita gastos",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fVUE2SFhYNkZEWWRKRmNMUWFWTGs5OHJ2RGU0ZjRlQlRrUGZTRFM2NGxzanRCNnJFZDZQeDlEREFSOXkwZUllTHhPckZkdDVTT3NRdm5yMFZfMHhPRTZhN29YSTMzTmp1ZFRFUTE4cEtaMFUzZ0txOGJ6X0xpb1k?oc=5",
+   "data": "2026-12-02T22:35:54Z",
+   "coletado_em": "2026-12-02T23:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao",
+    "financas"
+   ]
+  },
+  {
+   "id": "c1d5faba31ea",
+   "titulo": "Governador eleito, Lorenzo Pazolini anuncia novo secretário de Segurança do Espírito Santo",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOOVluQVFxcWVmUm5kcmFNNml4TDN5TlVDU3NvX2cxQVlUcDRIandFVzFnRGFNRVhZOVNnNGdWUjVaRGp4SzhtS0lYbU1hUWJUWTBVdlJsSXkxc0Jpb1RZV3NoQVpkeW9GeVd6elhjQ1ExRWVmOGVQUFBDQkNIYXB0V1FjTjhmeE4wb0cwNWNQajZ5cUNDREFqOC1ZUWNvaFJlSTNSYVVoS09DQURmSzF6ZFNxRHZYSDVqSnEzaGhSVGlvZlRkZnRfZWtLYnVUWVoyRndwbi0wMzZxZnNNVlVVZEp6NUMtZjMyRUFYcUM0TFE3Z3JPaWptQXlSQXMxTHfSAY4CQVVfeXFMTWpBTXhHX1NGYTRoX0ZDRlVZdHBlZkl4emoxWWZKOGxlTkVVMVkzT1lyMG5Ic2ZnZUo3clprUnN5UTJBRHJQMGZTSzVBQnpXN1VudGd2ek9HQm1IY3ptNld4cGcza1RhY1lMSllZWl9Tb0hXaE81SlFGLVUtamgtM19fWWFoWmpiSUlHU3hnaDdGS2ZTZ19lRzdaZzl6X040SXFNZmdFUno5R09LYUFEV2k1eTNUQ3ZLQldFc19CWC0zbDdReFZONkktbnF5TGM0aXpfQlMyaEUwSG1Ha0p6YjI4eXh1bVQ2RC1TeVRLdzd3SDJVQUp0M2loX2hnLWFPV20zZ21HeTd0eU1GcS13?oc=5",
+   "data": "2026-12-02T22:07:13Z",
+   "coletado_em": "2026-12-02T23:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
   {
    "id": "3e103afcebe5",
    "titulo": "MPES enfim revela o possível impacto da criação de cargos comissionados",
@@ -308,6 +408,18 @@
     "pessoal",
     "controle"
    ]
+  },
+  {
+   "id": "d7b592aaa38b",
+   "titulo": "CLDF aprova R$ 192 milhões em crédito para Cultura, SLU e Detran",
+   "veiculo": "PAIPEE -",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNczM0THA5bVZoYl9tN21fMlIyeE50R1NRZWQxcmZvUEpJV2lDTF96VFpxMmJ6dFBFTmRPMDJfemEzaHMwejNqc0UzZTBkTWFWam9aT2FFcHhaTnJQUnN3Sy11cG1GeEV3bmh6ekRZTEh1MERZOWFkR2RVQWxOMmllYWxSZTgwRXZjRjV0cDRaWVBOa1FCdnRxTFhEY2w?oc=5",
+   "data": "2026-12-02T21:50:06Z",
+   "coletado_em": "2026-12-02T23:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "21081bf592e3",
@@ -378,6 +490,18 @@
     "governador",
     "pessoal"
    ]
+  },
+  {
+   "id": "bf677bd6adf2",
+   "titulo": "Museu Mineiro recebe embaixadora da República Tcheca em visita institucional - Secretaria de Estado de Cultura e Turismo - SECULT",
+   "veiculo": "Secretaria de Estado de Cultura e Turismo - SECULT",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeU5GNU04NGVzWHVfeHZhZjByLW1WeE9jX2dnTmNjb3JxZXFYUGZUT0Z4QTB3ZTM2dFNOVlpPaFhBYXhFSWMxejZQeUwtWG5xMEx4WGh6MzNTNWZKNEgwVUVpTHczdDJ4a2hRUnJVU2stdmxVWjA0T2Rjdm9jWGotaWpHVjg3bG5UMnBXd3hZcWtndWtySW4zVjB1UGh5dVcyT2J1TjRNaDR0eHIzN3dtZEFrcU1YQzA4QTRsSmFoNDZTaWMtd3c?oc=5",
+   "data": "2026-12-02T21:00:26Z",
+   "coletado_em": "2026-12-02T23:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "55edc555fa69",
