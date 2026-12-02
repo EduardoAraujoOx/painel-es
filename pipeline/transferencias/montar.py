@@ -416,8 +416,9 @@ def localizados_do_municipio(x, nome):
                     "dotacao": r2(ga.DotacaoAtualizada.sum()), "empenhado": r2(ga.DespesaEmpenhada.sum()), "pago": r2(ga.DespesaPaga.sum()), "a_liberar": r2(ga.livre.sum())}
             if cat == "entidades" and isinstance(ch, tuple):
                 fav = re.sub(r"\s+", " ", str(ch[0])).strip()
-                item["titulo"] = titulo(fav) if fav.isupper() else fav
-                item["detalhe"] = item["acao"]
+                if fav and fav.lower() not in ("null", "none", "nan") and not fav.isdigit():     # favorecido ainda não definido: o título é a própria ação
+                    item["titulo"] = titulo(fav) if fav.isupper() else fav
+                    item["detalhe"] = item["acao"]
             out["itens"].append(item)
         out["totais"][cat] = {"dotacao": r2(gg.DotacaoAtualizada.sum()), "empenhado": r2(gg.DespesaEmpenhada.sum()), "pago": r2(gg.DespesaPaga.sum()),
                               "a_liberar": r2(gg.livre.sum())}
@@ -584,6 +585,15 @@ def _titulo_iniciativa(ed, objeto_siga, acao):
     return (titulo(a) if a.isupper() else a), "orçamento"
 
 
+def _rotulo_processos(protocolos):
+    """Processos do e-Docs citados um a um (até seis), para o leitor consultar."""
+    ps = sorted(set(protocolos))
+    if not ps:
+        return ""
+    txt = ", ".join(ps[:6]) + (f" e outros {len(ps) - 6}" if len(ps) > 6 else "")
+    return f"{'processo' if len(ps) == 1 else 'processos'} e-Docs {txt}"
+
+
 def construir_itens(df, ne2obj):
     """Itens por município e iniciativa a partir de linhas de despesa já atribuídas a município (coluna `municipio`)."""
     ed = _edocs()
@@ -607,18 +617,20 @@ def construir_itens(df, ne2obj):
         jun = {}
         for i in lista:
             k = (c.norm(i["titulo"]), i["fav"], i["ctr"])
-            j = jun.setdefault(k, {**i, "protocolos": []})
-            if j is not i:
-                j["pago"] += i["pago"]
+            if k in jun:
+                jun[k]["pago"] += i["pago"]
+            else:
+                jun[k] = {**i, "protocolos": []}
+            j = jun[k]
             if i["prot"]:
                 j["protocolos"].append(i["prot"])
         out[mun] = [{"titulo": j["titulo"], "origem": j["origem"], "pago": j["pago"], "fonte_titulo": j["fonte_titulo"],
-                     "detalhe": " · ".join(p for p in (j["detalhe_base"], (f"processo {j['protocolos'][0]}" if len(j["protocolos"]) == 1 else (f"{len(j['protocolos'])} processos" if j["protocolos"] else ""))) if p)}
+                     "detalhe": " · ".join(p for p in (j["detalhe_base"], _rotulo_processos(j["protocolos"])) if p)}
                     for j in sorted(jun.values(), key=lambda x: -x["pago"])]
     return out
 
 # ---------------------------------------------------------------------------------------------------------------
-# Atlas: canais (tipos de instrumento) por município, que fecham com o total do Estado e com o orçamento
+# Levantamento: canais (tipos de instrumento) por município, que fecham com o total do Estado e com o orçamento
 # ---------------------------------------------------------------------------------------------------------------
 TIPOS = [
     ("conv", "Convênio, acordo ou ajuste", "disc"),
@@ -648,6 +660,28 @@ def natureza_acao(acao):
 
 def tipo_instrumento(nome_tipo):
     return "aux" if str(nome_tipo).upper().startswith("AUXILIO") else "conv"
+
+
+def enxuga_itens(itens, minimo=1000.0):
+    """Tira do detalhe as linhas sem valor e junta, por tipo, as de valor muito pequeno numa linha só; a soma das linhas não muda.
+    Instrumentos vigentes ou a iniciar ficam sempre, mesmo sem pagamento no ano."""
+    out, pequenos = [], {}
+    for it in itens:
+        v = [abs(it.get(k) or 0.0) for k in ("pactuado", "pago", "a_liberar")]
+        vigente = it.get("situacao") in ("Vigente", "A iniciar")
+        if not any(v) and not vigente:
+            continue
+        if it["tipo"] in ("inv", "inf", "ent", "ppp") and 0 < (v[1] + v[2]) < minimo:
+            pequenos.setdefault(it["tipo"], []).append(it)
+            continue
+        out.append(it)
+    for tipo, lista in pequenos.items():
+        if len(lista) == 1:
+            out.append(lista[0])
+            continue
+        out.append({"tipo": tipo, "titulo": f"Outros {len(lista)} itens, cada um com menos de R$ 1.000", "detalhe": "", "ref": "", "origem": "", "pactuado": None,
+                    "pago": sum(i.get("pago") or 0.0 for i in lista), "a_liberar": (sum(i.get("a_liberar") or 0.0 for i in lista) if tipo != "inf" else None)})
+    return out
 
 
 def canais_e_detalhe(nome, mm, inst, rg, loc_mun, inferidos=(), inv_ini=()):
@@ -718,6 +752,7 @@ def canais_e_detalhe(nome, mm, inst, rg, loc_mun, inferidos=(), inv_ini=()):
         canais["inf"]["pago"] += it["pago"]
         itens.append({"tipo": "inf", "titulo": it["titulo"], "detalhe": it.get("detalhe", ""), "ref": "", "origem": it["origem"], "pactuado": None, "pago": it["pago"], "a_liberar": None})
     canais["inf"]["a_liberar"] = None
+    itens = enxuga_itens(itens)
     out = {k: {kk: (r2(vv) if isinstance(vv, float) else vv) for kk, vv in v.items()} for k, v in canais.items()}
     for it in itens:
         for kk in ("pactuado", "pago", "a_liberar"):
@@ -862,6 +897,8 @@ def titulo(txt):
 def limpa_objeto(txt, limite=240):
     t = re.sub(r"\s+", " ", str(txt)).replace(" ? ", " – ").strip()
     t = re.sub(r"\?([^?]{2,90}?)\?", r"“\1”", t)    # a origem trocou as aspas por ?
+    t = re.sub(r"\.?\s+Data d(o Registro.*)?$", "", t)         # sufixo do cadastro, às vezes cortado na origem
+    t = re.sub(r"\s?\?(?=[A-Za-zÀ-ÿ])", " ", t).replace("?", "").strip()   # aspa aberta sem par, perdida na origem
     t = re.sub(r"^\?", "", t)
     # decide os cortes por um espelho sem acento, caractere a caractere (mesmo comprimento do original)
     n = "".join((unicodedata.normalize("NFKD", ch)[:1] or ch).upper() for ch in t)
