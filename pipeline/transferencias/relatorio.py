@@ -75,6 +75,16 @@ def brl(v):
     return ("-" if v < 0 and round(abs(v)) else "") + s
 
 
+def valor_txt(v):
+    """R$ 20,07 bilhões, R$ 405,5 milhões, R$ 1,9 milhão (singular até 1,99)."""
+    a = abs(v)
+    if a >= 1e9:
+        return f"R$ {a / 1e9:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") + (" bilhão" if a < 2e9 else " bilhões")
+    if a >= 1e6:
+        return f"R$ {a / 1e6:,.1f}".replace(",", "X").replace(".", ",").replace("X", ".") + (" milhão" if a < 2e6 else " milhões")
+    return f"R$ {brl(a)}"
+
+
 def dt(s):
     return "n/d" if not s else f"{s[8:10]}/{s[5:7]}/{s[:4]}"
 
@@ -211,21 +221,29 @@ def pagina_visao_geral(est):
     add("Regulares e vinculados (fora do total: força de lei, critério legal ou serviço contratado)", negrito=True)
     add("   Repasses regulares e vinculados", pago=reg["pago"], libera=reg["a_liberar"], mun=reg["municipios"])
     add("Total do escopo do levantamento", pago=sub_pago + reg["pago"], libera=sub_lib + reg["a_liberar"], negrito=True)
-    add("Fora do escopo (demais despesas do orçamento estadual)", negrito=True)
-    for f in v["fora"]:
-        if f["pago"]:
-            add("   " + f["nome"], pago=f["pago"])
-    add("   Diferença entre as fontes nas modalidades 40, 41 e 42 (cadastro de convênios e orçamento)", pago=v["diferenca_fontes"])
-    add(f"Total do orçamento estadual pago em {ano}", pago=v["total_orcamento"], negrito=True)
     larg = [155 * mm, 14 * mm, 30 * mm, 30 * mm, 30 * mm, 14 * mm]
     tab = tabela(["Tipo de instrumento", "Qtd", "Pactuado (R$)", f"Pago em {ano} (R$)", "A liberar (R$)", "Mun."], linhas, larg, direita=(1, 2, 3, 4, 5), negrito=neg)
     h = [Paragraph("Transferências do Estado aos municípios capixabas", ST["titulo"]),
          Paragraph(f"Atlas por tipo de instrumento · posição em {data_br(est)}", ST["sub"]), Spacer(1, 3 * mm)]
-    h += tabela_abnt(f"Recursos do Estado destinados aos municípios, por tipo de instrumento, e conciliação com o orçamento estadual de {ano}", tab, FONTE_GERAL, [
+    fora = [f for f in v["fora"] if f["pago"]]
+    total, dentro = v["total_orcamento"], sub_pago + reg["pago"]
+    fora_total = total - dentro
+    curto = {"Aplicação direta de custeio": "custeio, pessoal e dívida do próprio Estado", "Investimentos diretos que o orçamento não localiza": "investimentos diretos sem município no orçamento",
+             "Entidades privadas: manutenção": "manutenção da rede hospitalar e contratos de saúde com entidades privadas", "Entidades privadas sem município": "demais repasses a entidades privadas sem município",
+             "Empresas privadas": "empresas privadas, sobretudo o subsídio ao transporte público", "Consórcios": "consórcios públicos", "Transferências à União": "transferências à União, a Estados e ao exterior",
+             "Aplicação entre órgãos": "aplicação entre órgãos e com recursos de outros entes", "Reservas": "reservas a definir"}
+
+    def rotulo(nome):
+        return next((c for k, c in curto.items() if nome.startswith(k)), nome)
+    itens = "; ".join(f"{rotulo(f['nome'])}, {valor_txt(f['pago'])}" for f in sorted(fora, key=lambda f: -f["pago"]))
+    h += tabela_abnt(f"Recursos do Estado destinados aos municípios em {ano}, por tipo de instrumento", tab, FONTE_GERAL, [
         "Qtd: instrumentos vigentes ou a iniciar. Pactuado: valor original mais aditivos de valor dos instrumentos vigentes. Pago: inclui restos a pagar de exercícios anteriores. "
         "A liberar: saldo do pactuado nos convênios e auxílios; empenhado e ainda não pago nos repasses; dotação ainda não empenhada nos investimentos, PPP e apoio a entidades. Mun.: municípios com valor.",
-        "Cada linha dos tipos de instrumento é a soma dos 78 municípios das tabelas seguintes. O total fecha com o orçamento estadual: o que está fora do escopo e a diferença entre fontes completam a soma.",
-        "Observações e metodologia na última página; proposta de classificação entre regular e discricionário no Anexo A."])
+        f"Fora do levantamento: {valor_txt(fora_total)} de {valor_txt(total)} pagos no orçamento estadual de {ano} ({100 * fora_total / total:.0f}%), a saber: {itens}; "
+        f"e a diferença entre as fontes nas modalidades 40, 41 e 42 ({valor_txt(v['diferenca_fontes'])}). Entre os investimentos diretos sem município, parte é obra e equipamento que pode ser atribuída a uma cidade, o que ainda não foi feito.",
+        "Cada tipo de instrumento é a soma dos 78 municípios das tabelas seguintes. O total do escopo mais o que ficou de fora fecha com o orçamento estadual pago.",
+        "Fontes e metodologia: Portal de Dados Abertos do ES, baixado em " + data_br(est) + ". Instrumentos: cadastro de convênios do SIGEFES, com aditivos e pagamentos por convênio, mantidos os de convenente municipal (prefeitura, fundo municipal, secretaria municipal, serviço de água e esgoto, ou pago em modalidade municipal). "
+        "Repasses: despesa do SIGEFES nas modalidades 40, 41 e 42 sem convênio, classificados em regulares ou discricionários por ação (Anexo A). Investimento, PPP e entidades: ações do orçamento da despesa com município informado no localizador de gasto. Detalhes na última página."])
     return h
 
 
