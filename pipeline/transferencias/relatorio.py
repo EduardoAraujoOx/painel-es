@@ -575,6 +575,49 @@ SIGLAS_TXT = "DER-ES: Departamento de Edificações e de Rodovias; SEDURB: Sanea
 
 CONTEXTO = {}                        # ibge -> (R$ por habitante, posição entre os 78, % da receita corrente líquida), preenchido em main()
 
+# Itens que concentram o total do município e merecem explicação própria. Chave: nome do município; valor: expressão que seleciona as linhas.
+DESTAQUE_ITENS = {"Aracruz": r"desapropria"}
+DESTAQUE_EXPLICA = {
+    "Aracruz": "O pagamento é a aquisição, por desapropriação, de áreas de terra em Aracruz destinadas à implantação de um empreendimento industrial do setor automotivo "
+               "(ação Implantação de Polos Empresariais). É investimento do Estado no território do município, e não repasse à prefeitura.",
+}
+
+
+def _nome_curto(n):
+    """Nome do favorecido para o texto corrido: tira a razão social completa de empresas conhecidas e acerta S.A."""
+    n = re.sub(r"\bPetrobras\b.*", "Petrobras", n, flags=re.I)
+    return re.sub(r"\s+S\.?a\b\.?$", " S.A.", n, flags=re.I).strip()
+
+
+def destaque_municipio(m, ano):
+    """Parágrafo que explica o item (ou o conjunto de itens) que concentra o pago do município nos tipos A a F; None quando nenhum se destaca."""
+    nome, ibge = m["nome"], m["ibge"]
+    disc = [i for i in m["detalhe"] if i["tipo"] in ORDEM_TIPOS_DISC and (i.get("pago") or 0) > 0]
+    total = total_disc(m, "pago")
+    if not disc or total <= 0:
+        return None
+    if nome in DESTAQUE_ITENS:
+        sel = [i for i in disc if re.search(DESTAQUE_ITENS[nome], f"{i.get('titulo', '')} {i.get('detalhe', '')}", re.I)]
+    else:
+        top = max(disc, key=lambda i: i["pago"])
+        sel = [top] if top["pago"] >= 30e6 and top["pago"] / total >= 0.35 else []
+    soma = sum(i["pago"] for i in sel)
+    if not sel or soma / total < 0.35:
+        return None
+    pct = 100 * soma / total
+    quem = "; ".join(f"{esc(_nome_curto((i.get('detalhe') or '').split(' · ')[0]))} (R$ {mi(i['pago'])} milhões)" for i in sorted(sel, key=lambda i: -i["pago"]) if (i.get("detalhe") or "").split(" · ")[0]) if len(sel) > 1 else ""
+    obj = esc(sel[0].get("titulo", ""))
+    ctx = CONTEXTO.get(ibge)
+    sem = ""
+    if ctx and (m.get("contexto") or {}).get("populacao"):
+        pc_sem = (total - soma) / m["contexto"]["populacao"]
+        pos = 1 + sum(1 for k, v in CONTEXTO.items() if k != ibge and v[0] > pc_sem)
+        sem = f" Sem esse valor, o município teria R$ {f'{pc_sem:,.0f}'.replace(',', '.')} por habitante e ficaria em {pos}º lugar entre os {ctx[3]}, em vez de {ctx[1]}º."
+    txt = (f"<b>Destaque:</b> {'Um único item soma' if len(sel) == 1 else f'{len(sel)} itens do mesmo objeto somam'} R$ {mi(soma)} milhões, {pct:.0f}% do total pago em {ano} neste município nos tipos A a F. "
+           f"{'Objeto: ' + obj + '. ' if len(sel) == 1 else ''}{('Pagamentos: ' + quem + '. ') if quem else ''}"
+           f"{DESTAQUE_EXPLICA.get(nome, '')} Por ser um valor isolado e de grande porte, ele pesa na posição por habitante e no mapa.{sem}")
+    return Paragraph(txt.replace("  ", " "), ST["nota"])
+
 
 def calcula_contexto(det):
     """Valor pago em A a F por habitante e sua posição (1 é o maior) e o peso na receita corrente líquida de cada município."""
@@ -605,7 +648,11 @@ def secao_municipio(m, est, com_link):
     banda.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), azul), ("LEFTPADDING", (0, 0), (-1, -1), 6), ("RIGHTPADDING", (0, 0), (-1, -1), 6),
                                ("TOPPADDING", (0, 0), (-1, -1), 5), ("BOTTOMPADDING", (0, 0), (-1, -1), 5), ("VALIGN", (0, 0), (0, 0), "MIDDLE"), ("VALIGN", (1, 0), (1, 0), "TOP")]))
     banda.spaceBefore = 9 * mm                                # quando o município começa no meio da página
-    h = [Ancora(f"m_{ibge}", m["nome"], 1 if com_link else 0), banda, Paragraph("Detalhamento por instrumento", ST["subtit"])]
+    h = [Ancora(f"m_{ibge}", m["nome"], 1 if com_link else 0), banda]
+    dest = destaque_municipio(m, ano)
+    if dest is not None:
+        h += [Spacer(1, 2 * mm), dest]
+    h.append(Paragraph("Detalhamento por instrumento", ST["subtit"]))
 
     # detalhamento: uma tabela só, com os tipos na ordem A a F
     apos = {k: libera_apos(itens, (k,), ano) for k in ("conv", "aux")}
@@ -659,6 +706,8 @@ def notas_municipios(est, com_link=True):
          "A descrição vem do e-Docs para os processos de pagamento acima de R$ 150 mil no ano. Não há corte por valor nos totais: nada que entrou no levantamento deixa de somar."),
         ("Faixa do município.", f"Abaixo do nome aparece o total pago em {ano} nos tipos A a F por habitante, a posição do município entre os 78 (1º é o maior valor por habitante) e o peso desse total na receita corrente líquida, que vem do TCE-ES e cobre os 12 meses até outubro de {ano}. "
          "A população é a média de 2019 a 2026 do IBGE. Quando a página traz o aviso Atenção, parte do saldo a liberar está em instrumentos que vencem no próprio ano."),
+        ("Destaque.", "Quando um item sozinho, ou um conjunto de itens do mesmo objeto, concentra pelo menos 35% do total pago do município nos tipos A a F e passa de R$ 30 milhões, a página traz, logo abaixo do nome, um parágrafo de destaque que identifica o objeto, o valor e o efeito sobre a posição por habitante. "
+         "É o caso de Aracruz, onde a desapropriação de áreas para um empreendimento industrial pesa mais da metade do total. O destaque não altera nenhum valor."),
         ("Tipos.", tipos + " O convênio vem primeiro, e os tipos aparecem sempre na mesma ordem. Dentro de cada tipo, as linhas vão do maior para o menor valor."),
         ("Convênios e auxílios (A e B).", "São os únicos com instrumento formal. Por isso só eles têm Início, Fim e Pactuado: o período de vigência, com aditivos de prazo, no formato dd/mm/aa, e o valor original mais aditivos de valor. "
          "Abaixo do título aparece o concedente, o órgão do Estado que firmou o instrumento. Nos demais tipos essas colunas não existem, e a descrição ocupa o espaço delas."),

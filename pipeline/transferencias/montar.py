@@ -937,7 +937,7 @@ def enxuga_itens(itens, minimo=100000.0):
             out.append(lista[0])
             continue
         maiores = sorted(lista, key=lambda i: -((i.get("pago") or 0) + (i.get("a_liberar") or 0)))[:4]
-        incl = "; ".join(f"{corta(i['titulo'], 55)} (R$ {((i.get('pago') or 0) + (i.get('a_liberar') or 0)) / 1e3:,.0f} mil)".replace(",", ".") for i in maiores)
+        incl = "; ".join(f"{corta(re.sub(r"^(obras?|servi[cç]os?|processo)\s*:\s*", "", tira_prefixos_pagamento(i['titulo']), flags=re.I), 55)} (R$ {((i.get('pago') or 0) + (i.get('a_liberar') or 0)) / 1e3:,.0f} mil)".replace(",", ".") for i in maiores)
         out.append({"tipo": tipo, "titulo": f"Outros {len(lista)} itens, cada um com menos de R$ 100 mil",
                     "detalhe": f"Reunidos por valor pequeno, sem mudar a soma (critério nas notas). Maiores: {incl}" + (f"; e mais {len(lista) - 4}" if len(lista) > 4 else ""), "ref": "", "origem": "", "pactuado": None,
                     "pago": sum(i.get("pago") or 0.0 for i in lista), "a_liberar": (sum(i.get("a_liberar") or 0.0 for i in lista) if tipo != "inf" else None)})
