@@ -1,16 +1,18 @@
 {
- "ref": "2026-12-01",
- "gerado_em": "2026-12-01T10:17:38Z",
+ "ref": "2026-12-02",
+ "gerado_em": "2026-12-02T09:17:43Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-11-05",
  "baseline": false,
  "contagem": {
   "decreto": 22,
   "transicao": 1,
-  "fiscal": 18,
+  "fiscal": 19,
   "lei": 13
  },
- "novos": [],
+ "novos": [
+  "2073833"
+ ],
  "edicoes_lidas": [
   11522,
   11524,
@@ -83,7 +85,8 @@
   11681,
   11688,
   11693,
-  11694
+  11694,
+  11695
  ],
  "ignoradas": [
   "2040862",
@@ -105,6 +108,20 @@
   "2066600"
  ],
  "itens": [
+  {
+   "id": "2073833",
+   "edicao": 11695,
+   "data": "2026-12-02",
+   "tipo": "fiscal",
+   "temas": [
+    "encerramento"
+   ],
+   "titulo": "PORTARIA 466-S - ALTERAÇÃO - ENCERRAMENTO EXERCÍCIO 2026 - CENTRAL SESA",
+   "orgao": "Secretaria de Estado da Saúde - SESA -",
+   "ementa": null,
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2073833/11695",
+   "visto_em": "2026-12-02T09:17:43Z"
+  },
   {
    "id": "2072933",
    "edicao": 11694,
