@@ -174,5 +174,20 @@ class ItensDoDetalhe(unittest.TestCase):
         self.assertEqual(M.limpa_objeto("Realização do Projeto ?Carnaval Cultural de Mimoso do Sul 2026. Data d"), "Realização do Projeto Carnaval Cultural de Mimoso do Sul 2026")
 
 
+R = carrega("relatorio")
+
+
+class Formatacao(unittest.TestCase):
+    def test_milhoes(self):
+        self.assertEqual(R.mi(2461709636.0), "2.461,71")
+        self.assertEqual(R.mi(0.0), "0,00")
+        self.assertEqual(R.mi(3000.0), "<0,01")
+        self.assertEqual(R.mi(None), "n/d")
+
+    def test_data_curta(self):
+        self.assertEqual(R.dt("2026-07-02"), "02/07/26")
+        self.assertEqual(R.dt(None), "n/d")
+
+
 if __name__ == "__main__":
     unittest.main()
