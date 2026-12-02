@@ -19,7 +19,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import (BaseDocTemplate, Frame, KeepTogether, PageBreak, PageTemplate, Paragraph, Spacer, Table,
+from reportlab.platypus import (BaseDocTemplate, CondPageBreak, Frame, KeepTogether, PageBreak, PageTemplate, Paragraph, Spacer, Table,
                                 TableStyle)
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -181,12 +181,12 @@ def reinicia_tabelas():
     _TAB[0] = 0
 
 
-def tabela_abnt(titulo, tab, fonte, notas=(), junto=True):
+def tabela_abnt(titulo, tab, fonte, notas=(), junto=True, antes=()):
     """Título numerado acima, tabela, e fonte e notas abaixo (ABNT NBR 14724 e normas de apresentação tabular do IBGE)."""
     _TAB[0] += 1
     cab = Paragraph(f"<b>Tabela {_TAB[0]}</b> – {esc(titulo)}", ST["abnt_t"])
     # tabela curta: título, tabela e fonte ficam juntos na página; tabela longa (junto=False) pode quebrar, repetindo o cabeçalho
-    out = [KeepTogether([cab, tab])] if junto else [cab, tab]
+    out = [KeepTogether([*antes, cab, tab])] if junto else [*antes, cab, tab]
     out += [Spacer(1, 1.5 * mm), Paragraph(f"<b>Fonte:</b> {fonte}", ST["abnt_n"])]
     for i, n in enumerate(notas):
         rot = "Nota" if len(notas) == 1 else f"Nota {i + 1}"
@@ -266,6 +266,7 @@ def texto_resumo(m, est):
             f"Há ainda {plural(a['n_sem_vigencia'], 'instrumento', 'instrumentos')} com vigência encerrada e valor pactuado não pago, que somam {mi(a['saldo_sem_vigencia'])}. "
             "Esse valor não conta como saldo a liberar: ou foi executado por outra via, ou não será pago sem aditivo de prazo.")
     reg = (b["pago"] or 0) + (b["pago_rap"] or 0)
+    loc = m.get("localizados") or {"pago_total": 0}
     pago_ano = (a["pago_ano"] or 0) + reg
     partes = []
     if a["pago_ano"]:
@@ -283,6 +284,17 @@ def texto_resumo(m, est):
         else:
             cauda = (f", {ref}." if ref else ".")
         ps.append(f"Em {ano}, até a data da base, o Estado pagou ao município " + " e ".join(partes) + cauda)
+    if loc.get("pago_total"):
+        tt = loc["totais"]
+        partes_d = []
+        if "investimento" in tt:
+            partes_d.append(f"{mi(tt['investimento']['pago'])} em investimentos diretos (obras e equipamentos)")
+        if "ppp" in tt:
+            partes_d.append(f"{mi(tt['ppp']['pago'])} em contrato de PPP")
+        if "entidades" in tt:
+            partes_d.append(f"{mi(tt['entidades']['pago'])} em apoio a entidades privadas")
+        ps.append(f"Fora dos repasses, o orçamento estadual localiza em {esc(nome)} {mi(loc['pago_total'])} pagos em {ano}: " + ", ".join(partes_d) + ". "
+                  "Esse bloco (D) soma o que o Estado executa ou apoia no território, mas não é repasse ao município, e é um piso: boa parte dos investimentos estaduais não vem localizada em cidade no orçamento.")
     return ps
 
 
@@ -352,7 +364,7 @@ def relatorio_municipio(m, est, caminho):
         h.extend(tabela_abnt(f"Instrumentos com vigência encerrada em {ano} ou com pagamento em {ano}: {m['nome']}", tab, FONTE_A, notas, junto=False))
 
     # --- B. repasses sem instrumento
-    h.append(PageBreak())
+    h.append(CondPageBreak(110 * mm))
     h.append(Paragraph(f"B. Repasses sem instrumento no cadastro ({ano})", ST["h2"]))
     if b["linhas"]:
         linhas = [[Paragraph(esc(l["ug"]), ST["cel"]), Paragraph(esc(l["acao"]), ST["cel"]), l["modalidade"], brl(l["empenhado"]), brl(l["pago"]), brl(l["pago_rap"]), brl(l["a_pagar"])] for l in b["linhas"]]
@@ -379,8 +391,10 @@ def relatorio_municipio(m, est, caminho):
     c_ = bloco_tce(m, est)
     if c_:
         h.append(Spacer(1, 4 * mm))
-        h.append(KeepTogether(c_[:3]))
-        h.extend(c_[3:])
+        h.extend(c_)
+
+    # --- D. gasto do Estado localizado no município
+    h.extend(bloco_localizados(m, est))
 
     # --- notas
     h.append(Spacer(1, 4 * mm))
@@ -393,7 +407,7 @@ def bloco_tce(m, est):
     if not t:
         return []
     ano, ate = est["ano"], MESES[t["ate_mes"] - 1]
-    h = [Paragraph(f"C. O que o município declarou ao TCE-ES (CidadES), janeiro a {ate} de {ano}", ST["h2"])]
+    h = []
     linhas = [
         ["Convênios do Estado (corrente e capital)", brl(t["convenios"]), brl(t["convenios_ant"]), brl(t["convenios_prev"]), brl(t["convenios_nao_arrecadado"])],
         ["Outras transferências do Estado, inclusive repasses do SUS estadual", brl(t["outras"]), brl(t["outras_ant"]), "–", "–"],
@@ -401,7 +415,7 @@ def bloco_tce(m, est):
     ]
     tab = tabela(["Receita declarada", f"Arrecadado {ano} (R$)", f"Mesmo período de {ano - 1} (R$)", f"Previsão atualizada {ano} (R$)", "Previsto e não arrecadado (R$)"], linhas,
                  [100 * mm, 36 * mm, 36 * mm, 38 * mm, 38 * mm], direita=(1, 2, 3, 4))
-    h += tabela_abnt(f"Receitas de transferências do Estado declaradas pelo município, janeiro a {ate} de {ano}: {m['nome']}", tab, FONTE_C, [
+    h += tabela_abnt(f"Receitas de transferências do Estado declaradas pelo município, janeiro a {ate} de {ano}: {m['nome']}", tab, FONTE_C, antes=[Paragraph(f"C. O que o município declarou ao TCE-ES (CidadES), janeiro a {ate} de {ano}", ST["h2"])], notas=[
         "Receitas declaradas pelo próprio município na prestação de contas mensal ao Tribunal de Contas (dado declaratório). É o outro lado dos blocos A e B: "
         "serve para conferir os pagamentos do Estado e para ver o que o município esperava receber. A previsão atualizada é a do ano inteiro."])
     b, a = m["regulares"], m["convenios"]
@@ -419,6 +433,36 @@ def bloco_tce(m, est):
             f"que foi de {mi(t['rcl'])} nos 12 meses até {t['rcl_ate'][5:]}/{t['rcl_ate'][:4]} (série do Índice de Vulnerabilidade Fiscal do TCE-ES).", ST["p"]))
     if m.get("dotacao_nao_empenhada"):
         h.append(Paragraph(f"Do orçamento estadual de {ano}, há ainda {mi(m['dotacao_nao_empenhada'])} de dotação localizada neste município, nas modalidades de transferência a municípios, fundo a fundo e execução delegada, sem empenho até a data da base.", ST["p"]))
+    return h
+
+
+def bloco_localizados(m, est):
+    loc = m.get("localizados")
+    if not loc or not loc["itens"]:
+        return []
+    ano = est["ano"]
+    nomes = est["localizados"]["categorias"]
+    fora = est["localizados"]["nao_localizado_pago"]
+    h = [Spacer(1, 4 * mm), Paragraph(f"D. Investimentos e apoios do Estado localizados no município ({ano})", ST["h2"])]
+    linhas, negrito = [], []
+    for cat in ("investimento", "ppp", "entidades"):
+        its = [i for i in loc["itens"] if i["categoria"] == cat]
+        if not its:
+            continue
+        for i in its:
+            linhas.append([i["unidade"], i["acao"], brl(i["dotacao"]), brl(i["empenhado"]), brl(i["pago"])])
+        tt = loc["totais"][cat]
+        negrito.append(len(linhas))
+        linhas.append([nomes[cat], "Subtotal", brl(tt["dotacao"]), brl(tt["empenhado"]), brl(tt["pago"])])
+    tab = tabela(["Unidade", "Ação orçamentária", f"Dotação atualizada {ano} (R$)", f"Empenhado {ano} (R$)", f"Pago {ano} (R$)"], linhas,
+                 [62 * mm, 112 * mm, 30 * mm, 30 * mm, 30 * mm], direita=(2, 3, 4), destaque=negrito)
+    h += tabela_abnt(f"Investimentos diretos, PPP e apoio a entidades privadas localizados em {m['nome']} pelo orçamento estadual, {ano}", tab,
+                     "Portal de Dados Abertos do ES, Orçamento da despesa (SIGEFES), ações com município informado no localizador de gasto. Elaboração própria.", [
+        "Critério: ação orçamentária localizada no município. Entram investimentos diretos (modalidade 90, grupo de despesa 4), contratos de PPP (67) e apoio a entidades privadas sem fins lucrativos (50), "
+        "exceto a manutenção da rede hospitalar, que é contratual. Ficam fora o custeio das unidades do próprio Estado e o que o orçamento não localiza em município.",
+        "O pago inclui restos a pagar de exercícios anteriores. Não são repasses ao município e não se somam aos blocos A e B.",
+        f"Piso: em {ano} o orçamento marca como “Estado”, sem município, {mi(fora['investimento'])} pagos em investimentos diretos, que não aparecem por cidade.",
+        "A PPP é contrato que pode ser rescindido, com custos; está incluída porque beneficia o município."])
     return h
 
 
@@ -474,13 +518,13 @@ def relatorio_estado(idx, caminho):
     linhas = []
     for x in top:
         linhas.append([x["nome"], str(x["n_vigentes"]), brl(x["pactuado_vigentes"]), brl(x["pago_acum_vigentes"]), brl(x["saldo_a_liberar"]), brl(x["pago_ano"]),
-                       brl((x["b_pago"] or 0) + (x["b_pago_rap"] or 0)), brl(x["b_a_pagar"])])
-    tot = ["Estado", str(est["n_vigentes"]), brl(t["pactuado_vigentes"]), brl(t["pago_acum_vigentes"]), brl(t["saldo_a_liberar"]), brl(t["pago_ano"]), brl(t["b_pago"] + t["b_pago_rap"]), brl(t["b_a_pagar"])]
-    tab = tabela(["Município", "Instr. vigentes", "Pactuado (R$)", "Pago acum. (R$)", "Saldo a liberar (R$)", f"A: pago {ano} (R$)", f"B: pago {ano} (R$)", "B: empenhado a pagar (R$)"], linhas,
-                 [52 * mm, 20 * mm, 32 * mm, 32 * mm, 32 * mm, 30 * mm, 30 * mm, 30 * mm], direita=(1, 2, 3, 4, 5, 6, 7), rodape=tot)
+                       brl((x["b_pago"] or 0) + (x["b_pago_rap"] or 0)), brl(x["b_a_pagar"]), brl(x.get("localizados_pago"))])
+    tot = ["Estado", str(est["n_vigentes"]), brl(t["pactuado_vigentes"]), brl(t["pago_acum_vigentes"]), brl(t["saldo_a_liberar"]), brl(t["pago_ano"]), brl(t["b_pago"] + t["b_pago_rap"]), brl(t["b_a_pagar"]), brl(t["localizados_pago"])]
+    tab = tabela(["Município", "Instr. vigentes", "Pactuado (R$)", "Pago acum. (R$)", "Saldo a liberar (R$)", f"A: pago {ano} (R$)", f"B: pago {ano} (R$)", "B: empenhado a pagar (R$)", f"D: pago {ano} localizado (R$)"], linhas,
+                 [44 * mm, 16 * mm, 28 * mm, 28 * mm, 28 * mm, 26 * mm, 26 * mm, 26 * mm, 26 * mm], direita=(1, 2, 3, 4, 5, 6, 7, 8), rodape=tot)
     h.extend(tabela_abnt(f"Municípios capixabas segundo o saldo a liberar em instrumentos de transferência vigentes ou a iniciar e o pago em {ano}", tab,
                          FONTE_A.rstrip(".") + "; " + FONTE_B[FONTE_B.index("Despesas"):], [
-        "Bloco A: instrumentos de transferência vigentes ou a iniciar. Bloco B: repasses sem instrumento no cadastro (fundo a fundo e demais). Os blocos não se somam.",
+        "Bloco A: instrumentos de transferência vigentes ou a iniciar. Bloco B: repasses sem instrumento no cadastro (fundo a fundo e demais). Bloco D: investimentos diretos, PPP e apoio a entidades localizados no município pelo orçamento (não é repasse ao município). Os blocos não se somam.",
         "Pago acumulado e saldo só para instrumentos celebrados desde 2021."], junto=False))
     h.append(PageBreak())
     h.extend(pagina_perspectivas(est))
@@ -502,7 +546,7 @@ def pagina_escopo(est):
     linhas, dest = [], []
     for i, l in enumerate(es["linhas"]):
         linhas.append([l["codigo"], l["modalidade"], l["o_que_e"], l["cobertura"], l["onde"], brl(l["loa_inicial"]), brl(l["loa_atualizada"]), brl(l["empenhado"]), brl(l["pago"]), brl(l["ploa"])])
-        if l["cobertura"] == "Dentro":
+        if l["cobertura"] in ("Dentro", "Em parte"):
             dest.append(i)
     rod = ["", "Total das modalidades", "", "", "", brl(tot["loa_inicial"]), brl(tot["loa_atualizada"]), brl(tot["empenhado"]), brl(tot["pago"]), brl(tot["ploa"])]
     tab = tabela(["Cód.", "Modalidade", "O que é", "Escopo", "Onde entra ou por que fica fora", f"LOA {ano} inicial (R$)", f"LOA {ano} atualizada (R$)",
@@ -510,7 +554,7 @@ def pagina_escopo(est):
                  [9 * mm, 40 * mm, 58 * mm, 13 * mm, 41 * mm, 21 * mm, 21 * mm, 21 * mm, 21 * mm, 21 * mm], direita=(5, 6, 7, 8, 9), rodape=rod, destaque=dest)
     h.extend(tabela_abnt(f"Modalidades de aplicação da despesa estadual: orçamento de {ano}, PLOA {prox} e escopo do levantamento", tab,
                          f"Orçamento da despesa {ano} (SIGEFES); PLOA {prox} (PL 525/2026, detalhamento por elemento de despesa, dados de 25/09/2026). Elaboração própria.", [
-        "As modalidades dentro do escopo (40, 41 e 42) estão em negrito.",
+        "Em negrito, as modalidades dentro do escopo: 40, 41 e 42 por inteiro e, em parte, 50, 67 e 90, apenas no recorte descrito na coluna de escopo (bloco D, localizado em município).",
         f"O pago inclui restos a pagar de exercícios anteriores pagos em {ano}."]))
     sub = [l for l in es["linhas"] if l["codigo"] in ("40", "41", "42")]
     rows = [[f"{l['codigo']} · {l['modalidade']}", brl(l["pago_com_convenio"]), brl(l["pago_sem_convenio"]), brl((l["pago_com_convenio"] or 0) + (l["pago_sem_convenio"] or 0))] for l in sub]
@@ -523,12 +567,15 @@ def pagina_escopo(est):
                          ["O pago inclui restos a pagar de exercícios anteriores pagos no ano. O valor do bloco A nesta tabela é o pago classificado nessas modalidades e ligado a convênio; "
                           "o bloco A dos demais quadros parte do cadastro de convênios e só mantém os de convenente municipal."]))
     h.append(Spacer(1, 2 * mm))
+    lo = est["localizados"]
+    pc, nl = lo["por_categoria"], lo["nao_localizado_pago"]
     h.append(Paragraph(
-        f"As modalidades cobertas (40, 41 e 42) respondem por {pct(cob['loa_atualizada'], tot['loa_atualizada'])} da dotação atualizada de {ano} e por {mi(cob['pago'])} pagos, "
-        f"e a PLOA {prox} propõe {mi(cob['ploa'])} nelas. O que fica de fora é, em sua maior parte, gasto direto do Estado (modalidade 90) e repasse a entidades privadas (modalidade 50, "
-        f"{mi(next(l['pago'] for l in es['linhas'] if l['codigo'] == '50'))} pagos em {ano}), que inclui, além de APAEs e santas casas, as organizações da sociedade civil com que o Estado celebra termos de fomento. "
-        "A modalidade 99 (a definir) reúne reservas sem destinatário. No bloco A, a lista de instrumentos parte do cadastro de convênios e só mantém os de convenente municipal; "
-        "instrumentos ainda sem pagamento são classificados pelo nome do convenente.", ST["p"]))
+        f"As modalidades 40, 41 e 42 respondem por {pct(cob['loa_atualizada'], tot['loa_atualizada'])} da dotação atualizada de {ano} e por {mi(cob['pago'])} pagos; a PLOA {prox} propõe {mi(cob['ploa'])} nelas. "
+        f"Pelo critério de localização, entram também, em parte, as modalidades 90, 67 e 50: o orçamento localiza em município {mi(pc['investimento']['pago'])} pagos em investimentos diretos "
+        f"({pc['investimento']['municipios']} municípios), {mi(pc['entidades']['pago'])} em apoio a entidades privadas (excluída a manutenção da rede hospitalar, que é contratual) e {mi(pc['ppp']['pago'])} em contrato de PPP. "
+        f"O que o orçamento marca como Estado, sem município, fica de fora do quadro por cidade: {mi(nl['investimento'])} de investimentos diretos pagos em {ano}. "
+        "Seguem fora, por não terem município de destino ou por não serem discricionários, as transferências à União, a Estados e ao exterior, as aplicações entre órgãos, os recursos de outros entes, as empresas privadas, os consórcios e as reservas a definir. "
+        "No bloco A, a lista de instrumentos parte do cadastro de convênios e só mantém os de convenente municipal; instrumentos ainda sem pagamento são classificados pelo nome do convenente.", ST["p"]))
     return h
 
 

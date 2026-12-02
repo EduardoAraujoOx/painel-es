@@ -28,6 +28,7 @@
    "pago_emendas_ano": 33710981.95,
    "constitucionais": 5989216667.57,
    "dotacao_nao_empenhada": 40854228.72,
+   "localizados_pago": 1455411284.57,
    "tce_convenios": 565667439.25,
    "tce_convenios_prev": 1056018223.33,
    "tce_outras": 1104907330.94,
@@ -128,8 +129,8 @@
      "codigo": "50",
      "modalidade": "Transferências a instituições privadas sem fins lucrativos",
      "o_que_e": "APAEs, santas casas, ligas e federações (subvenções, contribuições, fomento).",
-     "cobertura": "Fora",
-     "onde": "Destinatário privado, mesmo que leve nome de cidade.",
+     "cobertura": "Em parte",
+     "onde": "Só o localizado em município, sem a manutenção da rede hospitalar (bloco D).",
      "loa_inicial": 2326408023.79,
      "loa_atualizada": 3585958399.31,
      "empenhado": 3497480660.08,
@@ -152,8 +153,8 @@
      "codigo": "67",
      "modalidade": "Execução de contrato de PPP",
      "o_que_e": "Parcerias público-privadas.",
-     "cobertura": "Fora",
-     "onde": "Não é transferência a município.",
+     "cobertura": "Em parte",
+     "onde": "Só o localizado em município (bloco D); contrato rescindível, com custos.",
      "loa_inicial": 9007481.0,
      "loa_atualizada": 14828643.94,
      "empenhado": 14826665.24,
@@ -188,8 +189,8 @@
      "codigo": "90",
      "modalidade": "Aplicações diretas",
      "o_que_e": "O próprio Estado gasta (pessoal, contratos, obras).",
-     "cobertura": "Fora",
-     "onde": "Não é repasse.",
+     "cobertura": "Em parte",
+     "onde": "Só investimentos (grupo 4) localizados em município (bloco D).",
      "loa_inicial": 26138066622.21,
      "loa_atualizada": 29847971382.13,
      "empenhado": 26024175747.28,
@@ -246,6 +247,38 @@
     "empenhado": 1687938810.34,
     "pago": 1853157652.03,
     "ploa": 1222557563.0
+   }
+  },
+  "localizados": {
+   "por_categoria": {
+    "entidades": {
+     "dotacao": 107665855.35,
+     "empenhado": 83457398.26,
+     "pago": 84693382.29,
+     "municipios": 78
+    },
+    "investimento": {
+     "dotacao": 2123017047.03,
+     "empenhado": 1566792810.85,
+     "pago": 1356232224.61,
+     "municipios": 77
+    },
+    "ppp": {
+     "dotacao": 13903273.74,
+     "empenhado": 13903273.74,
+     "pago": 14485677.67,
+     "municipios": 1
+    }
+   },
+   "nao_localizado_pago": {
+    "investimento": 2143711734.47,
+    "ppp": 1183391.5,
+    "entidades": 693801404.16
+   },
+   "categorias": {
+    "investimento": "Investimento direto do Estado (obras e equipamentos)",
+    "ppp": "Contrato de PPP",
+    "entidades": "Apoio a entidades privadas sem fins lucrativos"
    }
   },
   "perspectivas": {
@@ -474,7 +507,8 @@
    "tce_convenios": 1169000.0,
    "tce_convenios_prev": 1099006.0,
    "tce_outras": 11056164.0,
-   "pago_estado_sobre_rcl": 0.0722
+   "pago_estado_sobre_rcl": 0.0722,
+   "localizados_pago": 760597.28
   },
   {
    "ibge": 3200201,
@@ -512,7 +546,8 @@
    "tce_convenios": 2823748.41,
    "tce_convenios_prev": 376567.95,
    "tce_outras": 9683496.88,
-   "pago_estado_sobre_rcl": 0.0944
+   "pago_estado_sobre_rcl": 0.0944,
+   "localizados_pago": 5856871.86
   },
   {
    "ibge": 3200300,
@@ -550,7 +585,8 @@
    "tce_convenios": 3295084.55,
    "tce_convenios_prev": 1300048.55,
    "tce_outras": 5834921.06,
-   "pago_estado_sobre_rcl": 0.0788
+   "pago_estado_sobre_rcl": 0.0788,
+   "localizados_pago": 2165355.26
   },
   {
    "ibge": 3200359,
@@ -588,7 +624,8 @@
    "tce_convenios": 624757.94,
    "tce_convenios_prev": 3089500.0,
    "tce_outras": 4777039.62,
-   "pago_estado_sobre_rcl": 0.0856
+   "pago_estado_sobre_rcl": 0.0856,
+   "localizados_pago": 551562.0
   },
   {
    "ibge": 3200409,
@@ -626,7 +663,8 @@
    "tce_convenios": 8773149.2,
    "tce_convenios_prev": 11270177.68,
    "tce_outras": 9191340.24,
-   "pago_estado_sobre_rcl": 0.0373
+   "pago_estado_sobre_rcl": 0.0373,
+   "localizados_pago": 5354399.64
   },
   {
    "ibge": 3200508,
@@ -664,7 +702,8 @@
    "tce_convenios": 12747560.58,
    "tce_convenios_prev": 8898294.09,
    "tce_outras": 2562856.44,
-   "pago_estado_sobre_rcl": 0.2891
+   "pago_estado_sobre_rcl": 0.2891,
+   "localizados_pago": 62010.0
   },
   {
    "ibge": 3200607,
@@ -702,7 +741,8 @@
    "tce_convenios": 7071335.95,
    "tce_convenios_prev": 23000000.0,
    "tce_outras": 50557472.77,
-   "pago_estado_sobre_rcl": 0.0667
+   "pago_estado_sobre_rcl": 0.0667,
+   "localizados_pago": 127007011.53
   },
   {
    "ibge": 3200706,
@@ -740,7 +780,8 @@
    "tce_convenios": 10676755.7,
    "tce_convenios_prev": 2644100.0,
    "tce_outras": 971321.39,
-   "pago_estado_sobre_rcl": 0.1207
+   "pago_estado_sobre_rcl": 0.1207,
+   "localizados_pago": 645905.84
   },
   {
    "ibge": 3200805,
@@ -778,7 +819,8 @@
    "tce_convenios": 1304334.48,
    "tce_convenios_prev": 100000.0,
    "tce_outras": 8184016.66,
-   "pago_estado_sobre_rcl": 0.0556
+   "pago_estado_sobre_rcl": 0.0556,
+   "localizados_pago": 6660285.65
   },
   {
    "ibge": 3200904,
@@ -816,7 +858,8 @@
    "tce_convenios": 18924673.57,
    "tce_convenios_prev": 39356296.24,
    "tce_outras": 8410230.29,
-   "pago_estado_sobre_rcl": 0.1247
+   "pago_estado_sobre_rcl": 0.1247,
+   "localizados_pago": 32157304.37
   },
   {
    "ibge": 3201001,
@@ -854,7 +897,8 @@
    "tce_convenios": 5759650.27,
    "tce_convenios_prev": 6420000.0,
    "tce_outras": 5031459.96,
-   "pago_estado_sobre_rcl": 0.1029
+   "pago_estado_sobre_rcl": 0.1029,
+   "localizados_pago": 112000.0
   },
   {
    "ibge": 3201100,
@@ -892,7 +936,8 @@
    "tce_convenios": 10774485.9,
    "tce_convenios_prev": 7431255.17,
    "tce_outras": 716593.64,
-   "pago_estado_sobre_rcl": 0.1822
+   "pago_estado_sobre_rcl": 0.1822,
+   "localizados_pago": 117000.0
   },
   {
    "ibge": 3201159,
@@ -930,7 +975,8 @@
    "tce_convenios": 4544523.41,
    "tce_convenios_prev": 799500.0,
    "tce_outras": 5899886.76,
-   "pago_estado_sobre_rcl": 0.1335
+   "pago_estado_sobre_rcl": 0.1335,
+   "localizados_pago": 969982.0
   },
   {
    "ibge": 3201209,
@@ -968,7 +1014,8 @@
    "tce_convenios": 25836462.96,
    "tce_convenios_prev": 94152194.25,
    "tce_outras": 7353352.22,
-   "pago_estado_sobre_rcl": 0.0372
+   "pago_estado_sobre_rcl": 0.0372,
+   "localizados_pago": 134207988.28
   },
   {
    "ibge": 3201308,
@@ -1006,7 +1053,8 @@
    "tce_convenios": 50577367.56,
    "tce_convenios_prev": 59249084.97,
    "tce_outras": 47695158.5,
-   "pago_estado_sobre_rcl": 0.062
+   "pago_estado_sobre_rcl": 0.062,
+   "localizados_pago": 95284814.32
   },
   {
    "ibge": 3201407,
@@ -1044,7 +1092,8 @@
    "tce_convenios": 495880.76,
    "tce_convenios_prev": 0.0,
    "tce_outras": 4052070.11,
-   "pago_estado_sobre_rcl": 0.028
+   "pago_estado_sobre_rcl": 0.028,
+   "localizados_pago": 15234436.69
   },
   {
    "ibge": 3201506,
@@ -1082,7 +1131,8 @@
    "tce_convenios": 14666910.32,
    "tce_convenios_prev": 126079225.24,
    "tce_outras": 69833990.88,
-   "pago_estado_sobre_rcl": 0.0951
+   "pago_estado_sobre_rcl": 0.0951,
+   "localizados_pago": 14875232.88
   },
   {
    "ibge": 3201605,
@@ -1120,7 +1170,8 @@
    "tce_convenios": 6911060.63,
    "tce_convenios_prev": 4000500.0,
    "tce_outras": 10635153.49,
-   "pago_estado_sobre_rcl": 0.0703
+   "pago_estado_sobre_rcl": 0.0703,
+   "localizados_pago": 14810385.9
   },
   {
    "ibge": 3201704,
@@ -1158,7 +1209,8 @@
    "tce_convenios": 1000000.0,
    "tce_convenios_prev": 9999.0,
    "tce_outras": 7365771.42,
-   "pago_estado_sobre_rcl": 0.1029
+   "pago_estado_sobre_rcl": 0.1029,
+   "localizados_pago": 5499775.49
   },
   {
    "ibge": 3201803,
@@ -1196,7 +1248,8 @@
    "tce_convenios": 5952361.6,
    "tce_convenios_prev": 3225678.37,
    "tce_outras": 2692373.34,
-   "pago_estado_sobre_rcl": 0.1802
+   "pago_estado_sobre_rcl": 0.1802,
+   "localizados_pago": 7717251.08
   },
   {
    "ibge": 3201902,
@@ -1234,7 +1287,8 @@
    "tce_convenios": 11447484.92,
    "tce_convenios_prev": 9105000.0,
    "tce_outras": 4432600.92,
-   "pago_estado_sobre_rcl": 0.063
+   "pago_estado_sobre_rcl": 0.063,
+   "localizados_pago": 61533984.22
   },
   {
    "ibge": 3202009,
@@ -1272,7 +1326,8 @@
    "tce_convenios": 4541263.75,
    "tce_convenios_prev": 2913139.97,
    "tce_outras": 5403063.18,
-   "pago_estado_sobre_rcl": 0.1653
+   "pago_estado_sobre_rcl": 0.1653,
+   "localizados_pago": 0.0
   },
   {
    "ibge": 3202108,
@@ -1310,7 +1365,8 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 11000.0,
    "tce_outras": 21961602.55,
-   "pago_estado_sobre_rcl": 0.1463
+   "pago_estado_sobre_rcl": 0.1463,
+   "localizados_pago": 2712974.38
   },
   {
    "ibge": 3202207,
@@ -1348,7 +1404,8 @@
    "tce_convenios": 5616673.87,
    "tce_convenios_prev": 5051470.38,
    "tce_outras": 2649583.86,
-   "pago_estado_sobre_rcl": 0.0711
+   "pago_estado_sobre_rcl": 0.0711,
+   "localizados_pago": 7772754.18
   },
   {
    "ibge": 3202256,
@@ -1386,7 +1443,8 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 8873146.0,
    "tce_outras": 9352130.98,
-   "pago_estado_sobre_rcl": 0.116
+   "pago_estado_sobre_rcl": 0.116,
+   "localizados_pago": 15039995.78
   },
   {
    "ibge": 3202405,
@@ -1424,7 +1482,8 @@
    "tce_convenios": 4862088.24,
    "tce_convenios_prev": 15517000.0,
    "tce_outras": 7012234.85,
-   "pago_estado_sobre_rcl": 0.0281
+   "pago_estado_sobre_rcl": 0.0281,
+   "localizados_pago": 25185903.67
   },
   {
    "ibge": 3202306,
@@ -1462,7 +1521,8 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 14451516.52,
    "tce_outras": 11922344.55,
-   "pago_estado_sobre_rcl": 0.1038
+   "pago_estado_sobre_rcl": 0.1038,
+   "localizados_pago": 1221736.72
   },
   {
    "ibge": 3202454,
@@ -1500,7 +1560,8 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 0.0,
    "tce_outras": 5128695.01,
-   "pago_estado_sobre_rcl": 0.0359
+   "pago_estado_sobre_rcl": 0.0359,
+   "localizados_pago": 75000.0
   },
   {
    "ibge": 3202504,
@@ -1538,7 +1599,8 @@
    "tce_convenios": 1187528.43,
    "tce_convenios_prev": 4585489.77,
    "tce_outras": 6213558.34,
-   "pago_estado_sobre_rcl": 0.092
+   "pago_estado_sobre_rcl": 0.092,
+   "localizados_pago": 4559692.26
   },
   {
    "ibge": 3202553,
@@ -1576,7 +1638,8 @@
    "tce_convenios": 2405355.1,
    "tce_convenios_prev": 62971.26,
    "tce_outras": 3535636.82,
-   "pago_estado_sobre_rcl": 0.1802
+   "pago_estado_sobre_rcl": 0.1802,
+   "localizados_pago": 3093678.49
   },
   {
    "ibge": 3202603,
@@ -1614,7 +1677,8 @@
    "tce_convenios": 328697.39,
    "tce_convenios_prev": 27190.52,
    "tce_outras": 19846114.81,
-   "pago_estado_sobre_rcl": 0.1909
+   "pago_estado_sobre_rcl": 0.1909,
+   "localizados_pago": 264810.0
   },
   {
    "ibge": 3202652,
@@ -1652,7 +1716,8 @@
    "tce_convenios": 4023418.59,
    "tce_convenios_prev": 4943414.53,
    "tce_outras": 11693061.01,
-   "pago_estado_sobre_rcl": 0.1703
+   "pago_estado_sobre_rcl": 0.1703,
+   "localizados_pago": 224999.63
   },
   {
    "ibge": 3202702,
@@ -1690,7 +1755,8 @@
    "tce_convenios": 3030000.0,
    "tce_convenios_prev": 109700.0,
    "tce_outras": 7145860.68,
-   "pago_estado_sobre_rcl": 0.1093
+   "pago_estado_sobre_rcl": 0.1093,
+   "localizados_pago": 8318256.54
   },
   {
    "ibge": 3202801,
@@ -1728,7 +1794,8 @@
    "tce_convenios": 14993254.12,
    "tce_convenios_prev": 12742018.55,
    "tce_outras": 7247324.92,
-   "pago_estado_sobre_rcl": 0.0398
+   "pago_estado_sobre_rcl": 0.0398,
+   "localizados_pago": 2227033.24
   },
   {
    "ibge": 3202900,
@@ -1766,7 +1833,8 @@
    "tce_convenios": 1181256.09,
    "tce_convenios_prev": 3242682.09,
    "tce_outras": 10080009.56,
-   "pago_estado_sobre_rcl": 0.135
+   "pago_estado_sobre_rcl": 0.135,
+   "localizados_pago": 827069.53
   },
   {
    "ibge": 3203007,
@@ -1804,7 +1872,8 @@
    "tce_convenios": 2438196.95,
    "tce_convenios_prev": 4014000.0,
    "tce_outras": 22981121.22,
-   "pago_estado_sobre_rcl": 0.1619
+   "pago_estado_sobre_rcl": 0.1619,
+   "localizados_pago": 160000.0
   },
   {
    "ibge": 3203056,
@@ -1842,7 +1911,8 @@
    "tce_convenios": 4709970.66,
    "tce_convenios_prev": 1573207.4,
    "tce_outras": 11476838.46,
-   "pago_estado_sobre_rcl": 0.0592
+   "pago_estado_sobre_rcl": 0.0592,
+   "localizados_pago": 249889.82
   },
   {
    "ibge": 3203106,
@@ -1880,7 +1950,8 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 0.0,
    "tce_outras": 28692527.75,
-   "pago_estado_sobre_rcl": 0.3336
+   "pago_estado_sobre_rcl": 0.3336,
+   "localizados_pago": 323145.01
   },
   {
    "ibge": 3203130,
@@ -1918,7 +1989,8 @@
    "tce_convenios": 2872611.55,
    "tce_convenios_prev": 16322829.56,
    "tce_outras": 6612353.18,
-   "pago_estado_sobre_rcl": 0.1155
+   "pago_estado_sobre_rcl": 0.1155,
+   "localizados_pago": 2437010.72
   },
   {
    "ibge": 3203163,
@@ -1956,7 +2028,8 @@
    "tce_convenios": 1560714.58,
    "tce_convenios_prev": 1560714.58,
    "tce_outras": 4363140.41,
-   "pago_estado_sobre_rcl": 0.0833
+   "pago_estado_sobre_rcl": 0.0833,
+   "localizados_pago": 278250.0
   },
   {
    "ibge": 3203205,
@@ -1994,7 +2067,8 @@
    "tce_convenios": 46507053.31,
    "tce_convenios_prev": 53291168.0,
    "tce_outras": 28622288.92,
-   "pago_estado_sobre_rcl": 0.0735
+   "pago_estado_sobre_rcl": 0.0735,
+   "localizados_pago": 100041220.69
   },
   {
    "ibge": 3203304,
@@ -2032,7 +2106,8 @@
    "tce_convenios": 89468.42,
    "tce_convenios_prev": 627000.0,
    "tce_outras": 6103125.41,
-   "pago_estado_sobre_rcl": 0.0746
+   "pago_estado_sobre_rcl": 0.0746,
+   "localizados_pago": 16307984.03
   },
   {
    "ibge": 3203320,
@@ -2070,7 +2145,8 @@
    "tce_convenios": 4043810.46,
    "tce_convenios_prev": 1613452.13,
    "tce_outras": 5628421.79,
-   "pago_estado_sobre_rcl": 0.0167
+   "pago_estado_sobre_rcl": 0.0167,
+   "localizados_pago": 3069752.85
   },
   {
    "ibge": 3203346,
@@ -2108,7 +2184,8 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 2376000.0,
    "tce_outras": 5765200.19,
-   "pago_estado_sobre_rcl": 0.0453
+   "pago_estado_sobre_rcl": 0.0453,
+   "localizados_pago": 414676.44
   },
   {
    "ibge": 3203353,
@@ -2146,7 +2223,8 @@
    "tce_convenios": 6839391.55,
    "tce_convenios_prev": 32841000.0,
    "tce_outras": 18161430.05,
-   "pago_estado_sobre_rcl": 0.2597
+   "pago_estado_sobre_rcl": 0.2597,
+   "localizados_pago": 12944742.65
   },
   {
    "ibge": 3203403,
@@ -2184,7 +2262,8 @@
    "tce_convenios": 2502000.0,
    "tce_convenios_prev": 50100.0,
    "tce_outras": 21505722.32,
-   "pago_estado_sobre_rcl": 0.137
+   "pago_estado_sobre_rcl": 0.137,
+   "localizados_pago": 18116901.0
   },
   {
    "ibge": 3203502,
@@ -2222,7 +2301,8 @@
    "tce_convenios": 1693303.78,
    "tce_convenios_prev": 14943745.79,
    "tce_outras": 9658379.74,
-   "pago_estado_sobre_rcl": 0.0714
+   "pago_estado_sobre_rcl": 0.0714,
+   "localizados_pago": 4983499.2
   },
   {
    "ibge": 3203601,
@@ -2260,7 +2340,8 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 0.0,
    "tce_outras": 11183706.89,
-   "pago_estado_sobre_rcl": 0.1818
+   "pago_estado_sobre_rcl": 0.1818,
+   "localizados_pago": 40000.0
   },
   {
    "ibge": 3203700,
@@ -2298,7 +2379,8 @@
    "tce_convenios": 1060794.73,
    "tce_convenios_prev": 125605.9,
    "tce_outras": 16507867.3,
-   "pago_estado_sobre_rcl": 0.1467
+   "pago_estado_sobre_rcl": 0.1467,
+   "localizados_pago": 1592701.28
   },
   {
    "ibge": 3203809,
@@ -2336,7 +2418,8 @@
    "tce_convenios": 150570.35,
    "tce_convenios_prev": 600000.0,
    "tce_outras": 13416817.28,
-   "pago_estado_sobre_rcl": 0.1528
+   "pago_estado_sobre_rcl": 0.1528,
+   "localizados_pago": 11410985.91
   },
   {
    "ibge": 3203908,
@@ -2374,7 +2457,8 @@
    "tce_convenios": 1676171.49,
    "tce_convenios_prev": 24943357.7,
    "tce_outras": 39208657.78,
-   "pago_estado_sobre_rcl": 0.1169
+   "pago_estado_sobre_rcl": 0.1169,
+   "localizados_pago": 12862604.3
   },
   {
    "ibge": 3204005,
@@ -2412,7 +2496,8 @@
    "tce_convenios": 926581.23,
    "tce_convenios_prev": 499361.79,
    "tce_outras": 17957654.36,
-   "pago_estado_sobre_rcl": 0.1575
+   "pago_estado_sobre_rcl": 0.1575,
+   "localizados_pago": 50135874.58
   },
   {
    "ibge": 3204054,
@@ -2450,7 +2535,8 @@
    "tce_convenios": 11800631.32,
    "tce_convenios_prev": 10390431.87,
    "tce_outras": 9825878.82,
-   "pago_estado_sobre_rcl": 0.1499
+   "pago_estado_sobre_rcl": 0.1499,
+   "localizados_pago": 349811.58
   },
   {
    "ibge": 3204104,
@@ -2488,7 +2574,8 @@
    "tce_convenios": 100000.0,
    "tce_convenios_prev": 4765687.73,
    "tce_outras": 15029146.73,
-   "pago_estado_sobre_rcl": 0.0934
+   "pago_estado_sobre_rcl": 0.0934,
+   "localizados_pago": 25325515.2
   },
   {
    "ibge": 3204203,
@@ -2526,7 +2613,8 @@
    "tce_convenios": 49694.45,
    "tce_convenios_prev": 1213000.0,
    "tce_outras": 6652142.77,
-   "pago_estado_sobre_rcl": 0.0351
+   "pago_estado_sobre_rcl": 0.0351,
+   "localizados_pago": 13352542.8
   },
   {
    "ibge": 3204252,
@@ -2564,7 +2652,8 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 0.0,
    "tce_outras": 19494347.13,
-   "pago_estado_sobre_rcl": 0.332
+   "pago_estado_sobre_rcl": 0.332,
+   "localizados_pago": 110000.0
   },
   {
    "ibge": 3204302,
@@ -2602,7 +2691,8 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 0.0,
    "tce_outras": 3181950.95,
-   "pago_estado_sobre_rcl": 0.008
+   "pago_estado_sobre_rcl": 0.008,
+   "localizados_pago": 12082510.09
   },
   {
    "ibge": 3204351,
@@ -2640,7 +2730,8 @@
    "tce_convenios": 115050.0,
    "tce_convenios_prev": 16477000.0,
    "tce_outras": 8477043.96,
-   "pago_estado_sobre_rcl": 0.0509
+   "pago_estado_sobre_rcl": 0.0509,
+   "localizados_pago": 14654972.62
   },
   {
    "ibge": 3204401,
@@ -2678,7 +2769,8 @@
    "tce_convenios": 5608802.49,
    "tce_convenios_prev": 3129433.19,
    "tce_outras": 1091878.51,
-   "pago_estado_sobre_rcl": 0.1019
+   "pago_estado_sobre_rcl": 0.1019,
+   "localizados_pago": 374897.65
   },
   {
    "ibge": 3204500,
@@ -2716,7 +2808,8 @@
    "tce_convenios": 424801.97,
    "tce_convenios_prev": 629783.87,
    "tce_outras": 8966312.75,
-   "pago_estado_sobre_rcl": 0.0923
+   "pago_estado_sobre_rcl": 0.0923,
+   "localizados_pago": 1678515.64
   },
   {
    "ibge": 3204559,
@@ -2754,7 +2847,8 @@
    "tce_convenios": 1904686.55,
    "tce_convenios_prev": 2177127.76,
    "tce_outras": 17725463.33,
-   "pago_estado_sobre_rcl": 0.067
+   "pago_estado_sobre_rcl": 0.067,
+   "localizados_pago": 20609630.6
   },
   {
    "ibge": 3204609,
@@ -2792,7 +2886,8 @@
    "tce_convenios": 531026.11,
    "tce_convenios_prev": 1522.5,
    "tce_outras": 16274352.17,
-   "pago_estado_sobre_rcl": 0.1008
+   "pago_estado_sobre_rcl": 0.1008,
+   "localizados_pago": 15938904.04
   },
   {
    "ibge": 3205002,
@@ -2830,7 +2925,8 @@
    "tce_convenios": 104614157.5,
    "tce_convenios_prev": 194458067.0,
    "tce_outras": 93556330.55,
-   "pago_estado_sobre_rcl": 0.0703
+   "pago_estado_sobre_rcl": 0.0703,
+   "localizados_pago": 17330354.0
   },
   {
    "ibge": 3205010,
@@ -2868,7 +2964,8 @@
    "tce_convenios": 709453.3,
    "tce_convenios_prev": 80000.0,
    "tce_outras": 15847763.46,
-   "pago_estado_sobre_rcl": 0.075
+   "pago_estado_sobre_rcl": 0.075,
+   "localizados_pago": 130000.0
   },
   {
    "ibge": 3204658,
@@ -2906,7 +3003,8 @@
    "tce_convenios": 8985578.74,
    "tce_convenios_prev": 9620687.44,
    "tce_outras": 10845663.27,
-   "pago_estado_sobre_rcl": 0.2625
+   "pago_estado_sobre_rcl": 0.2625,
+   "localizados_pago": 161440.0
   },
   {
    "ibge": 3204708,
@@ -2944,7 +3042,8 @@
    "tce_convenios": 4455921.59,
    "tce_convenios_prev": 12803034.75,
    "tce_outras": 18806434.58,
-   "pago_estado_sobre_rcl": 0.1346
+   "pago_estado_sobre_rcl": 0.1346,
+   "localizados_pago": 13171569.49
   },
   {
    "ibge": 3204807,
@@ -2982,7 +3081,8 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 20499.0,
    "tce_outras": 16118400.33,
-   "pago_estado_sobre_rcl": 0.1395
+   "pago_estado_sobre_rcl": 0.1395,
+   "localizados_pago": 568169.0
   },
   {
    "ibge": 3204906,
@@ -3020,7 +3120,8 @@
    "tce_convenios": 10262565.9,
    "tce_convenios_prev": 6423000.0,
    "tce_outras": 26989561.93,
-   "pago_estado_sobre_rcl": 0.0401
+   "pago_estado_sobre_rcl": 0.0401,
+   "localizados_pago": 276458131.87
   },
   {
    "ibge": 3204955,
@@ -3058,7 +3159,8 @@
    "tce_convenios": 9537124.35,
    "tce_convenios_prev": 7870164.86,
    "tce_outras": 13325751.07,
-   "pago_estado_sobre_rcl": 0.2581
+   "pago_estado_sobre_rcl": 0.2581,
+   "localizados_pago": 435539.02
   },
   {
    "ibge": 3205036,
@@ -3096,7 +3198,8 @@
    "tce_convenios": 100000.0,
    "tce_convenios_prev": 11000.0,
    "tce_outras": 13716081.15,
-   "pago_estado_sobre_rcl": 0.0935
+   "pago_estado_sobre_rcl": 0.0935,
+   "localizados_pago": 25635767.28
   },
   {
    "ibge": 3205069,
@@ -3134,7 +3237,8 @@
    "tce_convenios": 7355152.12,
    "tce_convenios_prev": 5614000.0,
    "tce_outras": 2245804.79,
-   "pago_estado_sobre_rcl": 0.0753
+   "pago_estado_sobre_rcl": 0.0753,
+   "localizados_pago": 209994.89
   },
   {
    "ibge": 3205101,
@@ -3172,7 +3276,8 @@
    "tce_convenios": 10532864.83,
    "tce_convenios_prev": 10500000.0,
    "tce_outras": 14328815.04,
-   "pago_estado_sobre_rcl": 0.0437
+   "pago_estado_sobre_rcl": 0.0437,
+   "localizados_pago": 15274942.36
   },
   {
    "ibge": 3205150,
@@ -3210,7 +3315,8 @@
    "tce_convenios": 73321.17,
    "tce_convenios_prev": 4225455.46,
    "tce_outras": 5298994.56,
-   "pago_estado_sobre_rcl": 0.0664
+   "pago_estado_sobre_rcl": 0.0664,
+   "localizados_pago": 989171.49
   },
   {
    "ibge": 3205176,
@@ -3248,7 +3354,8 @@
    "tce_convenios": 20285002.21,
    "tce_convenios_prev": 71680824.17,
    "tce_outras": 533398.83,
-   "pago_estado_sobre_rcl": 0.1443
+   "pago_estado_sobre_rcl": 0.1443,
+   "localizados_pago": 40468426.79
   },
   {
    "ibge": 3205200,
@@ -3286,7 +3393,8 @@
    "tce_convenios": 35196972.31,
    "tce_convenios_prev": 52597112.11,
    "tce_outras": 40429194.51,
-   "pago_estado_sobre_rcl": 0.0378
+   "pago_estado_sobre_rcl": 0.0378,
+   "localizados_pago": 24712590.62
   },
   {
    "ibge": 3205309,
@@ -3324,7 +3432,8 @@
    "tce_convenios": 1665632.0,
    "tce_convenios_prev": 4120194.0,
    "tce_outras": 12861854.0,
-   "pago_estado_sobre_rcl": 0.0041
+   "pago_estado_sobre_rcl": 0.0041,
+   "localizados_pago": 95390476.39
   },
   {
    "ibge": 3200169,
@@ -3362,7 +3471,8 @@
    "tce_convenios": 3237546.61,
    "tce_convenios_prev": 4694552.12,
    "tce_outras": 7015284.47,
-   "pago_estado_sobre_rcl": 0.1362
+   "pago_estado_sobre_rcl": 0.1362,
+   "localizados_pago": 458994.64
   },
   {
    "ibge": 3200136,
@@ -3400,7 +3510,8 @@
    "tce_convenios": 3504690.38,
    "tce_convenios_prev": 2996935.55,
    "tce_outras": 32295736.52,
-   "pago_estado_sobre_rcl": 0.4041
+   "pago_estado_sobre_rcl": 0.4041,
+   "localizados_pago": 1061119.32
   }
  ]
 }

@@ -87,6 +87,12 @@ class TextoDoObjeto(unittest.TestCase):
                          "Obras de Urbanização no Município de Cariacica/ES")
 
 
+class Localizados(unittest.TestCase):
+    def test_manutencao_da_rede_hospitalar_e_contratual(self):
+        self.assertTrue(M.CONTRATUAL_50.search("MANUTENÇÃO DA REDE HOSPITALAR PRÓPRIA"))
+        self.assertFalse(M.CONTRATUAL_50.search("PROMOÇÃO E APOIO AO ESPORTE EDUCACIONAL, COMUNITÁRIO E LAZER"))
+
+
 class Grupos(unittest.TestCase):
     def test_concedente_para_grupo_da_ploa(self):
         g = M.grupo_do_concedente

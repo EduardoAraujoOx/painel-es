@@ -279,12 +279,12 @@ MODALIDADES = {
     "40": ("Transferências a Municípios", "Prefeituras e fundos municipais: convênios, auxílios e repasses por ação.", "Dentro", "Bloco A (com convênio) e bloco B (sem convênio)."),
     "41": ("Transferências a Municípios, fundo a fundo", "Fundo estadual a fundo municipal (saúde, assistência social e outros).", "Dentro", "Bloco B."),
     "42": ("Execução orçamentária delegada a Municípios", "Estado delega a execução ao município; hoje, o transporte escolar.", "Dentro", "Bloco B, rotulado à parte."),
-    "50": ("Transferências a instituições privadas sem fins lucrativos", "APAEs, santas casas, ligas e federações (subvenções, contribuições, fomento).", "Fora", "Destinatário privado, mesmo que leve nome de cidade."),
+    "50": ("Transferências a instituições privadas sem fins lucrativos", "APAEs, santas casas, ligas e federações (subvenções, contribuições, fomento).", "Em parte", "Só o localizado em município, sem a manutenção da rede hospitalar (bloco D)."),
     "60": ("Transferências a instituições privadas com fins lucrativos", "Repasse a empresas.", "Fora", "Destinatário privado."),
-    "67": ("Execução de contrato de PPP", "Parcerias público-privadas.", "Fora", "Não é transferência a município."),
+    "67": ("Execução de contrato de PPP", "Parcerias público-privadas.", "Em parte", "Só o localizado em município (bloco D); contrato rescindível, com custos."),
     "71": ("Transferências a consórcios públicos (contrato de rateio)", "Repasse a consórcios intermunicipais.", "Fora", "Não é de um só município; valor pequeno."),
     "80": ("Transferências ao exterior", "Organismos e governos estrangeiros.", "Fora", "Não é município."),
-    "90": ("Aplicações diretas", "O próprio Estado gasta (pessoal, contratos, obras).", "Fora", "Não é repasse."),
+    "90": ("Aplicações diretas", "O próprio Estado gasta (pessoal, contratos, obras).", "Em parte", "Só investimentos (grupo 4) localizados em município (bloco D)."),
     "91": ("Aplicação direta entre órgãos, fundos e entidades do orçamento", "Movimentação interna do orçamento.", "Fora", "Não é repasse a município."),
     "92": ("Aplicação direta de recursos recebidos de outros entes", "Gasto direto com recurso de outro ente.", "Fora", "Não é repasse."),
     "99": ("A definir", "Reservas sem destino definido.", "Fora", "Sem destinatário."),
@@ -375,6 +375,64 @@ def perspectivas(o26, saldo_total, vig):
         "saldo_a_liberar_instrumentos": r2(saldo_total), "emendas": emendas_ano(),
     }
 
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Bloco D: gasto do Estado localizado no município pelo orçamento (investimentos diretos, PPP e apoio a entidades)
+# ---------------------------------------------------------------------------------------------------------------
+# Critério: a ação orçamentária está localizada em um município (campo Municipio do orçamento, diferente de 999999).
+#   - modalidade 90 (aplicação direta), só grupo 4 (investimentos): obras e equipamentos do Estado no território;
+#   - modalidade 67 (contrato de PPP): o contrato pode ser rescindido, com custos, e beneficia o município;
+#   - modalidade 50 (entidades privadas sem fins lucrativos), menos a manutenção da rede hospitalar, que é contratual.
+# Ficam fora o custeio das unidades do próprio Estado e o que o orçamento não localiza em município.
+CONTRATUAL_50 = re.compile(r"REDE HOSPITALAR|CONTRATUALIZA", re.I)
+CATEGORIAS_D = {"investimento": "Investimento direto do Estado (obras e equipamentos)", "ppp": "Contrato de PPP",
+                "entidades": "Apoio a entidades privadas sem fins lucrativos"}
+
+
+def localizados(o):
+    x = o[o.Municipio != "999999"].copy()
+    x["municipio"] = x.NomeMunicipio.map(c.identifica_municipio)
+    for k in ("DotacaoAtualizada", "DespesaEmpenhada", "DespesaPaga"):
+        if not pd.api.types.is_numeric_dtype(x[k]):
+            x[k] = c.numero(x[k])
+    cat = pd.Series(None, index=x.index, dtype=object)
+    cat[(x.CodigoModalidade == "90") & (x.CodigoGrupoDespesa == "4")] = "investimento"
+    cat[x.CodigoModalidade == "67"] = "ppp"
+    cat[(x.CodigoModalidade == "50") & ~x.Acao.str.contains(CONTRATUAL_50)] = "entidades"
+    x["categoria"] = cat
+    return x.dropna(subset=["categoria", "municipio"])
+
+
+def localizados_do_municipio(x, nome):
+    g = x[x.municipio == nome]
+    out = {"itens": [], "totais": {}}
+    for cat, gg in g.groupby("categoria"):
+        for acao, ga in gg.groupby("Acao"):
+            out["itens"].append({"categoria": cat, "unidade": ug_curta(ga.UnidadeGestora.iloc[0]), "acao": titulo(acao) if acao.isupper() else acao,
+                                 "dotacao": r2(ga.DotacaoAtualizada.sum()), "empenhado": r2(ga.DespesaEmpenhada.sum()), "pago": r2(ga.DespesaPaga.sum())})
+        out["totais"][cat] = {"dotacao": r2(gg.DotacaoAtualizada.sum()), "empenhado": r2(gg.DespesaEmpenhada.sum()), "pago": r2(gg.DespesaPaga.sum())}
+    out["itens"].sort(key=lambda i: (i["categoria"], -(i["pago"] or 0)))
+    out["pago_total"] = r2(g.DespesaPaga.sum())
+    return out
+
+
+def resumo_localizados(x):
+    """Total por categoria e, do universo da mesma natureza que o orçamento não localiza, o que fica de fora."""
+    return {k: {"dotacao": r2(g.DotacaoAtualizada.sum()), "empenhado": r2(g.DespesaEmpenhada.sum()), "pago": r2(g.DespesaPaga.sum()),
+                "municipios": int(g.municipio.nunique())} for k, g in x.groupby("categoria")}
+
+
+def nao_localizado(o):
+    """Investimentos diretos (90, grupo 4), PPP e apoio a entidades que o orçamento marca como Estado, sem município."""
+    if not pd.api.types.is_numeric_dtype(o.DespesaPaga):
+        o = o.assign(DespesaPaga=c.numero(o.DespesaPaga), DespesaEmpenhada=c.numero(o.DespesaEmpenhada))
+    sem = o[o.Municipio == "999999"]
+    out = {}
+    out["investimento"] = r2(sem[(sem.CodigoModalidade == "90") & (sem.CodigoGrupoDespesa == "4")].DespesaPaga.sum())
+    out["ppp"] = r2(sem[sem.CodigoModalidade == "67"].DespesaPaga.sum())
+    out["entidades"] = r2(sem[(sem.CodigoModalidade == "50") & ~sem.Acao.str.contains(CONTRATUAL_50)].DespesaPaga.sum())
+    return out
 
 # ---------------------------------------------------------------------------------------------------------------
 # Saída
@@ -512,6 +570,9 @@ def principal():
     tce = receitas_tce()
     rcl = rcl_municipios()
     o26, livre, o_todas = dotacao_nao_empenhada()
+    loc = localizados(o_todas)
+    loc_est = resumo_localizados(loc)
+    loc_fora = nao_localizado(o_todas)
     emp_np = emp_nao_pago_convenios(d)
     os.makedirs(os.path.join(SAIDA, "m"), exist_ok=True)
     mun = c.municipios()
@@ -567,7 +628,7 @@ def principal():
             c_tce["pago_estado_sobre_rcl"] = round(pago_estado / rcl[nome]["rcl"], 4) if nome in rcl and rcl[nome]["rcl"] else None
         det = {"ibge": info["ibge"], "nome": nome, "micro": info["micro"], "meso": info["meso"], "convenios": a, "instrumentos": inst,
                "regulares": b, "constitucionais": {"total": r2(cc.total) if cc is not None else None, "ate_mes": int(cc.mes) if cc is not None else None},
-               "tce": c_tce, "dotacao_nao_empenhada": r2(livre.get(nome, 0.0))}
+               "tce": c_tce, "dotacao_nao_empenhada": r2(livre.get(nome, 0.0)), "localizados": localizados_do_municipio(loc, nome)}
         json.dump(det, open(os.path.join(SAIDA, "m", f"{info['ibge']}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         resumo.append({"ibge": info["ibge"], "nome": nome, "micro": info["micro"], **{k: v for k, v in a.items() if not isinstance(v, (list, dict))},
                        "saldo_por_termino": a["saldo_por_termino"], "emenda_pactuado_vigentes": a["emenda_pactuado_vigentes"], "b_pago": b["pago"], "b_pago_rap": b["pago_rap"], "b_empenhado": b["empenhado"],
@@ -575,7 +636,7 @@ def principal():
                        "constitucionais": det["constitucionais"]["total"], "dotacao_nao_empenhada": det["dotacao_nao_empenhada"],
                        "tce_convenios": c_tce["convenios"] if c_tce else None, "tce_convenios_prev": c_tce["convenios_prev"] if c_tce else None,
                        "tce_outras": c_tce["outras"] if c_tce else None, "pago_estado_sobre_rcl": c_tce["pago_estado_sobre_rcl"] if c_tce else None,
-                       "saldo_alem_do_exercicio": a["saldo_alem_do_exercicio"]})
+                       "saldo_alem_do_exercicio": a["saldo_alem_do_exercicio"], "localizados_pago": det["localizados"]["pago_total"]})
     sem_mun = d[(d.ano == ANO) & d.municipio.isna()]
     consorcios = cv[(cv.tipo_conv == "consorcio") & cv.situacao.isin(["Vigente", "A iniciar"])]
     estado = {
@@ -588,12 +649,13 @@ def principal():
         "totais": {k: r2(sum((x[k] or 0) for x in resumo)) for k in
                    ("pactuado_vigentes", "pago_acum_vigentes", "saldo_a_liberar", "pactuado_nao_rastreavel", "empenhado_a_pagar", "pago_ano",
                     "saldo_sem_vigencia", "b_pago", "b_pago_rap", "b_empenhado", "b_a_pagar", "suas_plano", "pago_emendas_ano", "constitucionais",
-                    "dotacao_nao_empenhada", "tce_convenios", "tce_convenios_prev", "tce_outras", "saldo_alem_do_exercicio", "emenda_pactuado_vigentes")},
+                    "dotacao_nao_empenhada", "localizados_pago", "tce_convenios", "tce_convenios_prev", "tce_outras", "saldo_alem_do_exercicio", "emenda_pactuado_vigentes")},
         "n_vigentes": int(sum(x["n_vigentes"] for x in resumo)),
         "sem_municipio_b": {"pago": r2(sem_mun.pago_total.sum()), "linhas": int(len(sem_mun))},
         "consorcios_vigentes": {"n": int(len(consorcios)), "pactuado": r2(consorcios.pactuado.sum()), "pago_ano": r2(consorcios.pago_ano.sum())},
     }
     estado["escopo"] = escopo_modalidades(o_todas, d)
+    estado["localizados"] = {"por_categoria": loc_est, "nao_localizado_pago": loc_fora, "categorias": CATEGORIAS_D}
     estado["perspectivas"] = perspectivas(o26, estado["totais"]["saldo_a_liberar"], m[m.situacao.isin(["Vigente", "A iniciar"])])
     estado["saldo_por_termino"] = {k: r2(sum((x["saldo_por_termino"][k] or 0) for x in resumo)) for k in resumo[0]["saldo_por_termino"]}
     estado["tce_ate_mes"] = next(iter(tce.values()))["ate_mes"]
