@@ -681,15 +681,25 @@ def objeto_do_resumo(resumo):
     return t
 
 
+def tira_prefixos_pagamento(t):
+    """Tira do começo do texto os prefixos de ato de pagamento ("Empenho para cobrir despesa com", "NL Complementar.", "Liquidado nesta data, ..."), que escondem o objeto."""
+    t = re.sub(r"^[^A-Za-zÀ-ú0-9]+", "", " ".join(str(t).split()))
+    t = re.sub(r"^liquidado nesta data[^.]*\.\s*", "", t, flags=re.I)                       # frase padrão de fechamento do período contábil
+    t = re.sub(r"^nl\s*(complement\w*|parcial)?\.?\s*", "", t, flags=re.I)                 # "NL Complementar." (nota de lançamento)
+    t = re.sub(r"^empenho(\s+de)?(\s+\d{4})?\s*[-–:]?\s*(?=empresa|despesa|contrata)", "", t, flags=re.I)
+    t = re.sub(r"^empenho\s+(destinado\s+)?(para|ao)\s+(cobrir\s+)?(a\s+)?(despesas?\s+(no exerc[ií]cio de \d{4}\s+)?(com\s+)?)?(a\s+)?", "", t, flags=re.I)
+    t = re.sub(r"^cobrir\s+(a\s+)?despesas?\s+(com\s+)?(a\s+)?", "", t, flags=re.I)
+    t = re.sub(r"^despesas?\s+(com\s+)?(a\s+)?", "", t, flags=re.I) if re.match(r"despesas?\s+(com\s+)?(a\s+)?contrata", t, re.I) else t
+    t = re.sub(r"^contrata[cç][aã]o\s+de\s+empresa\s+especializada\s+(para|na|em)\s+(a\s+)?(realiza[cç][aã]o|execu[cç][aã]o|presta[cç][aã]o)\s+(d[eao]s?\s+)?", "", t, flags=re.I)
+    t = re.sub(r"^empresa\s+especializada\s+(para|na|em)\s+(a\s+)?((realiza[cç][aã]o|execu[cç][aã]o|presta[cç][aã]o)\s+)?(d[eao]s?\s+)?", "", t, flags=re.I)
+    return t
+
+
 def titulo_do_historico(historico):
     """Descrição da obra no histórico do pagamento ("32ª Medição (período) - Contrato 74/2023 - Remanescente Construção do Hospital ... - NF 2069"), sem
     medição, contrato, nota fiscal e empresa; "" se o histórico é só de pagamento."""
     t = " ".join(str(historico).replace(" ? ", " – ").split())
-    t = re.sub(r"^liquidado nesta data[^.]*\.\s*", "", t, flags=re.I)                       # frase padrão de fechamento do período contábil
-    t = re.sub(r"^nl\s*(complement\w*|parcial)?\.?\s*", "", t, flags=re.I)                 # "NL Complementar." (nota de lançamento)
-    t = re.sub(r"^empenho\s+(destinado\s+)?(para|ao)\s+(cobrir\s+)?(a\s+)?(despesas?\s+(no exerc[ií]cio de \d{4}\s+)?(com\s+)?)?(a\s+)?", "", t, flags=re.I)
-    t = re.sub(r"^cobrir\s+(a\s+)?despesas?\s+(com\s+)?(a\s+)?", "", t, flags=re.I)
-    t = re.sub(r"^contrata[cç][aã]o\s+de\s+empresa\s+especializada\s+(para|na|em)\s+(a\s+)?(realiza[cç][aã]o|execu[cç][aã]o|presta[cç][aã]o)\s+(d[eao]s?\s+)?", "", t, flags=re.I)
+    t = tira_prefixos_pagamento(t)
     if re.match(r"(pagamento|ref\b|referente|nf\b|nota)", t, re.I) or re.search(r"notas? fiscais?\s*[\d:]", t[:60], re.I):
         return ""
     t = objeto_do_resumo(t)
@@ -712,6 +722,7 @@ def _titulo_iniciativa(ed, objeto_siga, acao, historicos=()):
         t = objeto_do_resumo(ed.get("resumo", ""))
         if t and not texto_de_pagamento(t):
             return limpa_objeto(t, 210), "e-Docs"
+    objeto_siga = tira_prefixos_pagamento(objeto_siga) if objeto_siga else objeto_siga
     if objeto_siga and not texto_de_pagamento(objeto_siga):
         return limpa_objeto(objeto_siga, 210), "SIGA"
     cand = collections.Counter(t for t in (titulo_do_historico(h) for h in historicos) if t and not texto_de_pagamento(t))
