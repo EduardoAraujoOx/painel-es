@@ -78,6 +78,8 @@ def main():
                 contagem["data final antes da inicial"] += 1
             if str(i.get("titulo", "")).strip().lower() in ("", "null", "none", "nan"):
                 contagem["título vazio ou null"] += 1
+            if "em nome de" in (str(i.get("titulo", "")) + " " + str(i.get("detalhe", ""))).lower():
+                contagem["nome de proprietário (pessoa física) no texto"] += 1
             if not any([i.get("pactuado") or 0, i.get("pago") or 0, i.get("a_liberar") or 0]) and i.get("situacao") not in ("Vigente", "A iniciar"):
                 contagem["linha sem valor"] += 1
             if i["tipo"] in ("conv", "aux") and i.get("ref"):

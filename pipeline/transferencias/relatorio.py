@@ -279,42 +279,28 @@ DEF_TIPOS = {
     "ent": "Apoio a entidades privadas no município: recursos pagos pelo Estado a entidades privadas sem fins lucrativos, como associações e hospitais filantrópicos, em ações que o orçamento localiza no município.",
     "ppp": "Parceria público-privada (PPP): contrato em que o Estado paga a uma empresa privada por obra ou serviço realizado no município. Foi mantida no levantamento porque beneficia a cidade, embora o pagamento seja feito à empresa.",
 }
-MOTIVO_FORA = [
-    ("Aplicação direta de custeio", "custeio, pessoal e dívida do próprio Estado", "são despesas do Estado e não recursos destinados a uma cidade"),
-    ("Entidades privadas: manutenção", "hospitais e outras entidades privadas contratadas para a saúde", "são contratos de serviços, e o orçamento não informa o município"),
-    ("Investimentos diretos sem município identificado", "investimentos diretos sem município identificado", "nem o orçamento nem o texto do contrato permitem saber a cidade (equipamentos, bens, serviços e obras)"),
-    ("Entidades privadas sem município", "demais repasses a entidades privadas", "o orçamento não informa o município"),
-    ("Empresas privadas", "pagamentos a empresas, sobretudo o subsídio ao transporte público", "não há município definido"),
-    ("Aplicação entre órgãos", "movimentações entre órgãos públicos e recursos de outros entes", "não são destinados a um município"),
-    ("Investimentos diretos intermunicipais", "investimentos diretos que atendem a mais de um município", "não há critério para ratear entre as cidades"),
-    ("Transferências à União", "transferências à União, a outros Estados e ao exterior", "não são destinadas a municípios capixabas"),
-    ("Consórcios", "consórcios públicos", "são entes intermunicipais"),
-    ("Reservas", "reservas a definir", "ainda não têm destino"),
-]
-
-
 def nota_fora(est):
-    """Observação sobre o que não entrou no total do levantamento e por quê."""
+    """Observação sobre o que não entrou no total do levantamento e por quê (só o que interessa ao rastreamento por município)."""
     v, ano = est["visao_geral"], est["ano"]
-    por_tipo = {l["tipo"]: l for l in v["linhas"]}
-    fora = [(f["nome"], f["pago"]) for f in v["fora"] if f["pago"]]
-    partes = [("repasses obrigatórios aos municípios", por_tipo["reg"]["pago"], "são feitos por força de lei, critério legal ou contrato, como o cofinanciamento da saúde e da assistência social e o transporte escolar, "
-               "e o Estado não decide o valor (as ações estão no Anexo A)")]
-    for prefixo, rotulo, motivo in MOTIVO_FORA:
-        for nome, pago in fora:
-            if nome.startswith(prefixo):
-                partes.append((rotulo, pago, motivo))
-                break
-    partes.sort(key=lambda x: -x[1])
-    dentro = sum(por_tipo[k]["pago"] for k in ORDEM_TIPOS_DISC)
-    txt = "; ".join(f"{valor_txt(p)} em {r}, porque {m}" for r, p, m in partes)
-    return (f"O total do levantamento (A a G) não inclui despesas pagas pelo orçamento do Estado em {ano} que não se destinam a um município determinado: {txt}. "
-            f"Há ainda uma diferença de {valor_txt(v['diferenca_fontes'])} entre as bases de convênios e de despesas. "
-            f"Somando o levantamento ({valor_txt(dentro)}) a tudo isso, chega-se aos {valor_txt(v['total_orcamento'])} pagos pelo orçamento do Estado em {ano}.")
+    reg = next(l for l in v["linhas"] if l["tipo"] == "reg")["pago"]
+    por = {f["nome"]: f["pago"] for f in v["fora"]}
+    pega = lambda prefixo: sum(p for n, p in por.items() if n.startswith(prefixo))
+    sem_id = pega("Investimentos diretos sem município identificado")
+    inter = pega("Investimentos diretos intermunicipais")
+    privados = pega("Entidades privadas") + pega("Empresas privadas")
+    return (f"O total do levantamento (A a G) não inclui: (i) repasses obrigatórios aos municípios, feitos por força de lei, critério legal ou contrato, como o cofinanciamento da saúde e da assistência social "
+            f"e o transporte escolar, em que o Estado não decide o valor ({valor_txt(reg)} pagos em {ano}; as ações estão no Anexo A); (ii) investimentos diretos do Estado cujo município não foi identificado, "
+            f"porque nem o orçamento nem o texto do contrato permitem saber a cidade ({valor_txt(sem_id)}); (iii) investimentos diretos que atendem a mais de um município, sem critério para ratear entre as cidades ({valor_txt(inter)}); "
+            f"e (iv) pagamentos a hospitais, entidades e empresas privadas que o orçamento não vincula a um município ({valor_txt(privados)}).")
+
+
+def libera_apos(itens, tipos, ano):
+    """Parte do a liberar de convênios e auxílios vigentes cuja vigência termina depois do ano: pode ser paga nos anos seguintes."""
+    return sum((i.get("a_liberar") or 0) for i in itens if i["tipo"] in tipos and i.get("situacao") in ("Vigente", "A iniciar") and i.get("fim") and int(i["fim"][:4]) > ano)
 
 
 # ---------------------------------------------------------------- Tabela 1: visão geral
-def pagina_visao_geral(est):
+def pagina_visao_geral(est, det):
     ano = est["ano"]
     v = est["visao_geral"]
     por_tipo = {l["tipo"]: l for l in v["linhas"]}
@@ -323,16 +309,19 @@ def pagina_visao_geral(est):
 
     def sup(n):
         return f"<super>{n}</super>"
+    todos = [i for m in det.values() for i in m["detalhe"]]
+    apos = {k: libera_apos(todos, (k,), ano) for k in ("conv", "aux")}
     for n, k in enumerate(ORDEM_TIPOS_DISC, 1):
         l = por_tipo[k]
         linhas.append([Paragraph(f"{LETRA[k]}. {esc(NOME_TIPO[k])}{sup(n)}", ST["celp"]), "" if l["qtd"] is None else str(l["qtd"]), "" if l["pactuado"] is None else mi(l["pactuado"]),
-                       mi(l["pago"]), "n/d" if l["a_liberar"] is None else mi(l["a_liberar"]), str(l["municipios"])])
+                       mi(l["pago"]), "n/d" if l["a_liberar"] is None else mi(l["a_liberar"]), mi(apos[k]) if k in apos else "", str(l["municipios"])])
     sub_pago, sub_lib = sum(l["pago"] for l in disc), sum((l["a_liberar"] or 0) for l in disc)
     neg.append(len(linhas))
-    linhas.append([Paragraph(f"<b>Total do levantamento (A a G)</b>{sup(12)}", ST["celp"]), "", "", mi(sub_pago), mi(sub_lib), ""])
-    larg = [76 * mm, 11 * mm, 27 * mm, 27 * mm, 27 * mm, 14 * mm]
-    cab = ["Tipo de instrumento"] + [Paragraph(f"{esc(t)}{sup(n)}", ST["cabdp"]) for t, n in (("Qtd", 8), ("Pactuado (R$ milhões)", 8), (f"Pago em {ano} (R$ milhões)", 9), ("A liberar (R$ milhões)", 10), ("Mun.", 11))]
-    tab = tabela(cab, linhas, larg, direita=(1, 2, 3, 4, 5), negrito=neg, retrato=True, finas=True)
+    linhas.append([Paragraph(f"<b>Total do levantamento (A a G)</b>{sup(12)}", ST["celp"]), "", "", mi(sub_pago), mi(sub_lib), mi(sum(apos.values())), ""])
+    larg = [64 * mm, 10 * mm, 23 * mm, 25 * mm, 24 * mm, 24 * mm, 12 * mm]
+    cab = ["Tipo de instrumento"] + [Paragraph(f"{esc(t)}{sup(n)}", ST["cabdp"]) for t, n in (("Qtd", 8), ("Pactuado (R$ milhões)", 8), (f"Pago em {ano} (R$ milhões)", 9), ("A liberar (R$ milhões)", 10),
+                                                                                              (f"Dos quais com vigência após {ano} (R$ milhões)", 10), ("Mun.", 11))]
+    tab = tabela(cab, linhas, larg, direita=(1, 2, 3, 4, 5, 6), negrito=neg, retrato=True, finas=True)
     h = [Paragraph("Transferências do Estado aos municípios capixabas", ST["titulo"]),
          Paragraph(f"Levantamento consolidado por tipo de instrumento · posição em {data_br(est)}", ST["sub"]), Spacer(1, 3 * mm)]
     notas = [esc(DEF_TIPOS[k]) for k in ORDEM_TIPOS_DISC]
@@ -340,7 +329,9 @@ def pagina_visao_geral(est):
         f"Qtd: instrumentos vigentes ou a iniciar em {data_br(est)}. Pactuado: valor original do instrumento mais os aditivos de valor, dos instrumentos vigentes. Os dois só existem para os tipos A e B.",
         f"Pago: valor pago em {ano}, incluindo restos a pagar de anos anteriores pagos no ano.",
         f"A liberar: nos tipos A e B, é o saldo do pactuado ainda não pago, que pode ser pago também nos anos seguintes, até o fim da vigência; no tipo C, é o valor empenhado em {ano} e ainda não pago; "
-        f"nos tipos D, F e G, é a dotação de {ano} ainda não empenhada; no tipo E, não há valor associado (n/d). O orçamento de {ano + 1} (PLOA) não informa o município e, por isso, não há projeção por município para os anos seguintes (Anexo B).",
+        f"nos tipos D, F e G, é a dotação de {ano} ainda não empenhada; no tipo E, não há valor associado (n/d). "
+        f"Dos quais com vigência após {ano}: parte do saldo dos tipos A e B que pertence a instrumentos que terminam depois de {ano} e, portanto, pode ser paga nos anos seguintes; é uma aproximação, pois o instrumento pode receber o saldo ainda em {ano}. "
+        f"O orçamento de {ano + 1} (PLOA) não informa o município e, por isso, não há outra projeção por município para os anos seguintes (Anexo B).",
         "Mun.: número de municípios com valor no tipo.",
         esc(nota_fora(est)),
         f"Valores em R$ milhões, arredondados em duas casas: a soma das parcelas pode diferir do total por arredondamento. Critérios de coleta e de atribuição ao município nas Notas metodológicas, ao final do documento."]
@@ -414,18 +405,20 @@ def secao_municipio(m, est, com_link):
     onde = "na Tabela 1 e nas Notas metodológicas" if com_link else "nas Notas metodológicas"
 
     # resumo
+    apos = {k: libera_apos(itens, (k,), ano) for k in ("conv", "aux")}
+
     def lin(k):
         c = canais[k]
-        return [rot(k), "" if c["qtd"] is None else str(c["qtd"]), "" if c["pactuado"] is None else mi(c["pactuado"]), mi(c["pago"]), mi(c["a_liberar"])]
+        return [rot(k), "" if c["qtd"] is None else str(c["qtd"]), "" if c["pactuado"] is None else mi(c["pactuado"]), mi(c["pago"]), mi(c["a_liberar"]), mi(apos[k]) if k in apos else ""]
     linhas = [lin(k) for k in presentes]
     neg = [len(linhas)]
-    linhas.append(["Total do levantamento (A a G)", "", "", mi(total_disc(m, "pago")), mi(total_disc(m, "a_liberar"))])
-    tab = tabela(["Tipo de instrumento", "Qtd", "Pactuado (R$ milhões)", f"Pago em {ano} (R$ milhões)", "A liberar (R$ milhões)"], linhas, [74 * mm, 12 * mm, 31 * mm, 33 * mm, 32 * mm], direita=(1, 2, 3, 4),
-                 negrito=neg, retrato=True, finas=True)
+    linhas.append(["Total do levantamento (A a G)", "", "", mi(total_disc(m, "pago")), mi(total_disc(m, "a_liberar")), mi(sum(apos.values()))])
+    tab = tabela(["Tipo de instrumento", "Qtd", "Pactuado (R$ milhões)", f"Pago em {ano} (R$ milhões)", "A liberar (R$ milhões)", f"Dos quais com vigência após {ano}"], linhas,
+                 [62 * mm, 11 * mm, 27 * mm, 28 * mm, 27 * mm, 27 * mm], direita=(1, 2, 3, 4, 5), negrito=neg, retrato=True, finas=True)
     h += tabela_abnt(f"Resumo dos recursos do Estado em {m['nome']}, por tipo de instrumento", tab, None, [
         f"Qtd e pactuado só existem para convênios e auxílios (A e B). A explicação de cada tipo e de cada coluna está {onde}.",
         f"A liberar: nos tipos A e B, é o saldo do pactuado ainda não pago, que pode ser pago também nos anos seguintes, até o fim da vigência; nos demais tipos, é o valor de {ano} ainda não pago ou não empenhado. "
-        "<0,01 indica valor positivo abaixo de R$ 5 mil."], retrato=True, numerar=False)
+        f"Dos quais com vigência após {ano}: parte do saldo de A e B em instrumentos que terminam depois de {ano}. <0,01 indica valor positivo abaixo de R$ 5 mil."], retrato=True, numerar=False)
     h.append(Spacer(1, 10 * mm))
 
     siglas = "DER-ES: Departamento de Edificações e de Rodovias; SEDURB: Saneamento, Habitação e Desenvolvimento Urbano; SEAG: Agricultura; SESPORT: Esportes e Lazer."
@@ -551,7 +544,7 @@ def main():
     if not so:
         reinicia()
         doc = doc_base(os.path.join(saida, "00-levantamento-transferencias.pdf"), "Transferências do Estado aos municípios do ES: levantamento", rodape)
-        h = pagina_visao_geral(est)
+        h = pagina_visao_geral(est, det)
         h += [NextPageTemplate("P"), PageBreak(), Ancora("ranking", "Levantamento consolidado por município", 0)]
         h += pagina_ranking(est, ms)
         for i, r in enumerate(ordem):
@@ -564,7 +557,7 @@ def main():
         h += [Paragraph("Anexo B", ST["obsh"])] + anexo_perspectivas(est)
         doc.build(h)
         reinicia()
-        doc_base(os.path.join(saida, "00-visao-geral.pdf"), "Visão geral por tipo de instrumento", rodape).build(pagina_visao_geral(est) + [PageBreak()] + observacoes(est))
+        doc_base(os.path.join(saida, "00-visao-geral.pdf"), "Visão geral por tipo de instrumento", rodape).build(pagina_visao_geral(est, det) + [PageBreak()] + observacoes(est))
     for r in ordem:
         if so and r["nome"] != so:
             continue

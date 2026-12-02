@@ -20,6 +20,7 @@ Regras que importam para ler os números (conferidas nos dados, ver README):
 
 Uso: GERADO_EM=2026-12-02 python3 pipeline/transferencias/montar.py
 """
+import collections
 import glob
 import re
 import unicodedata
@@ -99,6 +100,23 @@ def situacao(r):
     return "Vigência encerrada"
 
 
+def tira_duplicados(cv):
+    """O mesmo ajuste às vezes é cadastrado duas vezes (por exemplo, na Secretaria de Governo e no Fundo sobre Drogas), com o mesmo processo estadual, o
+    mesmo município e o mesmo valor; só um dos cadastros recebe os pagamentos e o outro fica com saldo fantasma. Dentro do grupo (município, processo, valor)
+    fica o cadastro com pagamentos (ou, sem pagamentos, o vigente e mais recente); os demais são descartados se não têm pagamento algum."""
+    proc = cv.numProcessoEstadual.astype(str).str.strip()
+    chave = cv.municipio.astype(str) + "|" + proc + "|" + cv.pactuado.round(2).astype(str)
+    valido = cv.municipio.notna() & proc.ne("") & (cv.pactuado > 0)
+    descartar = []
+    for _, g in cv[valido].groupby(chave[valido]):
+        if len(g) < 2:
+            continue
+        g = g.assign(_p=g.pago_acum > 0, _v=g.situacao.eq("Vigente"), _i=g.inicio).sort_values(["_p", "_v", "_i"], ascending=False)
+        descartar += [i for i, r in g.iloc[1:].iterrows() if r.pago_acum == 0 and r.pago_ano == 0]
+    cv.attrs["duplicados_descartados"] = len(descartar)
+    return cv.drop(index=descartar)
+
+
 def montar_convenios():
     cv = carregar_convenios()
     ex = carregar_pagamentos()
@@ -125,7 +143,7 @@ def montar_convenios():
     cv["saldo"] = (cv.pactuado - cv.pago_acum).clip(lower=0).where(cv.rastreavel, float("nan"))
     cv["saldo_a_liberar"] = cv.saldo.where(cv.situacao.isin(["Vigente", "A iniciar"]), 0.0)
     cv["saldo_sem_vigencia"] = cv.saldo.where(cv.situacao == "Vigência encerrada", 0.0)
-    return cv, ex
+    return tira_duplicados(cv), ex
 
 
 
@@ -518,6 +536,42 @@ def investimentos_inferidos(o_todas):
     dl = d.drop(columns=[c_ for c_ in ("unico", "ok_l") if c_ in d.columns]).merge(g2[["unico", "ok"]].rename(columns={"ok": "ok_l"}), left_on="k", right_index=True, how="left")
     dl = dl[dl.unico.notna() & dl.ok_l.fillna(False).astype(bool)].assign(municipio=lambda x: x.unico)
     loc_mun = construir_itens(dl, ne2obj)
+    # chaves compartilhadas entre municípios (ou com parte sem município): o valor de cada município vem do orçamento e a descrição, do contrato da chave,
+    # só quando o texto do contrato cita o município ou quando a chave tem um único processo
+    ed = _edocs()
+    resto = om[om["loc"] & (om.pago > 0) & om.mun.notna()].copy()
+    resto["atribuida"] = resto.k.map(g2.unico)
+    resto = resto[resto.atribuida.ne(resto.mun)]
+    desp_k = dict(tuple(d.groupby("k")))
+    cache_k = {}
+    for (mun, k), pg in resto.groupby(["mun", "k"]).pago.sum().items():
+        g = desp_k.get(k)
+        if g is None or len(g) == 0:
+            continue
+        prot = [_protocolo(a, b) for a, b in zip(g.CodigoProcesso, g.HistoricoDocumento)]
+        textos = [" ".join([ne2obj.get((a, e), ""), h, (ed.get(p) or {}).get("resumo", "") if p else ""]) for a, e, h, p in zip(g.CodigoProcesso, g.DocumentoEmpenho, g.HistoricoDocumento, prot)]
+        cita = [(p > 0) and (mun in c.municipios_no_texto(t)) for t, p in zip(textos, g.pago)]      # só linhas com pagamento no ano
+        if any(cita):
+            sel = g[pd.Series(cita, index=g.index)]
+        elif g.CodigoProcesso.nunique() == 1:
+            sel = g
+        else:
+            # contratado para mais de uma obra, sem texto que diga qual é a do município: o valor é do orçamento; o contratado e os contratos identificam a iniciativa
+            fav = re.sub(r"\s+", " ", str(g.Favorecido.iloc[0])).strip()
+            fav = "Pessoa física" if str(g.TipoFavorecido.iloc[0]) == "1" else (titulo(fav) if fav.isupper() else fav)
+            ctrs = sorted({m.group(1) for m in (CONTRATO_NUM.search(h) for h in g.HistoricoDocumento.unique()) if m})
+            acao = re.sub(r"^PPA DE RAP - ", "", str(g.Acao.iloc[0]).strip())
+            partes = [titulo(acao) if acao.isupper() else acao, (f"contratos {', '.join(ctrs[:4])}" + (" e outros" if len(ctrs) > 4 else "")) if ctrs else "", _rotulo_processos([p for p in prot if p])]
+            loc_mun.setdefault(mun, []).append({"titulo": f"Pagamentos a {fav}, contratado para mais de uma obra", "detalhe": " · ".join(x for x in partes if x),
+                                                "origem": ug_curta(g.UnidadeGestora.iloc[0]), "pago": float(pg), "fonte_titulo": "orçamento"})
+            continue
+        itens_k = construir_itens(sel.assign(municipio=mun), ne2obj).get(mun, [])
+        itens_k = [i for i in itens_k if i["pago"] > 0]
+        if not itens_k:
+            continue
+        tot_i = sum(i["pago"] for i in itens_k)
+        for i in itens_k:
+            loc_mun.setdefault(mun, []).append({**i, "pago": pg * i["pago"] / tot_i, "origem_valor": "orçamento"})
     est = {"total_sem_municipio": float(o[~o["loc"]].pago.sum()), "potencial": float(pot.pago.sum()), "atribuido": float(pot[pot.cls == "unico"].pago.sum()),
            "intermunicipal": float(pot[pot.cls == "inter"].pago.sum()),
            "por_contrato": float(pot[(pot.cls == "unico") & (pot.fonte_texto == "contrato")].pago.sum())}
@@ -552,6 +606,8 @@ def objeto_do_resumo(resumo):
     """Parte descritiva do resumo de um processo do e-Docs, sem o ruído de medição, período, número de contrato, sigla de secretaria e nome da
     empresa; "" se não sobrar descrição."""
     t = " ".join(str(resumo).split())
+    # desapropriação: o nome do proprietário (pessoa física) não entra no documento
+    t = re.sub(r"^cadastro\s*(?:n[º°o.]*\s*)?([\w.]+)\s*,?\s*em nome de\s+.+?(?=,?\s+(?:obra\b|na\s+rod|da\s+rodovia|na\s+av))", r"Desapropriação, cadastro nº \1", t, flags=re.I)
     m = re.search(r"\bOBJETO\s*[:\-]\s*(.+)$", t, re.I)
     if m:
         t = m.group(1)
@@ -559,13 +615,21 @@ def objeto_do_resumo(resumo):
         t = re.sub(r"^abertura de processo (para|de) [^–\-]*?(?=contrato|cnt|medi)", "", t, flags=re.I)
         for _ in range(8):
             antes = t
-            t = re.sub(r"^\s*\d*\s*[ªºa]?\s*(medi[cç][aã]o( provis[oó]ria)?|medi[cç][oõ]es|mp)\b\s*((n[º°o.]*\s*)?\d+)?\s*(\([^)]*\))?\s*[–\-:]?\s*", "", t, flags=re.I)
+            t = re.sub(r"^\s*(empenho(\s*\d{4})?|liquida[cç][aã]o( d[ao])?|processo( de)?( medi[cç][aã]o)?( d[oa])?|pagamento( d[ao])?)\s*[-–:]?\s*(?=\d+\s*[ªºa]?\s*(medi|m\.?p)|medi[cç]|contrato\b|cnt\b)", "", t, flags=re.I)
+            t = re.sub(r"^\s*[A-Za-z0-9]{1,6}\s*[-–]\s*(?=(\d+\s*[ªºa]?\s*(medi[cç]|mp\b)|medi[cç]|contrato\b|cnt\b))", "", t, flags=re.I)      # código ou palavra solta antes da medição
+            t = re.sub(r"^\s*\d*\s*[ªºa]?\s*(medi[cç][aã]o( provis[oó]ria)?|medi[cç][oõ]es|m\.?p\.?)(?=\W|$)\s*((n[º°o.]*\s*)?\d+)?\s*(\([^)]*\))?\s*[–\-:]?\s*", "", t, flags=re.I)
             t = re.sub(r"^\s*(do\s+)?(contrato|cnt)\s*(n[º°o.]*\s*)?[\d./-]+\s*[–\-]?\s*", "", t, flags=re.I)
             t = re.sub(r"^\s*\(?(per[ií]odo:?\s*)?\d{1,2}[\d/ ]*([aà–-]\s*[\d/]+)?\s*\)?\s*[–\-]?\s*(?=[A-Za-zÀ-ú])", "", t, flags=re.I)
             t = re.sub(r"^\s*(SESA|SEDU|SESP|SEDURB|SEINFRA|SEAG|SECULT|SESPORT|SEAMA|DER|DER-ES|IOPES)\s*[–\-]\s*", "", t)
             if t == antes:
                 break
-    t = t.strip(" -–:.)")
+    m = re.match(r"^(?:cons[oó]rcio\s+)?[^–-]{3,70}?\b(?:LTDA|S/A|S\.A\.|EIRELI|EPP|ME)\b\.?\s*[-–]\s*(.{18,})$", t, flags=re.I)      # "Empresa X Ltda - objeto": fica o objeto
+    if m:
+        t = m.group(1)
+    t = re.sub(r"[\s,;-]*\b(NFS?-?e?|N\.?F\.?|NOTA FISCAL)\b[\s.:º°]*\d.*$", "", t, flags=re.I).strip(" -–:.)")     # sufixo de nota fiscal
+    t = re.sub(r"^empresas?\s+(especializada|contratada)\w*\s+(na|em|para|no|de)\s+(execu[cç][aã]o|presta[cç][aã]o)?\s*(d[eao]s?\s+)?", "", t, flags=re.I)
+    if re.match(r"(reten[cç][aã]o|iss\b|(\d+[ºª]?\s*)?termo aditivo|aditivo|prorroga)", t, re.I):          # retenção de imposto e aditivo de prazo não descrevem a obra
+        return ""
     if re.match(r"(empresa|contratada|construtora|consórcio|consorcio)\b", t, re.I) and not re.search(r"\b(obra|constru[cç][aã]o|reforma|pavimenta|ampliação|ampliacao|implanta)", t[:60], re.I):
         return ""
     if len(t) < 18 or (len(t) < 80 and EMPRESA.match(t)):
@@ -573,14 +637,30 @@ def objeto_do_resumo(resumo):
     return t
 
 
-def _titulo_iniciativa(ed, objeto_siga, acao):
-    """Objeto da iniciativa: descrição do processo no e-Docs, senão objeto do contrato no SIGA, senão o nome da ação do orçamento."""
+def titulo_do_historico(historico):
+    """Descrição da obra no histórico do pagamento ("32ª Medição (período) - Contrato 74/2023 - Remanescente Construção do Hospital ... - NF 2069"), sem
+    medição, contrato, nota fiscal e empresa; "" se o histórico é só de pagamento."""
+    t = " ".join(str(historico).replace(" ? ", " – ").split())
+    if re.match(r"(pagamento|ref\b|referente|nf\b|nota)", t, re.I) or re.search(r"notas? fiscais?\s*[\d:]", t[:60], re.I):
+        return ""
+    t = objeto_do_resumo(t)
+    t = re.sub(r"\s*[-–]\s*(NFS?-?e?|N\.?F\.?|NOTA FISCAL)\b.*$", "", t, flags=re.I).strip(" -–:.")
+    return t if len(t) >= 25 else ""
+
+
+def _titulo_iniciativa(ed, objeto_siga, acao, historicos=()):
+    """Objeto da iniciativa: descrição do processo no e-Docs, senão objeto do contrato no SIGA, senão a descrição no histórico dos pagamentos,
+    senão o nome da ação do orçamento."""
     if ed and not ed.get("naoEncontrado"):
         t = objeto_do_resumo(ed.get("resumo", ""))
         if t:
             return limpa_objeto(t, 210), "e-Docs"
     if objeto_siga:
         return limpa_objeto(objeto_siga, 210), "SIGA"
+    cand = collections.Counter(t for t in (titulo_do_historico(h) for h in historicos) if t)
+    if cand:
+        melhor = max(cand.items(), key=lambda kv: (kv[1], len(kv[0])))[0]
+        return limpa_objeto(melhor, 210), "histórico"
     a = re.sub(r"^PPA DE RAP - ", "", acao.strip())
     return (titulo(a) if a.isupper() else a), "orçamento"
 
@@ -600,12 +680,14 @@ def construir_itens(df, ne2obj):
     out = {}
     df = df.assign(prot=[_protocolo(a, b) for a, b in zip(df.CodigoProcesso, df.HistoricoDocumento)],
                    objeto=[ne2obj.get((pr, ne), "") for pr, ne in zip(df.CodigoProcesso, df.DocumentoEmpenho)])
-    df["chave"] = [p if p else f"{a}|{f}" for p, a, f in zip(df.prot, df.Acao, df.Favorecido)]
+    df["chave"] = [p or (f"proc{cp}" if str(cp).strip() else f"{a}|{f}") for p, cp, a, f in zip(df.prot, df.CodigoProcesso, df.Acao, df.Favorecido)]
     for (mun, ch), g in df.groupby(["municipio", "chave"]):
         r = g.iloc[0]
-        tit, fonte = _titulo_iniciativa(ed.get(r.prot) if r.prot else None, r.objeto, r.Acao)
+        tit, fonte = _titulo_iniciativa(ed.get(r.prot) if r.prot else None, r.objeto, r.Acao, g.HistoricoDocumento.unique()[:40])
         fav = re.sub(r"\s+", " ", str(r.Favorecido)).strip()
-        fav = (titulo(fav) if fav.isupper() else fav)[:46]
+        fav = "Pessoa física" if str(r.get("TipoFavorecido", "")) == "1" else (titulo(fav) if fav.isupper() else fav)[:46]
+        if fav == "Pessoa física":                                       # desapropriações e indenizações: sem nome do proprietário, e numa só iniciativa
+            tit, fonte = "Desapropriações e indenizações a proprietários (pessoas físicas)", "orçamento"
         ctr = next((m.group(1) for m in (CONTRATO_NUM.search(h) for h in g.HistoricoDocumento) if m), "")
         ctr = "" if re.fullmatch(r"\d{4}\.0+", ctr) else ctr          # número truncado no histórico (2024.0000) não identifica o contrato
         acao = re.sub(r"^PPA DE RAP - ", "", r.Acao.strip())

@@ -13,13 +13,13 @@
    "PLOA 2027 (PL 525/2026), detalhamento por elemento de despesa; LDO 2027 (Lei 12.967/2026); PPA 2024-2027 (Lei 11.955/2023)"
   ],
   "totais": {
-   "pactuado_vigentes": 2513338497.57,
+   "pactuado_vigentes": 2513178542.76,
    "pago_acum_vigentes": 1310323940.05,
-   "saldo_a_liberar": 1209814277.15,
+   "saldo_a_liberar": 1209654322.34,
    "pactuado_nao_rastreavel": 3736781.84,
    "empenhado_a_pagar": 71264690.92,
    "pago_ano": 579859165.75,
-   "saldo_sem_vigencia": 128985595.07,
+   "saldo_sem_vigencia": 127803048.17,
    "b_pago": 1050933893.12,
    "b_pago_rap": 220511775.35,
    "b_empenhado": 1074902515.35,
@@ -35,7 +35,7 @@
    "saldo_alem_do_exercicio": 1099777787.71,
    "emenda_pactuado_vigentes": 4407841.73
   },
-  "n_vigentes": 428,
+  "n_vigentes": 426,
   "sem_municipio_b": {
    "pago": 1534999.98,
    "linhas": 20
@@ -51,21 +51,21 @@
      "tipo": "conv",
      "nome": "Convênio, acordo ou ajuste",
      "natureza": "disc",
-     "qtd": 396,
-     "pactuado": 2461709636.22,
+     "qtd": 395,
+     "pactuado": 2461629641.22,
      "pago": 562222037.02,
-     "a_liberar": 1176092544.53,
+     "a_liberar": 1176012549.53,
      "municipios": 76
     },
     {
      "tipo": "aux",
      "nome": "Auxílio ou subvenção",
      "natureza": "disc",
-     "qtd": 32,
-     "pactuado": 51628861.35,
+     "qtd": 31,
+     "pactuado": 51548901.54,
      "pago": 17637128.73,
-     "a_liberar": 33721732.62,
-     "municipios": 24
+     "a_liberar": 33641772.81,
+     "municipios": 23
     },
     {
      "tipo": "rep",
@@ -619,8 +619,8 @@
      "loa_atualizada": 121808539.8,
      "empenhado": 107502990.55,
      "ploa": 46110612.0,
-     "saldo_instrumentos": 200461867.58,
-     "saldo_instrumentos_ate_prox": 150590309.19
+     "saldo_instrumentos": 200301912.77,
+     "saldo_instrumentos_ate_prox": 150430354.38
     },
     {
      "grupo": "Defesa civil",
@@ -730,7 +730,7 @@
      "ploa": 18593547.0
     }
    ],
-   "saldo_a_liberar_instrumentos": 1209814277.15,
+   "saldo_a_liberar_instrumentos": 1209654322.34,
    "emendas": {
     "n": 1738,
     "previsto": 305895800.0,
@@ -741,7 +741,7 @@
    }
   },
   "saldo_por_termino": {
-   "ate_2026": 110036489.44,
+   "ate_2026": 109876534.63,
    "2027": 383785780.2,
    "2028": 512718369.87,
    "depois": 203273637.64
@@ -813,8 +813,8 @@
    "pago_ano": 2319000.0,
    "n_novos_ano": 4,
    "pactuado_novos_ano": 2332564.57,
-   "n_sem_vigencia": 4,
-   "saldo_sem_vigencia": 312794.37,
+   "n_sem_vigencia": 3,
+   "saldo_sem_vigencia": 253050.77,
    "saldo_alem_do_exercicio": 3085245.52,
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
@@ -1117,10 +1117,10 @@
      "a_liberar": 10734890.35
     },
     "aux": {
-     "qtd": 1,
-     "pactuado": 79959.81,
+     "qtd": 0,
+     "pactuado": 0.0,
      "pago": 0.0,
-     "a_liberar": 79959.81
+     "a_liberar": 0.0
     },
     "rep": {
      "qtd": null,
@@ -1159,10 +1159,10 @@
      "a_liberar": 20714.8
     }
    },
-   "n_vigentes": 8,
-   "pactuado_vigentes": 32629285.9,
+   "n_vigentes": 7,
+   "pactuado_vigentes": 32549326.09,
    "pago_acum_vigentes": 21814435.74,
-   "saldo_a_liberar": 10814850.16,
+   "saldo_a_liberar": 10734890.35,
    "n_vigentes_nao_rastreaveis": 0,
    "pactuado_nao_rastreavel": 0.0,
    "empenhado_a_pagar": 1000000.0,
@@ -1175,7 +1175,7 @@
    "emenda_pactuado_vigentes": 39632.23,
    "emenda_n_vigentes": 2,
    "saldo_por_termino": {
-    "ate_2026": 79959.81,
+    "ate_2026": 0.0,
     "2027": 9417295.88,
     "2028": 1317594.47,
     "depois": 0.0
@@ -2980,10 +2980,10 @@
    "micro": "Guarapari",
    "canais": {
     "conv": {
-     "qtd": 9,
-     "pactuado": 41353183.24,
+     "qtd": 8,
+     "pactuado": 41273188.24,
      "pago": 5129499.56,
-     "a_liberar": 35553688.68
+     "a_liberar": 35473693.68
     },
     "aux": {
      "qtd": 0,
@@ -3028,10 +3028,10 @@
      "a_liberar": 15000.0
     }
    },
-   "n_vigentes": 9,
-   "pactuado_vigentes": 41353183.24,
+   "n_vigentes": 8,
+   "pactuado_vigentes": 41273188.24,
    "pago_acum_vigentes": 5799494.56,
-   "saldo_a_liberar": 35553688.68,
+   "saldo_a_liberar": 35473693.68,
    "n_vigentes_nao_rastreaveis": 0,
    "pactuado_nao_rastreavel": 0.0,
    "empenhado_a_pagar": 0.0,
@@ -3044,7 +3044,7 @@
    "emenda_pactuado_vigentes": 0.0,
    "emenda_n_vigentes": 0,
    "saldo_por_termino": {
-    "ate_2026": 79995.0,
+    "ate_2026": 0.0,
     "2027": 15906495.94,
     "2028": 19567197.74,
     "depois": 0.0
@@ -7221,8 +7221,8 @@
    "pago_ano": 73321.17,
    "n_novos_ano": 2,
    "pactuado_novos_ano": 44399.02,
-   "n_sem_vigencia": 5,
-   "saldo_sem_vigencia": 1324852.87,
+   "n_sem_vigencia": 4,
+   "saldo_sem_vigencia": 202049.57,
    "saldo_alem_do_exercicio": 2497348.15,
    "emenda_pactuado_vigentes": 153268.39,
    "emenda_n_vigentes": 4,

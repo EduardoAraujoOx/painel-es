@@ -189,5 +189,29 @@ class Formatacao(unittest.TestCase):
         self.assertEqual(R.dt(None), "n/d")
 
 
+class FechamentoFinal(unittest.TestCase):
+    def test_historico_do_pagamento(self):
+        self.assertEqual(M.titulo_do_historico("32ª Medição (01 a 30/05/2026) - Contrato 74/2023 - SESA ? Remanescente Construção Hospital Cariacica - 2ª fase ? CDG - NF 2069"),
+                         "Remanescente Construção Hospital Cariacica - 2ª fase – CDG")
+        self.assertEqual(M.titulo_do_historico("11ª Medição Provisória - Contrato nº 089.2024 - Contek Engenharia S/A - NF 35"), "")
+        self.assertEqual(M.titulo_do_historico("PAGAMENTO DAS NOTAS FISCAIS 2873, 2886"), "")
+
+    def test_codigo_solto_antes_da_medicao(self):
+        self.assertEqual(M.objeto_do_resumo("S5P7C - 45ª Medição Provisória - Contrato 021/2022 - Consórcio Contek - Trena, Nf 12"), "")
+        self.assertEqual(M.objeto_do_resumo("Obras de pavimentação da rodovia ES-230 - NF 35"), "Obras de pavimentação da rodovia ES-230")
+
+    def test_duplicados_de_cadastro(self):
+        import pandas as pd
+        cv = pd.DataFrame({"municipio": ["Anchieta", "Anchieta", "Guarapari"], "numProcessoEstadual": ["2025006056234"] * 2 + ["999"], "pactuado": [79959.81, 79959.81, 79959.81],
+                           "pago_acum": [0.0, 79959.81, 0.0], "pago_ano": [0.0, 0.0, 0.0], "situacao": ["Vigente"] * 3, "inicio": pd.to_datetime(["2025-12-26", "2025-12-16", "2025-12-01"])}, index=[1, 2, 3])
+        r = M.tira_duplicados(cv)
+        self.assertEqual(sorted(r.index), [2, 3])
+
+    def test_a_liberar_depois_do_ano(self):
+        itens = [{"tipo": "conv", "situacao": "Vigente", "fim": "2028-02-28", "a_liberar": 100.0}, {"tipo": "conv", "situacao": "Vigente", "fim": "2026-12-31", "a_liberar": 50.0},
+                 {"tipo": "aux", "situacao": "Vigência encerrada", "fim": "2029-01-01", "a_liberar": 7.0}, {"tipo": "inv", "fim": None, "a_liberar": 9.0}]
+        self.assertEqual(R.libera_apos(itens, ("conv", "aux"), 2026), 100.0)
+
+
 if __name__ == "__main__":
     unittest.main()
