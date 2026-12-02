@@ -645,7 +645,7 @@ EMPRESA = re.compile(r"^(cons[oó]rcio\b|[A-Z0-9][\w .&'/-]*\b(LTDA|S/A|S\.A\.|E
 def objeto_do_resumo(resumo):
     """Parte descritiva do resumo de um processo do e-Docs, sem o ruído de medição, período, número de contrato, sigla de secretaria e nome da
     empresa; "" se não sobrar descrição."""
-    t = " ".join(str(resumo).split())
+    t = tira_prefixos_pagamento(" ".join(str(resumo).split()))
     # desapropriação: o nome do proprietário (pessoa física) não entra no documento
     t = re.sub(r"^cadastro\s*(?:n[º°o.]*\s*)?([\w.]+)\s*,?\s*em nome de\s+.+?(?=,?\s+(?:obra\b|na\s+rod|da\s+rodovia|na\s+av))", r"Desapropriação, cadastro nº \1", t, flags=re.I)
     m = re.search(r"\bOBJETO\s*[:\-]\s*(.+)$", t, re.I)
