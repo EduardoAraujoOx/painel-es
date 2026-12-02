@@ -340,12 +340,12 @@ def pagina_indice(est, ms, paginas):
     tm.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("LEFTPADDING", (2, 0), (2, -1), 9), ("LEFTPADDING", (4, 0), (4, -1), 9), ("RIGHTPADDING", (0, 0), (-1, -1), 2),
                             ("TOPPADDING", (0, 0), (-1, -1), 1.6), ("BOTTOMPADDING", (0, 0), (-1, -1), 1.6), ("LINEBELOW", (0, 0), (-1, -1), 0.25, colors.HexColor("#E0E0E0"))]))
     h += [tm, Paragraph("Outras visões, nas últimas páginas", ST["indh"])]
-    outras = [("como_ler", "Como ler as páginas dos municípios"), ("visao", "Visão geral por tipo de instrumento (Tabela 1)"), ("ranking", "Levantamento consolidado por município (Tabela 2)"),
+    outras = [("notas_municipios", "Notas sobre as páginas dos municípios"), ("visao", "Visão geral por tipo de instrumento (Tabela 1)"), ("ranking", "Levantamento consolidado por município (Tabela 2)"),
               ("mapa", "Mapa do valor pago por município (Figura 1)")]
     t = Table([[link(c, x), Paragraph(pag(c), ST["indd"])] for c, x in outras], colWidths=[165 * mm, 17 * mm])
     t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0), ("TOPPADDING", (0, 0), (-1, -1), 2.2), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.2),
                            ("LINEBELOW", (0, 0), (-1, -1), 0.25, colors.HexColor("#BDBDBD"))]))
-    h += [t, Spacer(1, 5 * mm), Paragraph("Clique em um município para ir à página. Na faixa de cada município, os links levam de volta ao índice, à tabela consolidada ou à explicação de como ler a página. "
+    h += [t, Spacer(1, 5 * mm), Paragraph("Clique em um município para ir à página. Na faixa de cada município, os links levam de volta ao índice, à tabela consolidada ou às notas sobre a página. "
                                            "Os tipos de instrumento são identificados pelas letras A a G, explicadas na Tabela 1.", ST["nota"])]
     return h
 
@@ -538,7 +538,7 @@ def secao_municipio(m, est, com_link):
     canais, itens, ibge = m["canais"], m["detalhe"], m["ibge"]
     presentes = tipos_presentes(canais)
     azul = colors.HexColor("#1F3A5F")
-    links = (f'<link href="#indice" color="#FFFFFF"><u>índice</u></link> · <link href="#ranking" color="#FFFFFF"><u>consolidado</u></link> · <link href="#como_ler" color="#FFFFFF"><u>como ler</u></link>'
+    links = (f'<link href="#indice" color="#FFFFFF"><u>índice</u></link> · <link href="#ranking" color="#FFFFFF"><u>consolidado</u></link> · <link href="#notas_municipios" color="#FFFFFF"><u>notas</u></link>'
              if com_link else "")
     banda = Table([[[Paragraph(f'<a name="m_{ibge}"/>{esc(m["nome"])}', ST["banda"]), Paragraph(f"{esc(m['micro'])} · posição em {data_br(est)} · valores em R$ milhões", ST["bandas"])],
                     Paragraph(links, ST["bandal"])]], colWidths=[122 * mm, 60 * mm])
@@ -580,8 +580,8 @@ def secao_municipio(m, est, com_link):
     return h
 
 
-# ---------------------------------------------------------------- como ler as páginas dos municípios (nota única, no fim)
-def como_ler(est, com_link=True):
+# ---------------------------------------------------------------- notas sobre as páginas dos municípios (nota única, no fim)
+def notas_municipios(est, com_link=True):
     """As notas que valem para todas as páginas de município, reunidas numa página só; cada município aponta para ela."""
     ano = est["ano"]
     tipos = "As letras A a G identificam os tipos de instrumento, e o que é cada tipo está explicado nas observações 1 a 7 da Tabela 1." if com_link else \
@@ -600,7 +600,7 @@ def como_ler(est, com_link=True):
         ("Siglas.", SIGLAS_TXT),
         ("Fonte.", FONTE_GERAL),
     ]
-    h = [Paragraph("Como ler as páginas dos municípios", ST["obsh"])]
+    h = [Paragraph("Notas sobre as páginas dos municípios", ST["obsh"])]
     for n, (r_, t_) in enumerate(itens, 1):
         h.append(Paragraph(f"<b>{n}. {r_}</b> {esc(t_)}", ST["obsp"]))
     return h
@@ -694,7 +694,7 @@ def main():
                     h.append(Ancora("municipios", "Municípios, em ordem alfabética", 0))
                 h += secao_municipio(det[r["ibge"]], est, True)
             reinicia()                                         # a Tabela 1 e a Tabela 2 vêm depois dos municípios, mas levam os números 1 e 2
-            h += [PageBreak(), Ancora("como_ler", "Como ler as páginas dos municípios", 0)] + como_ler(est)
+            h += [PageBreak(), Ancora("notas_municipios", "Notas sobre as páginas dos municípios", 0)] + notas_municipios(est)
             h += [PageBreak(), Ancora("visao", "Visão geral por tipo de instrumento", 0)] + pagina_visao_geral(est, det)
             h += [NextPageTemplate("P"), PageBreak(), Ancora("ranking", "Levantamento consolidado por município", 0)]
             h += pagina_ranking(est, ms)
@@ -718,7 +718,7 @@ def main():
         m = det[r["ibge"]]
         reinicia()
         doc_base(os.path.join(saida, f"{slug(m['nome'])}.pdf"), f"Transferências do Estado a {m['nome']}",
-                 f"{m['nome']} · posição em {data_br(est)} · fonte: Portal de Dados Abertos do ES (SIGEFES)").build(secao_municipio(m, est, False) + [PageBreak()] + como_ler(est, False) + observacoes(est, True))
+                 f"{m['nome']} · posição em {data_br(est)} · fonte: Portal de Dados Abertos do ES (SIGEFES)").build(secao_municipio(m, est, False) + [PageBreak()] + notas_municipios(est, False) + observacoes(est, True))
     print("PDFs em", saida)
 
 
