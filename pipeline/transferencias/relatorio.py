@@ -16,6 +16,7 @@ from reportlab.lib import colors
 from reportlab.lib.enums import TA_LEFT, TA_RIGHT
 from reportlab.lib.pagesizes import A4, landscape
 from reportlab.lib.styles import ParagraphStyle
+from reportlab.graphics.shapes import Drawing, Polygon, Rect, String
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
@@ -297,7 +298,7 @@ def nota_fora(est):
     inter = pega("Investimentos diretos intermunicipais")
     privados = pega("Entidades privadas") + pega("Empresas privadas")
     return (f"O total do levantamento (A a G) não inclui: (i) repasses obrigatórios aos municípios, feitos por força de lei, critério legal ou contrato, como o cofinanciamento da saúde e da assistência social "
-            f"e o transporte escolar, em que o Estado não decide o valor ({valor_txt(reg)} pagos em {ano}; as ações estão no Anexo A); (ii) investimentos diretos do Estado cujo município não foi identificado, "
+            f"e o transporte escolar, em que o Estado não decide o valor ({valor_txt(reg)} pagos em {ano}; a lista das ações está no arquivo 00-notas-e-anexos.pdf); (ii) investimentos diretos do Estado cujo município não foi identificado, "
             f"porque nem o orçamento nem o texto do contrato permitem saber a cidade ({valor_txt(sem_id)}); (iii) investimentos diretos que atendem a mais de um município, sem critério para ratear entre as cidades ({valor_txt(inter)}); "
             f"e (iv) pagamentos a hospitais, entidades e empresas privadas que o orçamento não vincula a um município ({valor_txt(privados)}).")
 
@@ -309,18 +310,12 @@ def libera_apos(itens, tipos, ano):
 
 # ---------------------------------------------------------------- primeira página: índice navegável
 def pagina_indice(est, ms, paginas):
-    """Título do levantamento, as partes do documento e os 78 municípios em ordem alfabética, todos com link e número de página."""
+    """Título do levantamento e os 78 municípios em ordem alfabética, com link e número de página; embaixo, as visões consolidadas."""
     pag = lambda chave: str(paginas.get(chave, ""))
     link = lambda chave, texto: Paragraph(f'<link href="#{chave}" color="{LINK}">{esc(texto)}</link>', ST["indl"])
     h = [Ancora("indice", "Índice", 0), Spacer(1, 6 * mm), Paragraph("Levantamento das transferências do Estado aos municípios capixabas", ST["capa"]),
          Paragraph(f"Recursos que o Governo do Estado do Espírito Santo destinou, de forma discricionária, a cada um dos 78 municípios em {est['ano']} · posição em {data_br(est)} · valores em R$ milhões", ST["capasub"]),
-         Paragraph("Conteúdo", ST["indh"])]
-    partes = [("visao", "Visão geral por tipo de instrumento (Tabela 1)"), ("ranking", "Levantamento consolidado por município (Tabela 2)"),
-              ("municipios", "Detalhamento de cada município, em ordem alfabética"), ("observacoes", "Notas metodológicas"), ("anexos", "Anexo A, classificação das ações de repasse, e Anexo B, perspectivas orçamentárias")]
-    t = Table([[link(c, f"{n}. {x}"), Paragraph(pag(c), ST["indd"])] for n, (c, x) in enumerate(partes, 1)], colWidths=[165 * mm, 17 * mm])
-    t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0), ("TOPPADDING", (0, 0), (-1, -1), 2.2), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.2),
-                           ("LINEBELOW", (0, 0), (-1, -1), 0.25, colors.HexColor("#BDBDBD"))]))
-    h += [t, Paragraph("Municípios", ST["indh"])]
+         Paragraph("Municípios", ST["indh"])]
     ordem = sorted(ms, key=lambda x: chave_alfabetica(x["nome"]))
     n_col = 3
     por_col = -(-len(ordem) // n_col)
@@ -336,9 +331,14 @@ def pagina_indice(est, ms, paginas):
                 linha += ["", ""]
         linhas.append(linha)
     tm = Table(linhas, colWidths=[46 * mm, 9 * mm] * n_col)
-    tm.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("LEFTPADDING", (2, 0), (2, -1), 9), ("LEFTPADDING", (4, 0), (4, -1), 9), ("RIGHTPADDING", (0, 0), (-1, -1), 2), ("TOPPADDING", (0, 0), (-1, -1), 1.6), ("BOTTOMPADDING", (0, 0), (-1, -1), 1.6),
-                            ("LINEBELOW", (0, 0), (-1, -1), 0.25, colors.HexColor("#E0E0E0"))]))
-    h += [tm, Spacer(1, 6 * mm), Paragraph("Clique em um título ou em um município para ir à página. Em cada página de município, os links no alto levam de volta ao índice ou à tabela consolidada. "
+    tm.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("LEFTPADDING", (2, 0), (2, -1), 9), ("LEFTPADDING", (4, 0), (4, -1), 9), ("RIGHTPADDING", (0, 0), (-1, -1), 2),
+                            ("TOPPADDING", (0, 0), (-1, -1), 1.6), ("BOTTOMPADDING", (0, 0), (-1, -1), 1.6), ("LINEBELOW", (0, 0), (-1, -1), 0.25, colors.HexColor("#E0E0E0"))]))
+    h += [tm, Paragraph("Outras visões, nas últimas páginas", ST["indh"])]
+    outras = [("visao", "Visão geral por tipo de instrumento (Tabela 1)"), ("ranking", "Levantamento consolidado por município (Tabela 2)"), ("mapa", "Mapa do valor pago por município (Figura 1)")]
+    t = Table([[link(c, x), Paragraph(pag(c), ST["indd"])] for c, x in outras], colWidths=[165 * mm, 17 * mm])
+    t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0), ("TOPPADDING", (0, 0), (-1, -1), 2.2), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.2),
+                           ("LINEBELOW", (0, 0), (-1, -1), 0.25, colors.HexColor("#BDBDBD"))]))
+    h += [t, Spacer(1, 5 * mm), Paragraph("Clique em um município para ir à página. Em cada página de município, os links no alto levam de volta ao índice ou à tabela consolidada. "
                                            "Os tipos de instrumento são identificados pelas letras A a G, explicadas na Tabela 1.", ST["nota"])]
     return h
 
@@ -375,10 +375,12 @@ def pagina_visao_geral(est, det):
         f"A liberar: nos tipos A e B, é o saldo do pactuado ainda não pago, que pode ser pago também nos anos seguintes, até o fim da vigência; no tipo C, é o valor empenhado em {ano} e ainda não pago; "
         f"nos tipos D, F e G, é a dotação de {ano} ainda não empenhada; no tipo E, não há valor associado (n/d). "
         f"Dos quais com vigência após {ano}: parte do saldo dos tipos A e B que pertence a instrumentos que terminam depois de {ano} e, portanto, pode ser paga nos anos seguintes; é uma aproximação, pois o instrumento pode receber o saldo ainda em {ano}. "
-        f"O orçamento de {ano + 1} (PLOA) não informa o município e, por isso, não há outra projeção por município para os anos seguintes (Anexo B).",
+        f"O orçamento de {ano + 1} (PLOA) não informa o município e, por isso, não há outra projeção por município para os anos seguintes (arquivo 00-notas-e-anexos.pdf).",
         "Mun.: número de municípios com valor no tipo.",
         esc(nota_fora(est)),
-        f"Valores em R$ milhões, arredondados em duas casas: a soma das parcelas pode diferir do total por arredondamento. Critérios de coleta e de atribuição ao município nas Notas metodológicas, ao final do documento."]
+        f"Valores em R$ milhões, arredondados em duas casas: a soma das parcelas pode diferir do total por arredondamento.",
+        "Método: nos tipos A a C, o beneficiário é município se o Estado classificou o pagamento nas modalidades 40, 41 ou 42 do orçamento ou se o nome é de ente municipal; nos tipos D, F e G, o município é o que o orçamento informa; "
+        "no tipo E, é o município citado pelo nome inteiro no contrato ou no histórico do pagamento (estimativa). Dados de convênios e pagamentos de 2021 em diante; os anteriores aparecem como n/d. Detalhes no arquivo 00-notas-e-anexos.pdf."]
     h += tabela_abnt(f"Recursos do Estado destinados aos municípios em {ano}, por tipo de instrumento (R$ milhões)", tab, FONTE_GERAL, notas, retrato=True)
     return h
 
@@ -414,6 +416,97 @@ def pagina_ranking(est, ms):
         "Valores em R$ milhões, arredondados em duas casas; <0,01 indica valor positivo abaixo de R$ 5 mil. A soma das parcelas pode diferir do total por arredondamento. A última linha, Estado, é igual à Tabela 1."])
 
 
+# ---------------------------------------------------------------- mapa
+CORES_MAPA = ["#E3EDF7", "#B3CFE8", "#78A9D4", "#3A7DB8", "#0B4F8C"]
+
+
+def _malha():
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "malha-es.json"), encoding="utf-8") as f:
+        malha = {x["cod"]: x["aneis"] for x in json.load(f)["municipios"]}
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "populacao-es.json"), encoding="utf-8") as f:
+        pop = json.load(f)["pop_media"]
+    return malha, pop
+
+
+def _cortes(valores, n=5):
+    """Classes por quantis: n faixas com o mesmo número de municípios (limites arredondados a duas casas significativas)."""
+    v = sorted(valores)
+    cortes = []
+    for i in range(1, n):
+        x = v[int(len(v) * i / n)]
+        cortes.append(float(f"{x:.2g}"))
+    return sorted(set(cortes))
+
+
+def _mapa(malha, valores, nomes, fmt, largura, altura, titulo, n_rotulos=9):
+    """Mapa em classes por quantis: município pintado pela faixa do valor, com o nome e o valor dos maiores e a legenda embaixo."""
+    import math
+    lon = [p[0] for an in malha.values() for r in an for p in r]
+    lat = [p[1] for an in malha.values() for r in an for p in r]
+    lon0, lat0, lat1 = min(lon), min(lat), max(lat)
+    k = math.cos(math.radians((lat0 + lat1) / 2))
+    topo, base = 11 * mm, 17 * mm                                   # títulos e legenda
+    esc_ = min((largura - 4 * mm) / ((max(lon) - lon0) * k), (altura - topo - base) / (lat1 - lat0))
+    ox = (largura - (max(lon) - lon0) * k * esc_) / 2
+    proj = lambda p: (ox + (p[0] - lon0) * k * esc_, base + (p[1] - lat0) * esc_)
+    cortes = _cortes(list(valores.values()))
+    classe = lambda v: sum(1 for c in cortes if v >= c)
+    d = Drawing(largura, altura)
+    d.add(String(0, altura - 4 * mm, titulo, fontName=NEGRITO, fontSize=9))
+    cen = {}
+    for cod, aneis in malha.items():
+        v = valores.get(cod, 0.0)
+        cor = colors.HexColor(CORES_MAPA[classe(v)])
+        for r in aneis:
+            pts = [c for p in r for c in proj(p)]
+            d.add(Polygon(pts, fillColor=cor, strokeColor=colors.white, strokeWidth=0.5))
+        r0 = [proj(p) for p in aneis[0]]
+        cen[cod] = (sum(x for x, _ in r0) / len(r0), sum(y for _, y in r0) / len(r0))
+    colocados = []
+    for cod in sorted(valores, key=lambda c: -valores[c])[:n_rotulos + 6]:
+        if len(colocados) >= n_rotulos:
+            break
+        x, y = cen[cod]
+        nome, val = nomes[cod], fmt(valores[cod])
+        w = max(pdfmetrics.stringWidth(nome, NEGRITO, 5.8), pdfmetrics.stringWidth(val, FONTE, 5.8)) + 3
+        caixa = (x - w / 2, y - 5.2, x + w / 2, y + 7.6)
+        if any(not (caixa[2] < c[0] or caixa[0] > c[2] or caixa[3] < c[1] or caixa[1] > c[3]) for c in colocados):
+            continue
+        colocados.append(caixa)
+        d.add(Rect(caixa[0], caixa[1], w, 12.8, fillColor=colors.white, fillOpacity=0.78, strokeColor=None, strokeWidth=0))
+        d.add(String(x, y + 1.8, nome, fontName=NEGRITO, fontSize=5.8, fillColor=colors.black, textAnchor="middle"))
+        d.add(String(x, y - 4.0, val, fontName=FONTE, fontSize=5.8, fillColor=colors.black, textAnchor="middle"))
+    # legenda
+    limites = [0.0] + cortes + [None]
+    for i in range(len(limites) - 1):
+        a_, b_ = limites[i], limites[i + 1]
+        txt = f"menos de {fmt(b_)}" if i == 0 else (f"{fmt(a_)} ou mais" if b_ is None else f"{fmt(a_)} a {fmt(b_)}")
+        x0 = 2 * mm + (i % 3) * 40 * mm
+        y0 = 9 * mm - (i // 3) * 5 * mm
+        d.add(Rect(x0, y0, 4 * mm, 3 * mm, fillColor=colors.HexColor(CORES_MAPA[i]), strokeColor=colors.HexColor("#999999"), strokeWidth=0.3))
+        d.add(String(x0 + 5.5 * mm, y0 + 0.4 * mm, txt, fontName=FONTE, fontSize=6.6))
+    return d
+
+
+def pagina_mapa(est, ms):
+    """Figura 1: dois mapas lado a lado, o valor pago em 2026 (tipos A a G) e o valor por habitante."""
+    malha, pop = _malha()
+    nomes = {str(m["ibge"]): m["nome"] for m in ms}
+    total = {str(m["ibge"]): total_disc(m, "pago") for m in ms}
+    per_capita = {c: total[c] / pop[c] for c in total if pop.get(c)}
+    fmt_mi = lambda v: f"{v / 1e6:,.1f}".replace(",", "X").replace(".", ",").replace("X", ".")
+    fmt_pc = lambda v: f"{v:,.0f}".replace(",", ".")
+    ano = est["ano"]
+    a = _mapa(malha, total, nomes, fmt_mi, 128 * mm, 156 * mm, f"Valor pago em {ano}, tipos A a G (R$ milhões)")
+    b = _mapa(malha, per_capita, nomes, fmt_pc, 128 * mm, 156 * mm, f"Valor pago por habitante em {ano} (R$)")
+    t = Table([[a, b]], colWidths=[133 * mm, 133 * mm])
+    t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0), ("VALIGN", (0, 0), (-1, -1), "TOP")]))
+    nota = [Paragraph(f"<b>Fonte:</b> {esc(FONTE_GERAL)} Malha municipal: IBGE. População: média de 2019 a 2026 (IBGE).", ST["nota"]),
+            Paragraph("<b>Observação 1:</b> As cores dividem os 78 municípios em cinco faixas com o mesmo número de municípios cada; os limites aparecem na legenda. Estão nomeados os maiores valores, quando cabem no mapa; os municípios da Grande Vitória são pequenos demais para o rótulo. Total dos tipos A a G, sem os repasses obrigatórios.", ST["nota"]),
+            Paragraph("<b>Observação 2:</b> O valor total é muito influenciado por obras grandes de poucos municípios, e municípios pequenos com uma obra grande aparecem escuros no mapa por habitante. Os dois mapas se completam: o primeiro mostra onde o Estado mais gastou, o segundo, o peso por morador.", ST["nota"])]
+    return [Ancora("mapa", "Mapa do valor pago por município", 0), Paragraph(f"<b>Figura 1.</b> Valor pago pelo Estado em {ano} em cada município, tipos A a G", ST["tt"]), t] + nota
+
+
 # ---------------------------------------------------------------- detalhamento de um município
 def _desc_item(i, rotulo_origem):
     desc = esc(i["titulo"]) + (" †" if i.get("emenda") else "") + (" *" if i.get("a_confirmar") else "")
@@ -447,7 +540,7 @@ def secao_municipio(m, est, com_link):
     topo.spaceBefore = 9 * mm                                # quando o município começa no meio da página
     h = [Ancora(f"m_{ibge}", m["nome"], 1 if com_link else 0), topo, Paragraph(f"{esc(m['micro'])} · posição em {data_br(est)} · valores em R$ milhões", ST["sub"]), Spacer(1, 2 * mm)]
     presentes = tipos_presentes(canais)
-    onde = "na Tabela 1 e nas Notas metodológicas" if com_link else "nas Notas metodológicas"
+    onde = "na Tabela 1, nas últimas páginas" if com_link else "nas notas ao final"
 
     # resumo
     apos = {k: libera_apos(itens, (k,), ano) for k in ("conv", "aux")}
@@ -503,7 +596,7 @@ def secao_municipio(m, est, com_link):
         cab = ["Iniciativa ou ação orçamentária", f"Pago em {ano}", "A liberar"]
         tab, resto = _tabela_com_cauda(cab, rows, [134 * mm, 24 * mm, 24 * mm], grupos, (1, 2))
         notas = ["Linhas com fundo cinza: subtotal do tipo, igual ao do resumo. Abaixo de cada título aparecem o órgão ou fundo do Estado que paga (Pago por), a empresa ou entidade, o contrato e os processos do e-Docs, o sistema de processos do Estado, para consulta.",
-                 "Pagamentos de valor pequeno foram reunidos numa linha, sem mudar a soma. * classificação como discricionário ainda a confirmar (Anexo A). n/d: sem valor a liberar associado. "
+                 "Pagamentos de valor pequeno foram reunidos numa linha, sem mudar a soma. * classificação como discricionário ainda a confirmar. n/d: sem valor a liberar associado. "
                  "Os tipos D a G são localizados no município pelo orçamento ou pelo contrato e não são repasses ao município.",
                  f"Siglas: {siglas}"]
         h += tabela_abnt("Detalhamento por instrumento: demais recursos (C a G), do maior para o menor valor (R$ milhões)", tab, FONTE_GERAL, notas, resto=resto, retrato=True, numerar=False)
@@ -522,7 +615,7 @@ def observacoes(est, com_tipos=False):
          f"Os valores referem-se à posição de {data_br(est)}."),
         ("Escopo.", "Integram o levantamento, nos tipos A a G: (i) os instrumentos de transferência celebrados com entes municipais, a saber, convênios, acordos, ajustes, auxílios e subvenções; (ii) os repasses a município sem instrumento formal, "
          "classificados como discricionários; e (iii) as despesas do Estado localizadas no território do município, a saber, investimentos diretos, contratos de parceria público-privada e apoio a entidades privadas sem fins lucrativos. "
-         "Os repasses obrigatórios, feitos por força de lei, de critério legal ou de contrato, e as demais despesas do orçamento estadual não compõem o total; a Tabela 1 e o Anexo A explicam o que ficou de fora e por quê."),
+         "Os repasses obrigatórios, feitos por força de lei, de critério legal ou de contrato, e as demais despesas do orçamento estadual não compõem o total; a Tabela 1 explica o que ficou de fora e por quê."),
         ("Fontes e coleta.", "Os dados são públicos e foram obtidos do Portal de Dados Abertos do Governo do Estado do Espírito Santo: cadastro de convênios do SIGEFES, com aditivos e pagamentos por instrumento; execução da despesa; orçamento da despesa de "
          f"{ano}; e contratos e empenhos do SIGA. O SIGA registra contratos de aquisição, não transferências a municípios; é usado apenas para identificar o objeto das obras. A coleta é reprodutível por rotina própria, e o total apurado é conciliado com o orçamento estadual pago."),
         ("Atribuição ao município.", "Instrumentos e repasses: o cadastro não informa o município do convenente, de modo que foi considerado municipal aquele cujo pagamento o Estado classificou nas modalidades de aplicação 40, 41 ou 42 do orçamento (transferências a municípios, fundo a fundo e execução delegada), ou cujo nome identifica ente da administração municipal; "
@@ -532,9 +625,9 @@ def observacoes(est, com_tipos=False):
          "A atribuição é estimativa e está marcada como inferida."),
         ("Definições.", "Pactuado é o valor original do instrumento mais os aditivos de valor, para instrumentos vigentes ou a iniciar. Pago inclui restos a pagar de exercícios anteriores pagos no ano. A liberar é o saldo do pactuado, nos convênios e auxílios; "
          "o valor empenhado e ainda não pago, nos repasses; e a dotação ainda não empenhada, nos investimentos, nas parcerias público-privadas e no apoio a entidades. Vigência é a efetiva, considerados os aditivos de prazo."),
-        ("Obrigatório e discricionário.", "A classificação das ações de repasse é proposta, sujeita a confirmação (Anexo A). O critério é o Estado não ter controle sobre o valor: cofinanciamento obrigatório, serviço contratado ou repasse por critério legal."),
+        ("Obrigatório e discricionário.", "A classificação das ações de repasse é proposta, sujeita a confirmação (Anexo A do arquivo de notas e anexos). O critério é o Estado não ter controle sobre o valor: cofinanciamento obrigatório, serviço contratado ou repasse por critério legal."),
         ("Limitações.", "Os pagamentos por instrumento só constam dos dados abertos de forma contínua a partir de 2021; instrumentos anteriores aparecem como n/d. O saldo é contratual e depende de cronograma, prestação de contas e empenho. "
-         "A localização do orçamento indica onde a ação é executada, não o endereço do beneficiário. A PLOA do exercício seguinte não traz município e figura apenas no Anexo B."),
+         "A localização do orçamento indica onde a ação é executada, não o endereço do beneficiário. A PLOA do exercício seguinte não traz município e figura apenas no Anexo B do arquivo de notas e anexos."),
     ]
     if com_tipos:                                      # nos PDFs de um só município não há Tabela 1: as definições vão junto
         notas.insert(1, ("Tipos de instrumento.", " ".join(f"{LETRA[k]}. {DEF_TIPOS[k]}" for k in ORDEM_TIPOS_DISC)))
@@ -591,19 +684,17 @@ def main():
     ordem = sorted(ms, key=lambda x: chave_alfabetica(x["nome"]))
     if not so:
         def historia(paginas):
-            reinicia()
             h = pagina_indice(est, ms, paginas)
-            h += [PageBreak(), Ancora("visao", "Visão geral por tipo de instrumento", 0)] + pagina_visao_geral(est, det)
-            h += [NextPageTemplate("P"), PageBreak(), Ancora("ranking", "Levantamento consolidado por município", 0)]
-            h += pagina_ranking(est, ms)
             for i, r in enumerate(ordem):
-                h += [NextPageTemplate("R"), PageBreak()] if i == 0 else [CondPageBreak(COMECO_MUNICIPIO)]
+                h += [PageBreak()] if i == 0 else [CondPageBreak(COMECO_MUNICIPIO)]
                 if i == 0:
                     h.append(Ancora("municipios", "Municípios, em ordem alfabética", 0))
                 h += secao_municipio(det[r["ibge"]], est, True)
-            h += [PageBreak(), Ancora("observacoes", "Notas metodológicas", 0)] + observacoes(est)
-            h += [NextPageTemplate("P"), PageBreak(), Ancora("anexos", "Anexos", 0), Paragraph("Anexo A", ST["obsh"])] + anexo_classificacao(est)
-            h += [Paragraph("Anexo B", ST["obsh"])] + anexo_perspectivas(est)
+            reinicia()                                         # a Tabela 1 e a Tabela 2 vêm depois dos municípios, mas levam os números 1 e 2
+            h += [PageBreak(), Ancora("visao", "Visão geral por tipo de instrumento", 0)] + pagina_visao_geral(est, det)
+            h += [NextPageTemplate("P"), PageBreak(), Ancora("ranking", "Levantamento consolidado por município", 0)]
+            h += pagina_ranking(est, ms)
+            h += [PageBreak()] + pagina_mapa(est, ms)
             return h
         caminho = os.path.join(saida, "00-levantamento-transferencias.pdf")
         titulo_doc = "Levantamento das transferências do Estado aos municípios do ES"
@@ -611,6 +702,10 @@ def main():
         doc_base(caminho, titulo_doc, rodape).build(historia({}))                   # 1ª passagem: descobre a página de cada parte
         paginas = dict(Ancora.PAGINAS)
         doc_base(caminho, titulo_doc, rodape).build(historia(paginas))              # 2ª passagem: o índice já leva os números de página
+        reinicia()
+        h_na = [NextPageTemplate("P"), Ancora("notas", "Notas metodológicas", 0)]
+        h_na = observacoes(est) + [NextPageTemplate("P"), PageBreak(), Paragraph("Anexo A", ST["obsh"])] + anexo_classificacao(est) + [Paragraph("Anexo B", ST["obsh"])] + anexo_perspectivas(est)
+        doc_base(os.path.join(saida, "00-notas-e-anexos.pdf"), "Notas metodológicas e anexos do levantamento", rodape).build(h_na)
         reinicia()
         doc_base(os.path.join(saida, "00-visao-geral.pdf"), "Visão geral por tipo de instrumento", rodape).build(pagina_visao_geral(est, det) + [PageBreak()] + observacoes(est))
     for r in ordem:

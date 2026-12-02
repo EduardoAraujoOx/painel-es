@@ -213,5 +213,11 @@ class FechamentoFinal(unittest.TestCase):
         self.assertEqual(R.libera_apos(itens, ("conv", "aux"), 2026), 100.0)
 
 
+    def test_cortes_do_mapa_em_quantis(self):
+        c = R._cortes([float(i) for i in range(1, 101)])
+        self.assertEqual(len(c), 4)
+        self.assertTrue(all(c[i] < c[i + 1] for i in range(3)))
+
+
 if __name__ == "__main__":
     unittest.main()
