@@ -708,7 +708,7 @@ def titulo_do_historico(historico):
     return t if len(t) >= 25 else ""
 
 
-PAGAMENTO_NO_INICIO = re.compile(r"(?:[A-Za-z0-9]{1,6}\s*[-–]\s+)?(?:despesas?\s+(?:irrf|iss|inss)|irrf|dua\b|dam\b|liquida|pagto|encaminha|cancelamento|anula[cç][aã]o|ateste|nl\.|despesas? com contrata|empenho destinado|2026OB|2026NE)", re.I)
+PAGAMENTO_NO_INICIO = re.compile(r"(?:[A-Za-z0-9]{1,6}\s*[-–]\s+)?(?:despesas?\s+(?:irrf|iss|inss)|irrf|dua\b|dam\b|(?:\d{4}[.\s-]*)?(?:acerto|estorno)|liquida|pagto|encaminha|cancelamento|anula[cç][aã]o|ateste|nl\.|despesas? com contrata|empenho destinado|2026OB|2026NE)", re.I)
 
 
 def texto_de_pagamento(t):
@@ -1170,7 +1170,7 @@ def corta(texto, n):
 
 
 def limpa_objeto(txt, limite=320):
-    t = re.sub(r"\s+", " ", str(txt)).replace(" ? ", " – ").strip()
+    t = re.sub(r"\s+", " ", str(txt)).replace(" ? ", " – ").replace("*", "").strip()
     t = re.sub(r"\s*\|\s*(VIG[ÊE]NCIA|VALOR|PRAZO|PROCESSO|PRO\b|PROPOSTA|CONTRATO N).*$", "", t, flags=re.I)         # rodapé do objeto no SIGA: "| Vigência: ... | Valor global ..."
     t = re.sub(r"\?([^?]{2,90}?)\?", r"“\1”", t)    # a origem trocou as aspas por ?
     t = re.sub(r"\.?\s+Data d(o Registro.*)?$", "", t)         # sufixo do cadastro, às vezes cortado na origem
