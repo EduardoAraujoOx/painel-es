@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-02",
- "gerado_em": "2026-12-02T11:17:14Z",
+ "gerado_em": "2026-12-02T12:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 6,
    "possiveis": 3
   },
@@ -25,24 +25,24 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
-   "aceitos": 20,
-   "possiveis": 10
+   "lidos": 25,
+   "aceitos": 14,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 6,
+   "lidos": 8,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 8,
+   "lidos": 7,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -50,7 +50,7 @@
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
    "lidos": 16,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 4
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 11,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,17 +89,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 27,
-   "aceitos": 7,
+   "lidos": 33,
+   "aceitos": 8,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 100,
+   "lidos": 89,
    "aceitos": 3,
-   "possiveis": 12
+   "possiveis": 13
   },
   {
    "fonte": "Google Notícias",
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 2,
-   "possiveis": 2
+   "lidos": 12,
+   "aceitos": 1,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
-   "aceitos": 1,
-   "possiveis": 4
+   "lidos": 27,
+   "aceitos": 0,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 34,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,15 +153,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 54,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 100,
+   "lidos": 54,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -234,8 +234,8 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 2
+   "aceitos": 3,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -280,20 +280,72 @@
  ],
  "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 354,
-  "possivel": 47,
-  "generico_sem_ancora": 6,
-  "oficial_sem_tema": 2,
-  "veiculo_excluido": 46,
-  "excluir": 32,
-  "sem_contexto_com_tema": 15,
+  "sem_contexto": 334,
+  "possivel": 43,
+  "generico_sem_ancora": 5,
+  "oficial_sem_tema": 3,
+  "excluir": 35,
+  "veiculo_excluido": 49,
+  "sem_contexto_com_tema": 13,
   "outro_estado": 31,
-  "exterior_sem_ancora": 2,
-  "veiculo_outra_praca": 14,
-  "caixa_alta": 2,
-  "sigla_sem_ancora": 3
+  "caixa_alta": 3,
+  "exterior_sem_ancora": 3,
+  "sigla_sem_ancora": 4,
+  "veiculo_outra_praca": 8
  },
  "itens": [
+  {
+   "id": "63559c510ba6",
+   "titulo": "Governo de Pernambuco define troca no comando-geral da Polícia Militar",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSkxOdGdScEFuUE5QSmNFalZoMlFESE55Tk13RmVhUjJOOFUxeFJodVZWOW9xMTdZN19qTXpBemlwUXFGRTBITnFpN2FXN3F2VUJ3ZnN4dElDUEVQWUFQbHMtckhvTDZLVDFrU3A1UDhaSVBpS0hHQnltRXk5TU5xMG5qMTRjOGs4UUtjNGZLTGlEWlQzelkwWHhTR2VDRTdJU0dMY21KUzNSRy1IYjZsemZLLVBsbG4wdngydnJraE1aYV9XS0xNV0taWUxwWm5rbGo5d05MNEZ0Q1hTbmZRbFB4NE1mZw?oc=5",
+   "data": "2026-12-02T12:02:36Z",
+   "coletado_em": "2026-12-02T12:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "0a93eb890bc2",
+   "titulo": "Sefaz autoriza contratação de R$ 9,8 milhões para digitalizar acervo de documentos",
+   "veiculo": "Tribuna do Sertão",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOTQwTkRrNFFiX3pCZmdkbjVWZHB3eVNlREkxalpscTJOZ3pGTjBOOU5aS196bmVFU0MwalRrQm1IWFJOQk8yRWs5Z0ZEek1taTlLdllSQlRiQ0pibEJwZVRPZ2tSMEptRDF1ZGtvNnkyNHJUY2hmYmltMVQzekotQ2JIMFdhR1NsTkhUVGgzYVVjdjg0aVhoUnNZMEFjcWFxVHJLNFBYV1k5cDNqTHNOSjFQYXI4cnR5c1FBVzJIVy1KUGE4VWlCU3VkSHJDTHVTcE1SZWFqQVRXZw?oc=5",
+   "data": "2026-12-02T12:02:00Z",
+   "coletado_em": "2026-12-02T12:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "8eb0636a6921",
+   "titulo": "Ferraço reassume comando da Prefeitura de Cachoeiro",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jWkRsbklLYUpzbjlIQmtxUGtnbVdDSjNtVFBLaXhjZjBMYzlScHhqTmk1YnVUSWFIT1VQNkdoNkhfVFZWYkJMUW9mcjE4ZWNHTUhtcXRFSFRubmV6V2VkeXBoNUZKWFF5YkVldU5qMk9BOVVyQi1kZXhzX1M4RFE?oc=5",
+   "data": "2026-12-02T11:30:51Z",
+   "coletado_em": "2026-12-02T12:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "7fd36e9a4652",
+   "titulo": "Ceturb entrega 16 celulares achados no Transcol à Polícia",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/seguranca/2026/12/ceturb-celulares-transcol/",
+   "data": "2026-12-02T11:23:32Z",
+   "coletado_em": "2026-12-02T12:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "ae989214a970",
    "titulo": "Fiscalização no Transcol deixa 219 ônibus nas garagens",
