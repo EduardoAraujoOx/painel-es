@@ -860,7 +860,8 @@ def descricao_repasse(g):
         t = re.sub(r"^pagamento\s+para\s+cobrir\s+despesa\s+(com\s+)?(o\s+|a\s+)?(repasse\s+financeiro\s+)?(de\s+recursos\s+)?(do\s+|da\s+|para\s+)?", "", t, flags=re.I)
         t = re.sub(r"[-–]?\s*acordo\s+com\s+o\s+munic[ií]pio\s+de\s+[A-Za-zÀ-ú' ]+/[A-Z]{2},?\s*", "", t, flags=re.I)
         t = re.sub(r"\s*\d+[ªaº]?\s*parcela.*$", "", t, flags=re.I).strip(" ,.-–")
-        if len(t) >= 15 and not re.match(r"(pagamento|ref\b|referente|ordem banc|anula)", t, re.I):
+        t = t.replace("*", "").strip()
+        if len(t) >= 15 and not re.match(r"(pagamento|ref\b|referente|ordem banc|anula)", t, re.I) and not texto_de_pagamento(t):
             cont[corta(t, 150)] += 1
     hist = [t for t, _ in cont.most_common(2)]
     return " · ".join(x for x in ((f"Programa {prog}" if prog else ""), "; ".join(hist)) if x)
