@@ -599,7 +599,7 @@ def investimentos_inferidos(o_todas):
             fav = "Pessoa física" if str(g.TipoFavorecido.iloc[0]) == "1" else (titulo(fav) if fav.isupper() else fav)
             ctrs = sorted({m.group(1) for m in (CONTRATO_NUM.search(h) for h in g.HistoricoDocumento.unique()) if m})
             acao = re.sub(r"^PPA DE RAP - ", "", str(g.Acao.iloc[0]).strip())
-            obras = [i["titulo"][:85] for i in sorted(construir_itens(g.assign(municipio="_"), ne2obj).get("_", []), key=lambda i: -i["pago"]) if i["fonte_titulo"] != "orçamento"][:2]
+            obras = [corta(i["titulo"], 85) for i in sorted(construir_itens(g.assign(municipio="_"), ne2obj).get("_", []), key=lambda i: -i["pago"]) if i["fonte_titulo"] != "orçamento"][:2]
             partes = [titulo(acao) if acao.isupper() else acao, (f"contratos {', '.join(ctrs[:4])}" + (" e outros" if len(ctrs) > 4 else "")) if ctrs else "",
                       ("obras do contratado nesta ação: " + "; ".join(obras)) if obras else "", _rotulo_processos([p for p in prot if p])]
             loc_mun.setdefault(mun, []).append({"titulo": f"Pagamentos a {fav}, contratado para mais de uma obra", "detalhe": " · ".join(x for x in partes if x),
@@ -762,7 +762,7 @@ def construir_itens(df, ne2obj):
         r = g.iloc[0]
         tit, fonte = _titulo_iniciativa(ed.get(r.prot) if r.prot else None, r.objeto, r.Acao, g.HistoricoDocumento.unique()[:40])
         fav = re.sub(r"\s+", " ", str(r.Favorecido)).strip()
-        fav = "Pessoa física" if str(r.get("TipoFavorecido", "")) == "1" else (titulo(fav) if fav.isupper() else fav)[:46]
+        fav = "Pessoa física" if str(r.get("TipoFavorecido", "")) == "1" else corta(titulo(fav) if fav.isupper() else fav, 60)
         if fav == "Pessoa física":                                       # desapropriações e indenizações: sem nome do proprietário, e numa só iniciativa
             tit, fonte = "Desapropriações e indenizações a proprietários (pessoas físicas)", "orçamento"
         ctr = next((m.group(1) for m in (CONTRATO_NUM.search(h) for h in g.HistoricoDocumento) if m), "")
@@ -832,7 +832,7 @@ def descricao_repasse(g):
         t = re.sub(r"^\d{4}[-/]\w+\s*[-–]\s*", "", " ".join(str(h).split()))
         t = re.sub(r"^[A-Za-zÀ-ú ]{3,30}:\s*", "", t)
         if len(t) >= 15 and not re.match(r"(pagamento|ref\b|referente|ordem banc)", t, re.I):
-            cont[t[:150]] += 1
+            cont[corta(t, 150)] += 1
     hist = cont.most_common(1)[0][0] if cont else ""
     return " · ".join(x for x in ((f"Programa {prog}" if prog else ""), hist) if x)
 
@@ -879,10 +879,15 @@ def enxuga_itens(itens, minimo=100000.0):
     return out
 
 
+EXCL_CONV_EMENDA = [0.0]                     # pago em 2026 dos convênios e auxílios financiados por emendas (soma dos municípios)
+
+
 def canais_e_detalhe(nome, mm, inst, rg, loc_mun, inferidos=(), inv_ini=()):
     """Canais do município (uma linha por tipo) e o detalhamento que os compõe. Soma do detalhe = canal, por construção."""
     canais = {k: {"qtd": None, "pactuado": None, "pago": 0.0, "a_liberar": 0.0} for k, _, _ in TIPOS}
     itens = []
+    EXCL_CONV_EMENDA[0] += float(mm[mm.emenda].pago_ano.sum())          # emenda parlamentar: executada em um só ano, fica fora do levantamento
+    mm = mm[~mm.emenda]
     # instrumentos do cadastro
     for k in ("conv", "aux"):
         g = mm[mm.nomeTipoTransferencia.map(tipo_instrumento) == k]
@@ -934,7 +939,7 @@ def canais_e_detalhe(nome, mm, inst, rg, loc_mun, inferidos=(), inv_ini=()):
         for it in inv_loc:
             if (it["a_liberar"] or 0) > 0:
                 for fav, v in (it.get("a_pagar") or [(None, it["a_liberar"])]):
-                    nome_fav = "Pessoa física" if fav is None else (titulo(fav) if fav.isupper() else fav)[:46]
+                    nome_fav = "Pessoa física" if fav is None else corta(titulo(fav) if fav.isupper() else fav, 60)
                     itens.append({"tipo": "inv", "titulo": f"{it['acao']}: empenhado e ainda não pago" + (f" a {nome_fav}" if fav else ""), "detalhe": "", "ref": "", "origem": it["unidade"],
                                   "pactuado": None, "pago": 0.0, "a_liberar": v})
     for it in loc_mun["itens"]:
@@ -1028,12 +1033,14 @@ def visao_geral(resumo_canais, o_todas, canais_a, canais_b_total):
             f["pago"] = inter
             fora.append({"nome": "Investimentos diretos sem município identificado: equipamentos, bens, serviços e obras sem lugar no texto (modalidade 90, grupo 4)", "pago": sem_id})
             break
+    ex_conv = r2(canais_a.get("excl_conv_emenda", 0.0)) if canais_a else 0.0
+    fora.append({"nome": "Convênios e auxílios financiados por emendas parlamentares (modalidades 40, 41 e 42)", "pago": ex_conv})
     soma_fora = sum(x["pago"] for x in fora)
     pago_mod = float(o[em_escopo].DespesaPaga.sum())
     dentro = sum(l["pago"] for l in linhas)
     pago_inv_ent_ppp = sum(l["pago"] for l in linhas if l["tipo"] in ("inv", "ent", "ppp"))
     # diferença: o que o orçamento paga nas modalidades 40, 41 e 42 contra convênios (cadastro) mais repasses (despesa)
-    dif = r2(pago_mod - sum(l["pago"] for l in linhas if l["tipo"] in ("conv", "aux", "rep", "reg")))
+    dif = r2(pago_mod - sum(l["pago"] for l in linhas if l["tipo"] in ("conv", "aux", "rep", "reg")) - ex_conv)
     total = r2(float(o.DespesaPaga.sum()))
     nao_cobertos = [l for l in fora if l["pago"] is not None]
     resid = r2(total - dentro - soma_fora - dif)   # deve ser zero: partição completa
@@ -1046,7 +1053,8 @@ def visao_geral(resumo_canais, o_todas, canais_a, canais_b_total):
 ACRONIMOS = {"SAAE", "SAMAE", "SEMAE", "ES", "APAE", "CRAS", "CREAS", "UBS", "PSF", "ESF", "CAPS", "UPA", "SAMU", "SEDURB",
              "FEHAB", "FUNDEB", "PNAE", "PAC", "IPTU", "BR", "ONG", "SUS", "EJA", "CMEI", "EMEI", "EMEF", "EEEFM", "CEIM",
              "FMS", "ETE", "ETA", "SESA", "SEDU", "SECULT", "SEAG", "SESPORT", "II", "III", "IV", "VI", "VII", "VIII", "IX",
-             "LED", "CNPJ", "SESP", "DER", "IDAF", "IEMA", "PMES", "CBMES", "PCES", "FUNDAGUA", "RCC", "GPS", "CEASA"}
+             "LED", "CNPJ", "SESP", "DER", "IDAF", "IEMA", "PMES", "CBMES", "PCES", "FUNDAGUA", "RCC", "GPS", "CEASA",
+             "MG", "RJ", "BA", "SP", "EEEM", "EEEFMTI", "CEET", "CEEMTI", "CEEFMTI", "EEEFM", "DPM", "DEIC", "DML", "ETI", "SEDESE", "IFES", "IFSP", "ARP", "RDCI", "TCE", "SEJUS", "IASES", "SEDEST"}
 MINUSCULAS = {"DE", "DA", "DO", "DAS", "DOS", "E", "EM", "NA", "NO", "NAS", "NOS", "PARA", "POR", "COM", "A", "O", "AS", "OS",
               "AO", "AOS", "OU", "QUE", "SE", "SEU", "SUA", "ENTRE", "SOBRE", "PELO", "PELA"}
 BOILERPLATE = [
@@ -1099,7 +1107,15 @@ def titulo(txt):
             continue
         out.append(_palavra(p, primeira))
         primeira = False
-    return "".join(out)
+    return re.sub(r"\bS/a\b", "S/A", "".join(out))               # "S/A" não pode virar "S/a" pela regra de preposição
+
+
+def corta(texto, n):
+    """Corta no limite de palavra e marca com reticências; nunca no meio de uma palavra."""
+    t = str(texto)
+    if len(t) <= n:
+        return t
+    return t[:n].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
 
 
 def limpa_objeto(txt, limite=240):
@@ -1144,13 +1160,22 @@ def d2s(x):
     return None if pd.isna(x) else x.strftime("%Y-%m-%d")
 
 
+def _objeto_instrumento(r):
+    """O objetivo do cadastro; quando é só um rótulo curto ("Veículo utilitário"), acrescenta a justificativa, que costuma dizer o que se faz."""
+    base = str(r.objetivo or r.objeto or "").strip()
+    just = " ".join(str(r.justificativa or "").split())
+    if len(base) < 30 and len(just) > len(base) + 15:
+        return f"{base.rstrip('. ')}: {just}"
+    return base
+
+
 def instrumento(r, emp_np):
     return {
         "cod": int(r.name), "numero": re.sub(r"\s+", " ", str(r.numOriginal)).strip(),
         "processo": re.sub(r"\s+", " ", str(r.nome)).strip(), "concedente": ug_curta(r.ugNome),
         "tipo": "Auxílio ou subvenção" if r.nomeTipoTransferencia.startswith("AUXILIO") else "Convênio, termo ou acordo",
         "convenente": titulo(re.sub(r"\s+", " ", r.nomeConcedenteConvenente).strip()),
-        "objeto": limpa_objeto(r.objetivo or r.objeto),
+        "objeto": limpa_objeto(_objeto_instrumento(r)),
         "inicio": d2s(r.inicio), "fim": d2s(r.fim), "fim_original": d2s(r.fim_orig) if r.fim_orig != r.fim else None,
         "aditivos_n": int(r.n_ad), "celebracao": d2s(r.celebracao),
         "pactuado": r2(r.pactuado), "valor_original": r2(r.valor_orig), "aditivos": r2(r.aditivos),
@@ -1189,6 +1214,7 @@ def principal():
     m = cv[cv.tipo_conv == "municipal"]
     resumo = []
     todos_canais = []
+    EXCL_CONV_EMENDA[0] = 0.0
     for info in mun:
         nome = info["nome"]
         mm = m[m.municipio == nome]
@@ -1268,6 +1294,7 @@ def principal():
         "sem_municipio_b": {"pago": r2(sem_mun.pago_total.sum()), "linhas": int(len(sem_mun))},
         "consorcios_vigentes": {"n": int(len(consorcios)), "pactuado": r2(consorcios.pactuado.sum()), "pago_ano": r2(consorcios.pago_ano.sum())},
     }
+    inf_est["excl_conv_emenda"] = EXCL_CONV_EMENDA[0]
     estado["visao_geral"] = visao_geral(todos_canais, o_todas, inf_est, None)
     estado["inferidos"] = {k: r2(v) for k, v in inf_est.items()}
     estado["classificacao_acoes"] = classificacao_acoes(reg)

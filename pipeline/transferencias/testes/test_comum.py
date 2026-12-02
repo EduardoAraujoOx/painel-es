@@ -226,5 +226,12 @@ class FechamentoFinal(unittest.TestCase):
         self.assertFalse(M.texto_de_pagamento("Reforma e Ampliação da Escola Estadual"))
 
 
+    def test_corte_em_palavra_e_siglas(self):
+        self.assertEqual(M.corta("Obras de pavimentação da rodovia estadual no trecho", 30), "Obras de pavimentação da…")
+        self.assertEqual(M.corta("curto", 30), "curto")
+        self.assertEqual(M.titulo("CONTEK ENGENHARIA S/A"), "Contek Engenharia S/A")
+        self.assertEqual(M.titulo("BARRAGEM DE FUNDÃO - MARIANA/MG"), "Barragem de Fundão - Mariana/MG")
+
+
 if __name__ == "__main__":
     unittest.main()

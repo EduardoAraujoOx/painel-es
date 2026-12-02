@@ -51,21 +51,21 @@
      "tipo": "conv",
      "nome": "Convênio, acordo ou ajuste",
      "natureza": "disc",
-     "qtd": 395,
-     "pactuado": 2461629641.22,
-     "pago": 562222037.02,
-     "a_liberar": 1176012549.53,
-     "municipios": 76
+     "qtd": 342,
+     "pactuado": 2457833402.47,
+     "pago": 560002481.61,
+     "a_liberar": 1175632749.77,
+     "municipios": 75
     },
     {
      "tipo": "aux",
      "nome": "Auxílio ou subvenção",
      "natureza": "disc",
-     "qtd": 31,
-     "pactuado": 51548901.54,
-     "pago": 17637128.73,
-     "a_liberar": 33641772.81,
-     "municipios": 23
+     "qtd": 16,
+     "pactuado": 50937298.56,
+     "pago": 17220525.75,
+     "a_liberar": 33611772.81,
+     "municipios": 14
     },
     {
      "tipo": "rep",
@@ -176,6 +176,10 @@
     {
      "nome": "Investimentos diretos sem município identificado: equipamentos, bens, serviços e obras sem lugar no texto (modalidade 90, grupo 4)",
      "pago": 1545652939.04
+    },
+    {
+     "nome": "Convênios e auxílios financiados por emendas parlamentares (modalidades 40, 41 e 42)",
+     "pago": 2636158.39
     }
    ],
    "diferenca_fontes": 1852817.81,
@@ -189,7 +193,8 @@
    "intermunicipal": 24160972.72,
    "excl_emenda": 1070105.74,
    "excl_estrutura": 10483932.42,
-   "por_contrato": 84941453.16
+   "por_contrato": 84941453.16,
+   "excl_conv_emenda": 2636158.39
   },
   "classificacao_acoes": [
    {
@@ -278,7 +283,7 @@
    },
    {
     "unidade": "Fundo Estadual de Saúde",
-    "acao": "Apoio e Execução de Projetos e Ações Integradas para Cumprimento do Acordo Judicial para Reparação Integral e Definitiva Relativa ao Rompimento da Barragem de Fundão - Mariana/Mg",
+    "acao": "Apoio e Execução de Projetos e Ações Integradas para Cumprimento do Acordo Judicial para Reparação Integral e Definitiva Relativa ao Rompimento da Barragem de Fundão - Mariana/MG",
     "natureza": "disc",
     "a_confirmar": false,
     "pago": 15265091.12
@@ -327,7 +332,7 @@
    },
    {
     "unidade": "Fundo Estadual de Assistência Social",
-    "acao": "Apoio e Execução de Projetos e Ações Integradas para Cumprimento do Acordo Judicial para Reparação Integral e Definitiva Relativa ao Rompimento da Barragem de Fundão - Mariana/Mg",
+    "acao": "Apoio e Execução de Projetos e Ações Integradas para Cumprimento do Acordo Judicial para Reparação Integral e Definitiva Relativa ao Rompimento da Barragem de Fundão - Mariana/MG",
     "natureza": "disc",
     "a_confirmar": false,
     "pago": 340000.0
@@ -645,7 +650,7 @@
    "principais_acoes": [
     {
      "unidade": "Sec. Recuperação do Rio Doce",
-     "acao": "Apoio e Execução de Projetos e Ações Integradas para Cumprimento do Acordo Judicial para Reparação Integral e Definitiva Relativa ao Rompimento da Barragem de Fundão - Mariana/Mg",
+     "acao": "Apoio e Execução de Projetos e Ações Integradas para Cumprimento do Acordo Judicial para Reparação Integral e Definitiva Relativa ao Rompimento da Barragem de Fundão - Mariana/MG",
      "loa_inicial": 24582934.0,
      "loa_atualizada": 176427279.8,
      "empenhado": 149349341.84,
@@ -854,9 +859,9 @@
    "micro": "Alegre",
    "canais": {
     "conv": {
-     "qtd": 11,
-     "pactuado": 35902514.17,
-     "pago": 4362636.65,
+     "qtd": 10,
+     "pactuado": 35872514.17,
+     "pago": 4332636.65,
      "a_liberar": 27974275.76
     },
     "aux": {
@@ -1032,8 +1037,8 @@
    "micro": "Colatina",
    "canais": {
     "conv": {
-     "qtd": 5,
-     "pactuado": 22566494.88,
+     "qtd": 4,
+     "pactuado": 22516655.26,
      "pago": 832868.59,
      "a_liberar": 16983786.67
     },
@@ -1121,9 +1126,9 @@
    "micro": "Guarapari",
    "canais": {
     "conv": {
-     "qtd": 7,
-     "pactuado": 32549326.09,
-     "pago": 7234475.93,
+     "qtd": 5,
+     "pactuado": 32509693.86,
+     "pago": 7194843.7,
      "a_liberar": 10734890.35
     },
     "aux": {
@@ -1216,9 +1221,9 @@
      "a_liberar": 5368299.84
     },
     "aux": {
-     "qtd": 1,
-     "pactuado": 20000.0,
-     "pago": 20000.0,
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
      "a_liberar": 0.0
     },
     "rep": {
@@ -1388,9 +1393,9 @@
    "micro": "Cachoeiro de Itapemirim",
    "canais": {
     "conv": {
-     "qtd": 6,
-     "pactuado": 15847814.39,
-     "pago": 3982228.69,
+     "qtd": 3,
+     "pactuado": 15778738.69,
+     "pago": 3948141.29,
      "a_liberar": 10003161.18
     },
     "aux": {
@@ -1477,9 +1482,9 @@
    "micro": "Colatina",
    "canais": {
     "conv": {
-     "qtd": 7,
-     "pactuado": 71534276.24,
-     "pago": 4304334.48,
+     "qtd": 6,
+     "pactuado": 71484276.24,
+     "pago": 4254334.48,
      "a_liberar": 53508161.71
     },
     "aux": {
@@ -1566,15 +1571,15 @@
    "micro": "Barra de São Francisco",
    "canais": {
     "conv": {
-     "qtd": 16,
-     "pactuado": 87205671.56,
-     "pago": 23448210.57,
+     "qtd": 15,
+     "pactuado": 87165671.56,
+     "pago": 23408210.57,
      "a_liberar": 33137183.05
     },
     "aux": {
-     "qtd": 2,
-     "pactuado": 135000.0,
-     "pago": 120000.0,
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
      "a_liberar": 0.0
     },
     "rep": {
@@ -1655,8 +1660,8 @@
    "micro": "Nova Venécia",
    "canais": {
     "conv": {
-     "qtd": 9,
-     "pactuado": 34109446.6,
+     "qtd": 7,
+     "pactuado": 34074446.6,
      "pago": 2089020.6,
      "a_liberar": 13697107.04
     },
@@ -1744,8 +1749,8 @@
    "micro": "Cachoeiro de Itapemirim",
    "canais": {
     "conv": {
-     "qtd": 6,
-     "pactuado": 13704579.21,
+     "qtd": 5,
+     "pactuado": 13684579.21,
      "pago": 428954.65,
      "a_liberar": 4395493.55
     },
@@ -1833,8 +1838,8 @@
    "micro": "Afonso Cláudio",
    "canais": {
     "conv": {
-     "qtd": 3,
-     "pactuado": 15264214.05,
+     "qtd": 2,
+     "pactuado": 15245015.35,
      "pago": 4544523.41,
      "a_liberar": 5850491.94
     },
@@ -1922,9 +1927,9 @@
    "micro": "Cachoeiro de Itapemirim",
    "canais": {
     "conv": {
-     "qtd": 14,
-     "pactuado": 162166284.78,
-     "pago": 16230913.54,
+     "qtd": 12,
+     "pactuado": 161966941.55,
+     "pago": 16031570.31,
      "a_liberar": 53260218.71
     },
     "aux": {
@@ -2011,8 +2016,8 @@
    "micro": "Vitória",
    "canais": {
     "conv": {
-     "qtd": 24,
-     "pactuado": 372512533.06,
+     "qtd": 23,
+     "pactuado": 372482624.69,
      "pago": 72192673.65,
      "a_liberar": 217689597.27
     },
@@ -2100,9 +2105,9 @@
    "micro": "Cachoeiro de Itapemirim",
    "canais": {
     "conv": {
-     "qtd": 3,
-     "pactuado": 4989583.22,
-     "pago": 450000.0,
+     "qtd": 1,
+     "pactuado": 4043702.46,
+     "pago": 0.0,
      "a_liberar": 2043702.46
     },
     "aux": {
@@ -2189,8 +2194,8 @@
    "micro": "Colatina",
    "canais": {
     "conv": {
-     "qtd": 10,
-     "pactuado": 129537679.65,
+     "qtd": 9,
+     "pactuado": 129387679.65,
      "pago": 11645104.38,
      "a_liberar": 106358450.73
     },
@@ -2278,9 +2283,9 @@
    "micro": "São Mateus",
    "canais": {
     "conv": {
-     "qtd": 2,
-     "pactuado": 7644126.12,
-     "pago": 2644126.12,
+     "qtd": 1,
+     "pactuado": 7614126.12,
+     "pago": 2614126.12,
      "a_liberar": 0.0
     },
     "aux": {
@@ -2367,10 +2372,10 @@
    "micro": "Afonso Cláudio",
    "canais": {
     "conv": {
-     "qtd": 2,
-     "pactuado": 2719421.48,
+     "qtd": 1,
+     "pactuado": 2672323.26,
      "pago": 1000000.0,
-     "a_liberar": 1681444.82
+     "a_liberar": 1672323.26
     },
     "aux": {
      "qtd": 0,
@@ -2634,9 +2639,9 @@
    "micro": "Alegre",
    "canais": {
     "conv": {
-     "qtd": 8,
-     "pactuado": 15321755.26,
-     "pago": 2861263.75,
+     "qtd": 6,
+     "pactuado": 15206755.26,
+     "pago": 2781263.75,
      "a_liberar": 11463881.51
     },
     "aux": {
@@ -2901,9 +2906,9 @@
    "micro": "Colatina",
    "canais": {
     "conv": {
-     "qtd": 6,
-     "pactuado": 7970831.42,
-     "pago": 715516.9,
+     "qtd": 5,
+     "pactuado": 7924968.22,
+     "pago": 669653.7,
      "a_liberar": 4797091.96
     },
     "aux": {
@@ -2992,7 +2997,7 @@
     "conv": {
      "qtd": 8,
      "pactuado": 41273188.24,
-     "pago": 5129499.56,
+     "pago": 5089499.56,
      "a_liberar": 35473693.68
     },
     "aux": {
@@ -3079,15 +3084,15 @@
    "micro": "Alegre",
    "canais": {
     "conv": {
-     "qtd": 9,
-     "pactuado": 20619557.59,
-     "pago": 5648594.4,
+     "qtd": 7,
+     "pactuado": 20549911.73,
+     "pago": 5628594.4,
      "a_liberar": 9256317.33
     },
     "aux": {
-     "qtd": 3,
-     "pactuado": 2027320.31,
-     "pago": 1514240.24,
+     "qtd": 2,
+     "pactuado": 2007320.31,
+     "pago": 1494240.24,
      "a_liberar": 498080.07
     },
     "rep": {
@@ -3880,8 +3885,8 @@
    "micro": "Alegre",
    "canais": {
     "conv": {
-     "qtd": 2,
-     "pactuado": 9945053.49,
+     "qtd": 1,
+     "pactuado": 9920053.49,
      "pago": 1000000.0,
      "a_liberar": 8920053.49
     },
@@ -4147,9 +4152,9 @@
    "micro": "Linhares",
    "canais": {
     "conv": {
-     "qtd": 4,
-     "pactuado": 25851444.61,
-     "pago": 8561155.05,
+     "qtd": 2,
+     "pactuado": 25781497.87,
+     "pago": 8491208.31,
      "a_liberar": 11898576.52
     },
     "aux": {
@@ -4414,8 +4419,8 @@
    "micro": "Barra de São Francisco",
    "canais": {
     "conv": {
-     "qtd": 1,
-     "pactuado": 49839.62,
+     "qtd": 0,
+     "pactuado": 0.0,
      "pago": 0.0,
      "a_liberar": 0.0
     },
@@ -4592,8 +4597,8 @@
    "micro": "Afonso Cláudio",
    "canais": {
     "conv": {
-     "qtd": 4,
-     "pactuado": 560382.0,
+     "qtd": 2,
+     "pactuado": 80000.0,
      "pago": 50000.0,
      "a_liberar": 0.0
     },
@@ -4681,10 +4686,10 @@
    "micro": "Colatina",
    "canais": {
     "conv": {
-     "qtd": 10,
-     "pactuado": 39934147.47,
-     "pago": 14863047.92,
-     "a_liberar": 19612325.35
+     "qtd": 9,
+     "pactuado": 39904153.37,
+     "pago": 14833732.02,
+     "a_liberar": 19611647.15
     },
     "aux": {
      "qtd": 0,
@@ -4772,7 +4777,7 @@
     "conv": {
      "qtd": 7,
      "pactuado": 21857414.03,
-     "pago": 9971876.73,
+     "pago": 9472076.73,
      "a_liberar": 10895281.9
     },
     "aux": {
@@ -4865,10 +4870,10 @@
      "a_liberar": 6400553.62
     },
     "aux": {
-     "qtd": 1,
-     "pactuado": 30000.0,
+     "qtd": 0,
+     "pactuado": 0.0,
      "pago": 0.0,
-     "a_liberar": 30000.0
+     "a_liberar": 0.0
     },
     "rep": {
      "qtd": null,
@@ -5126,8 +5131,8 @@
    "micro": "Cachoeiro de Itapemirim",
    "canais": {
     "conv": {
-     "qtd": 6,
-     "pactuado": 3997909.53,
+     "qtd": 5,
+     "pactuado": 3978050.53,
      "pago": 150570.35,
      "a_liberar": 1545370.02
     },
@@ -5221,8 +5226,8 @@
      "a_liberar": 33367112.38
     },
     "aux": {
-     "qtd": 2,
-     "pactuado": 70000.0,
+     "qtd": 0,
+     "pactuado": 0.0,
      "pago": 0.0,
      "a_liberar": 0.0
     },
@@ -5304,15 +5309,15 @@
    "micro": "Colatina",
    "canais": {
     "conv": {
-     "qtd": 2,
-     "pactuado": 308639.89,
-     "pago": 526453.02,
+     "qtd": 1,
+     "pactuado": 268993.91,
+     "pago": 486807.04,
      "a_liberar": 0.0
     },
     "aux": {
-     "qtd": 2,
-     "pactuado": 75000.0,
-     "pago": 75000.0,
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
      "a_liberar": 0.0
     },
     "rep": {
@@ -5482,15 +5487,15 @@
    "micro": "Montanha",
    "canais": {
     "conv": {
-     "qtd": 5,
-     "pactuado": 6341453.04,
-     "pago": 179560.0,
+     "qtd": 3,
+     "pactuado": 6222025.28,
+     "pago": 100000.0,
      "a_liberar": 261043.31
     },
     "aux": {
-     "qtd": 1,
-     "pactuado": 14557.98,
-     "pago": 14557.98,
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
      "a_liberar": 0.0
     },
     "rep": {
@@ -5571,9 +5576,9 @@
    "micro": "Guarapari",
    "canais": {
     "conv": {
-     "qtd": 2,
-     "pactuado": 129295.13,
-     "pago": 49694.45,
+     "qtd": 1,
+     "pactuado": 79600.68,
+     "pago": 0.0,
      "a_liberar": 0.0
     },
     "aux": {
@@ -5660,9 +5665,9 @@
    "micro": "Montanha",
    "canais": {
     "conv": {
-     "qtd": 5,
-     "pactuado": 13578315.2,
-     "pago": 7469689.64,
+     "qtd": 2,
+     "pactuado": 13476720.56,
+     "pago": 7400000.0,
      "a_liberar": 10076720.56
     },
     "aux": {
@@ -5927,9 +5932,9 @@
    "micro": "Guarapari",
    "canais": {
     "conv": {
-     "qtd": 4,
-     "pactuado": 11466987.88,
-     "pago": 1396083.8,
+     "qtd": 2,
+     "pactuado": 11419297.58,
+     "pago": 1348393.5,
      "a_liberar": 6676993.94
     },
     "aux": {
@@ -6016,10 +6021,10 @@
    "micro": "Santa Teresa",
    "canais": {
     "conv": {
-     "qtd": 5,
-     "pactuado": 1937197.3,
+     "qtd": 4,
+     "pactuado": 1567197.3,
      "pago": 629783.87,
-     "a_liberar": 380000.0
+     "a_liberar": 10000.0
     },
     "aux": {
      "qtd": 0,
@@ -6283,15 +6288,15 @@
    "micro": "Vitória",
    "canais": {
     "conv": {
-     "qtd": 7,
-     "pactuado": 175042132.63,
-     "pago": 76752283.67,
+     "qtd": 6,
+     "pactuado": 174992132.63,
+     "pago": 76695101.5,
      "a_liberar": 3370800.53
     },
     "aux": {
-     "qtd": 2,
-     "pactuado": 100000.0,
-     "pago": 100000.0,
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
      "a_liberar": 0.0
     },
     "rep": {
@@ -6374,7 +6379,7 @@
     "conv": {
      "qtd": 4,
      "pactuado": 17423861.94,
-     "pago": 709453.3,
+     "pago": 689453.3,
      "a_liberar": 6205079.67
     },
     "aux": {
@@ -6467,9 +6472,9 @@
      "a_liberar": 4149427.28
     },
     "aux": {
-     "qtd": 2,
-     "pactuado": 1067609.91,
-     "pago": 521535.7,
+     "qtd": 1,
+     "pactuado": 1047609.91,
+     "pago": 501535.7,
      "a_liberar": 546074.21
     },
     "rep": {
@@ -6639,8 +6644,8 @@
    "micro": "Cachoeiro de Itapemirim",
    "canais": {
     "conv": {
-     "qtd": 3,
-     "pactuado": 15690003.72,
+     "qtd": 2,
+     "pactuado": 15640376.84,
      "pago": 8601763.85,
      "a_liberar": 6911558.45
     },
@@ -7173,9 +7178,9 @@
    "micro": "Nova Venécia",
    "canais": {
     "conv": {
-     "qtd": 6,
-     "pactuado": 5308491.47,
-     "pago": 73321.17,
+     "qtd": 2,
+     "pactuado": 5155223.08,
+     "pago": 0.0,
      "a_liberar": 2497348.15
     },
     "aux": {
@@ -7357,8 +7362,8 @@
      "a_liberar": 93386506.49
     },
     "aux": {
-     "qtd": 1,
-     "pactuado": 100000.0,
+     "qtd": 0,
+     "pactuado": 0.0,
      "pago": 0.0,
      "a_liberar": 0.0
     },
@@ -7529,9 +7534,9 @@
    "micro": "Barra de São Francisco",
    "canais": {
     "conv": {
-     "qtd": 6,
-     "pactuado": 19336350.99,
-     "pago": 3237546.61,
+     "qtd": 5,
+     "pactuado": 19236350.99,
+     "pago": 3137546.61,
      "a_liberar": 11699802.98
     },
     "aux": {
@@ -7618,15 +7623,15 @@
    "micro": "Nova Venécia",
    "canais": {
     "conv": {
-     "qtd": 7,
-     "pactuado": 16821108.95,
-     "pago": 3583143.02,
+     "qtd": 5,
+     "pactuado": 16766325.95,
+     "pago": 3558360.02,
      "a_liberar": 8240915.93
     },
     "aux": {
-     "qtd": 1,
-     "pactuado": 27045.0,
-     "pago": 47045.0,
+     "qtd": 0,
+     "pactuado": 0.0,
+     "pago": 0.0,
      "a_liberar": 0.0
     },
     "rep": {
