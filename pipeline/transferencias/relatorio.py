@@ -53,8 +53,10 @@ ST = {
     "cel": ParagraphStyle("cel", fontName=FONTE, fontSize=7.4, leading=9.2),
     "celb": ParagraphStyle("celb", fontName=NEGRITO, fontSize=7.4, leading=9.2),
     "celd": ParagraphStyle("celd", fontName=FONTE, fontSize=7.4, leading=9.2, alignment=TA_RIGHT),
-    "cab": ParagraphStyle("cab", fontName=NEGRITO, fontSize=7.4, leading=9, textColor=colors.white),
-    "cabd": ParagraphStyle("cabd", fontName=NEGRITO, fontSize=7.4, leading=9, textColor=colors.white, alignment=TA_RIGHT),
+    "cab": ParagraphStyle("cab", fontName=NEGRITO, fontSize=7.4, leading=9, textColor=colors.black),
+    "cabd": ParagraphStyle("cabd", fontName=NEGRITO, fontSize=7.4, leading=9, textColor=colors.black, alignment=TA_RIGHT),
+    "abnt_t": ParagraphStyle("abnt_t", fontName=FONTE, fontSize=9, leading=12, spaceBefore=6, spaceAfter=3),
+    "abnt_n": ParagraphStyle("abnt_n", fontName=FONTE, fontSize=7.6, leading=10, spaceBefore=0, spaceAfter=1.5),
     "kv": ParagraphStyle("kv", fontName=NEGRITO, fontSize=17, leading=20, textColor=AZUL),
     "kl": ParagraphStyle("kl", fontName=FONTE, fontSize=8, leading=10, textColor=CINZA),
 }
@@ -147,26 +149,55 @@ def barras(linhas, largura=250 * mm, titulo_col="Concedente"):
     return d
 
 
-def tabela(cabecalho, linhas, larguras, direita=(), rodape=None, zebra=True, destaque=()):
+def tabela(cabecalho, linhas, larguras, direita=(), rodape=None, zebra=False, destaque=()):
+    """Tabela no padrão ABNT/IBGE: sem fios verticais nem fundo; fio grosso no topo e no fim e fio fino sob o cabeçalho.
+    `destaque` põe em negrito as linhas indicadas (índice da linha de dados)."""
+    def cel(x, i, negrito=False):
+        if isinstance(x, Paragraph):
+            return x
+        txt = f"<b>{esc(x)}</b>" if negrito else esc(x)
+        return Paragraph(txt, ST["celd"] if i in direita else ST["cel"])
+
     dados = [[Paragraph(esc(h), ST["cabd"] if i in direita else ST["cab"]) for i, h in enumerate(cabecalho)]]
-    for l in linhas:
-        dados.append([Paragraph(esc(x) if not isinstance(x, Paragraph) else x, ST["celd"] if i in direita else ST["cel"]) if not isinstance(x, Paragraph) else x
-                      for i, x in enumerate(l)])
+    for k, l in enumerate(linhas):
+        dados.append([cel(x, i, k in destaque) for i, x in enumerate(l)])
     if rodape:
         dados.append([Paragraph(esc(x), ParagraphStyle("rb", parent=ST["celd"] if i in direita else ST["cel"], fontName=NEGRITO)) for i, x in enumerate(rodape)])
     t = Table(dados, colWidths=larguras, repeatRows=1)
-    est = [("BACKGROUND", (0, 0), (-1, 0), AZUL), ("VALIGN", (0, 0), (-1, -1), "TOP"), ("LINEBELOW", (0, 1), (-1, -1), 0.3, LINHA),
+    est = [("VALIGN", (0, 0), (-1, -1), "TOP"), ("LINEABOVE", (0, 0), (-1, 0), 1.0, colors.black), ("LINEBELOW", (0, 0), (-1, 0), 0.6, colors.black),
+           ("LINEBELOW", (0, -1), (-1, -1), 1.0, colors.black),
            ("LEFTPADDING", (0, 0), (-1, -1), 3), ("RIGHTPADDING", (0, 0), (-1, -1), 3), ("TOPPADDING", (0, 0), (-1, -1), 2.2),
            ("BOTTOMPADDING", (0, 0), (-1, -1), 2.2)]
-    if zebra:
-        for r in range(2, len(dados), 2):
-            est.append(("BACKGROUND", (0, r), (-1, r), CINZA_CLARO))
-    for i in destaque:
-        est.append(("BACKGROUND", (0, i + 1), (-1, i + 1), colors.HexColor("#E3F0E8")))
     if rodape:
-        est += [("BACKGROUND", (0, -1), (-1, -1), AZUL_CLARO), ("LINEABOVE", (0, -1), (-1, -1), 0.8, AZUL)]
+        est.append(("LINEABOVE", (0, -1), (-1, -1), 0.5, colors.black))
     t.setStyle(TableStyle(est))
     return t
+
+
+_TAB = [0]
+
+
+def reinicia_tabelas():
+    _TAB[0] = 0
+
+
+def tabela_abnt(titulo, tab, fonte, notas=(), junto=True):
+    """Título numerado acima, tabela, e fonte e notas abaixo (ABNT NBR 14724 e normas de apresentação tabular do IBGE)."""
+    _TAB[0] += 1
+    cab = Paragraph(f"<b>Tabela {_TAB[0]}</b> – {esc(titulo)}", ST["abnt_t"])
+    # tabela curta: título, tabela e fonte ficam juntos na página; tabela longa (junto=False) pode quebrar, repetindo o cabeçalho
+    out = [KeepTogether([cab, tab])] if junto else [cab, tab]
+    out += [Spacer(1, 1.5 * mm), Paragraph(f"<b>Fonte:</b> {fonte}", ST["abnt_n"])]
+    for i, n in enumerate(notas):
+        rot = "Nota" if len(notas) == 1 else f"Nota {i + 1}"
+        out.append(Paragraph(f"<b>{rot}:</b> {n}", ST["abnt_n"]))
+    out.append(Spacer(1, 2 * mm))
+    return out
+
+
+FONTE_A = "Portal de Dados Abertos do ES, Convênios do Estado (SIGEFES): cadastro, aditivos e execução por convênio. Elaboração própria."
+FONTE_B = "Portal de Dados Abertos do ES, Despesas: execução orçamentária e financeira (SIGEFES), modalidades 40, 41 e 42. Elaboração própria."
+FONTE_C = "Portal de Dados Abertos do ES, Receitas dos municípios capixabas (TCE-ES, CidadES; dado declaratório) e Índice de Vulnerabilidade Fiscal (TCE-ES). Elaboração própria."
 
 
 ORDEM = {"Vigente": 0, "A iniciar": 1, "Vigência encerrada": 2}
@@ -261,6 +292,7 @@ MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "a
 def relatorio_municipio(m, est, caminho):
     ano = est["ano"]
     data_base = f"{est['gerado_em'][8:]}/{est['gerado_em'][5:7]}/{est['gerado_em'][:4]}"
+    reinicia_tabelas()
     doc = doc_base(caminho, f"Transferências do Estado a {m['nome']}", f"Transferências do Estado ao município de {m['nome']} · posição em {data_base} · fonte: Portal de Dados Abertos do ES (SIGEFES)")
     a, b = m["convenios"], m["regulares"]
     h = []
@@ -286,10 +318,6 @@ def relatorio_municipio(m, est, caminho):
     vig.sort(key=lambda i: (-(i["saldo"] if i["saldo"] is not None else i["pactuado"] or 0)))
     h.append(Paragraph("A. Instrumentos vigentes ou a iniciar", ST["h2"]))
     if vig:
-        h.append(Paragraph(
-            "Ordenados pelo saldo a liberar. Vigência é a efetiva, com os aditivos de prazo; “fim original” aparece quando houve prorrogação. "
-            "Pactuado é o valor original mais os aditivos de valor. O pago acumulado e o saldo só são calculados para instrumentos celebrados desde 2021 (antes disso o pagamento não consta dos dados abertos). "
-            "O sinal † marca instrumentos originados de emenda parlamentar estadual.", ST["nota"]))
         linhas = []
         for i in vig:
             obj = esc(i["objeto"])
@@ -300,8 +328,12 @@ def relatorio_municipio(m, est, caminho):
                            brl(i["saldo"]) if i["rastreavel"] else "n/d"])
         tot = ["", "", f"Total ({len(vig)})", "", brl(sum(i["pactuado"] or 0 for i in vig)), brl(sum(i["pago_acumulado"] or 0 for i in vig if i["rastreavel"])),
                brl(sum(i["pago_ano"] or 0 for i in vig)), brl(sum(i["saldo"] or 0 for i in vig if i["rastreavel"]))]
-        h.append(tabela(["Nº", "Concedente", "Objeto", "Vigência", "Pactuado (R$)", "Pago acum. (R$)", f"Pago {ano} (R$)", "Saldo (R$)"], linhas,
-                        [22 * mm, 38 * mm, 80 * mm, 30 * mm, 23 * mm, 23 * mm, 21 * mm, 23 * mm], direita=(4, 5, 6, 7), rodape=tot))
+        tab = tabela(["Nº", "Concedente", "Objeto", "Vigência", "Pactuado (R$)", "Pago acum. (R$)", f"Pago {ano} (R$)", "Saldo (R$)"], linhas,
+                     [22 * mm, 38 * mm, 80 * mm, 30 * mm, 23 * mm, 23 * mm, 21 * mm, 23 * mm], direita=(4, 5, 6, 7), rodape=tot)
+        h.extend(tabela_abnt(f"Instrumentos de transferência vigentes ou a iniciar, por saldo a liberar: {m['nome']}", tab, FONTE_A, [
+            "Vigência efetiva, com os aditivos de prazo; “fim original” aparece quando houve prorrogação. Pactuado é o valor original mais os aditivos de valor. "
+            "n/d: o pago acumulado e o saldo só são calculados para instrumentos celebrados desde 2021, porque antes disso o pagamento não consta dos dados abertos.",
+            "† Instrumento originado de emenda parlamentar estadual."], junto=False))
     else:
         h.append(Paragraph("Nenhum instrumento vigente ou a iniciar.", ST["p"]))
 
@@ -309,28 +341,29 @@ def relatorio_municipio(m, est, caminho):
     enc.sort(key=lambda i: -(i["pago_ano"] or 0))
     if enc:
         h.append(Spacer(1, 4 * mm))
-        h.append(KeepTogether([Paragraph(f"Instrumentos com vigência encerrada em {ano} ou com pagamento em {ano}", ST["h2"]),
-                               Paragraph("Instrumentos que já não estão vigentes, mas terminaram neste ano ou receberam pagamento nele (inclusive restos a pagar). O saldo é o pactuado não pago; não conta como saldo a liberar.", ST["nota"])]))
         linhas = [[Paragraph(esc(i["numero"]) + (" †" if i["emenda"] else ""), ST["cel"]), Paragraph(esc(i["concedente"]), ST["cel"]), Paragraph(esc(i["objeto"]), ST["cel"]),
                    f"{dt(i['inicio'])} a {dt(i['fim'])}", brl(i["pactuado"]), brl(i["pago_ano"]), brl(i["saldo"]) if i["rastreavel"] else "n/d"] for i in enc[:40]]
-        h.append(tabela(["Nº", "Concedente", "Objeto", "Vigência", "Pactuado (R$)", f"Pago {ano} (R$)", "Saldo não pago (R$)"], linhas,
-                        [22 * mm, 38 * mm, 88 * mm, 32 * mm, 24 * mm, 24 * mm, 26 * mm], direita=(4, 5, 6)))
+        tab = tabela(["Nº", "Concedente", "Objeto", "Vigência", "Pactuado (R$)", f"Pago {ano} (R$)", "Saldo não pago (R$)"], linhas,
+                     [22 * mm, 38 * mm, 88 * mm, 32 * mm, 24 * mm, 24 * mm, 26 * mm], direita=(4, 5, 6))
+        notas = ["Instrumentos que já não estão vigentes, mas terminaram em " + str(ano) + " ou receberam pagamento nele (inclusive restos a pagar). "
+                 "O saldo é o pactuado não pago e não conta como saldo a liberar."]
         if len(enc) > 40:
-            h.append(Paragraph(f"Mostrados os 40 de maior pagamento em {ano}; há {len(enc) - 40} outros.", ST["nota"]))
+            notas.append(f"Mostrados os 40 de maior pagamento em {ano}; há {len(enc) - 40} outros.")
+        h.extend(tabela_abnt(f"Instrumentos com vigência encerrada em {ano} ou com pagamento em {ano}: {m['nome']}", tab, FONTE_A, notas, junto=False))
 
     # --- B. repasses sem instrumento
     h.append(PageBreak())
     h.append(Paragraph(f"B. Repasses sem instrumento no cadastro ({ano})", ST["h2"]))
-    h.append(Paragraph(
-        "Pagamentos classificados no orçamento como Transferências a Municípios, Fundo a Fundo ou Execução Delegada a Municípios (transporte escolar) e que não estão ligados a um convênio no SIGEFES. "
-        "Reúnem os repasses regulares dos fundos estaduais (saúde, assistência social, educação, defesa civil, apoio ao desenvolvimento municipal) e repasses por ação orçamentária. "
-        "“Empenhado a pagar” é o valor empenhado em " + str(ano) + " e ainda não pago. Os valores do bloco B não se somam aos do bloco A. "
-        "Algumas ações, como a contratualização de serviços de saúde complementar e o cofinanciamento do SAMU, remuneram serviços prestados; a coluna de ação permite separar o que se queira tratar como discricionário.", ST["nota"]))
     if b["linhas"]:
         linhas = [[Paragraph(esc(l["ug"]), ST["cel"]), Paragraph(esc(l["acao"]), ST["cel"]), l["modalidade"], brl(l["empenhado"]), brl(l["pago"]), brl(l["pago_rap"]), brl(l["a_pagar"])] for l in b["linhas"]]
         tot = ["", "Total", "", brl(b["empenhado"]), brl(b["pago"]), brl(b["pago_rap"]), brl(b["a_pagar"])]
-        h.append(tabela(["Fundo ou unidade", "Ação orçamentária", "Modalidade", f"Empenhado {ano} (R$)", f"Pago {ano} (R$)", "Restos a pagar pagos (R$)", "Empenhado a pagar (R$)"], linhas,
-                        [58 * mm, 82 * mm, 28 * mm, 24 * mm, 22 * mm, 24 * mm, 24 * mm], direita=(3, 4, 5, 6), rodape=tot))
+        tab = tabela(["Fundo ou unidade", "Ação orçamentária", "Modalidade", f"Empenhado {ano} (R$)", f"Pago {ano} (R$)", "Restos a pagar pagos (R$)", "Empenhado a pagar (R$)"], linhas,
+                     [58 * mm, 76 * mm, 34 * mm, 24 * mm, 22 * mm, 24 * mm, 24 * mm], direita=(3, 4, 5, 6), rodape=tot)
+        h.extend(tabela_abnt(f"Repasses sem instrumento no cadastro de convênios, por fundo e ação orçamentária: {m['nome']}, {ano}", tab, FONTE_B, [
+            "Pagamentos classificados no orçamento como Transferências a Municípios, Fundo a Fundo ou Execução Delegada a Municípios (transporte escolar) e não ligados a convênio no SIGEFES. "
+            "Os valores deste bloco não se somam aos do bloco A.",
+            f"Empenhado a pagar é o valor empenhado em {ano} e ainda não pago. Restos a pagar pagos são pagamentos de {ano} de empenhos de exercícios anteriores.",
+            "Algumas ações, como a contratualização de serviços de saúde complementar e o cofinanciamento do SAMU, remuneram serviços prestados; a coluna de ação permite separar o que se queira tratar como discricionário."]))
     else:
         h.append(Paragraph("Nenhum repasse dessa natureza em " + str(ano) + ".", ST["p"]))
     if b["cofinanciamento_suas_plano"]:
@@ -351,7 +384,7 @@ def relatorio_municipio(m, est, caminho):
 
     # --- notas
     h.append(Spacer(1, 4 * mm))
-    h.append(KeepTogether([Paragraph("Como ler os números", ST["h2"])] + [Paragraph(t, ST["nota"]) for t in NOTAS]))
+    h.append(KeepTogether([Paragraph("Notas metodológicas", ST["h2"])] + [Paragraph(t, ST["nota"]) for t in NOTAS]))
     doc.build(h)
 
 
@@ -360,16 +393,17 @@ def bloco_tce(m, est):
     if not t:
         return []
     ano, ate = est["ano"], MESES[t["ate_mes"] - 1]
-    h = [Paragraph(f"C. O que o município declarou ao TCE-ES (CidadES), janeiro a {ate} de {ano}", ST["h2"]),
-         Paragraph("Receitas de transferências dos Estados declaradas pelo próprio município na prestação de contas mensal ao Tribunal de Contas (dado declaratório). "
-                   "É o outro lado dos blocos A e B: serve para conferir os pagamentos do Estado e para ver o que o município esperava receber.", ST["nota"])]
+    h = [Paragraph(f"C. O que o município declarou ao TCE-ES (CidadES), janeiro a {ate} de {ano}", ST["h2"])]
     linhas = [
         ["Convênios do Estado (corrente e capital)", brl(t["convenios"]), brl(t["convenios_ant"]), brl(t["convenios_prev"]), brl(t["convenios_nao_arrecadado"])],
         ["Outras transferências do Estado, inclusive repasses do SUS estadual", brl(t["outras"]), brl(t["outras_ant"]), "–", "–"],
         ["Participação na receita do Estado (ICMS, IPVA; só referência)", brl(t["participacao"]), "–", "–", "–"],
     ]
-    h.append(tabela(["Receita declarada", f"Arrecadado {ano} (R$)", f"Mesmo período de {ano - 1} (R$)", f"Previsão atualizada {ano} (R$)", "Previsto e não arrecadado (R$)"], linhas,
-                    [100 * mm, 36 * mm, 36 * mm, 38 * mm, 38 * mm], direita=(1, 2, 3, 4)))
+    tab = tabela(["Receita declarada", f"Arrecadado {ano} (R$)", f"Mesmo período de {ano - 1} (R$)", f"Previsão atualizada {ano} (R$)", "Previsto e não arrecadado (R$)"], linhas,
+                 [100 * mm, 36 * mm, 36 * mm, 38 * mm, 38 * mm], direita=(1, 2, 3, 4))
+    h += tabela_abnt(f"Receitas de transferências do Estado declaradas pelo município, janeiro a {ate} de {ano}: {m['nome']}", tab, FONTE_C, [
+        "Receitas declaradas pelo próprio município na prestação de contas mensal ao Tribunal de Contas (dado declaratório). É o outro lado dos blocos A e B: "
+        "serve para conferir os pagamentos do Estado e para ver o que o município esperava receber. A previsão atualizada é a do ano inteiro."])
     b, a = m["regulares"], m["convenios"]
     pago_est_a = a["pago_ano"] or 0
     pago_est_b = (b["pago"] or 0) + (b["pago_rap"] or 0)
@@ -408,6 +442,7 @@ def relatorio_estado(idx, caminho):
     ano = est["ano"]
     data_base = f"{est['gerado_em'][8:]}/{est['gerado_em'][5:7]}/{est['gerado_em'][:4]}"
     t = est["totais"]
+    reinicia_tabelas()
     doc = doc_base(caminho, "Transferências do Estado aos municípios do ES", f"Transferências do Estado aos municípios capixabas · posição em {data_base} · fonte: Portal de Dados Abertos do ES (SIGEFES)")
     h = [Paragraph("Transferências do Estado aos municípios capixabas", ST["titulo"]),
          Paragraph(f"Diagnóstico consolidado dos 78 municípios · posição em {data_base}", ST["sub"]), Spacer(1, 5 * mm)]
@@ -436,18 +471,21 @@ def relatorio_estado(idx, caminho):
     h.append(PageBreak())
 
     h.append(Paragraph("Ranking por saldo a liberar", ST["h2"]))
-    h.append(Paragraph("Instrumentos vigentes ou a iniciar (bloco A) e repasses sem instrumento (bloco B). Valores em R$. Os blocos não se somam.", ST["nota"]))
     linhas = []
     for x in top:
         linhas.append([x["nome"], str(x["n_vigentes"]), brl(x["pactuado_vigentes"]), brl(x["pago_acum_vigentes"]), brl(x["saldo_a_liberar"]), brl(x["pago_ano"]),
                        brl((x["b_pago"] or 0) + (x["b_pago_rap"] or 0)), brl(x["b_a_pagar"])])
     tot = ["Estado", str(est["n_vigentes"]), brl(t["pactuado_vigentes"]), brl(t["pago_acum_vigentes"]), brl(t["saldo_a_liberar"]), brl(t["pago_ano"]), brl(t["b_pago"] + t["b_pago_rap"]), brl(t["b_a_pagar"])]
-    h.append(tabela(["Município", "Instr. vigentes", "Pactuado (R$)", "Pago acum. (R$)", "Saldo a liberar (R$)", f"A: pago {ano} (R$)", f"B: pago {ano} (R$)", "B: empenhado a pagar (R$)"], linhas,
-                    [52 * mm, 20 * mm, 32 * mm, 32 * mm, 32 * mm, 30 * mm, 30 * mm, 30 * mm], direita=(1, 2, 3, 4, 5, 6, 7), rodape=tot))
+    tab = tabela(["Município", "Instr. vigentes", "Pactuado (R$)", "Pago acum. (R$)", "Saldo a liberar (R$)", f"A: pago {ano} (R$)", f"B: pago {ano} (R$)", "B: empenhado a pagar (R$)"], linhas,
+                 [52 * mm, 20 * mm, 32 * mm, 32 * mm, 32 * mm, 30 * mm, 30 * mm, 30 * mm], direita=(1, 2, 3, 4, 5, 6, 7), rodape=tot)
+    h.extend(tabela_abnt(f"Municípios capixabas segundo o saldo a liberar em instrumentos de transferência vigentes ou a iniciar e o pago em {ano}", tab,
+                         FONTE_A.rstrip(".") + "; " + FONTE_B[FONTE_B.index("Despesas"):], [
+        "Bloco A: instrumentos de transferência vigentes ou a iniciar. Bloco B: repasses sem instrumento no cadastro (fundo a fundo e demais). Os blocos não se somam.",
+        "Pago acumulado e saldo só para instrumentos celebrados desde 2021."], junto=False))
     h.append(PageBreak())
     h.extend(pagina_perspectivas(est))
     h.append(Spacer(1, 4 * mm))
-    h.append(KeepTogether([Paragraph("Como ler os números", ST["h2"])] + [Paragraph(tx, ST["nota"]) for tx in NOTAS]))
+    h.append(KeepTogether([Paragraph("Notas metodológicas", ST["h2"])] + [Paragraph(tx, ST["nota"]) for tx in NOTAS]))
     doc.build(h)
 
 
@@ -460,25 +498,30 @@ def pagina_escopo(est):
     h.append(Paragraph(
         "Toda despesa do orçamento estadual tem uma modalidade de aplicação, que diz para quem o dinheiro vai e como é executado (3º e 4º dígitos da natureza da despesa). "
         "É o critério que separa o repasse a município do gasto direto do Estado e do repasse a entidade privada. A tabela mostra todas as modalidades do orçamento de "
-        f"{ano} e da PLOA {prox}, com a indicação do que entra neste levantamento; as linhas cobertas estão em verde.", ST["p"]))
+        f"{ano} e da PLOA {prox}, com a indicação do que entra neste levantamento; as linhas cobertas estão em negrito.", ST["p"]))
     linhas, dest = [], []
     for i, l in enumerate(es["linhas"]):
         linhas.append([l["codigo"], l["modalidade"], l["o_que_e"], l["cobertura"], l["onde"], brl(l["loa_inicial"]), brl(l["loa_atualizada"]), brl(l["empenhado"]), brl(l["pago"]), brl(l["ploa"])])
         if l["cobertura"] == "Dentro":
             dest.append(i)
     rod = ["", "Total das modalidades", "", "", "", brl(tot["loa_inicial"]), brl(tot["loa_atualizada"]), brl(tot["empenhado"]), brl(tot["pago"]), brl(tot["ploa"])]
-    h.append(tabela(["Cód.", "Modalidade", "O que é", "Escopo", "Onde entra ou por que fica fora", f"LOA {ano} inicial (R$)", f"LOA {ano} atualizada (R$)",
-                     f"Empenhado {ano} (R$)", f"Pago {ano} (R$)", f"PLOA {prox} (R$)"], linhas,
-                    [9 * mm, 40 * mm, 58 * mm, 13 * mm, 41 * mm, 21 * mm, 21 * mm, 21 * mm, 21 * mm, 21 * mm], direita=(5, 6, 7, 8, 9), rodape=rod, destaque=dest))
-    h.append(Paragraph(f"Pago inclui restos a pagar de exercícios anteriores pagos em {ano}. Valores da dotação e da execução: orçamento da despesa {ano} (SIGEFES); PLOA: PL 525/2026, detalhamento por elemento (dados de 25/09/2026).", ST["nota"]))
-    h.append(Spacer(1, 2 * mm))
+    tab = tabela(["Cód.", "Modalidade", "O que é", "Escopo", "Onde entra ou por que fica fora", f"LOA {ano} inicial (R$)", f"LOA {ano} atualizada (R$)",
+                  f"Empenhado {ano} (R$)", f"Pago {ano} (R$)", f"PLOA {prox} (R$)"], linhas,
+                 [9 * mm, 40 * mm, 58 * mm, 13 * mm, 41 * mm, 21 * mm, 21 * mm, 21 * mm, 21 * mm, 21 * mm], direita=(5, 6, 7, 8, 9), rodape=rod, destaque=dest)
+    h.extend(tabela_abnt(f"Modalidades de aplicação da despesa estadual: orçamento de {ano}, PLOA {prox} e escopo do levantamento", tab,
+                         f"Orçamento da despesa {ano} (SIGEFES); PLOA {prox} (PL 525/2026, detalhamento por elemento de despesa, dados de 25/09/2026). Elaboração própria.", [
+        "As modalidades dentro do escopo (40, 41 e 42) estão em negrito.",
+        f"O pago inclui restos a pagar de exercícios anteriores pagos em {ano}."]))
     sub = [l for l in es["linhas"] if l["codigo"] in ("40", "41", "42")]
     rows = [[f"{l['codigo']} · {l['modalidade']}", brl(l["pago_com_convenio"]), brl(l["pago_sem_convenio"]), brl((l["pago_com_convenio"] or 0) + (l["pago_sem_convenio"] or 0))] for l in sub]
     rows_tot = ["Total das modalidades cobertas", brl(sum(l["pago_com_convenio"] for l in sub)), brl(sum(l["pago_sem_convenio"] for l in sub)),
                 brl(sum((l["pago_com_convenio"] or 0) + (l["pago_sem_convenio"] or 0) for l in sub))]
-    h.append(KeepTogether([Paragraph(f"Como o pago de {ano} nas modalidades cobertas se divide entre os blocos", ST["h2"]),
-                           tabela(["Modalidade", "Ligado a convênio no SIGEFES: bloco A (R$)", "Sem convênio no cadastro: bloco B (R$)", "Total (R$)"], rows,
-                                  [100 * mm, 55 * mm, 55 * mm, 40 * mm], direita=(1, 2, 3), rodape=rows_tot)]))
+    tab = tabela(["Modalidade", "Ligado a convênio no SIGEFES: bloco A (R$)", "Sem convênio no cadastro: bloco B (R$)", "Total (R$)"], rows,
+                 [100 * mm, 55 * mm, 55 * mm, 40 * mm], direita=(1, 2, 3), rodape=rows_tot)
+    h.extend(tabela_abnt(f"Pago em {ano} nas modalidades dentro do escopo, segundo o vínculo com convênio no SIGEFES", tab,
+                         f"Portal de Dados Abertos do ES, Despesas: execução orçamentária e financeira (SIGEFES). Elaboração própria.",
+                         ["O pago inclui restos a pagar de exercícios anteriores pagos no ano. O valor do bloco A nesta tabela é o pago classificado nessas modalidades e ligado a convênio; "
+                          "o bloco A dos demais quadros parte do cadastro de convênios e só mantém os de convenente municipal."]))
     h.append(Spacer(1, 2 * mm))
     h.append(Paragraph(
         f"As modalidades cobertas (40, 41 e 42) respondem por {pct(cob['loa_atualizada'], tot['loa_atualizada'])} da dotação atualizada de {ano} e por {mi(cob['pago'])} pagos, "
@@ -512,10 +555,13 @@ def pagina_perspectivas(est):
                      f"{brl(100 * (g['ploa'] / g['loa_inicial'] - 1), 0)}%" if g["loa_inicial"] else "–", brl(g["saldo_instrumentos_ate_prox"]), brl(g["saldo_instrumentos"])])
     rod = ["Total", brl(tot["loa_inicial"]), brl(tot["loa_atualizada"]), brl(tot["empenhado"]), brl(tot["ploa"]), f"{brl(var_ini, 0)}%",
            brl(sum(g["saldo_instrumentos_ate_prox"] for g in pe["por_grupo"])), brl(sum(g["saldo_instrumentos"] for g in pe["por_grupo"]))]
-    h.append(tabela(["Grupo de unidades orçamentárias", f"LOA {ano} inicial (R$)", f"LOA {ano} atualizada (R$)", f"Empenhado {ano} (R$)", f"PLOA {prox} (R$)", f"PLOA {prox} sobre inicial",
-                     f"Saldo de instrumentos até {prox} (R$)", "Saldo de instrumentos, total (R$)"], rows,
-                    [66 * mm, 25 * mm, 25 * mm, 25 * mm, 25 * mm, 20 * mm, 30 * mm, 30 * mm], direita=(1, 2, 3, 4, 5, 6, 7), rodape=rod))
-    h.append(Paragraph("Valores nas modalidades 40, 41 e 42. O saldo dos instrumentos é associado ao grupo pelo nome do concedente, o que é uma aproximação: um órgão pode executar dotação de outra unidade orçamentária.", ST["nota"]))
+    tab = tabela(["Grupo de unidades orçamentárias", f"LOA {ano} inicial (R$)", f"LOA {ano} atualizada (R$)", f"Empenhado {ano} (R$)", f"PLOA {prox} (R$)", f"PLOA {prox} sobre inicial",
+                  f"Saldo de instrumentos até {prox} (R$)", "Saldo de instrumentos, total (R$)"], rows,
+                 [66 * mm, 25 * mm, 25 * mm, 25 * mm, 25 * mm, 20 * mm, 30 * mm, 30 * mm], direita=(1, 2, 3, 4, 5, 6, 7), rodape=rod)
+    h.extend(tabela_abnt(f"Dotação de transferências a municípios (modalidades 40, 41 e 42): LOA {ano}, PLOA {prox} e saldo dos instrumentos, por grupo de unidades orçamentárias", tab,
+                         "Orçamento da despesa " + str(ano) + " (SIGEFES); PLOA " + str(prox) + " (PL 525/2026, detalhamento por elemento de despesa, dados de 25/09/2026); Convênios do Estado (SIGEFES). Elaboração própria.", [
+        "O saldo dos instrumentos é associado ao grupo pelo nome do concedente, o que é uma aproximação: um órgão pode executar dotação de outra unidade orçamentária.",
+        "A PLOA é proposta e não inclui as alterações da votação."]))
     dem = next((g for g in pe["por_grupo"] if g["grupo"].startswith("Demais")), None)
     inf = next((g for g in pe["por_grupo"] if g["grupo"].startswith("Infra")), None)
     txt = ""
@@ -528,9 +574,11 @@ def pagina_perspectivas(est):
                 f"o saldo de instrumentos que terminam até {prox} é {mi(inf['saldo_instrumentos_ate_prox'])}, e o saldo total, {mi(inf['saldo_instrumentos'])}. ")
     h.append(Paragraph(txt, ST["p"]))
     rows = [[g["unidade"], g["acao"], brl(g["loa_inicial"]), brl(g["loa_atualizada"]), brl(g["empenhado"]), brl(g["ploa"])] for g in pe["principais_acoes"]]
-    h.append(KeepTogether([Paragraph(f"Principais ações da PLOA {prox} nas modalidades 40, 41 e 42", ST["h2"]),
-                           tabela(["Unidade", "Ação", f"LOA {ano} inicial (R$)", f"LOA {ano} atualizada (R$)", f"Empenhado {ano} (R$)", f"PLOA {prox} (R$)"], rows,
-                                  [62 * mm, 100 * mm, 25 * mm, 25 * mm, 25 * mm, 25 * mm], direita=(2, 3, 4, 5))]))
+    tab = tabela(["Unidade", "Ação", f"LOA {ano} inicial (R$)", f"LOA {ano} atualizada (R$)", f"Empenhado {ano} (R$)", f"PLOA {prox} (R$)"], rows,
+                 [62 * mm, 100 * mm, 25 * mm, 25 * mm, 25 * mm, 25 * mm], direita=(2, 3, 4, 5))
+    h.extend(tabela_abnt(f"Principais ações da PLOA {prox} nas modalidades 40, 41 e 42, com a execução de {ano}", tab,
+                         "Orçamento da despesa " + str(ano) + " (SIGEFES); PLOA " + str(prox) + " (PL 525/2026, dados de 25/09/2026). Elaboração própria.",
+                         ["Ordenadas pela dotação proposta na PLOA."]))
     h.append(Spacer(1, 2 * mm))
     h.append(Paragraph(
         f"Emendas parlamentares. As {em['n']} emendas individuais de {ano} somam {mi(em['previsto'])} previstos, dos quais só {mi(em['previsto_municipios'])} "
@@ -555,6 +603,7 @@ def main():
         data_base = f"{est['gerado_em'][8:]}/{est['gerado_em'][5:7]}/{est['gerado_em'][:4]}"
         d = doc_base(os.path.join(saida, "00-escopo-modalidades.pdf"), "Escopo do levantamento por modalidade de aplicação",
                      f"Escopo do levantamento de transferências aos municípios · posição em {data_base} · fonte: Portal de Dados Abertos do ES (SIGEFES)")
+        reinicia_tabelas()
         d.build(pagina_escopo(est))
     for r in idx["municipios"]:
         if so and r["nome"] != so:
