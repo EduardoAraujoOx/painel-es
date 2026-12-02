@@ -501,6 +501,9 @@ def _digitos(s):
     return re.sub(r"\D", "", str(s)).lstrip("0")
 
 
+TEXTO_EMENDA = re.compile(r"EMENDA\s+PARLAMENTAR|\(EMENDA|EMENDA\s+IMPOSITIVA", re.I)
+
+
 def investimentos_inferidos(o_todas):
     """Atribui a município os pagamentos de investimento direto (modalidade 90, grupo 4) que o orçamento não localiza em município, pelo município
     citado no objeto do contrato do SIGA a que o empenho pertence ou, na falta, no histórico do pagamento. Só vale o nome inteiro do município;
@@ -535,6 +538,11 @@ def investimentos_inferidos(o_todas):
         if ob and (pr, ne) not in ne2obj:
             ne2obj[(pr, ne)] = ob
     pot["objeto"] = [ne2obj.get((pr, ne), "") for pr, ne in zip(pot.CodigoProcesso, pot.DocumentoEmpenho)]
+    ed_ = _edocs()
+    cita_emenda = [bool(TEXTO_EMENDA.search(" ".join([o_, h_, (ed_.get(_protocolo(p_, h_)) or {}).get("resumo", "")]))) for o_, h_, p_ in zip(pot.objeto, pot.HistoricoDocumento, pot.CodigoProcesso)]
+    cita_emenda = pd.Series(cita_emenda, index=pot.index)
+    excl_emenda += float(pot[cita_emenda].pago.sum())
+    pot = pot[~cita_emenda].copy()
     res = []
     for objeto, hist in zip(pot.objeto, pot.HistoricoDocumento):
         certos, duvida = c.municipios_no_texto(objeto, True) if objeto else (set(), set())
@@ -662,6 +670,8 @@ def objeto_do_resumo(resumo):
     t = re.sub(r"^empresas?\s+(especializada|contratada)\w*\s+(na|em|para|no|de)\s+(execu[cç][aã]o|presta[cç][aã]o)?\s*(d[eao]s?\s+)?", "", t, flags=re.I)
     if re.search(r"pagamento d[ao]s? (medi|nota)|processo exclusivo|^pd\b|^despesas? com contrata", t[:100], re.I):      # texto de pagamento, não de objeto
         return ""
+    if re.match(r"(liquida|pagto|encaminha|cancelamento|ateste|2026OB)", t, re.I) or re.search(r"\bCNPJ\b", t, re.I):          # texto de pagamento, não de objeto
+        return ""
     if re.match(r"(reten[cç][aã]o|iss\b|(\d+[ºª]?\s*)?termo aditivo|aditivo|prorroga)", t, re.I):          # retenção de imposto e aditivo de prazo não descrevem a obra
         return ""
     if re.match(r"(empresa|contratada|construtora|consórcio|consorcio)\b", t, re.I) and not re.search(r"\b(obra|constru[cç][aã]o|reforma|pavimenta|ampliação|ampliacao|implanta)", t[:60], re.I):
@@ -675,6 +685,11 @@ def titulo_do_historico(historico):
     """Descrição da obra no histórico do pagamento ("32ª Medição (período) - Contrato 74/2023 - Remanescente Construção do Hospital ... - NF 2069"), sem
     medição, contrato, nota fiscal e empresa; "" se o histórico é só de pagamento."""
     t = " ".join(str(historico).replace(" ? ", " – ").split())
+    t = re.sub(r"^liquidado nesta data[^.]*\.\s*", "", t, flags=re.I)                       # frase padrão de fechamento do período contábil
+    t = re.sub(r"^nl\s*(complement\w*|parcial)?\.?\s*", "", t, flags=re.I)                 # "NL Complementar." (nota de lançamento)
+    t = re.sub(r"^empenho\s+(destinado\s+)?(para|ao)\s+(cobrir\s+)?(a\s+)?(despesas?\s+(no exerc[ií]cio de \d{4}\s+)?(com\s+)?)?(a\s+)?", "", t, flags=re.I)
+    t = re.sub(r"^cobrir\s+(a\s+)?despesas?\s+(com\s+)?(a\s+)?", "", t, flags=re.I)
+    t = re.sub(r"^contrata[cç][aã]o\s+de\s+empresa\s+especializada\s+(para|na|em)\s+(a\s+)?(realiza[cç][aã]o|execu[cç][aã]o|presta[cç][aã]o)\s+(d[eao]s?\s+)?", "", t, flags=re.I)
     if re.match(r"(pagamento|ref\b|referente|nf\b|nota)", t, re.I) or re.search(r"notas? fiscais?\s*[\d:]", t[:60], re.I):
         return ""
     t = objeto_do_resumo(t)
@@ -682,16 +697,24 @@ def titulo_do_historico(historico):
     return t if len(t) >= 25 else ""
 
 
+PAGAMENTO_NO_INICIO = re.compile(r"(?:[A-Za-z0-9]{1,6}\s*[-–]\s+)?(?:liquida|pagto|encaminha|cancelamento|anula[cç][aã]o|ateste|nl\.|despesas? com contrata|empenho destinado|2026OB|2026NE)", re.I)
+
+
+def texto_de_pagamento(t):
+    """Texto que descreve o ato de pagamento (liquidação, nota fiscal, anulação de empenho) e não a obra."""
+    return bool(PAGAMENTO_NO_INICIO.match(" ".join(str(t).split()))) or bool(re.search(r"\bCNPJ\b|\bNFS?-?e\b|Peça #\d+", str(t), re.I))
+
+
 def _titulo_iniciativa(ed, objeto_siga, acao, historicos=()):
     """Objeto da iniciativa: descrição do processo no e-Docs, senão objeto do contrato no SIGA, senão a descrição no histórico dos pagamentos,
     senão o nome da ação do orçamento."""
     if ed and not ed.get("naoEncontrado"):
         t = objeto_do_resumo(ed.get("resumo", ""))
-        if t:
+        if t and not texto_de_pagamento(t):
             return limpa_objeto(t, 210), "e-Docs"
-    if objeto_siga:
+    if objeto_siga and not texto_de_pagamento(objeto_siga):
         return limpa_objeto(objeto_siga, 210), "SIGA"
-    cand = collections.Counter(t for t in (titulo_do_historico(h) for h in historicos) if t)
+    cand = collections.Counter(t for t in (titulo_do_historico(h) for h in historicos) if t and not texto_de_pagamento(t))
     if cand:
         melhor = max(cand.items(), key=lambda kv: (kv[1], len(kv[0])))[0]
         return limpa_objeto(melhor, 210), "histórico"

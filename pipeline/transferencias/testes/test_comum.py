@@ -219,5 +219,12 @@ class FechamentoFinal(unittest.TestCase):
         self.assertTrue(all(c[i] < c[i + 1] for i in range(3)))
 
 
+    def test_prefixos_de_empenho_no_historico(self):
+        self.assertEqual(M.titulo_do_historico("Empenho para Cobrir Despesa com Obra de Reforma e Ampliação da Escola, Localizada no Município de Guaçuí"),
+                         "Obra de Reforma e Ampliação da Escola, Localizada no Município de Guaçuí")
+        self.assertTrue(M.texto_de_pagamento("Liquidação da Nfs-e Nº 61 (Peça #48), Ateste"))
+        self.assertFalse(M.texto_de_pagamento("Reforma e Ampliação da Escola Estadual"))
+
+
 if __name__ == "__main__":
     unittest.main()
