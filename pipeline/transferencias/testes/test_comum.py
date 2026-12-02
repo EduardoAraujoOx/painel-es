@@ -109,7 +109,7 @@ class Conciliacao(unittest.TestCase):
         # Funpaes: edital em que o Estado seleciona os projetos, portanto discricionário e já conferido; transporte escolar (PETE, Lei 9.999/2013) é obrigatório
         self.assertEqual(M.natureza_acao("COOPERAÇÃO ESTADO/MUNICÍPIOS NA IMPLEMENTAÇÃO DE POLÍTICAS DE EDUCAÇÃO"), ("disc", False))
         self.assertEqual(M.natureza_acao("TRASPORTE ESCOLAR"), ("reg", False))
-        self.assertTrue(M.natureza_acao("ATENDIMENTO À POPULAÇÃO RESIDENTE EM ÁREAS DE RISCO")[1])
+        self.assertEqual(M.natureza_acao("ATENDIMENTO À POPULAÇÃO RESIDENTE EM ÁREAS DE RISCO"), ("disc", False))
 
     def test_sem_travessao(self):
         R = carrega("relatorio")

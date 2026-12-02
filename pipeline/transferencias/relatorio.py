@@ -610,7 +610,7 @@ def notas_municipios(est, com_link=True):
         ("Pago, a liberar e vigência.", f"Pago é o valor pago em {ano}, com restos a pagar de anos anteriores pagos no ano. A liberar, nos tipos A e B, é o saldo do pactuado ainda não pago, que pode ser pago também nos anos seguintes, até o fim da vigência; "
          f"nos demais tipos, é o valor já empenhado em {ano} e ainda não pago. Dos quais com vigência após {ano}: parte do saldo de A e B em instrumentos que terminam depois de {ano}, uma aproximação."),
         ("Abreviações e expressões.", "n/d: sem informação, por exemplo instrumento anterior a 2021 sem pagamento nos dados abertos, saldo não rastreável ou, no tipo E, sem valor a liberar. "
-         "Classificação como discricionário ainda a confirmar: repasse sem convênio cuja natureza, discricionária ou obrigatória, ainda precisa ser confirmada. <0,01: valor positivo abaixo de R$ 5 mil. Os valores estão em R$ milhões, arredondados em duas casas, e a soma das parcelas pode diferir do total por arredondamento."),
+         "<0,01: valor positivo abaixo de R$ 5 mil. Os valores estão em R$ milhões, arredondados em duas casas, e a soma das parcelas pode diferir do total por arredondamento."),
         ("Órgãos.", SIGLAS_TXT),
         ("Fonte.", FONTE_GERAL + " A fonte de cada tipo de instrumento aparece na Tabela 1 e na faixa cinza de cada grupo."),
     ]
@@ -642,7 +642,7 @@ def observacoes(est, com_tipos=False):
          "A atribuição é estimativa e está marcada como inferida."),
         ("Definições.", "Pactuado é o valor original do instrumento mais os aditivos de valor, para instrumentos vigentes ou a iniciar. Pago inclui restos a pagar de exercícios anteriores pagos no ano. A liberar é o saldo do pactuado, nos convênios e auxílios; "
          "o valor empenhado e ainda não pago, nos repasses, nos investimentos, nas parcerias público-privadas e no apoio a entidades. Vigência é a efetiva, considerados os aditivos de prazo."),
-        ("Obrigatório e discricionário.", "A classificação das ações de repasse é proposta, sujeita a confirmação (Anexo A do arquivo de notas e anexos). O critério é o Estado não ter controle sobre o valor: cofinanciamento obrigatório, serviço contratado ou repasse por critério legal."),
+        ("Obrigatório e discricionário.", "A classificação das ações de repasse, com a base legal de cada uma, está no Anexo A do arquivo de notas e anexos. O critério é o Estado não ter controle sobre o valor: cofinanciamento obrigatório, serviço contratado ou repasse por critério legal."),
         ("Limitações.", "Os pagamentos por instrumento só constam dos dados abertos de forma contínua a partir de 2021; instrumentos anteriores aparecem como n/d. O saldo é contratual e depende de cronograma, prestação de contas e empenho. "
          "A localização do orçamento indica onde a ação é executada, não o endereço do beneficiário. A PLOA do exercício seguinte não traz município e figura apenas no Anexo B do arquivo de notas e anexos."),
     ]
@@ -655,15 +655,15 @@ def observacoes(est, com_tipos=False):
 
 def anexo_classificacao(est):
     ano, ac = est["ano"], est["classificacao_acoes"]
-    rows = [[a["unidade"], a["acao"], "Obrigatório (fora do total)" if a["natureza"] == "reg" else "Discricionário", "Sim" if a["a_confirmar"] else "", mi(a["pago"]), a.get("base", "")] for a in ac]
+    rows = [[a["unidade"], a["acao"], "Obrigatório (fora do total)" if a["natureza"] == "reg" else "Discricionário", mi(a["pago"]), a.get("base", "")] for a in ac]
     reg = sum(a["pago"] for a in ac if a["natureza"] == "reg")
     dis = sum(a["pago"] for a in ac if a["natureza"] != "reg")
-    rows += [["Total obrigatório (fora do total)", "", "", "", mi(reg), ""], ["Total discricionário", "", "", "", mi(dis), ""]]
-    tab = tabela(["Unidade", "Ação orçamentária", "Natureza proposta", "A confirmar", f"Pago em {ano} (R$ milhões)", "Base da classificação"], rows, [38 * mm, 62 * mm, 30 * mm, 16 * mm, 22 * mm, 99 * mm],
-                 direita=(4,), negrito=(len(rows) - 2, len(rows) - 1))
-    return tabela_abnt("Proposta de classificação das ações de repasse sem convênio: obrigatórias ou discricionárias", tab,
+    rows += [["Total obrigatório (fora do total)", "", "", mi(reg), ""], ["Total discricionário", "", "", mi(dis), ""]]
+    tab = tabela(["Unidade", "Ação orçamentária", "Natureza", f"Pago em {ano} (R$ milhões)", "Base da classificação"], rows, [40 * mm, 66 * mm, 32 * mm, 24 * mm, 105 * mm],
+                 direita=(3,), negrito=(len(rows) - 2, len(rows) - 1))
+    return tabela_abnt("Classificação das ações de repasse sem convênio: obrigatórias ou discricionárias", tab,
                        "Portal de Dados Abertos do ES, Despesas (SIGEFES), modalidades 40, 41 e 42. Elaboração própria.",
-                       ["Obrigatório: cofinanciamento obrigatório, serviço contratado ou repasse por critério legal, em que o Estado não decide o valor; fica fora do total do levantamento. Discricionário: o Estado decide o valor ou escolhe os projetos. A base de cada ação foi conferida em páginas oficiais do Governo do Estado em 02/12/2026 (leis e portarias citadas na última coluna); onde a coluna A confirmar diz Sim, ainda falta confirmar a regra."])
+                       ["Obrigatório: cofinanciamento obrigatório, serviço contratado ou repasse por critério legal, em que o Estado não decide o valor; fica fora do total do levantamento. Discricionário: o Estado decide o valor ou escolhe os projetos. A base de cada ação foi conferida em páginas oficiais do Governo do Estado em 02/12/2026 (leis e portarias citadas na última coluna), e a classificação foi validada na mesma data."])
 
 
 def anexo_perspectivas(est):

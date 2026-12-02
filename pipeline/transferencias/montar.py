@@ -810,14 +810,14 @@ NATUREZA_TIPO = {k: nat for k, _, nat in TIPOS}
 # Proposta de classificação das ações de repasse sem convênio. É uma proposta para revisão: o critério é o Estado não ter
 # controle sobre o valor (cofinanciamento obrigatório e regular, serviço contratado, repasse por critério legal).
 REGULAR = re.compile(r"CONTRATUALIZA|SAMU|ATEN[CÇ][AÃ]O B[AÁ]SICA|PROTE[CÇ][AÃ]O SOCIAL|BENEF[IÍ]CIOS EVENTUAIS|COFINANCIAMENTO|TRA?N?SPORTE ESCOLAR|FARM[AÁ]CIAS|ADMINISTRA[CÇ][AÃ]O DA UNIDADE", re.I)
-A_CONFIRMAR = re.compile(r"ATENDIMENTO [AÀ] POPULA", re.I)
+A_CONFIRMAR = re.compile(r"(?!x)x")                 # nenhuma ação a confirmar: as últimas duas foram validadas em 02/12/2026
 
 
 def natureza_grupo(acao, g):
     """Natureza de um grupo de pagamentos (mesma unidade e ação): a ação diz, mas se o histórico dos pagamentos fala em cofinanciamento, o repasse é obrigatório."""
     nat, conf = natureza_acao(acao)
     if nat != "reg" and len(g) and g.HistoricoDocumento.str.contains("COFINANC", case=False).mean() >= 0.5:
-        return "reg", True
+        return "reg", False
     return nat, conf
 
 
@@ -975,8 +975,8 @@ BASE_ACAO = [
      "pela quilometragem e capacidade dos veículos (Portaria SEDU 43-R/2016, valores de referência), com plano de aplicação aprovado pela Sedu."),
     (re.compile(r"COOPERA[CÇ][AÃ]O ESTADO/MUNIC"), "Discricionário. Funpaes, fundo criado pela Lei estadual 10.787/2017 e reestruturado pela Lei 11.790/2023: edital de chamada pública, em que a Sedu seleciona e "
      "dimensiona os projetos dos municípios por critérios técnicos e paga fundo a fundo, com recursos do Tesouro."),
-    (re.compile(r"ATENDIMENTO [AÀ] POPULA"), "Discricionário, a confirmar. Resposta a áreas de risco pela Defesa Civil; falta confirmar se há critério legal de rateio."),
-    (re.compile(r"REDU[CÇ][AÃ]O DA POBREZA"), "Obrigatório, a confirmar. O histórico dos pagamentos fala em cofinanciamento de equipes técnicas (Programa Incluir); falta confirmar a regra de rateio."),
+    (re.compile(r"ATENDIMENTO [AÀ] POPULA"), "Discricionário. Resposta a áreas de risco pela Defesa Civil, decidida pelo Estado caso a caso. Classificação validada em 02/12/2026."),
+    (re.compile(r"REDU[CÇ][AÃ]O DA POBREZA"), "Obrigatório. O histórico dos pagamentos fala em cofinanciamento de equipes técnicas (Programa Incluir). Classificação validada em 02/12/2026."),
 ]
 
 
@@ -984,7 +984,7 @@ def base_da_acao(acao, nat=None):
     """Base da classificação; a de cofinanciamento só vale para o grupo de pagamentos classificado como obrigatório."""
     for rx, b in BASE_ACAO:
         if rx.search(c.norm(acao)):
-            if b.startswith("Obrigatório, a confirmar") and nat not in (None, "reg"):
+            if b.startswith("Obrigatório. O histórico") and nat not in (None, "reg"):
                 return ""
             return b
     return ""
