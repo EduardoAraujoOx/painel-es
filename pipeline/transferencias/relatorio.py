@@ -548,7 +548,7 @@ def pagina_radar(est):
     return [Ancora("radar", f"Perspectiva para {prox}", 0)] + tabela_abnt(
         f"Perspectiva para {prox}: ações que mais pagaram nos municípios em {ano} e a proposta orçamentária do ano seguinte (R$ milhões)", tab,
         "Orçamento da despesa 2026 (SIGEFES) e PLOA 2027, PL 525/2026 (Assembleia Legislativa), dados de 25/09/2026. Elaboração própria.", [
-            f"O que é: a PLOA é a proposta que o Governo enviou à Assembleia, não a lei aprovada. Ela não informa o município, por isso esta tabela mostra o rumo do Estado e não quanto cada prefeitura vai receber. "
+            f"O que é: a PLOA é a proposta que o Governo enviou à Assembleia, não a lei aprovada. Ela não informa o município, por isso esta tabela mostra o rumo do Estado e não quanto cada prefeitura vai receber; a estimativa por município, feita pela distribuição de {ano}, está no fim da página de cada um. "
             f"Os tipos C e D são os mesmos do levantamento: repasses sem convênio e investimento direto.",
             f"Como comparar: a dotação inicial de {ano} cresce ao longo do ano com créditos adicionais. Em {ano}, os repasses a municípios começaram com R$ {bi(t['loa_2026'])} bilhão e chegaram a R$ {bi(t['pago'])} bilhão pagos. "
             f"Por isso a proposta de {prox} deve ser lida contra a dotação inicial, e o valor final costuma ser maior que a proposta.",
@@ -632,6 +632,25 @@ def calcula_contexto(det):
         CONTEXTO[ibge] = (pc[ibge], pos, (100 * total_disc(det[ibge], "pago") / rcl) if rcl else None, len(ordem))
 
 
+def estimativa_2027(m, est):
+    """Tabela curta no fim da página do município: o que ele recebeu em 2026 e a estimativa para 2027 pela distribuição de 2026 (tipos C e D)."""
+    pj = m.get("projecao_2027")
+    ano, prox = est["ano"], est["ano"] + 1
+    if not pj or max(pj["total_pago_2026"], pj["total_2027"]) < 100000:
+        return []
+    itens = sorted(pj["itens"], key=lambda i: -max(i["pago_2026"], i["proj_2027"]))
+    mostra, resto = itens[:6], itens[6:]
+    rows = [[Paragraph(f"{esc(i['acao'])} ({LETRA[i['tipo']]})<br/><font size=\"6.8\" color=\"#555555\">{esc(i['unidade'])}</font>", ST["celp"]),
+             mi(i["pago_2026"]), mi(i["proj_2027"]) if i["proj_2027"] else "sem proposta"] for i in mostra]
+    if resto:
+        rows.append([f"Demais {len(resto)} ações, cada uma menor", mi(sum(i["pago_2026"] for i in resto)), mi(sum(i["proj_2027"] for i in resto))])
+    rows.append(["Total estimado (tipos C e D)", mi(pj["total_pago_2026"]), mi(pj["total_2027"])])
+    tab = tabela(["Ação (tipo)", f"Pago em {ano}", f"Estimativa {prox}"], rows, [118 * mm, 32 * mm, 32 * mm], direita=(1, 2), negrito=[len(rows) - 1], retrato=True, finas=True)
+    nota = Paragraph(f"<b>Estimativa, e não dado oficial.</b> A PLOA {prox} não informa município. A dotação proposta para cada ação foi distribuída pelo peso que este município teve na ação em {ano}. "
+                     f"Só entram os tipos C e D; o saldo a liberar dos convênios e auxílios (A e B) está no resumo acima, e o investimento inferido (E) não é projetado. Critério e limites na página de notas.", ST["nota"])
+    return [Spacer(1, 4 * mm), KeepTogether([Paragraph(f"Estimativa para {prox}, pela distribuição de {ano}", ST["subtit"]), tab, nota])]
+
+
 def secao_municipio(m, est, com_link):
     """Faixa com o nome do município, detalhamento por instrumento numa só tabela (tipos A a F, convênios primeiro) e, no fim, o resumo por tipo."""
     ano = est["ano"]
@@ -687,6 +706,7 @@ def secao_municipio(m, est, com_link):
     vence = sum((i.get("a_liberar") or 0) for i in itens if i["tipo"] in ("conv", "aux") and i.get("situacao") in ("Vigente", "A iniciar") and i.get("fim") and int(i["fim"][:4]) <= ano)
     aviso = [Paragraph(f"<b>Atenção:</b> {mi(vence)} milhões do saldo a liberar estão em instrumentos que vencem ainda em {ano}. Sem aditivo de prazo, esse saldo tende a não ser pago.", ST["nota"])] if vence >= 50000 else []
     h += [Spacer(1, 4 * mm), KeepTogether([Paragraph(f"Resumo de {esc(m['nome'])}", ST["subtit"]), resumo] + aviso)]
+    h += estimativa_2027(m, est)
     return h
 
 
@@ -704,6 +724,12 @@ def notas_municipios(est, com_link=True):
          "Valores positivos abaixo de R$ 5 mil aparecem como menos de 0,01, para não virarem zero. O aviso Atenção sobre saldo que vence no ano só aparece a partir de R$ 50 mil. "
          "Na Tabela 3, a variação só é calculada quando a dotação de 2026 passa de R$ 1 milhão, e a tabela traz as seis ações de repasse e as oito de investimento que mais pagaram. "
          "A descrição vem do e-Docs para os processos de pagamento acima de R$ 150 mil no ano. Não há corte por valor nos totais: nada que entrou no levantamento deixa de somar."),
+        ("Estimativa para 2027.", f"A PLOA 2027 não informa o município; por isso o valor de cada município é uma estimativa, e não um dado oficial. Para cada ação, identificada pela unidade orçamentária e pelo código, "
+         f"calculou-se o peso do município no total pago na ação em {ano}, e esse peso foi aplicado à dotação proposta para {ano + 1}. A soma dos municípios em uma ação nunca passa da dotação proposta para ela, e ação sem dotação em {ano + 1} "
+         f"aparece como \"sem proposta\". Valem só os tipos C (repasses sem convênio discricionários) e D (investimento localizado pelo orçamento), em que o pagamento traz a unidade e a ação. Os convênios e auxílios (A e B) não são projetados, "
+         f"porque a liberação depende do cronograma de cada instrumento, e o que já está pactuado aparece em A liberar; o investimento inferido (E) também não, porque não tem ação vinculada ao município. "
+         f"Limites: a estimativa supõe que a distribuição entre municípios se repete, o que falha para obras concluídas ou iniciadas, e usa a dotação proposta, que é inicial e costuma crescer com créditos adicionais ao longo do ano. "
+         f"A tabela mostra as seis ações de maior valor, e o resto vai em uma linha; páginas com menos de R$ 100 mil no total não trazem a tabela."),
         ("Faixa do município.", f"Abaixo do nome aparece o total pago em {ano} nos tipos A a F por habitante, a posição do município entre os 78 (1º é o maior valor por habitante) e o peso desse total na receita corrente líquida, que vem do TCE-ES e cobre os 12 meses até outubro de {ano}. "
          "A população é a média de 2019 a 2026 do IBGE. Quando a página traz o aviso Atenção, parte do saldo a liberar está em instrumentos que vencem no próprio ano."),
         ("Destaque.", "Quando um item sozinho, ou um conjunto de itens do mesmo objeto, concentra pelo menos 35% do total pago do município nos tipos A a F e passa de R$ 30 milhões, a página traz, logo abaixo do nome, um parágrafo de destaque que identifica o objeto, o valor e o efeito sobre a posição por habitante. "

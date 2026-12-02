@@ -392,6 +392,64 @@ def radar_2027(o_todas, n_transf=6, n_inv=8):
     return {"linhas": linhas, "total_transferencias": tot(transf, ["40", "41", "42"]), "total_investimento_direto": tot(o[(o["mod"] == "90") & (o.CodigoGrupoDespesa.astype(str) == "4")], ["90"])}
 
 
+def projecao_2027(reg, loc, o_todas):
+    """Estimativa da dotação de 2027 que cada município receberia, pela distribuição de 2026. A PLOA não informa município; por isso, em cada ação
+    (unidade orçamentária e código da ação), o peso do município é o que ele recebeu em 2026 sobre o total pago na ação, e esse peso é aplicado à
+    dotação proposta para 2027. Vale para os repasses sem convênio discricionários (C) e para o investimento localizado pelo orçamento (D), únicos
+    tipos em que o pagamento traz a unidade e a ação. Convênios e auxílios (A, B) e o investimento inferido (E) ficam de fora. A soma dos municípios
+    em uma ação nunca passa da dotação proposta para ela. Resultado: ({município: {total, itens}}, resumo do Estado)."""
+    p = json.load(open(os.path.join(c.AQUI, "ploa2027-transferencias.json"), encoding="utf-8"))
+    pl = pd.DataFrame(p["linhas"], columns=p["colunas"])
+    o = o_todas.copy()
+    if not pd.api.types.is_numeric_dtype(o.DespesaPaga):
+        o["DespesaPaga"] = c.numero(o.DespesaPaga)
+    o["uo"], o["ac"], o["mod"] = o.UnidadeOrcamentaria.astype(str).str.zfill(5), o.CodigoAcao.astype(str).str.zfill(4), o.CodigoModalidade.astype(str)
+    den = {"rep": o[o["mod"].isin(["40", "41", "42"])].groupby(["uo", "ac"]).DespesaPaga.sum(),
+           "inv": o[(o["mod"] == "90") & (o.CodigoGrupoDespesa.astype(str) == "4") & ~mascara_estrutura(o) & ~mascara_emenda(o)].groupby(["uo", "ac"]).DespesaPaga.sum()}
+    ploa = {"rep": pl[pl.modalidade.isin(["40", "41", "42"])].groupby(["uo", "acao"]).valor.sum(), "inv": pl[pl.modalidade == "90"].groupby(["uo", "acao"]).valor.sum()}
+    linhas = []
+    x = reg[reg.municipio.notna()]
+    for (mun, ug, acao), g in x.groupby(["municipio", "ug", "acao"]):         # a natureza é decidida por município e ação, como no detalhamento da página
+        nat, _ = NATUREZA_ESTADO.get((ug, acao)) or natureza_grupo(acao, g)
+        if nat == "reg":
+            continue
+        gg = g.assign(uo=g.CodigoGestaoEmitente.astype(str).str.zfill(5), ac=g.CodigoAcao.astype(str).str.zfill(4))
+        for (uo, ac), h in gg.groupby(["uo", "ac"]):
+            linhas.append(("rep", uo, ac, mun, titulo(acao) if acao.isupper() else acao, ug_curta(ug), float(h.ValorPago.sum())))
+    li = loc[loc.categoria == "investimento"]
+    li = li.assign(uo=li.UnidadeOrcamentaria.astype(str).str.zfill(5), ac=li.CodigoAcao.astype(str).str.zfill(4))
+    for (uo, ac, mun), h in li.groupby(["uo", "ac", "municipio"]):
+        acao = h.Acao.iloc[0]
+        linhas.append(("inv", uo, ac, mun, titulo(acao) if acao.isupper() else acao, ug_curta(h.UnidadeGestora.iloc[0]), float(h.DespesaPaga.sum())))
+    df = pd.DataFrame(linhas, columns=["tipo", "uo", "ac", "municipio", "acao", "unidade", "pago"])
+    df = df[df.pago > 0].copy()
+    soma = df.groupby(["tipo", "uo", "ac"]).pago.transform("sum")
+    base = df.apply(lambda r: max(float(den[r.tipo].get((r.uo, r.ac), 0.0)), 0.0), axis=1)
+    denom = pd.concat([soma, base], axis=1).max(axis=1)                     # o total da ação nunca é menor que a soma dos municípios
+    df["ploa"] = df.apply(lambda r: float(ploa[r.tipo].get((r.uo, r.ac), 0.0)), axis=1)
+    df["proj"] = df.ploa * df.pago / denom
+    por_mun = {}
+    for nome, g in df.groupby("municipio"):
+        its = g.groupby(["tipo", "uo", "ac"]).agg(acao=("acao", "first"), unidade=("unidade", "first"), pago=("pago", "sum"), proj=("proj", "sum")).reset_index()
+        its = its[(its.pago > 0) | (its.proj > 0)].sort_values("proj", ascending=False)
+        itens = [{"tipo": r.tipo, "acao": r.acao, "unidade": r.unidade, "pago_2026": r2(float(r.pago)), "proj_2027": r2(float(r.proj))} for r in its.itertuples()]
+        por_mun[nome] = {"total_pago_2026": r2(float(g.pago.sum())), "total_2027": r2(float(g.proj.sum())), "itens": itens}
+    chaves = df.drop_duplicates(["tipo", "uo", "ac"])
+    loa_ini = {"rep": o[o["mod"].isin(["40", "41", "42"])].groupby(["uo", "ac"]).DotacaoInicial.sum(), "inv": None}
+    inv_o = o[(o["mod"] == "90") & (o.CodigoGrupoDespesa.astype(str) == "4") & ~mascara_estrutura(o) & ~mascara_emenda(o)]
+    if not pd.api.types.is_numeric_dtype(inv_o.DotacaoInicial):
+        inv_o = inv_o.assign(DotacaoInicial=c.numero(inv_o.DotacaoInicial))
+    loa_ini["inv"] = inv_o.groupby(["uo", "ac"]).DotacaoInicial.sum()
+    if not pd.api.types.is_numeric_dtype(o.DotacaoInicial):
+        loa_ini["rep"] = o.assign(DotacaoInicial=c.numero(o.DotacaoInicial))[o["mod"].isin(["40", "41", "42"])].groupby(["uo", "ac"]).DotacaoInicial.sum()
+    pago_acoes = sum(float(den[r.tipo].get((r.uo, r.ac), 0.0)) for r in chaves.itertuples())
+    loa_acoes = sum(float(loa_ini[r.tipo].get((r.uo, r.ac), 0.0)) for r in chaves.itertuples())
+    est = {"pago_2026_base": r2(float(df.pago.sum())), "estimativa_2027": r2(float(df.proj.sum())), "ploa_nas_acoes_com_base": r2(float(chaves.ploa.sum())),
+           "acoes_com_base": int(len(chaves)), "acoes_sem_proposta_2027": int((chaves.ploa == 0).sum()),
+           "taxa_execucao_2026": round(pago_acoes / loa_acoes, 3) if loa_acoes else None, "ploa_transferencias_total": r2(float(pl[pl.modalidade.isin(["40", "41", "42"])].valor.sum())), "ploa_investimento_total": r2(float(pl[pl.modalidade == "90"].valor.sum()))}
+    return por_mun, est
+
+
 def perspectivas(o26, saldo_total, vig):
     """PLOA 2027 contra a LOA 2026 nas modalidades 40, 41 e 42, por ação e por grupo de unidade orçamentária."""
     p = json.load(open(os.path.join(c.AQUI, "ploa2027-transferencias.json"), encoding="utf-8"))
@@ -1306,6 +1364,7 @@ def principal():
     loc_fora = nao_localizado(o_todas)
     inf_mun, inf_est, inv_ini = investimentos_inferidos(o_todas)
     emp_np = emp_nao_pago_convenios(d)
+    proj_mun, proj_est = projecao_2027(reg, loc, o_todas)
     os.makedirs(os.path.join(SAIDA, "m"), exist_ok=True)
     mun = c.municipios()
     m = cv[cv.tipo_conv == "municipal"]
@@ -1366,7 +1425,8 @@ def principal():
         det = {"ibge": info["ibge"], "nome": nome, "micro": info["micro"], "meso": info["meso"], "convenios": a, "instrumentos": inst, "canais": canais, "detalhe": detalhe,
                "regulares": b, "constitucionais": {"total": r2(cc.total) if cc is not None else None, "ate_mes": int(cc.mes) if cc is not None else None},
                "tce": c_tce, "dotacao_nao_empenhada": r2(livre.get(nome, 0.0)), "localizados": localizados_do_municipio(loc, nome),
-               "contexto": {"rcl": r2(rcl[nome]["rcl"]) if nome in rcl else None, "rcl_ate_mes": int(rcl[nome]["mes"]) if nome in rcl else None, "populacao": POPULACAO.get(str(info["ibge"]))}}
+               "contexto": {"rcl": r2(rcl[nome]["rcl"]) if nome in rcl else None, "rcl_ate_mes": int(rcl[nome]["mes"]) if nome in rcl else None, "populacao": POPULACAO.get(str(info["ibge"]))},
+               "projecao_2027": proj_mun.get(nome)}
         json.dump(det, open(os.path.join(SAIDA, "m", f"{info['ibge']}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         resumo.append({"ibge": info["ibge"], "nome": nome, "micro": info["micro"], "canais": canais, **{k: v for k, v in a.items() if not isinstance(v, (list, dict))},
                        "saldo_por_termino": a["saldo_por_termino"], "emenda_pactuado_vigentes": a["emenda_pactuado_vigentes"], "b_pago": b["pago"], "b_pago_rap": b["pago_rap"], "b_empenhado": b["empenhado"],
@@ -1399,6 +1459,7 @@ def principal():
     estado["escopo"] = escopo_modalidades(o_todas, d)
     estado["localizados"] = {"por_categoria": loc_est, "nao_localizado_pago": loc_fora, "categorias": CATEGORIAS_D}
     estado["radar_2027"] = radar_2027(o_todas)
+    estado["projecao_2027"] = proj_est
     estado["perspectivas"] = perspectivas(o26, estado["totais"]["saldo_a_liberar"], m[m.situacao.isin(["Vigente", "A iniciar"])])
     estado["saldo_por_termino"] = {k: r2(sum((x["saldo_por_termino"][k] or 0) for x in resumo)) for k in resumo[0]["saldo_por_termino"]}
     estado["tce_ate_mes"] = next(iter(tce.values()))["ate_mes"]
