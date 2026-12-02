@@ -4,7 +4,7 @@
   "ano": 2026,
   "fontes": [
    "Portal de Dados Abertos do ES: Convênios do Estado (SIGEFES): cadastro, aditivos e execução por convênio",
-   "Portal de Dados Abertos do ES: Despesas, execução orçamentária e financeira (SIGEFES), modalidades 40 e 41",
+   "Portal de Dados Abertos do ES: Despesas, execução orçamentária e financeira (SIGEFES), modalidades 40, 41 e 42",
    "Portal de Dados Abertos do ES: Emendas parlamentares do Estado (convênios)",
    "Portal de Dados Abertos do ES: Cofinanciamento estadual (SETADES)",
    "Portal de Dados Abertos do ES: Transferências para municípios (constitucionais)",
@@ -20,12 +20,12 @@
    "empenhado_a_pagar": 71264690.92,
    "pago_ano": 579859165.75,
    "saldo_sem_vigencia": 128985595.07,
-   "b_pago": 829427642.02,
-   "b_pago_rap": 218911775.35,
-   "b_empenhado": 853396264.25,
+   "b_pago": 1050933893.12,
+   "b_pago_rap": 220511775.35,
+   "b_empenhado": 1074902515.35,
    "b_a_pagar": 23968622.23,
    "suas_plano": 103067084.0,
-   "pago_emendas_ano": 32460769.52,
+   "pago_emendas_ano": 33710981.95,
    "constitucionais": 5989216667.57,
    "dotacao_nao_empenhada": 40854228.72,
    "tce_convenios": 565667439.25,
@@ -44,13 +44,217 @@
    "pactuado": 1664054.52,
    "pago_ano": 284080.0
   },
+  "escopo": {
+   "linhas": [
+    {
+     "codigo": "20",
+     "modalidade": "Transferências à União",
+     "o_que_e": "Repasse à União.",
+     "cobertura": "Fora",
+     "onde": "Destinatário não é município.",
+     "loa_inicial": 3000000.0,
+     "loa_atualizada": 11161584.32,
+     "empenhado": 10283538.28,
+     "pago": 10207567.35,
+     "ploa": 900000.0
+    },
+    {
+     "codigo": "22",
+     "modalidade": "Execução orçamentária delegada à União",
+     "o_que_e": "Delegação de execução à União.",
+     "cobertura": "Fora",
+     "onde": "Destinatário não é município.",
+     "loa_inicial": 200000.0,
+     "loa_atualizada": 0.0,
+     "empenhado": 0.0,
+     "pago": 0.0,
+     "ploa": 0.0
+    },
+    {
+     "codigo": "30",
+     "modalidade": "Transferências a Estados e ao DF",
+     "o_que_e": "Repasse a outros entes estaduais.",
+     "cobertura": "Fora",
+     "onde": "Destinatário não é município.",
+     "loa_inicial": 0.0,
+     "loa_atualizada": 0.0,
+     "empenhado": 0.0,
+     "pago": 0.0,
+     "ploa": 10000.0
+    },
+    {
+     "codigo": "40",
+     "modalidade": "Transferências a Municípios",
+     "o_que_e": "Prefeituras e fundos municipais: convênios, auxílios e repasses por ação.",
+     "cobertura": "Dentro",
+     "onde": "Bloco A (com convênio) e bloco B (sem convênio).",
+     "loa_inicial": 444748431.0,
+     "loa_atualizada": 852417632.42,
+     "empenhado": 792322474.56,
+     "pago": 949382277.95,
+     "ploa": 597573313.0,
+     "pago_com_convenio": 577751983.56,
+     "pago_sem_convenio": 371630294.39
+    },
+    {
+     "codigo": "41",
+     "modalidade": "Transferências a Municípios, fundo a fundo",
+     "o_que_e": "Fundo estadual a fundo municipal (saúde, assistência social e outros).",
+     "cobertura": "Dentro",
+     "onde": "Bloco B.",
+     "loa_inicial": 484114268.0,
+     "loa_atualizada": 723867363.56,
+     "empenhado": 674110084.68,
+     "pago": 680669122.98,
+     "ploa": 445527850.0,
+     "pago_com_convenio": 2500000.0,
+     "pago_sem_convenio": 678169122.98
+    },
+    {
+     "codigo": "42",
+     "modalidade": "Execução orçamentária delegada a Municípios",
+     "o_que_e": "Estado delega a execução ao município; hoje, o transporte escolar.",
+     "cobertura": "Dentro",
+     "onde": "Bloco B, rotulado à parte.",
+     "loa_inicial": 176137477.0,
+     "loa_atualizada": 316349834.26,
+     "empenhado": 221506251.1,
+     "pago": 223106251.1,
+     "ploa": 179456400.0,
+     "pago_com_convenio": 0.0,
+     "pago_sem_convenio": 223106251.1
+    },
+    {
+     "codigo": "50",
+     "modalidade": "Transferências a instituições privadas sem fins lucrativos",
+     "o_que_e": "APAEs, santas casas, ligas e federações (subvenções, contribuições, fomento).",
+     "cobertura": "Fora",
+     "onde": "Destinatário privado, mesmo que leve nome de cidade.",
+     "loa_inicial": 2326408023.79,
+     "loa_atualizada": 3585958399.31,
+     "empenhado": 3497480660.08,
+     "pago": 3257186150.67,
+     "ploa": 2555428146.0
+    },
+    {
+     "codigo": "60",
+     "modalidade": "Transferências a instituições privadas com fins lucrativos",
+     "o_que_e": "Repasse a empresas.",
+     "cobertura": "Fora",
+     "onde": "Destinatário privado.",
+     "loa_inicial": 422419800.0,
+     "loa_atualizada": 426502783.16,
+     "empenhado": 419039307.56,
+     "pago": 424989153.55,
+     "ploa": 408423999.0
+    },
+    {
+     "codigo": "67",
+     "modalidade": "Execução de contrato de PPP",
+     "o_que_e": "Parcerias público-privadas.",
+     "cobertura": "Fora",
+     "onde": "Não é transferência a município.",
+     "loa_inicial": 9007481.0,
+     "loa_atualizada": 14828643.94,
+     "empenhado": 14826665.24,
+     "pago": 15669069.17,
+     "ploa": 0.0
+    },
+    {
+     "codigo": "71",
+     "modalidade": "Transferências a consórcios públicos (contrato de rateio)",
+     "o_que_e": "Repasse a consórcios intermunicipais.",
+     "cobertura": "Fora",
+     "onde": "Não é de um só município; valor pequeno.",
+     "loa_inicial": 460000.0,
+     "loa_atualizada": 460000.0,
+     "empenhado": 0.0,
+     "pago": 0.0,
+     "ploa": 460000.0
+    },
+    {
+     "codigo": "80",
+     "modalidade": "Transferências ao exterior",
+     "o_que_e": "Organismos e governos estrangeiros.",
+     "cobertura": "Fora",
+     "onde": "Não é município.",
+     "loa_inicial": 5000000.0,
+     "loa_atualizada": 12256303.6,
+     "empenhado": 12256303.6,
+     "pago": 11956303.6,
+     "ploa": 11500000.0
+    },
+    {
+     "codigo": "90",
+     "modalidade": "Aplicações diretas",
+     "o_que_e": "O próprio Estado gasta (pessoal, contratos, obras).",
+     "cobertura": "Fora",
+     "onde": "Não é repasse.",
+     "loa_inicial": 26138066622.21,
+     "loa_atualizada": 29847971382.13,
+     "empenhado": 26024175747.28,
+     "pago": 23573885240.86,
+     "ploa": 29195320553.0
+    },
+    {
+     "codigo": "91",
+     "modalidade": "Aplicação direta entre órgãos, fundos e entidades do orçamento",
+     "o_que_e": "Movimentação interna do orçamento.",
+     "cobertura": "Fora",
+     "onde": "Não é repasse a município.",
+     "loa_inicial": 498659304.0,
+     "loa_atualizada": 508175508.86,
+     "empenhado": 481851867.76,
+     "pago": 395534867.21,
+     "ploa": 537601072.0
+    },
+    {
+     "codigo": "92",
+     "modalidade": "Aplicação direta de recursos recebidos de outros entes",
+     "o_que_e": "Gasto direto com recurso de outro ente.",
+     "cobertura": "Fora",
+     "onde": "Não é repasse.",
+     "loa_inicial": 16678175.0,
+     "loa_atualizada": 11799605.0,
+     "empenhado": 11096694.43,
+     "pago": 9985563.06,
+     "ploa": 19730000.0
+    },
+    {
+     "codigo": "99",
+     "modalidade": "A definir",
+     "o_que_e": "Reservas sem destino definido.",
+     "cobertura": "Fora",
+     "onde": "Sem destinatário.",
+     "loa_inicial": 1505907086.0,
+     "loa_atualizada": 896694614.0,
+     "empenhado": 0.0,
+     "pago": 0.0,
+     "ploa": 1474632731.0
+    }
+   ],
+   "total": {
+    "loa_inicial": 32030806668.0,
+    "loa_atualizada": 37208443654.56,
+    "empenhado": 32158949594.57,
+    "pago": 29552571567.5,
+    "ploa": 35426564064.0
+   },
+   "coberto": {
+    "loa_inicial": 1105000176.0,
+    "loa_atualizada": 1892634830.24,
+    "empenhado": 1687938810.34,
+    "pago": 1853157652.03,
+    "ploa": 1222557563.0
+   }
+  },
   "perspectivas": {
    "fonte_ploa": "Assembleia Legislativa do ES, PL 525/2026: Detalhamento das Dotações por Elemento de Despesa, PLOA 2027 (124 páginas; dados de 25/09/2026), proposta e não a LOA",
    "total": {
-    "loa_inicial": 928862699.0,
-    "loa_atualizada": 1576284995.98,
-    "empenhado": 1466432559.24,
-    "ploa": 1043101163.0
+    "loa_inicial": 1105000176.0,
+    "loa_atualizada": 1892634830.24,
+    "empenhado": 1687938810.34,
+    "ploa": 1222557563.0
    },
    "por_grupo": [
     {
@@ -63,6 +267,15 @@
      "saldo_instrumentos_ate_prox": 326796182.74
     },
     {
+     "grupo": "Educação (cooperação com municípios e transporte escolar)",
+     "loa_inicial": 347184324.0,
+     "loa_atualizada": 517671855.33,
+     "empenhado": 421117651.49,
+     "ploa": 306541402.0,
+     "saldo_instrumentos": 33950522.09,
+     "saldo_instrumentos_ate_prox": 14631112.45
+    },
+    {
      "grupo": "Saúde (Fundo Estadual de Saúde)",
      "loa_inicial": 209687705.0,
      "loa_atualizada": 304522994.02,
@@ -70,15 +283,6 @@
      "ploa": 213467680.0,
      "saldo_instrumentos": 11596732.99,
      "saldo_instrumentos_ate_prox": 1774665.26
-    },
-    {
-     "grupo": "Educação (cooperação com municípios)",
-     "loa_inicial": 171046847.0,
-     "loa_atualizada": 201322021.07,
-     "empenhado": 199611400.39,
-     "ploa": 127085002.0,
-     "saldo_instrumentos": 33950522.09,
-     "saldo_instrumentos_ate_prox": 14631112.45
     },
     {
      "grupo": "Assistência social (Fundo Estadual)",
@@ -133,6 +337,14 @@
      "loa_atualizada": 363014900.31,
      "empenhado": 325651102.81,
      "ploa": 187454886.0
+    },
+    {
+     "unidade": "Sec. Educação",
+     "acao": "Trasporte Escolar",
+     "loa_inicial": 181485018.0,
+     "loa_atualizada": 316349834.26,
+     "empenhado": 221506251.1,
+     "ploa": 179456400.0
     },
     {
      "unidade": "Fundo Estadual de Saúde",
@@ -205,14 +417,6 @@
      "loa_atualizada": 35499677.34,
      "empenhado": 35375483.2,
      "ploa": 18593547.0
-    },
-    {
-     "unidade": "Sec. Educação",
-     "acao": "Cooperação Estado/Municípios na Implementação de Políticas de Educação - Ensino Fundamental",
-     "loa_inicial": 42910798.0,
-     "loa_atualizada": 10306069.43,
-     "empenhado": 9931504.67,
-     "ploa": 18492450.0
     }
    ],
    "saldo_a_liberar_instrumentos": 1209814277.15,
@@ -259,9 +463,9 @@
     "2028": 722015.2,
     "depois": 0.0
    },
-   "b_pago": 5631757.1,
+   "b_pago": 9651856.15,
    "b_pago_rap": 1614303.63,
-   "b_empenhado": 5641517.92,
+   "b_empenhado": 9661616.97,
    "b_a_pagar": 43200.0,
    "suas_plano": 957524.21,
    "pago_emendas_ano": 0.0,
@@ -270,7 +474,7 @@
    "tce_convenios": 1169000.0,
    "tce_convenios_prev": 1099006.0,
    "tce_outras": 11056164.0,
-   "pago_estado_sobre_rcl": 0.0509
+   "pago_estado_sobre_rcl": 0.0722
   },
   {
    "ibge": 3200201,
@@ -297,9 +501,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 5472961.96,
+   "b_pago": 11396710.49,
    "b_pago_rap": 411428.0,
-   "b_empenhado": 5482210.78,
+   "b_empenhado": 11405959.31,
    "b_a_pagar": 2537895.31,
    "suas_plano": 1193723.42,
    "pago_emendas_ano": 380384.89,
@@ -308,7 +512,7 @@
    "tce_convenios": 2823748.41,
    "tce_convenios_prev": 376567.95,
    "tce_outras": 9683496.88,
-   "pago_estado_sobre_rcl": 0.0601
+   "pago_estado_sobre_rcl": 0.0944
   },
   {
    "ibge": 3200300,
@@ -335,9 +539,9 @@
     "2028": 9822067.73,
     "depois": 0.0
    },
-   "b_pago": 3657942.36,
+   "b_pago": 5232479.35,
    "b_pago_rap": 332960.0,
-   "b_empenhado": 3662266.21,
+   "b_empenhado": 5236803.2,
    "b_a_pagar": 4275.79,
    "suas_plano": 715053.83,
    "pago_emendas_ano": 0.0,
@@ -346,7 +550,7 @@
    "tce_convenios": 3295084.55,
    "tce_convenios_prev": 1300048.55,
    "tce_outras": 5834921.06,
-   "pago_estado_sobre_rcl": 0.0665
+   "pago_estado_sobre_rcl": 0.0788
   },
   {
    "ibge": 3200359,
@@ -373,9 +577,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 955143.92,
+   "b_pago": 2537629.68,
    "b_pago_rap": 1963695.0,
-   "b_empenhado": 957474.43,
+   "b_empenhado": 2539960.19,
    "b_a_pagar": 0.0,
    "suas_plano": 279507.76,
    "pago_emendas_ano": 0.0,
@@ -384,7 +588,7 @@
    "tce_convenios": 624757.94,
    "tce_convenios_prev": 3089500.0,
    "tce_outras": 4777039.62,
-   "pago_estado_sobre_rcl": 0.0602
+   "pago_estado_sobre_rcl": 0.0856
   },
   {
    "ibge": 3200409,
@@ -411,9 +615,9 @@
     "2028": 1317594.47,
     "depois": 0.0
    },
-   "b_pago": 7202070.27,
+   "b_pago": 8740743.54,
    "b_pago_rap": 1999072.0,
-   "b_empenhado": 7255072.66,
+   "b_empenhado": 8793745.93,
    "b_a_pagar": 20714.8,
    "suas_plano": 1057549.91,
    "pago_emendas_ano": 39632.23,
@@ -422,7 +626,7 @@
    "tce_convenios": 8773149.2,
    "tce_convenios_prev": 11270177.68,
    "tce_outras": 9191340.24,
-   "pago_estado_sobre_rcl": 0.0341
+   "pago_estado_sobre_rcl": 0.0373
   },
   {
    "ibge": 3200508,
@@ -449,9 +653,9 @@
     "2028": 1932568.63,
     "depois": 0.0
    },
-   "b_pago": 10709529.1,
+   "b_pago": 11379989.45,
    "b_pago_rap": 755976.0,
-   "b_empenhado": 11305354.31,
+   "b_empenhado": 11975814.66,
    "b_a_pagar": 593575.8,
    "suas_plano": 246654.09,
    "pago_emendas_ano": 20000.0,
@@ -460,7 +664,7 @@
    "tce_convenios": 12747560.58,
    "tce_convenios_prev": 8898294.09,
    "tce_outras": 2562856.44,
-   "pago_estado_sobre_rcl": 0.2807
+   "pago_estado_sobre_rcl": 0.2891
   },
   {
    "ibge": 3200607,
@@ -487,9 +691,9 @@
     "2028": 14189950.25,
     "depois": 0.0
    },
-   "b_pago": 45411995.24,
+   "b_pago": 51537316.57,
    "b_pago_rap": 4003072.0,
-   "b_empenhado": 48572935.73,
+   "b_empenhado": 54698257.06,
    "b_a_pagar": 3130132.13,
    "suas_plano": 3190941.03,
    "pago_emendas_ano": 860000.0,
@@ -498,7 +702,7 @@
    "tce_convenios": 7071335.95,
    "tce_convenios_prev": 23000000.0,
    "tce_outras": 50557472.77,
-   "pago_estado_sobre_rcl": 0.0606
+   "pago_estado_sobre_rcl": 0.0667
   },
   {
    "ibge": 3200706,
@@ -525,9 +729,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 4696758.16,
+   "b_pago": 5153920.07,
    "b_pago_rap": 2834398.47,
-   "b_empenhado": 4700071.21,
+   "b_empenhado": 5157233.12,
    "b_a_pagar": 22514.84,
    "suas_plano": 483785.75,
    "pago_emendas_ano": 102834.59,
@@ -536,7 +740,7 @@
    "tce_convenios": 10676755.7,
    "tce_convenios_prev": 2644100.0,
    "tce_outras": 971321.39,
-   "pago_estado_sobre_rcl": 0.1161
+   "pago_estado_sobre_rcl": 0.1207
   },
   {
    "ibge": 3200805,
@@ -563,9 +767,9 @@
     "2028": 49326821.71,
     "depois": 0.0
    },
-   "b_pago": 2275749.74,
+   "b_pago": 3511707.77,
    "b_pago_rap": 4382144.34,
-   "b_empenhado": 2299985.13,
+   "b_empenhado": 3535943.16,
    "b_a_pagar": 50431.08,
    "suas_plano": 909151.71,
    "pago_emendas_ano": 308189.95,
@@ -574,7 +778,7 @@
    "tce_convenios": 1304334.48,
    "tce_convenios_prev": 100000.0,
    "tce_outras": 8184016.66,
-   "pago_estado_sobre_rcl": 0.05
+   "pago_estado_sobre_rcl": 0.0556
   },
   {
    "ibge": 3200904,
@@ -639,9 +843,9 @@
     "2028": 6963241.19,
     "depois": 0.0
    },
-   "b_pago": 2935525.3,
+   "b_pago": 6099659.5,
    "b_pago_rap": 3724711.8,
-   "b_empenhado": 2939760.76,
+   "b_empenhado": 6103894.96,
    "b_a_pagar": 4235.46,
    "suas_plano": 508959.36,
    "pago_emendas_ano": 0.0,
@@ -650,7 +854,7 @@
    "tce_convenios": 5759650.27,
    "tce_convenios_prev": 6420000.0,
    "tce_outras": 5031459.96,
-   "pago_estado_sobre_rcl": 0.0756
+   "pago_estado_sobre_rcl": 0.1029
   },
   {
    "ibge": 3201100,
@@ -677,9 +881,9 @@
     "2028": 1615247.63,
     "depois": 0.0
    },
-   "b_pago": 8049658.38,
+   "b_pago": 8146801.51,
    "b_pago_rap": 5082297.05,
-   "b_empenhado": 8052896.55,
+   "b_empenhado": 8150039.68,
    "b_a_pagar": 3238.17,
    "suas_plano": 562677.51,
    "pago_emendas_ano": 0.0,
@@ -688,7 +892,7 @@
    "tce_convenios": 10774485.9,
    "tce_convenios_prev": 7431255.17,
    "tce_outras": 716593.64,
-   "pago_estado_sobre_rcl": 0.1809
+   "pago_estado_sobre_rcl": 0.1822
   },
   {
    "ibge": 3201159,
@@ -715,9 +919,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 4124435.36,
+   "b_pago": 8656050.38,
    "b_pago_rap": 539460.0,
-   "b_empenhado": 4128539.31,
+   "b_empenhado": 8660154.33,
    "b_a_pagar": 0.0,
    "suas_plano": 480155.89,
    "pago_emendas_ano": 0.0,
@@ -726,7 +930,7 @@
    "tce_convenios": 4544523.41,
    "tce_convenios_prev": 799500.0,
    "tce_outras": 5899886.76,
-   "pago_estado_sobre_rcl": 0.0895
+   "pago_estado_sobre_rcl": 0.1335
   },
   {
    "ibge": 3201209,
@@ -753,9 +957,9 @@
     "2028": 8872195.02,
     "depois": 0.0
    },
-   "b_pago": 11933725.1,
+   "b_pago": 16306626.59,
    "b_pago_rap": 2812648.77,
-   "b_empenhado": 11993387.26,
+   "b_empenhado": 16366288.75,
    "b_a_pagar": 59662.16,
    "suas_plano": 4997296.94,
    "pago_emendas_ano": 443583.75,
@@ -764,7 +968,7 @@
    "tce_convenios": 25836462.96,
    "tce_convenios_prev": 94152194.25,
    "tce_outras": 7353352.22,
-   "pago_estado_sobre_rcl": 0.0327
+   "pago_estado_sobre_rcl": 0.0372
   },
   {
    "ibge": 3201308,
@@ -867,9 +1071,9 @@
     "2028": 13196689.3,
     "depois": 0.0
    },
-   "b_pago": 75509533.66,
+   "b_pago": 78261439.74,
    "b_pago_rap": 2240000.0,
-   "b_empenhado": 82067475.46,
+   "b_empenhado": 84819381.54,
    "b_a_pagar": 6557941.8,
    "suas_plano": 3902445.98,
    "pago_emendas_ano": 3400000.0,
@@ -878,7 +1082,7 @@
    "tce_convenios": 14666910.32,
    "tce_convenios_prev": 126079225.24,
    "tce_outras": 69833990.88,
-   "pago_estado_sobre_rcl": 0.0922
+   "pago_estado_sobre_rcl": 0.0951
   },
   {
    "ibge": 3201605,
@@ -905,9 +1109,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 6914468.69,
+   "b_pago": 10209831.82,
    "b_pago_rap": 3151022.67,
-   "b_empenhado": 6923178.69,
+   "b_empenhado": 10218541.82,
    "b_a_pagar": 159851.46,
    "suas_plano": 900376.98,
    "pago_emendas_ano": 30000.0,
@@ -916,7 +1120,7 @@
    "tce_convenios": 6911060.63,
    "tce_convenios_prev": 4000500.0,
    "tce_outras": 10635153.49,
-   "pago_estado_sobre_rcl": 0.0558
+   "pago_estado_sobre_rcl": 0.0703
   },
   {
    "ibge": 3201704,
@@ -943,9 +1147,9 @@
     "2028": 1672323.26,
     "depois": 0.0
    },
-   "b_pago": 3431326.33,
+   "b_pago": 6685782.16,
    "b_pago_rap": 1357197.11,
-   "b_empenhado": 3442271.14,
+   "b_empenhado": 6696726.97,
    "b_a_pagar": 0.0,
    "suas_plano": 501577.84,
    "pago_emendas_ano": 457936.95,
@@ -954,7 +1158,7 @@
    "tce_convenios": 1000000.0,
    "tce_convenios_prev": 9999.0,
    "tce_outras": 7365771.42,
-   "pago_estado_sobre_rcl": 0.0658
+   "pago_estado_sobre_rcl": 0.1029
   },
   {
    "ibge": 3201803,
@@ -981,9 +1185,9 @@
     "2028": 3422593.42,
     "depois": 0.0
    },
-   "b_pago": 5044964.46,
+   "b_pago": 7847967.96,
    "b_pago_rap": 900000.0,
-   "b_empenhado": 5046576.58,
+   "b_empenhado": 7849580.08,
    "b_a_pagar": 0.0,
    "suas_plano": 238232.01,
    "pago_emendas_ano": 0.0,
@@ -992,7 +1196,7 @@
    "tce_convenios": 5952361.6,
    "tce_convenios_prev": 3225678.37,
    "tce_outras": 2692373.34,
-   "pago_estado_sobre_rcl": 0.1274
+   "pago_estado_sobre_rcl": 0.1802
   },
   {
    "ibge": 3201902,
@@ -1019,9 +1223,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 7690625.64,
+   "b_pago": 14855735.67,
    "b_pago_rap": 1827711.8,
-   "b_empenhado": 7702048.92,
+   "b_empenhado": 14867158.95,
    "b_a_pagar": 11423.28,
    "suas_plano": 701236.45,
    "pago_emendas_ano": 0.0,
@@ -1030,7 +1234,7 @@
    "tce_convenios": 11447484.92,
    "tce_convenios_prev": 9105000.0,
    "tce_outras": 4432600.92,
-   "pago_estado_sobre_rcl": 0.0361
+   "pago_estado_sobre_rcl": 0.063
   },
   {
    "ibge": 3202009,
@@ -1057,10 +1261,10 @@
     "2028": 8484813.19,
     "depois": 0.0
    },
-   "b_pago": 5979776.18,
+   "b_pago": 7214444.52,
    "b_pago_rap": 1470000.0,
-   "b_empenhado": 5996247.39,
-   "b_a_pagar": 14400.0,
+   "b_empenhado": 7230915.73,
+   "b_a_pagar": 0.0,
    "suas_plano": 487972.59,
    "pago_emendas_ano": 80000.0,
    "constitucionais": 23805461.32,
@@ -1068,7 +1272,7 @@
    "tce_convenios": 4541263.75,
    "tce_convenios_prev": 2913139.97,
    "tce_outras": 5403063.18,
-   "pago_estado_sobre_rcl": 0.1476
+   "pago_estado_sobre_rcl": 0.1653
   },
   {
    "ibge": 3202108,
@@ -1095,9 +1299,9 @@
     "2028": 5856160.2,
     "depois": 0.0
    },
-   "b_pago": 4378429.25,
+   "b_pago": 12359666.81,
    "b_pago_rap": 1587870.0,
-   "b_empenhado": 4385249.16,
+   "b_empenhado": 12366486.72,
    "b_a_pagar": 6819.91,
    "suas_plano": 810028.9,
    "pago_emendas_ano": 0.0,
@@ -1106,7 +1310,7 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 11000.0,
    "tce_outras": 21961602.55,
-   "pago_estado_sobre_rcl": 0.0944
+   "pago_estado_sobre_rcl": 0.1463
   },
   {
    "ibge": 3202207,
@@ -1133,9 +1337,9 @@
     "2028": 14270424.22,
     "depois": 0.0
    },
-   "b_pago": 4437467.79,
+   "b_pago": 6313402.78,
    "b_pago_rap": 62057.85,
-   "b_empenhado": 4443130.64,
+   "b_empenhado": 6319065.63,
    "b_a_pagar": 0.0,
    "suas_plano": 500265.2,
    "pago_emendas_ano": 0.0,
@@ -1144,7 +1348,7 @@
    "tce_convenios": 5616673.87,
    "tce_convenios_prev": 5051470.38,
    "tce_outras": 2649583.86,
-   "pago_estado_sobre_rcl": 0.0599
+   "pago_estado_sobre_rcl": 0.0711
   },
   {
    "ibge": 3202256,
@@ -1171,9 +1375,9 @@
     "2028": 3467939.43,
     "depois": 0.0
    },
-   "b_pago": 4721758.13,
+   "b_pago": 7515136.62,
    "b_pago_rap": 3200000.0,
-   "b_empenhado": 4725207.74,
+   "b_empenhado": 7518586.23,
    "b_a_pagar": 3449.61,
    "suas_plano": 390952.44,
    "pago_emendas_ano": 35000.0,
@@ -1182,7 +1386,7 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 8873146.0,
    "tce_outras": 9352130.98,
-   "pago_estado_sobre_rcl": 0.0877
+   "pago_estado_sobre_rcl": 0.116
   },
   {
    "ibge": 3202405,
@@ -1247,9 +1451,9 @@
     "2028": 4622845.65,
     "depois": 0.0
    },
-   "b_pago": 6011075.88,
+   "b_pago": 10044819.39,
    "b_pago_rap": 2590000.0,
-   "b_empenhado": 6056368.9,
+   "b_empenhado": 10090112.41,
    "b_a_pagar": 45293.02,
    "suas_plano": 1206238.56,
    "pago_emendas_ano": 40000.0,
@@ -1258,7 +1462,7 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 14451516.52,
    "tce_outras": 11922344.55,
-   "pago_estado_sobre_rcl": 0.0827
+   "pago_estado_sobre_rcl": 0.1038
   },
   {
    "ibge": 3202454,
@@ -1285,9 +1489,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 2316454.28,
+   "b_pago": 3456067.06,
    "b_pago_rap": 2240000.0,
-   "b_empenhado": 2324669.4,
+   "b_empenhado": 3464282.18,
    "b_a_pagar": 78632.73,
    "suas_plano": 572572.52,
    "pago_emendas_ano": 75554.11,
@@ -1296,7 +1500,7 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 0.0,
    "tce_outras": 5128695.01,
-   "pago_estado_sobre_rcl": 0.0287
+   "pago_estado_sobre_rcl": 0.0359
   },
   {
    "ibge": 3202504,
@@ -1323,9 +1527,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 5464787.75,
+   "b_pago": 7153695.7,
    "b_pago_rap": 1506112.0,
-   "b_empenhado": 5468476.24,
+   "b_empenhado": 7157384.19,
    "b_a_pagar": 3688.49,
    "suas_plano": 465765.36,
    "pago_emendas_ano": 182056.62,
@@ -1334,7 +1538,7 @@
    "tce_convenios": 1187528.43,
    "tce_convenios_prev": 4585489.77,
    "tce_outras": 6213558.34,
-   "pago_estado_sobre_rcl": 0.0748
+   "pago_estado_sobre_rcl": 0.092
   },
   {
    "ibge": 3202553,
@@ -1361,9 +1565,9 @@
     "2028": 20298202.01,
     "depois": 0.0
    },
-   "b_pago": 8061238.16,
+   "b_pago": 11304503.28,
    "b_pago_rap": 1014569.54,
-   "b_empenhado": 8078638.38,
+   "b_empenhado": 11321903.5,
    "b_a_pagar": 17197.13,
    "suas_plano": 233569.6,
    "pago_emendas_ano": 0.0,
@@ -1372,7 +1576,7 @@
    "tce_convenios": 2405355.1,
    "tce_convenios_prev": 62971.26,
    "tce_outras": 3535636.82,
-   "pago_estado_sobre_rcl": 0.1401
+   "pago_estado_sobre_rcl": 0.1802
   },
   {
    "ibge": 3202603,
@@ -1399,9 +1603,9 @@
     "2028": 2958276.57,
     "depois": 0.0
    },
-   "b_pago": 18381038.06,
+   "b_pago": 20141759.96,
    "b_pago_rap": 2160000.0,
-   "b_empenhado": 20355894.77,
+   "b_empenhado": 22116616.67,
    "b_a_pagar": 1994606.09,
    "suas_plano": 802035.69,
    "pago_emendas_ano": 1750199.4,
@@ -1410,7 +1614,7 @@
    "tce_convenios": 328697.39,
    "tce_convenios_prev": 27190.52,
    "tce_outras": 19846114.81,
-   "pago_estado_sobre_rcl": 0.1761
+   "pago_estado_sobre_rcl": 0.1909
   },
   {
    "ibge": 3202652,
@@ -1437,9 +1641,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 10907548.25,
+   "b_pago": 15002252.39,
    "b_pago_rap": 2504978.85,
-   "b_empenhado": 10911914.29,
+   "b_empenhado": 15006618.43,
    "b_a_pagar": 0.0,
    "suas_plano": 487119.56,
    "pago_emendas_ano": 119099.98,
@@ -1448,7 +1652,7 @@
    "tce_convenios": 4023418.59,
    "tce_convenios_prev": 4943414.53,
    "tce_outras": 11693061.01,
-   "pago_estado_sobre_rcl": 0.1308
+   "pago_estado_sobre_rcl": 0.1703
   },
   {
    "ibge": 3202702,
@@ -1475,9 +1679,9 @@
     "2028": 16400522.79,
     "depois": 0.0
    },
-   "b_pago": 2109842.42,
+   "b_pago": 5300551.5,
    "b_pago_rap": 2782559.6,
-   "b_empenhado": 2114073.65,
+   "b_empenhado": 5304782.73,
    "b_a_pagar": 8335.18,
    "suas_plano": 270177.6,
    "pago_emendas_ano": 0.0,
@@ -1486,7 +1690,7 @@
    "tce_convenios": 3030000.0,
    "tce_convenios_prev": 109700.0,
    "tce_outras": 7145860.68,
-   "pago_estado_sobre_rcl": 0.0783
+   "pago_estado_sobre_rcl": 0.1093
   },
   {
    "ibge": 3202801,
@@ -1513,9 +1717,9 @@
     "2028": 17514891.13,
     "depois": 0.0
    },
-   "b_pago": 2804083.48,
+   "b_pago": 4245116.54,
    "b_pago_rap": 2266395.0,
-   "b_empenhado": 2817128.16,
+   "b_empenhado": 4258161.22,
    "b_a_pagar": 0.0,
    "suas_plano": 663787.0,
    "pago_emendas_ano": 80000.0,
@@ -1524,7 +1728,7 @@
    "tce_convenios": 14993254.12,
    "tce_convenios_prev": 12742018.55,
    "tce_outras": 7247324.92,
-   "pago_estado_sobre_rcl": 0.0376
+   "pago_estado_sobre_rcl": 0.0398
   },
   {
    "ibge": 3202900,
@@ -1551,9 +1755,9 @@
     "2028": 1682969.6,
     "depois": 0.0
    },
-   "b_pago": 4293708.41,
+   "b_pago": 6628905.15,
    "b_pago_rap": 3453621.0,
-   "b_empenhado": 4856795.97,
+   "b_empenhado": 7191992.71,
    "b_a_pagar": 6938.11,
    "suas_plano": 478772.39,
    "pago_emendas_ano": 0.0,
@@ -1562,7 +1766,7 @@
    "tce_convenios": 1181256.09,
    "tce_convenios_prev": 3242682.09,
    "tce_outras": 10080009.56,
-   "pago_estado_sobre_rcl": 0.1073
+   "pago_estado_sobre_rcl": 0.135
   },
   {
    "ibge": 3203007,
@@ -1589,9 +1793,9 @@
     "2028": 8920053.49,
     "depois": 0.0
    },
-   "b_pago": 10329326.78,
+   "b_pago": 22597772.32,
    "b_pago_rap": 1880704.37,
-   "b_empenhado": 10338485.35,
+   "b_empenhado": 22606930.89,
    "b_a_pagar": 12903.38,
    "suas_plano": 885761.05,
    "pago_emendas_ano": 0.0,
@@ -1600,7 +1804,7 @@
    "tce_convenios": 2438196.95,
    "tce_convenios_prev": 4014000.0,
    "tce_outras": 22981121.22,
-   "pago_estado_sobre_rcl": 0.084
+   "pago_estado_sobre_rcl": 0.1619
   },
   {
    "ibge": 3203056,
@@ -1627,9 +1831,9 @@
     "2028": 1447964.0,
     "depois": 0.0
    },
-   "b_pago": 4953990.62,
+   "b_pago": 7409399.25,
    "b_pago_rap": 1379193.0,
-   "b_empenhado": 4977786.21,
+   "b_empenhado": 7433194.84,
    "b_a_pagar": 16648.41,
    "suas_plano": 960462.27,
    "pago_emendas_ano": 0.0,
@@ -1638,7 +1842,7 @@
    "tce_convenios": 4709970.66,
    "tce_convenios_prev": 1573207.4,
    "tce_outras": 11476838.46,
-   "pago_estado_sobre_rcl": 0.0502
+   "pago_estado_sobre_rcl": 0.0592
   },
   {
    "ibge": 3203106,
@@ -1665,9 +1869,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 27621516.7,
+   "b_pago": 29410338.81,
    "b_pago_rap": 4184198.09,
-   "b_empenhado": 27625150.42,
+   "b_empenhado": 29413972.53,
    "b_a_pagar": 0.0,
    "suas_plano": 704361.03,
    "pago_emendas_ano": 347361.03,
@@ -1676,7 +1880,7 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 0.0,
    "tce_outras": 28692527.75,
-   "pago_estado_sobre_rcl": 0.3159
+   "pago_estado_sobre_rcl": 0.3336
   },
   {
    "ibge": 3203130,
@@ -1703,9 +1907,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 5411627.16,
+   "b_pago": 6296753.85,
    "b_pago_rap": 144411.43,
-   "b_empenhado": 5415956.48,
+   "b_empenhado": 6301083.17,
    "b_a_pagar": 4329.32,
    "suas_plano": 372918.62,
    "pago_emendas_ano": 69946.74,
@@ -1714,7 +1918,7 @@
    "tce_convenios": 2872611.55,
    "tce_convenios_prev": 16322829.56,
    "tce_outras": 6612353.18,
-   "pago_estado_sobre_rcl": 0.1086
+   "pago_estado_sobre_rcl": 0.1155
   },
   {
    "ibge": 3203163,
@@ -1741,9 +1945,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 3012835.26,
+   "b_pago": 5276544.38,
    "b_pago_rap": 660000.0,
-   "b_empenhado": 3016316.54,
+   "b_empenhado": 5280025.66,
    "b_a_pagar": 17463.94,
    "suas_plano": 505274.24,
    "pago_emendas_ano": 314790.88,
@@ -1752,7 +1956,7 @@
    "tce_convenios": 1560714.58,
    "tce_convenios_prev": 1560714.58,
    "tce_outras": 4363140.41,
-   "pago_estado_sobre_rcl": 0.0581
+   "pago_estado_sobre_rcl": 0.0833
   },
   {
    "ibge": 3203205,
@@ -1779,9 +1983,9 @@
     "2028": 52188711.71,
     "depois": 27003040.35
    },
-   "b_pago": 15051124.12,
+   "b_pago": 30737474.52,
    "b_pago_rap": 4353403.21,
-   "b_empenhado": 15149649.35,
+   "b_empenhado": 30835999.75,
    "b_a_pagar": 15000.0,
    "suas_plano": 4118190.58,
    "pago_emendas_ano": 1540000.0,
@@ -1790,7 +1994,7 @@
    "tce_convenios": 46507053.31,
    "tce_convenios_prev": 53291168.0,
    "tce_outras": 28622288.92,
-   "pago_estado_sobre_rcl": 0.062
+   "pago_estado_sobre_rcl": 0.0735
   },
   {
    "ibge": 3203304,
@@ -1817,9 +2021,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 3491636.11,
+   "b_pago": 6096355.75,
    "b_pago_rap": 550361.34,
-   "b_empenhado": 3495598.96,
+   "b_empenhado": 6100318.6,
    "b_a_pagar": 7366.26,
    "suas_plano": 717286.98,
    "pago_emendas_ano": 200000.0,
@@ -1828,7 +2032,7 @@
    "tce_convenios": 89468.42,
    "tce_convenios_prev": 627000.0,
    "tce_outras": 6103125.41,
-   "pago_estado_sobre_rcl": 0.0454
+   "pago_estado_sobre_rcl": 0.0746
   },
   {
    "ibge": 3203320,
@@ -1855,9 +2059,9 @@
     "2028": 9071358.46,
     "depois": 0.0
    },
-   "b_pago": 3099255.42,
+   "b_pago": 3563572.68,
    "b_pago_rap": 2056345.12,
-   "b_empenhado": 3112918.65,
+   "b_empenhado": 3577235.91,
    "b_a_pagar": 0.0,
    "suas_plano": 833960.9,
    "pago_emendas_ano": 500000.0,
@@ -1866,7 +2070,7 @@
    "tce_convenios": 4043810.46,
    "tce_convenios_prev": 1613452.13,
    "tce_outras": 5628421.79,
-   "pago_estado_sobre_rcl": 0.0159
+   "pago_estado_sobre_rcl": 0.0167
   },
   {
    "ibge": 3203346,
@@ -1893,18 +2097,18 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 1967788.35,
+   "b_pago": 5870847.61,
    "b_pago_rap": 464765.92,
-   "b_empenhado": 1973426.86,
+   "b_empenhado": 5876486.12,
    "b_a_pagar": 5638.51,
    "suas_plano": 746861.39,
-   "pago_emendas_ano": 0.0,
+   "pago_emendas_ano": 1250212.43,
    "constitucionais": 34697600.33,
    "dotacao_nao_empenhada": 130000.0,
    "tce_convenios": 0.0,
    "tce_convenios_prev": 2376000.0,
    "tce_outras": 5765200.19,
-   "pago_estado_sobre_rcl": 0.0176
+   "pago_estado_sobre_rcl": 0.0453
   },
   {
    "ibge": 3203353,
@@ -1931,9 +2135,9 @@
     "2028": 13695187.4,
     "depois": 0.0
    },
-   "b_pago": 8555698.08,
+   "b_pago": 10102513.03,
    "b_pago_rap": 1094807.53,
-   "b_empenhado": 8559613.07,
+   "b_empenhado": 10106428.02,
    "b_a_pagar": 0.0,
    "suas_plano": 284478.34,
    "pago_emendas_ano": 362149.18,
@@ -1942,7 +2146,7 @@
    "tce_convenios": 6839391.55,
    "tce_convenios_prev": 32841000.0,
    "tce_outras": 18161430.05,
-   "pago_estado_sobre_rcl": 0.2443
+   "pago_estado_sobre_rcl": 0.2597
   },
   {
    "ibge": 3203403,
@@ -1969,9 +2173,9 @@
     "2028": 10101544.76,
     "depois": 0.0
    },
-   "b_pago": 7794486.92,
+   "b_pago": 12099835.13,
    "b_pago_rap": 215794.74,
-   "b_empenhado": 8149373.63,
+   "b_empenhado": 12454721.84,
    "b_a_pagar": 351447.51,
    "suas_plano": 3158905.0,
    "pago_emendas_ano": 499800.0,
@@ -1980,7 +2184,7 @@
    "tce_convenios": 2502000.0,
    "tce_convenios_prev": 50100.0,
    "tce_outras": 21505722.32,
-   "pago_estado_sobre_rcl": 0.1106
+   "pago_estado_sobre_rcl": 0.137
   },
   {
    "ibge": 3203502,
@@ -2007,9 +2211,9 @@
     "2028": 6009770.28,
     "depois": 0.0
    },
-   "b_pago": 5417409.27,
+   "b_pago": 9027820.76,
    "b_pago_rap": 0.0,
-   "b_empenhado": 5537751.33,
+   "b_empenhado": 9148162.82,
    "b_a_pagar": 277444.68,
    "suas_plano": 792027.61,
    "pago_emendas_ano": 0.0,
@@ -2018,7 +2222,7 @@
    "tce_convenios": 1693303.78,
    "tce_convenios_prev": 14943745.79,
    "tce_outras": 9658379.74,
-   "pago_estado_sobre_rcl": 0.0467
+   "pago_estado_sobre_rcl": 0.0714
   },
   {
    "ibge": 3203601,
@@ -2045,9 +2249,9 @@
     "2028": 6905603.06,
     "depois": 0.0
    },
-   "b_pago": 6574444.85,
+   "b_pago": 7610096.26,
    "b_pago_rap": 0.0,
-   "b_empenhado": 6576147.53,
+   "b_empenhado": 7611798.94,
    "b_a_pagar": 1702.68,
    "suas_plano": 252631.32,
    "pago_emendas_ano": 0.0,
@@ -2056,7 +2260,7 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 0.0,
    "tce_outras": 11183706.89,
-   "pago_estado_sobre_rcl": 0.165
+   "pago_estado_sobre_rcl": 0.1818
   },
   {
    "ibge": 3203700,
@@ -2083,9 +2287,9 @@
     "2028": 3675252.94,
     "depois": 0.0
    },
-   "b_pago": 7736597.66,
+   "b_pago": 12387672.7,
    "b_pago_rap": 1764950.0,
-   "b_empenhado": 7933210.99,
+   "b_empenhado": 12584286.03,
    "b_a_pagar": 30808.36,
    "suas_plano": 571894.66,
    "pago_emendas_ano": 3445986.98,
@@ -2094,7 +2298,7 @@
    "tce_convenios": 1060794.73,
    "tce_convenios_prev": 125605.9,
    "tce_outras": 16507867.3,
-   "pago_estado_sobre_rcl": 0.1127
+   "pago_estado_sobre_rcl": 0.1467
   },
   {
    "ibge": 3203809,
@@ -2121,9 +2325,9 @@
     "2028": 1000000.0,
     "depois": 0.0
    },
-   "b_pago": 8204035.46,
+   "b_pago": 11063028.63,
    "b_pago_rap": 3026990.98,
-   "b_empenhado": 8208311.25,
+   "b_empenhado": 11067304.42,
    "b_a_pagar": 0.0,
    "suas_plano": 741276.36,
    "pago_emendas_ano": 0.0,
@@ -2132,7 +2336,7 @@
    "tce_convenios": 150570.35,
    "tce_convenios_prev": 600000.0,
    "tce_outras": 13416817.28,
-   "pago_estado_sobre_rcl": 0.1222
+   "pago_estado_sobre_rcl": 0.1528
   },
   {
    "ibge": 3203908,
@@ -2159,9 +2363,9 @@
     "2028": 0.0,
     "depois": 14891848.45
    },
-   "b_pago": 18760700.61,
+   "b_pago": 25515048.37,
    "b_pago_rap": 8252377.5,
-   "b_empenhado": 20328545.4,
+   "b_empenhado": 27082893.16,
    "b_a_pagar": 1554247.36,
    "suas_plano": 912699.1,
    "pago_emendas_ano": 5449140.8,
@@ -2170,7 +2374,7 @@
    "tce_convenios": 1676171.49,
    "tce_convenios_prev": 24943357.7,
    "tce_outras": 39208657.78,
-   "pago_estado_sobre_rcl": 0.0988
+   "pago_estado_sobre_rcl": 0.1169
   },
   {
    "ibge": 3204005,
@@ -2197,9 +2401,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 16752762.89,
+   "b_pago": 20078430.02,
    "b_pago_rap": 1263768.0,
-   "b_empenhado": 17794549.39,
+   "b_empenhado": 21120216.52,
    "b_a_pagar": 1051327.11,
    "suas_plano": 495573.97,
    "pago_emendas_ano": 451003.95,
@@ -2208,7 +2412,7 @@
    "tce_convenios": 926581.23,
    "tce_convenios_prev": 499361.79,
    "tce_outras": 17957654.36,
-   "pago_estado_sobre_rcl": 0.1337
+   "pago_estado_sobre_rcl": 0.1575
   },
   {
    "ibge": 3204054,
@@ -2235,9 +2439,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 3699464.57,
+   "b_pago": 6208051.74,
    "b_pago_rap": 6633046.98,
-   "b_empenhado": 3706097.38,
+   "b_empenhado": 6214684.55,
    "b_a_pagar": 10547.8,
    "suas_plano": 1107087.29,
    "pago_emendas_ano": 0.0,
@@ -2246,7 +2450,7 @@
    "tce_convenios": 11800631.32,
    "tce_convenios_prev": 10390431.87,
    "tce_outras": 9825878.82,
-   "pago_estado_sobre_rcl": 0.1329
+   "pago_estado_sobre_rcl": 0.1499
   },
   {
    "ibge": 3204104,
@@ -2273,10 +2477,10 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 13085892.55,
+   "b_pago": 16092056.94,
    "b_pago_rap": 550000.0,
-   "b_empenhado": 13093360.71,
-   "b_a_pagar": 0.0,
+   "b_empenhado": 16099525.1,
+   "b_a_pagar": 14400.0,
    "suas_plano": 848040.05,
    "pago_emendas_ano": 94117.98,
    "constitucionais": 43442308.44,
@@ -2284,7 +2488,7 @@
    "tce_convenios": 100000.0,
    "tce_convenios_prev": 4765687.73,
    "tce_outras": 15029146.73,
-   "pago_estado_sobre_rcl": 0.0767
+   "pago_estado_sobre_rcl": 0.0934
   },
   {
    "ibge": 3204203,
@@ -2311,9 +2515,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 3214124.1,
+   "b_pago": 3714288.19,
    "b_pago_rap": 3145594.8,
-   "b_empenhado": 3221248.38,
+   "b_empenhado": 3721412.47,
    "b_a_pagar": 27795.96,
    "suas_plano": 803534.76,
    "pago_emendas_ano": 49694.45,
@@ -2322,7 +2526,7 @@
    "tce_convenios": 49694.45,
    "tce_convenios_prev": 1213000.0,
    "tce_outras": 6652142.77,
-   "pago_estado_sobre_rcl": 0.0325
+   "pago_estado_sobre_rcl": 0.0351
   },
   {
    "ibge": 3204252,
@@ -2349,9 +2553,9 @@
     "2028": 10076720.56,
     "depois": 0.0
    },
-   "b_pago": 9611054.95,
+   "b_pago": 11240193.89,
    "b_pago_rap": 2021110.4,
-   "b_empenhado": 9613069.33,
+   "b_empenhado": 11242208.27,
    "b_a_pagar": 12305.87,
    "suas_plano": 470833.0,
    "pago_emendas_ano": 69689.64,
@@ -2360,7 +2564,7 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 0.0,
    "tce_outras": 19494347.13,
-   "pago_estado_sobre_rcl": 0.3059
+   "pago_estado_sobre_rcl": 0.332
   },
   {
    "ibge": 3204302,
@@ -2387,9 +2591,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 1435553.43,
+   "b_pago": 3675720.14,
    "b_pago_rap": 0.0,
-   "b_empenhado": 1439959.69,
+   "b_empenhado": 3680126.4,
    "b_a_pagar": 4406.26,
    "suas_plano": 737084.02,
    "pago_emendas_ano": 0.0,
@@ -2398,7 +2602,7 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 0.0,
    "tce_outras": 3181950.95,
-   "pago_estado_sobre_rcl": 0.0031
+   "pago_estado_sobre_rcl": 0.008
   },
   {
    "ibge": 3204351,
@@ -2425,9 +2629,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 3801009.71,
+   "b_pago": 6738774.36,
    "b_pago_rap": 1738935.0,
-   "b_empenhado": 3807095.24,
+   "b_empenhado": 6744859.89,
    "b_a_pagar": 0.0,
    "suas_plano": 485356.54,
    "pago_emendas_ano": 0.0,
@@ -2436,7 +2640,7 @@
    "tce_convenios": 115050.0,
    "tce_convenios_prev": 16477000.0,
    "tce_outras": 8477043.96,
-   "pago_estado_sobre_rcl": 0.0335
+   "pago_estado_sobre_rcl": 0.0509
   },
   {
    "ibge": 3204401,
@@ -2463,9 +2667,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 3580176.32,
+   "b_pago": 6480364.81,
    "b_pago_rap": 1108027.15,
-   "b_empenhado": 3605229.54,
+   "b_empenhado": 6505418.03,
    "b_a_pagar": 21600.0,
    "suas_plano": 480116.53,
    "pago_emendas_ano": 47690.3,
@@ -2474,7 +2678,7 @@
    "tce_convenios": 5608802.49,
    "tce_convenios_prev": 3129433.19,
    "tce_outras": 1091878.51,
-   "pago_estado_sobre_rcl": 0.069
+   "pago_estado_sobre_rcl": 0.1019
   },
   {
    "ibge": 3204500,
@@ -2501,9 +2705,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 2480856.91,
+   "b_pago": 5208808.2,
    "b_pago_rap": 3433684.63,
-   "b_empenhado": 2484992.42,
+   "b_empenhado": 5212943.71,
    "b_a_pagar": 40118.86,
    "suas_plano": 251693.56,
    "pago_emendas_ano": 257666.67,
@@ -2512,7 +2716,7 @@
    "tce_convenios": 424801.97,
    "tce_convenios_prev": 629783.87,
    "tce_outras": 8966312.75,
-   "pago_estado_sobre_rcl": 0.0652
+   "pago_estado_sobre_rcl": 0.0923
   },
   {
    "ibge": 3204559,
@@ -2539,9 +2743,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 7866837.21,
+   "b_pago": 14984057.21,
    "b_pago_rap": 3675052.0,
-   "b_empenhado": 8328187.78,
+   "b_empenhado": 15445407.78,
    "b_a_pagar": 462569.11,
    "suas_plano": 810974.06,
    "pago_emendas_ano": 120000.0,
@@ -2550,7 +2754,7 @@
    "tce_convenios": 1904686.55,
    "tce_convenios_prev": 2177127.76,
    "tce_outras": 17725463.33,
-   "pago_estado_sobre_rcl": 0.045
+   "pago_estado_sobre_rcl": 0.067
   },
   {
    "ibge": 3204609,
@@ -2577,9 +2781,9 @@
     "2028": 4779234.98,
     "depois": 0.0
    },
-   "b_pago": 12828104.95,
+   "b_pago": 15612623.06,
    "b_pago_rap": 1904507.04,
-   "b_empenhado": 14636038.24,
+   "b_empenhado": 17420556.35,
    "b_a_pagar": 1800774.66,
    "suas_plano": 566628.42,
    "pago_emendas_ano": 0.0,
@@ -2588,7 +2792,7 @@
    "tce_convenios": 531026.11,
    "tce_convenios_prev": 1522.5,
    "tce_outras": 16274352.17,
-   "pago_estado_sobre_rcl": 0.0853
+   "pago_estado_sobre_rcl": 0.1008
   },
   {
    "ibge": 3205002,
@@ -2653,9 +2857,9 @@
     "2028": 6205079.67,
     "depois": 0.0
    },
-   "b_pago": 11654668.56,
+   "b_pago": 14322309.84,
    "b_pago_rap": 2751104.0,
-   "b_empenhado": 11963255.34,
+   "b_empenhado": 14630896.62,
    "b_a_pagar": 300027.16,
    "suas_plano": 708489.37,
    "pago_emendas_ano": 363888.0,
@@ -2664,7 +2868,7 @@
    "tce_convenios": 709453.3,
    "tce_convenios_prev": 80000.0,
    "tce_outras": 15847763.46,
-   "pago_estado_sobre_rcl": 0.0638
+   "pago_estado_sobre_rcl": 0.075
   },
   {
    "ibge": 3204658,
@@ -2691,9 +2895,9 @@
     "2028": 2539214.31,
     "depois": 0.0
    },
-   "b_pago": 10262674.62,
+   "b_pago": 11128373.14,
    "b_pago_rap": 1440000.0,
-   "b_empenhado": 10265384.49,
+   "b_empenhado": 11131083.01,
    "b_a_pagar": 6122.87,
    "suas_plano": 500314.63,
    "pago_emendas_ano": 1620000.0,
@@ -2702,7 +2906,7 @@
    "tce_convenios": 8985578.74,
    "tce_convenios_prev": 9620687.44,
    "tce_outras": 10845663.27,
-   "pago_estado_sobre_rcl": 0.2519
+   "pago_estado_sobre_rcl": 0.2625
   },
   {
    "ibge": 3204708,
@@ -2729,9 +2933,9 @@
     "2028": 6798294.53,
     "depois": 2099163.2
    },
-   "b_pago": 9756869.31,
+   "b_pago": 13074008.68,
    "b_pago_rap": 5972717.34,
-   "b_empenhado": 9927160.8,
+   "b_empenhado": 13244300.17,
    "b_a_pagar": 188800.0,
    "suas_plano": 865919.83,
    "pago_emendas_ano": 0.0,
@@ -2740,7 +2944,7 @@
    "tce_convenios": 4455921.59,
    "tce_convenios_prev": 12803034.75,
    "tce_outras": 18806434.58,
-   "pago_estado_sobre_rcl": 0.1157
+   "pago_estado_sobre_rcl": 0.1346
   },
   {
    "ibge": 3204807,
@@ -2767,9 +2971,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 2810457.09,
+   "b_pago": 3466397.36,
    "b_pago_rap": 2805783.53,
-   "b_empenhado": 2813878.44,
+   "b_empenhado": 3469818.71,
    "b_a_pagar": 15213.36,
    "suas_plano": 712821.91,
    "pago_emendas_ano": 0.0,
@@ -2778,7 +2982,7 @@
    "tce_convenios": 0.0,
    "tce_convenios_prev": 20499.0,
    "tce_outras": 16118400.33,
-   "pago_estado_sobre_rcl": 0.1334
+   "pago_estado_sobre_rcl": 0.1395
   },
   {
    "ibge": 3204906,
@@ -2805,9 +3009,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 8817284.13,
+   "b_pago": 9241389.19,
    "b_pago_rap": 8385864.32,
-   "b_empenhado": 8915002.99,
+   "b_empenhado": 9339108.05,
    "b_a_pagar": 57600.0,
    "suas_plano": 2193528.6,
    "pago_emendas_ano": 36487.23,
@@ -2816,7 +3020,7 @@
    "tce_convenios": 10262565.9,
    "tce_convenios_prev": 6423000.0,
    "tce_outras": 26989561.93,
-   "pago_estado_sobre_rcl": 0.0395
+   "pago_estado_sobre_rcl": 0.0401
   },
   {
    "ibge": 3204955,
@@ -2843,9 +3047,9 @@
     "2028": 4461132.13,
     "depois": 0.0
    },
-   "b_pago": 9934437.98,
+   "b_pago": 12486253.14,
    "b_pago_rap": 1650000.0,
-   "b_empenhado": 10813373.21,
+   "b_empenhado": 13365188.37,
    "b_a_pagar": 903882.19,
    "suas_plano": 470622.57,
    "pago_emendas_ano": 0.0,
@@ -2854,7 +3058,7 @@
    "tce_convenios": 9537124.35,
    "tce_convenios_prev": 7870164.86,
    "tce_outras": 13325751.07,
-   "pago_estado_sobre_rcl": 0.2303
+   "pago_estado_sobre_rcl": 0.2581
   },
   {
    "ibge": 3205036,
@@ -2881,9 +3085,9 @@
     "2028": 0.0,
     "depois": 0.0
    },
-   "b_pago": 5792702.82,
+   "b_pago": 9573587.23,
    "b_pago_rap": 3000000.0,
-   "b_empenhado": 5798825.69,
+   "b_empenhado": 9579710.1,
    "b_a_pagar": 2709.87,
    "suas_plano": 523618.04,
    "pago_emendas_ano": 0.0,
@@ -2892,7 +3096,7 @@
    "tce_convenios": 100000.0,
    "tce_convenios_prev": 11000.0,
    "tce_outras": 13716081.15,
-   "pago_estado_sobre_rcl": 0.0656
+   "pago_estado_sobre_rcl": 0.0935
   },
   {
    "ibge": 3205069,
@@ -2919,9 +3123,9 @@
     "2028": 4000000.0,
     "depois": 0.0
    },
-   "b_pago": 4434965.63,
+   "b_pago": 8723161.12,
    "b_pago_rap": 930000.0,
-   "b_empenhado": 4452537.04,
+   "b_empenhado": 8740732.53,
    "b_a_pagar": 17571.41,
    "suas_plano": 695920.29,
    "pago_emendas_ano": 0.0,
@@ -2930,7 +3134,7 @@
    "tce_convenios": 7355152.12,
    "tce_convenios_prev": 5614000.0,
    "tce_outras": 2245804.79,
-   "pago_estado_sobre_rcl": 0.0508
+   "pago_estado_sobre_rcl": 0.0753
   },
   {
    "ibge": 3205101,
@@ -2995,9 +3199,9 @@
     "2028": 464928.37,
     "depois": 0.0
    },
-   "b_pago": 2980270.85,
+   "b_pago": 4479612.64,
    "b_pago_rap": 803424.77,
-   "b_empenhado": 2983067.98,
+   "b_empenhado": 4482409.77,
    "b_a_pagar": 8559.62,
    "suas_plano": 479124.8,
    "pago_emendas_ano": 73321.17,
@@ -3006,7 +3210,7 @@
    "tce_convenios": 73321.17,
    "tce_convenios_prev": 4225455.46,
    "tce_outras": 5298994.56,
-   "pago_estado_sobre_rcl": 0.0478
+   "pago_estado_sobre_rcl": 0.0664
   },
   {
    "ibge": 3205176,
@@ -3033,9 +3237,9 @@
     "2028": 1263489.01,
     "depois": 0.0
    },
-   "b_pago": 5118049.55,
-   "b_pago_rap": 2303400.0,
-   "b_empenhado": 5122340.29,
+   "b_pago": 8231956.6,
+   "b_pago_rap": 3903400.0,
+   "b_empenhado": 8236247.34,
    "b_a_pagar": 5902.86,
    "suas_plano": 490490.86,
    "pago_emendas_ano": 0.0,
@@ -3044,7 +3248,7 @@
    "tce_convenios": 20285002.21,
    "tce_convenios_prev": 71680824.17,
    "tce_outras": 533398.83,
-   "pago_estado_sobre_rcl": 0.1089
+   "pago_estado_sobre_rcl": 0.1443
   },
   {
    "ibge": 3205200,
@@ -3147,9 +3351,9 @@
     "2028": 11398797.62,
     "depois": 0.0
    },
-   "b_pago": 2855055.54,
+   "b_pago": 7342262.07,
    "b_pago_rap": 782057.98,
-   "b_empenhado": 2858833.66,
+   "b_empenhado": 7346040.19,
    "b_a_pagar": 0.0,
    "suas_plano": 495495.89,
    "pago_emendas_ano": 319579.22,
@@ -3158,7 +3362,7 @@
    "tce_convenios": 3237546.61,
    "tce_convenios_prev": 4694552.12,
    "tce_outras": 7015284.47,
-   "pago_estado_sobre_rcl": 0.0824
+   "pago_estado_sobre_rcl": 0.1362
   },
   {
    "ibge": 3200136,
@@ -3185,9 +3389,9 @@
     "2028": 8240904.71,
     "depois": 0.0
    },
-   "b_pago": 26978296.67,
+   "b_pago": 30695349.9,
    "b_pago_rap": 2611132.0,
-   "b_empenhado": 26995742.27,
+   "b_empenhado": 30712795.5,
    "b_a_pagar": 14400.0,
    "suas_plano": 474052.96,
    "pago_emendas_ano": 521828.0,
@@ -3196,7 +3400,7 @@
    "tce_convenios": 3504690.38,
    "tce_convenios_prev": 2996935.55,
    "tce_outras": 32295736.52,
-   "pago_estado_sobre_rcl": 0.3635
+   "pago_estado_sobre_rcl": 0.4041
   }
  ]
 }

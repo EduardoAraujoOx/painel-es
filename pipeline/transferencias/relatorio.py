@@ -467,9 +467,9 @@ def pagina_escopo(est):
         if l["cobertura"] == "Dentro":
             dest.append(i)
     rod = ["", "Total das modalidades", "", "", "", brl(tot["loa_inicial"]), brl(tot["loa_atualizada"]), brl(tot["empenhado"]), brl(tot["pago"]), brl(tot["ploa"])]
-    h.append(tabela(["Cód.", "Modalidade", "O que é", "Neste levantamento", "Onde entra ou por que fica fora", f"LOA {ano} inicial (R$)", f"LOA {ano} atualizada (R$)",
+    h.append(tabela(["Cód.", "Modalidade", "O que é", "Escopo", "Onde entra ou por que fica fora", f"LOA {ano} inicial (R$)", f"LOA {ano} atualizada (R$)",
                      f"Empenhado {ano} (R$)", f"Pago {ano} (R$)", f"PLOA {prox} (R$)"], linhas,
-                    [9 * mm, 42 * mm, 52 * mm, 15 * mm, 33 * mm, 23 * mm, 23 * mm, 23 * mm, 23 * mm, 24 * mm], direita=(5, 6, 7, 8, 9), rodape=rod, destaque=dest))
+                    [9 * mm, 40 * mm, 58 * mm, 13 * mm, 41 * mm, 21 * mm, 21 * mm, 21 * mm, 21 * mm, 21 * mm], direita=(5, 6, 7, 8, 9), rodape=rod, destaque=dest))
     h.append(Paragraph(f"Pago inclui restos a pagar de exercícios anteriores pagos em {ano}. Valores da dotação e da execução: orçamento da despesa {ano} (SIGEFES); PLOA: PL 525/2026, detalhamento por elemento (dados de 25/09/2026).", ST["nota"]))
     h.append(Spacer(1, 2 * mm))
     sub = [l for l in es["linhas"] if l["codigo"] in ("40", "41", "42")]
