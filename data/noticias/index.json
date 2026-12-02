@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-02",
- "gerado_em": "2026-12-02T09:17:15Z",
+ "gerado_em": "2026-12-02T10:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -41,17 +41,17 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 7,
+   "lidos": 8,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 2,
-   "possiveis": 3
+   "lidos": 15,
+   "aceitos": 1,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 28,
+   "lidos": 27,
    "aceitos": 7,
    "possiveis": 2
   },
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 80,
-   "aceitos": 4,
+   "lidos": 85,
+   "aceitos": 3,
    "possiveis": 13
   },
   {
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 18,
-   "aceitos": 2,
-   "possiveis": 2
+   "lidos": 12,
+   "aceitos": 1,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 2,
+   "lidos": 1,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,31 +137,31 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 56,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 28,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 26,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 100,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 7,
+   "lidos": 11,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 11,
+   "lidos": 12,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -218,8 +218,8 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
-   "possiveis": 1
+   "aceitos": 0,
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -278,20 +278,20 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 328,
-  "possivel": 50,
-  "generico_sem_ancora": 5,
+  "sem_contexto": 332,
+  "possivel": 49,
+  "generico_sem_ancora": 6,
   "oficial_sem_tema": 2,
   "veiculo_excluido": 50,
-  "excluir": 36,
-  "sem_contexto_com_tema": 13,
-  "outro_estado": 29,
+  "excluir": 33,
+  "sem_contexto_com_tema": 14,
+  "outro_estado": 28,
   "exterior_sem_ancora": 2,
+  "veiculo_outra_praca": 12,
   "caixa_alta": 2,
-  "sigla_sem_ancora": 5,
-  "veiculo_outra_praca": 5
+  "sigla_sem_ancora": 5
  },
  "itens": [
   {
@@ -319,6 +319,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "ee01dedf79d6",
+   "titulo": "Sejus implanta Sistema de Procedimentos Policiais Eletrônicos na Polícia Penal do Piauí",
+   "veiculo": "Portal Chapada Grande",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGcwMlVwNHlCbUU2VzAzUFcwY1RrOWIyc25PYjZlT0wzcV8zYk9hcGZLM3M3czZxRjgybk9oQTlaQ2w5ekI4WGRpSU1pejVpQ1Bucjl2LWdmQjJaZGlnWHBaNXktZExXU0Q3OTBfTlJERUlzVkQ0Wk5kQ0NuNDNQVXFzMVhCQktkREtaa01xYjhCd2JmQjJxX0JDcVNJeUtXem8wMVRoTFNQSEZjYVlncE9nYURnVndkaTBYTDJ0U2tNSXVJTW9iZTlCdHY?oc=5",
+   "data": "2026-12-02T04:02:08Z",
+   "coletado_em": "2026-12-02T10:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "91bf40e1a0ef",
