@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-02",
- "gerado_em": "2026-12-02T21:17:15Z",
+ "gerado_em": "2026-12-02T22:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 21,
-   "aceitos": 15,
+   "lidos": 22,
+   "aceitos": 16,
    "possiveis": 1
   },
   {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 54,
-   "aceitos": 25,
+   "aceitos": 24,
    "possiveis": 11
   },
   {
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 17,
+   "lidos": 20,
    "aceitos": 2,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -73,15 +73,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 5,
-   "possiveis": 1
+   "lidos": 10,
+   "aceitos": 6,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 11,
+   "lidos": 14,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 42,
+   "lidos": 41,
    "aceitos": 9,
    "possiveis": 1
   },
@@ -98,7 +98,7 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 7,
    "possiveis": 7
   },
   {
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 2,
+   "lidos": 15,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 14,
+   "lidos": 13,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
-   "aceitos": 5,
-   "possiveis": 5
+   "lidos": 29,
+   "aceitos": 4,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
-   "possiveis": 3
+   "aceitos": 8,
+   "possiveis": 4
   },
   {
    "fonte": "Folha Vitória",
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 2
   },
   {
@@ -234,8 +234,8 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 7,
-   "possiveis": 1
+   "aceitos": 6,
+   "possiveis": 0
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -278,22 +278,65 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 8,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 377,
+  "sem_contexto": 368,
   "generico_sem_ancora": 11,
   "possivel": 32,
   "oficial_sem_tema": 3,
-  "excluir": 36,
+  "excluir": 35,
   "sem_contexto_com_tema": 15,
+  "veiculo_excluido": 55,
   "caixa_alta": 1,
-  "outro_estado": 24,
-  "exterior_sem_ancora": 3,
-  "veiculo_excluido": 68,
-  "veiculo_outra_praca": 18,
-  "sigla_sem_ancora": 7
+  "outro_estado": 21,
+  "exterior_sem_ancora": 2,
+  "veiculo_outra_praca": 19,
+  "sigla_sem_ancora": 5
  },
  "itens": [
+  {
+   "id": "3e103afcebe5",
+   "titulo": "MPES enfim revela o possível impacto da criação de cargos comissionados",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/vitor-vogas/mpes-enfim-revela-o-possivel-impacto-da-criacao-de-cargos-comissionados-1226",
+   "data": "2026-12-02T21:59:22Z",
+   "coletado_em": "2026-12-02T22:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal",
+    "controle"
+   ]
+  },
+  {
+   "id": "21081bf592e3",
+   "titulo": "Pazolini recebe executivos da Eneva e da Vports para apresentação de projeto de R$ 4,8 bilhões em Aracruz",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYXFYTG04NmEzVmxoZlpNNUdGa0dReXFNeG9ZUmVTbGxBcnFzMjFfYUc5RVdiSWdTdUhhc1JGeGdYZkt3YWRDVU1Kd1o0NElPMWJ0NUNNend1aTI3VDREUE9LLU1VY21VN3FjWnV2d2tVNHczZnU4SmxOYUh5X09Pc29qY2pNdjdfd3c2cXhWaG5EM055NHdYOFpCczhTUkxlU1FIRkxoTk9xcnQ1cS1pVGxoVWlfUzZiS0czeDZtWXRXbDVvMnE0?oc=5",
+   "data": "2026-12-02T21:22:44Z",
+   "coletado_em": "2026-12-02T22:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "2f3bdddd285a",
+   "titulo": "Luis Salomão: filhos de cotado para o STF atuaram para Daniel Vorcaro, do Master; o que mostram mensagens",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/luis-salomao-filhos-de-cotado-para-o-stf-atuaram-para-daniel-vorcaro-do-master-o-que-mostram-mensagens-1226",
+   "data": "2026-12-02T21:22:21Z",
+   "coletado_em": "2026-12-02T22:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
   {
    "id": "f0b06f5ef8c6",
    "titulo": "Detran-ES suspende provas práticas de direção e transferência de veículos; veja motivo",
@@ -305,6 +348,21 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "f37f549fe026",
+   "titulo": "Provas práticas do Detran-ES: recesso e suspensão de serviços",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVNfTWNaWlFjc09OSVdOLUZNS1RGUTFycUdkc0x6WjlhV3BYOWVpamcwNE1EcUxTS1RJcXRhbUQ0djBKS3VNakluN0ItUHYtcUs4MmlOV2dicmxhdW5BNkp1dDYzTEZ0Z2RyZ1pMU0U1VlRGRldrMEdtWkpQdHJQWg?oc=5",
+   "data": "2026-12-02T21:13:30Z",
+   "coletado_em": "2026-12-02T22:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "restricao",
+    "contratos"
+   ]
   },
   {
    "id": "c7cb0e055f49",
@@ -3789,7 +3847,12 @@
    "url": "https://www.folhavitoria.com.br/transito/calor-no-transcol-veja-como-denunciar-falhas-no-ar-condicionado-dos-onibus/",
    "data": "2026-11-28T11:00:00Z",
    "coletado_em": "2026-11-28T11:17:13Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "A Gazeta",
+     "url": "https://www.agazeta.com.br/es/cotidiano/calor-no-transcol-veja-como-denunciar-falhas-no-ar-condicionado-dos-onibus-1226"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": []
