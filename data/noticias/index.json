@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-02",
- "gerado_em": "2026-12-02T19:17:17Z",
+ "gerado_em": "2026-12-02T20:17:22Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,16 +18,16 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 21,
-   "aceitos": 13,
+   "aceitos": 14,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 27,
-   "aceitos": 16,
-   "possiveis": 6
+   "lidos": 52,
+   "aceitos": 23,
+   "possiveis": 11
   },
   {
    "fonte": "Google Notícias",
@@ -41,16 +41,16 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 8,
+   "lidos": 6,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 1,
+   "lidos": 17,
+   "aceitos": 3,
    "possiveis": 4
   },
   {
@@ -65,15 +65,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 13,
-   "aceitos": 12,
+   "lidos": 12,
+   "aceitos": 11,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 11,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 50,
-   "aceitos": 10,
+   "lidos": 47,
+   "aceitos": 9,
    "possiveis": 1
   },
   {
@@ -98,7 +98,7 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 8
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 11,
+   "lidos": 13,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 15,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,31 +137,31 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 62,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 40,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
-   "aceitos": 3,
-   "possiveis": 4
+   "lidos": 28,
+   "aceitos": 2,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 100,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -170,16 +170,16 @@
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
    "lidos": 6,
-   "aceitos": 2,
-   "possiveis": 2
+   "aceitos": 3,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
    "lidos": 11,
-   "aceitos": 6,
-   "possiveis": 1
+   "aceitos": 5,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -201,8 +201,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 1,
-   "aceitos": 0,
+   "lidos": 2,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
-   "possiveis": 4
+   "aceitos": 5,
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 2
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -280,20 +280,73 @@
  ],
  "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 355,
-  "generico_sem_ancora": 5,
+  "sem_contexto": 388,
+  "generico_sem_ancora": 9,
   "oficial_sem_tema": 2,
-  "possivel": 34,
-  "excluir": 32,
-  "veiculo_excluido": 58,
+  "possivel": 36,
+  "excluir": 29,
+  "veiculo_excluido": 55,
   "sem_contexto_com_tema": 12,
-  "caixa_alta": 2,
-  "outro_estado": 25,
+  "caixa_alta": 1,
+  "outro_estado": 24,
   "exterior_sem_ancora": 3,
-  "veiculo_outra_praca": 10,
-  "sigla_sem_ancora": 5
+  "veiculo_outra_praca": 20,
+  "sigla_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "95663475d891",
+   "titulo": "Criatividade, patrimônio e saberes tradicionais de Minas Gerais são destaque na 37ª Feira Nacional de Artesanato - Secretaria de Estado de Cultura e Turismo - SECULT",
+   "veiculo": "Secretaria de Estado de Cultura e Turismo - SECULT",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd3ptX0g2WTJEc1BiQ0JmMzRfYk9uV0VOZXNPOHVyU3VnUWJTUlUySVpRT0EyZWNGNmN0WWRXOU5LTEhsSVhzUjJvdUx0V09mMFVTeENsZFZHeUJjUzRZTTdsVzk3TUVkVnY2aklSVHMxRnZxdEVJVnlIX09zRGE5VEhGM2t0ZkdrWHVqanBFZmxtNVp0c1RfdjNDVWcxeTlEa2RLT0hCbTVaTXpKTDc4M0thUDd1c2VjTHBQWUhUelFJaDk4el8yYmEwazBYanJKcktKRGY0Z2lwcGxNM0JxZ3pkNDFMMUNaNW1iNjRBTEhWOGc?oc=5",
+   "data": "2026-12-02T19:47:53Z",
+   "coletado_em": "2026-12-02T20:17:22Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "3b76d7038667",
+   "titulo": "Detran anuncia suspensão de serviços no ES em dezembro",
+   "veiculo": "Portal Tempo Novo",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcXNSTXdYUWlHMm1tUjllaE9zSWw2akkyMDlGNDlBV09MV3RfQTNscmVyQThDdFdJTlR0NVk2c21LX3YyVEdFLUZ6VDhfbTJRblpxenZrb0FhamY0Q282YzR1V192YTVyVFNWRFl3SldHaUQ1Y0t3TjRWZnFRMWpERHY4eTVwQ2lOQllaZ0FxX0VFY3dsWVg3Nm04Zw?oc=5",
+   "data": "2026-12-02T19:39:00Z",
+   "coletado_em": "2026-12-02T20:17:22Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "restricao",
+    "contratos"
+   ]
+  },
+  {
+   "id": "aacc20773903",
+   "titulo": "Ingestão de ímãs: Sesa alerta pais para riscos",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IcU95X2xHMFZTb2tPR2pYTkdqZHhobFItdXM5NXhPeUVfdElZS3ZOVFcxVXA2NXBxcXlyX3BJWWR6WHJ2UHllNEZ6REdyMnBDY3dHVnNlMXZ1TmFQVUZmb3Z0VGN6LUVTY2dvcjBiMkl0clNoTlNtUlE4RnE?oc=5",
+   "data": "2026-12-02T19:37:34Z",
+   "coletado_em": "2026-12-02T20:17:22Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "afef02db4077",
+   "titulo": "Votação do Orçamento é adiada na Assembleia do ES e dá mais prazo para novas propostas",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/votacao-do-orcamento-e-adiada-na-assembleia-do-es-e-da-mais-prazo-para-novas-propostas-1226",
+   "data": "2026-12-02T19:35:00Z",
+   "coletado_em": "2026-12-02T20:17:22Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "6212674b0dca",
    "titulo": "IPTU Recife: reajuste de 4,63% e descontos em 2027",
