@@ -1,0 +1,91 @@
+"""Testes da identificação de município e da limpeza de texto do módulo transferencias (usa pandas):
+  python3 -m unittest discover -s pipeline/transferencias/testes -v"""
+
+import importlib.util
+import os
+import sys
+import unittest
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(AQUI))
+os.environ.setdefault("GERADO_EM", "2026-12-02")
+
+
+def carrega(nome):
+    spec = importlib.util.spec_from_file_location(nome, AQUI / f"{nome}.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+C = carrega("comum")
+M = carrega("montar")
+
+
+class Municipio(unittest.TestCase):
+    def test_nome_inteiro(self):
+        self.assertEqual(C.identifica_municipio("PREFEITURA MUNICIPAL DE VILA VELHA"), "Vila Velha")
+        self.assertEqual(C.identifica_municipio("PREFEITURA MUNICIPAL DA SERRA"), "Serra")
+        self.assertEqual(C.identifica_municipio("FMS DE AGUA DOCE DO NORTE"), "Água Doce do Norte")
+
+    def test_nome_composto_vence_o_simples(self):
+        self.assertEqual(C.identifica_municipio("PREFEITURA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM"), "Cachoeiro de Itapemirim")
+        self.assertEqual(C.identifica_municipio("FMS DE ITAPEMIRIM"), "Itapemirim")
+        self.assertEqual(C.identifica_municipio("FUNDO MUNIC ASSIST SOCIAL C.ITAPEMIRIM"), "Cachoeiro de Itapemirim")
+
+    def test_grafias_do_sigefes(self):
+        self.assertEqual(C.identifica_municipio("PREFEITURA MUNICIPAL DE GOVERNADOR LINDEMBERG"), "Governador Lindenberg")
+        self.assertEqual(C.identifica_municipio("FMS DE BARRA SÃO FRANCISCO"), "Barra de São Francisco")
+
+    def test_abreviado(self):
+        self.assertEqual(C.identifica_municipio("FUNDO MUNICIPAL ASSIST.SOCIAL STA.MRIA JETIBA"), "Santa Maria de Jetibá")
+        self.assertEqual(C.identifica_municipio("FUNDO MUNICIPAL ASSISTENCIA SOCIAL-M. FREIRE"), "Muniz Freire")
+        self.assertEqual(C.identifica_municipio("FUNDO MUNICIPAL DE ASSIT.SOCIAL B.S.FRANCISCO"), "Barra de São Francisco")
+
+    def test_sem_cidade_no_nome(self):
+        self.assertIsNone(C.identifica_municipio("FUNDO MUNICIPAL DE PROTECAO E DEFESA CIVIL - FUNMPDEC"))
+
+
+class Convenente(unittest.TestCase):
+    def test_ente_municipal(self):
+        for n in ("PREFEITURA MUNICIPAL DE COLATINA", "FMS DE SANTA LEOPOLDINA", "FUNDO MUNIC. DE ASSISTENCIA SOCIAL DE ARACRUZ",
+                  "SERVICO AUTONOMO DE AGUA E ESGOTO DE LINHARES"):
+            self.assertEqual(C.tipo_convenente(n), "municipal", n)
+
+    def test_entidade_privada_com_nome_de_cidade(self):
+        for n in ("APAE DE COLATINA", "SANTA CASA DE MISERICORDIA DE VITORIA", "LIGA DE DESPORTO DA SERRA",
+                  "ASSOCIACAO PESTALOZZI DE SANTA TERESA"):
+            self.assertEqual(C.tipo_convenente(n), "outro", n)
+
+    def test_consorcio(self):
+        self.assertEqual(C.tipo_convenente("CONSORCIO PUBLICO PRODNORTE"), "consorcio")
+
+
+class Numeros(unittest.TestCase):
+    def test_numero_com_e_sem_milhar(self):
+        import pandas as pd
+        s = pd.Series(["1.234,56", "1234,5600", "0,00", "", "500000,00"])
+        self.assertEqual(list(C.numero(s)), [1234.56, 1234.56, 0.0, 0.0, 500000.0])
+
+
+class TextoDoObjeto(unittest.TestCase):
+    def test_retira_texto_padrao_e_ajusta_caixa(self):
+        t = ("O PRESENTE CONVÊNIO TEM POR OBJETO OBRA DE MACRODRENAGEM NO BAIRRO INTERLAGOS, NO MUNICÍPIO DE LINHARES/ES, "
+             "CONFORME PLANO DE TRABALHO (ANEXO A) ESPECIALMENTE ELABORADO QUE FAZ PARTE INTEGRANTE")
+        self.assertEqual(M.limpa_objeto(t), "Obra de Macrodrenagem no Bairro Interlagos, no Município de Linhares/ES")
+
+    def test_artigo_nao_come_a_primeira_letra(self):
+        self.assertTrue(M.limpa_objeto("O PRESENTE CONVÊNIO TEM POR OBJETO OBRAS DE DRENAGEM NA RUA SETE").startswith("Obras de"))
+
+    def test_aspas_perdidas_na_origem(self):
+        self.assertIn("“Maria Pauli Sperandio”", M.limpa_objeto("CONSTRUÇÃO DE MUROS NA EMEF ?MARIA PAULI SPERANDIO?, NO DISTRITO DE ITAÇU"))
+
+    def test_data_de_registro_e_processo_no_fim(self):
+        self.assertEqual(M.limpa_objeto("AQUISIÇÃO DE UM VEÍCULO.DATA DE REGISTRO: 27/06/2014"), "Aquisição de Um Veículo")
+        self.assertEqual(M.limpa_objeto("OBRAS DE URBANIZAÇÃO NO MUNICÍPIO DE CARIACICA/ES.DATA DE REGISTRO 12/04/2024PROCESSO 2023-JBRNB"),
+                         "Obras de Urbanização no Município de Cariacica/ES")
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -10,6 +10,7 @@ Painel de acesso restrito para diagnósticos fiscais e de pessoal do Poder Execu
 | `atos` | Atos de contrato publicados no Diário Oficial do Estado desde 04/10/2026 (paralisação, suspensão, rescisão, cancelamento, anulação/revogação), com data de publicação, órgão e link da matéria (painel Contratos, tela "Contratos recentes") | em operação |
 | `obras` | Obras com situação Paralisada ou Contrato rescindido no Portal da Transparência (a fonte das reportagens sobre obras paradas), com a data da situação, agrupadas por ano (painel Contratos, tela "Obras paralisadas") | em operação |
 | `suspensos` | Contratos do Estado com situação de suspensão, rescisão ou anulação no SIGA e o que mudou desde o levantamento anterior (painel Contratos) | em operação |
+| `transferencias` | Diagnóstico por município das transferências do Estado (convênios, termos de fomento, auxílios, emendas e repasses sem convênio, entre eles os de fundo a fundo): objeto, vigência, valor pactuado, pago em 2026 e saldo a liberar; gera um PDF por município | pipeline e PDFs, sem tela no painel |
 
 ## Módulo `cargos`
 
@@ -331,6 +332,27 @@ python3 -I -m unittest discover -s pipeline/contratos/testes -v
 ### Limites
 
 O cadastro depende do registro do órgão e pode atrasar em relação à decisão. Os instrumentos incluem contratos, ordens de fornecimento e autorizações de compra, de valores muito diferentes. A lista não avalia a regularidade de nenhuma suspensão: indica onde olhar.
+
+## Módulo `transferencias` (repasses do Estado aos municípios)
+
+O módulo responde, para cada um dos 78 municípios, quanto o Estado já pactuou, quanto já pagou e quanto ainda tem a liberar em instrumentos de transferência voluntária, e quanto repassou no ano sem instrumento no cadastro, inclusive fundo a fundo. Não tem tela no painel: o resultado são os JSON de `data/transferencias/` (um `index.json` com o resumo e um arquivo por município em `m/<código IBGE>.json`) e os PDFs gerados a partir deles. Os PDFs não são versionados aqui, porque o repositório é público; a versão de 02/12/2026 está no repositório privado, em `transferencias-municipios/`. Dependências: pandas e reportlab.
+
+Os dados vêm do Portal de Dados Abertos do ES. O bloco A, de instrumentos formais, usa o conjunto Convênios do Estado (SIGEFES), com o cadastro de cada instrumento, os aditivos e a execução por convênio, mais as emendas estaduais que viraram convênio. O bloco B, de repasses sem instrumento no cadastro, usa a execução da despesa (arquivo de 1,4 GB por ano, lido em fluxo e reduzido às modalidades de aplicação 40, Transferências a Municípios, e 41, Fundo a Fundo), mais o plano de cofinanciamento da assistência social (SETADES). As transferências constitucionais (ICMS, IPVA, IPI e Fundo de Redução das Desigualdades) entram só como referência de escala.
+
+Regras que decidem os números, todas conferidas nos dados. O `valorConcessao` do cadastro é o valor original e os aditivos de valor são acréscimo, de modo que o pactuado é a soma dos dois (o pago acumulado dos instrumentos encerrados fica em 93% a 97% dessa soma e passa de 100% do valor original, o que não aconteceria se os aditivos já estivessem incluídos). A data de fim de vigência do cadastro é a original; em 1.465 dos 1.466 instrumentos com aditivo de prazo a data do aditivo é posterior, então a vigência efetiva é a maior das datas. O saldo a liberar só conta instrumentos vigentes ou a iniciar; vigência encerrada com valor não pago é mostrada à parte, e rescindido ou cancelado tem saldo zero.
+
+Município do convenente. O campo `nomeMunicipio` do cadastro nunca é preenchido, e entidades privadas levam o nome da cidade (APAE, santas casas, ligas esportivas). Por isso um convenente só conta como município quando o próprio Estado classificou os pagamentos a ele nas modalidades 40 ou 41, ou quando o nome é de ente municipal (prefeitura, fundo municipal, secretaria municipal, serviço autônomo de água e esgoto); entre os instrumentos com pagamento, as duas regras coincidem em 1.331 de 1.338. O nome da cidade vem do texto do convenente ou do favorecido, casado com a lista do IBGE, inclusive em grafias abreviadas ("FUNDO MUNICIPAL ASSIST.SOCIAL STA.MRIA JETIBA"); nenhum CNPJ aparece ligado a dois municípios pelo nome. Consórcios intermunicipais ficam de fora, por não serem atribuíveis a um município.
+
+Conferências feitas na versão de 02/12/2026. O pago em 2026 dos instrumentos municipais no arquivo de execução por convênio (R$ 579,9 milhões) bate com as linhas de despesa ligadas a convênio na execução geral (R$ 580,3 milhões). O plano de cofinanciamento da assistência social por município tem correlação de 0,99999 com o pago pelo Fundo Estadual de Assistência Social, e os totais diferem em R$ 80 mil sobre R$ 103 milhões. Um instrumento de Colatina (convênio 003/2023 do DER) foi refeito à mão a partir dos CSV brutos e coincide em vigência, pactuado, pago e saldo.
+
+Limites. Os pagamentos por convênio só constam dos dados abertos de forma contínua a partir de 2021 (os arquivos de 2013 a 2015 estão vazios e os de 2016 a 2020 têm poucos registros), de modo que instrumentos celebrados antes disso aparecem sem pago acumulado e sem saldo. O saldo é contratual: a liberação depende de cronograma, prestação de contas e empenho no orçamento do exercício, e os dados abertos não trazem o cronograma de desembolso nem a reserva orçamentária de 2027. O estoque de restos a pagar de exercícios anteriores não é totalizado (a lista de restos a pagar inscritos, publicada à parte, soma muito menos do que o pago em 2026 em restos a pagar, então foi descartada): só se mostra o que foi pago no ano. O arquivo de execução tem estornos, que entram líquidos. Os textos de objeto vêm do cadastro, com a caixa e o texto padrão ajustados por `montar.py`; erros de digitação da origem permanecem.
+
+```bash
+python3 -I pipeline/transferencias/baixar.py            # baixa as bases para .cache/transferencias/ (cerca de 10 min por causa das despesas)
+GERADO_EM=$(date +%F) python3 pipeline/transferencias/montar.py      # gera data/transferencias/
+python3 pipeline/transferencias/relatorio.py [pasta]    # gera os PDFs (padrão: relatorios/transferencias/<data>/, pasta fora do git)
+python3 pipeline/transferencias/relatorio.py --so Colatina   # um município só
+```
 
 ## Acesso e implantação (Vercel)
 

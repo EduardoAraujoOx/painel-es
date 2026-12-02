@@ -1,0 +1,403 @@
+#!/usr/bin/env python3
+"""Monta, por município capixaba, o diagnóstico das transferências do Estado (convênios, auxílios, emendas e
+repasses sem convênio, entre eles os de fundo a fundo), a partir de .cache/transferencias/ (ver baixar.py).
+
+Dois blocos, que não se somam por construção:
+  A. Instrumentos formais (convênios, termos de fomento/colaboração, auxílios e subvenções) cadastrados no SIGEFES,
+     com objeto, vigência (já com os aditivos de prazo), valor pactuado (concessão + aditivos), pago acumulado,
+     pago em 2026 e saldo a liberar.
+  B. Repasses sem instrumento no cadastro (CodigoConvenioConcedido = 0) classificados pelo orçamento como
+     Transferências a Municípios (modalidade 40) ou Fundo a Fundo (modalidade 41): empenhado e pago em 2026 por
+     fundo e ação, mais o cofinanciamento da assistência social (SETADES) e os restos a pagar.
+
+Regras que importam para ler os números (conferidas nos dados, ver README):
+  - valorConcessao é o valor original; valorTotalAditivos é acréscimo. Pactuado = concessão + aditivos.
+  - dataFimVigencia do cadastro é a data original; os aditivos de prazo a prorrogam. Vigência efetiva = a maior data.
+  - O saldo a liberar só conta instrumentos vigentes ou a iniciar. Instrumento com vigência encerrada e saldo
+    positivo é mostrado à parte, como "saldo sem vigência" (pode ter sido executado por outra via ou não executado).
+  - Rescindido ou cancelado: saldo zero.
+
+Uso: GERADO_EM=2026-12-02 python3 pipeline/transferencias/montar.py
+"""
+import glob
+import re
+import unicodedata
+import json
+import os
+import sys
+from datetime import date, datetime
+
+import pandas as pd
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import comum as c  # noqa: E402
+
+SAIDA = os.path.join(c.RAIZ, "data", "transferencias")
+HOJE = pd.Timestamp(os.environ.get("GERADO_EM") or date.today().isoformat())
+ANO = HOJE.year
+C = c.CACHE + "/"
+
+
+def carregar_convenios():
+    cv = pd.concat([c.ler(f) for f in sorted(glob.glob(C + "convenios-20*.csv"))]).drop_duplicates("cod").set_index("cod")
+    ad = pd.concat([c.ler(f) for f in sorted(glob.glob(C + "aditivos-20*.csv"))])
+    ad["v"] = c.numero(ad.valorConcessao)
+    ad["cp"] = c.numero(ad.valorContrapartida)
+    ad["fim"] = c.data(ad.datafimvigencia)
+    por_conv = ad.groupby("codConvenio").agg(ad_valor=("v", "sum"), ad_cp=("cp", "sum"), ad_fim=("fim", "max"), n_ad=("v", "size"))
+    cv = cv.join(por_conv)
+    cv["n_ad"] = cv.n_ad.fillna(0).astype(int)
+    cv["valor_orig"] = c.numero(cv.valorConcessao)
+    cv["aditivos"] = pd.concat([c.numero(cv.valorTotalAditivos), cv.ad_valor.fillna(0)], axis=1).max(axis=1)
+    cv["pactuado"] = cv.valor_orig + cv.aditivos
+    cv["contrapartida"] = c.numero(cv.valorContrapartida)
+    cv["inicio"] = c.data(cv.dataInicioVigencia).fillna(c.data(cv.dataCelebracao))
+    cv["fim_orig"] = c.data(cv.dataFimVigencia)
+    cv["fim"] = cv[["fim_orig", "ad_fim"]].max(axis=1)
+    cv["celebracao"] = c.data(cv.dataCelebracao)
+    for k, col in (("rescisao", "dataRescisao"), ("cancelamento", "dataCancelamento"), ("conclusao", "dataConclusao")):
+        cv[k] = c.data(cv[col])
+    emendas = set(c.ler(C + "emendas-convenios.csv").cod)
+    cv["emenda"] = cv.index.isin(emendas)
+    return cv
+
+
+def carregar_pagamentos():
+    ex = pd.concat([c.ler(f).assign(arq=os.path.basename(f)) for f in sorted(glob.glob(C + "exec-20*.csv")) if os.path.getsize(f) > 10])
+    ex["pago"] = c.numero(ex.ValorPago) + c.numero(ex.ValorRap)
+    ex["data_pg"] = c.data(ex.DataPagamento)
+    ex["ano_pg"] = ex.data_pg.dt.year.fillna(ex.Ano.astype(float)).astype(int)
+    ex["mun_oficial"] = ex.Modalidade.str.contains("MUNIC")
+    ex["favn"] = ex.Favorecido.map(c.norm)
+    return ex
+
+
+def mapa_cnpj_raiz(cv):
+    """Raiz do CNPJ (8 dígitos) -> município, aprendida dos convenentes que trazem o nome da cidade."""
+    t = {}
+    for cnpj, nome in zip(cv.codConcedenteConvenente, cv.nomeConcedenteConvenente):
+        if c.tipo_convenente(nome) == "municipal":
+            m = c.identifica_municipio(nome)
+            d = "".join(ch for ch in str(cnpj) if ch.isdigit())
+            if m and len(d) == 14:
+                t.setdefault(d[:8], m)
+    return t
+
+
+def situacao(r):
+    if pd.notna(r.cancelamento):
+        return "Cancelado"
+    if pd.notna(r.rescisao):
+        return "Rescindido"
+    if pd.notna(r.conclusao) and r.conclusao <= HOJE:
+        return "Concluído"
+    if r.inicio > HOJE:
+        return "A iniciar"
+    if r.fim >= HOJE:
+        return "Vigente"
+    return "Vigência encerrada"
+
+
+def montar_convenios():
+    cv = carregar_convenios()
+    ex = carregar_pagamentos()
+    g = ex.groupby("CodigoConvenioConcedido")
+    cv["pago_acum"] = g.pago.sum().reindex(cv.index).fillna(0.0)
+    cv["pago_ano"] = ex[ex.ano_pg == ANO].groupby("CodigoConvenioConcedido").pago.sum().reindex(cv.index).fillna(0.0)
+    cv["m_oficial"] = g.mun_oficial.max().reindex(cv.index)
+    cv["tipo_conv"] = cv.nomeConcedenteConvenente.map(c.tipo_convenente)
+    # entidades de modalidade 40/41 cujo nome não parece ente municipal entram como municipais pelo critério (a)
+    cv.loc[(cv.m_oficial == True) & (cv.tipo_conv == "outro"), "tipo_conv"] = "municipal"  # noqa: E712
+    cv.loc[(cv.m_oficial == False) & (cv.tipo_conv == "municipal"), "tipo_conv"] = "outro"  # noqa: E712
+    raiz = mapa_cnpj_raiz(cv)
+    # município: nome do convenente; senão favorecido do pagamento; senão raiz do CNPJ
+    fav_mun = ex[ex.mun_oficial].assign(m=lambda d: d.Favorecido.map(c.identifica_municipio)).dropna(subset=["m"]).groupby("CodigoConvenioConcedido").m.first()
+    cv["municipio"] = cv.nomeConcedenteConvenente.map(c.identifica_municipio)
+    cv["municipio"] = cv.municipio.fillna(pd.Series(fav_mun)).fillna(
+        cv.codConcedenteConvenente.map(lambda d: raiz.get("".join(ch for ch in str(d) if ch.isdigit())[:8])))
+    # critério (a) só vale quando se consegue dizer de que município é; senão é entidade privada paga por engano na modalidade 40
+    cv.loc[(cv.tipo_conv == "municipal") & cv.municipio.isna(), "tipo_conv"] = "outro"
+    cv["situacao"] = cv.apply(situacao, axis=1)
+    # Os pagamentos por convênio só existem de forma contínua nos dados abertos a partir de 2021 (2013-2015 vazios,
+    # 2016-2020 com poucos registros). Antes disso o pago acumulado é desconhecido, não zero.
+    cv["rastreavel"] = cv.celebracao >= pd.Timestamp("2021-01-01")
+    cv["saldo"] = (cv.pactuado - cv.pago_acum).clip(lower=0).where(cv.rastreavel, float("nan"))
+    cv["saldo_a_liberar"] = cv.saldo.where(cv.situacao.isin(["Vigente", "A iniciar"]), 0.0)
+    cv["saldo_sem_vigencia"] = cv.saldo.where(cv.situacao == "Vigência encerrada", 0.0)
+    return cv, ex
+
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Bloco B: repasses sem instrumento no cadastro
+# ---------------------------------------------------------------------------------------------------------------
+def carregar_despesas(cv):
+    d = pd.concat([c.ler(C + f"despesas-municipios-{a}.csv") for a in (2025, 2026)], ignore_index=True)
+    for k in ("ValorEmpenho", "ValorPago", "ValorRap"):
+        d[k] = c.numero(d[k])
+    d["ano"] = d.Ano.astype(int)
+    d["cnpj"] = d.CpfCnpjNis.str.replace(r"\D", "", regex=True)
+    d["municipio"] = d.Favorecido.map(c.identifica_municipio)
+    # favorecido sem a cidade no nome (ex.: FUNMPDEC): CNPJ já visto com a cidade, ou raiz do CNPJ
+    exato = d.dropna(subset=["municipio"]).groupby("cnpj").municipio.first()
+    raiz = mapa_cnpj_raiz(cv)
+    d["municipio"] = d.municipio.fillna(d.cnpj.map(exato)).fillna(d.cnpj.map(lambda x: raiz.get(x[:8])))
+    # último recurso: a cidade citada no histórico do documento de pagamento (poucas linhas, valores pequenos)
+    # só vale quando o CNPJ aponta para uma única cidade em todos os seus históricos; se divergir, fica sem município
+    falta = d.municipio.isna()
+    hist = d[falta].assign(h=d[falta].HistoricoDocumento.map(c.identifica_municipio)).dropna(subset=["h"]).groupby("cnpj").h.agg(lambda s: set(s))
+    unico = {k: next(iter(v)) for k, v in hist.items() if len(v) == 1}
+    d.loc[falta, "municipio"] = d.loc[falta, "cnpj"].map(unico)
+    d["sem_convenio"] = d.CodigoConvenioConcedido.isin(["0", ""])
+    marca = d[d.Emenda.str.strip().ne("")].drop_duplicates("DocumentoEmpenho").set_index("DocumentoEmpenho").Emenda.str.strip()
+    d["emenda_cod"] = d.DocumentoEmpenho.map(marca).fillna("")
+    d["emenda"] = d.emenda_cod.ne("")
+    d["pago_total"] = d.ValorPago + d.ValorRap
+    return d
+
+
+def empenho_a_pagar(d):
+    """Por empenho do ano corrente: empenhado menos pago no próprio ano (sem restos a pagar). Nunca negativo."""
+    x = d[(d.ano == ANO) & d.DocumentoEmpenho.str.startswith(str(ANO))]
+    g = x.groupby(["DocumentoEmpenho"]).agg(emp=("ValorEmpenho", "sum"), pg=("ValorPago", "sum"))
+    return (g.emp - g.pg).clip(lower=0)
+
+
+def montar_regulares(d):
+    """Bloco B do ano corrente, por município e linha de repasse (unidade gestora + ação)."""
+    x = d[(d.ano == ANO) & d.sem_convenio].copy()
+    ne = empenho_a_pagar(d[d.sem_convenio])
+    x["a_pagar_ne"] = x.DocumentoEmpenho.map(ne)
+    # cada empenho entra uma vez: atribui o saldo à primeira linha do empenho que traga ValorEmpenho
+    primeira = x[x.ValorEmpenho != 0].drop_duplicates("DocumentoEmpenho").index
+    x["a_pagar"] = 0.0
+    x.loc[primeira, "a_pagar"] = x.loc[primeira, "a_pagar_ne"].fillna(0.0)
+    x["acao"] = x.Acao.str.replace(r"^PPA DE RAP - ", "", regex=True).str.strip()
+    x["ug"] = x.UnidadeGestora.str.replace(r"\s+", " ", regex=True).str.strip()
+    return x
+
+
+def constitucionais():
+    d = c.ler(C + f"constitucionais-{ANO}.csv")
+    cols = ["IcmsTotal", "Ipi", "Ipva", "FundoReducaoDesigualdades", "CotaParteCide", "CompensacaoFinanceira"]
+    for k in cols:
+        d[k] = c.numero(d[k])
+    d["total"] = d[cols].sum(axis=1)
+    d["CodMunicipio"] = d.CodMunicipio.astype(int)
+    return d.groupby("CodMunicipio").agg(total=("total", "sum"), mes=("Mes", lambda s: int(s.astype(int).max())))
+
+
+def cofinanciamento():
+    f = glob.glob(C + "cofinanciamento-*.csv")[0]
+    d = c.ler(f)
+    d["v"] = c.numero(d.valor)
+    d["municipio"] = d.municipio.map(c.identifica_municipio)
+    return d[d.ano == str(ANO)].groupby("municipio").v.sum()
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Saída
+# ---------------------------------------------------------------------------------------------------------------
+ACRONIMOS = {"SAAE", "SAMAE", "SEMAE", "ES", "APAE", "CRAS", "CREAS", "UBS", "PSF", "ESF", "CAPS", "UPA", "SAMU", "SEDURB",
+             "FEHAB", "FUNDEB", "PNAE", "PAC", "IPTU", "BR", "ONG", "SUS", "EJA", "CMEI", "EMEI", "EMEF", "EEEFM", "CEIM",
+             "FMS", "ETE", "ETA", "SESA", "SEDU", "SECULT", "SEAG", "SESPORT", "II", "III", "IV", "VI", "VII", "VIII", "IX",
+             "LED", "CNPJ", "SESP", "DER", "IDAF", "IEMA", "PMES", "CBMES", "PCES", "FUNDAGUA", "RCC", "GPS", "CEASA"}
+MINUSCULAS = {"DE", "DA", "DO", "DAS", "DOS", "E", "EM", "NA", "NO", "NAS", "NOS", "PARA", "POR", "COM", "A", "O", "AS", "OS",
+              "AO", "AOS", "OU", "QUE", "SE", "SEU", "SUA", "ENTRE", "SOBRE", "PELO", "PELA"}
+BOILERPLATE = [
+    r"^(O )?PRESENTE (CONVENIO|TERMO( DE [A-Z ]+)?|INSTRUMENTO) (TEM|VISA)( POR| COMO| A)? (OBJETO|OBJETIVO)( (A|O|E A|E O)\b)? ?",
+    r"^(CONVENIO|TERMO DE [A-Z ]+|AUXILIO)( N[^ ]* ?[\d/\-.]+)? TEM (POR|COMO) (OBJETO|OBJETIVO)( (A|O)\b)? ?",
+    r"^(REGISTRO DO )?(TERMO DE [A-Z ]+|CONVENIO|AUXILIO)( N[^ ]* ?[\d/\-.]+)? (QUE ENTRE SI CELEBRAM .*?, )?TENDO COMO OBJETO( (A|O)\b)? ?",
+    r"^CONVENIO COM TRANSFERENCIA DE RECURSOS (FINANCEIROS )?PARA ",
+    r"^REGISTRO (DO|DA|DE) [A-Z ]*N[^ ]* ?[\d/\-.]+ TEM (POR|COMO) (OBJETO|OBJETIVO)( (A|O)\b)? ?",
+    r"^(CONVENIO|TERMO DE [A-Z ]+)( N[^ ]* ?[\d/\-.]+)?,? TEM (POR|COMO) (OBJETO|OBJETIVO)( (A|O)\b)? ?",
+    r"^TEM (POR|COMO) (OBJETO|OBJETIVO)( (A|O)\b)? ?",
+    r"^OBJETO: ?",
+]
+SUFIXOS = [
+    r",? ?CONFORME (DETALHADO )?(NO )?PLANO DE TRABALHO.*$",
+    r",? ?(DE ACORDO COM|CONFORME) (O )?PLANO DE TRABALHO.*$",
+    r"[ .-]*\(?(DATA DE REGISTRO|REGISTRADO EM)[: ]*(EM )?\d+/\d+/\d{4}.*$",
+    r"[ .-]+\d{2}/\d{2}/\d{4}\)?\.?$",
+    r"\.? ?PROC(ESSO)?\.? ?[A-Z0-9-]{6,}\.?$",
+    r",? ?ESPECIALMENTE ELABORADO QUE FAZ PARTE INTEGRANTE.*$",
+    r"\.? ?PROCESSO [A-Z0-9-]+\.?$",
+]
+UG_ROTULOS = [
+    (r"^FUNDO EST\. DE APOIO A AMP", "Fundo de Apoio à Educação Infantil e ao Ensino Fundamental"),
+    (r"^FUNDO DE MANUT\. E DESENV\. DA EDUCACAO BASICA", "Fundeb"),
+]
+
+
+def _palavra(p, primeira):
+    base = p.strip(".,;:()")
+    up = base.upper()
+    if up in ACRONIMOS or re.match(r"^ES-?\d*$", up) or re.search(r"\d", base) and re.match(r"^[A-Z]{2}-?\d+", up):
+        return p.upper()
+    if re.search(r"\d", base):
+        return p
+    if up in MINUSCULAS and not primeira:
+        return p.lower()
+    if not p:
+        return p
+    i = next((k for k, ch in enumerate(p) if ch.isalpha()), None)
+    return p if i is None else p[:i] + p[i].upper() + p[i + 1:].lower()
+
+
+def titulo(txt):
+    """Caixa de título para texto que veio todo em maiúsculas (siglas e preposições preservadas)."""
+    partes = re.split(r"([ /\-.])", txt)
+    out, primeira = [], True
+    for p in partes:
+        if p in (" ", "/", "-", ".", ""):
+            out.append(p)
+            continue
+        out.append(_palavra(p, primeira))
+        primeira = False
+    return "".join(out)
+
+
+def limpa_objeto(txt, limite=240):
+    t = re.sub(r"\s+", " ", str(txt)).replace(" ? ", " – ").strip()
+    t = re.sub(r"\?([^?]{2,90}?)\?", r"“\1”", t)    # a origem trocou as aspas por ?
+    t = re.sub(r"^\?", "", t)
+    # decide os cortes por um espelho sem acento, caractere a caractere (mesmo comprimento do original)
+    n = "".join((unicodedata.normalize("NFKD", ch)[:1] or ch).upper() for ch in t)
+    for rx in BOILERPLATE:
+        m = re.match(rx, n)
+        if m:
+            t, n = t[m.end():], n[m.end():]
+    for rx in SUFIXOS:
+        m = re.search(rx, n)
+        if m and m.start() > 8:
+            t, n = t[:m.start()], n[:m.start()]
+    t = re.sub(r"^[^A-Za-zÀ-ÿ0-9]+", "", t.strip(" ,.;"))
+    if sum(ch.isupper() for ch in t) > 0.6 * max(1, sum(ch.isalpha() for ch in t)):
+        t = titulo(t)
+    if len(t) > limite:
+        t = t[:limite].rsplit(" ", 1)[0] + "…"
+    return t[:1].upper() + t[1:]
+
+
+def ug_curta(nome):
+    n = re.sub(r"\s+", " ", nome).strip()
+    for rx, rotulo in UG_ROTULOS:
+        if re.match(rx, c.norm(n)):
+            return rotulo
+    if n.upper().startswith("SECRETARIA") and re.match(r"^SECRETARIA (DE |DA |DO )?ESTADO", n, flags=re.I):
+        n = re.sub(r"^SECRETARIA (DE |DA |DO )?ESTADO (DE |DA |DO )?", "Sec. ", n, flags=re.I)
+    return titulo(n) if n.isupper() or n.startswith("Sec. ") is False and n.upper() == n else titulo(n)
+
+
+def r2(x):
+    return None if x is None or (isinstance(x, float) and pd.isna(x)) else round(float(x), 2)
+
+
+def d2s(x):
+    return None if pd.isna(x) else x.strftime("%Y-%m-%d")
+
+
+def instrumento(r, emp_np):
+    return {
+        "cod": int(r.name), "numero": re.sub(r"\s+", " ", str(r.numOriginal)).strip(),
+        "processo": re.sub(r"\s+", " ", str(r.nome)).strip(), "concedente": ug_curta(r.ugNome),
+        "tipo": "Auxílio ou subvenção" if r.nomeTipoTransferencia.startswith("AUXILIO") else "Convênio, termo ou acordo",
+        "convenente": titulo(re.sub(r"\s+", " ", r.nomeConcedenteConvenente).strip()),
+        "objeto": limpa_objeto(r.objetivo or r.objeto),
+        "inicio": d2s(r.inicio), "fim": d2s(r.fim), "fim_original": d2s(r.fim_orig) if r.fim_orig != r.fim else None,
+        "aditivos_n": int(r.n_ad), "celebracao": d2s(r.celebracao),
+        "pactuado": r2(r.pactuado), "valor_original": r2(r.valor_orig), "aditivos": r2(r.aditivos),
+        "contrapartida": r2(r.contrapartida),
+        "pago_acumulado": r2(r.pago_acum) if r.rastreavel else None, "pago_ano": r2(r.pago_ano),
+        "saldo": r2(r.saldo), "empenhado_a_pagar": r2(min(emp_np.get(r.name, 0.0), r.saldo) if r.rastreavel and r.saldo == r.saldo else emp_np.get(r.name, 0.0)),
+        "situacao": r.situacao, "emenda": bool(r.emenda), "rastreavel": bool(r.rastreavel),
+    }
+
+
+def emp_nao_pago_convenios(d):
+    x = d[~d.sem_convenio & (d.ano == ANO) & d.DocumentoEmpenho.str.startswith(str(ANO))].copy()
+    x["cod"] = x.CodigoConvenioConcedido.str.strip()
+    g = x.groupby(["cod", "DocumentoEmpenho"]).agg(emp=("ValorEmpenho", "sum"), pg=("ValorPago", "sum"))
+    g["a"] = (g.emp - g.pg).clip(lower=0)
+    return g.groupby("cod").a.sum().to_dict()
+
+
+def principal():
+    cv, ex = montar_convenios()
+    d = carregar_despesas(cv)
+    reg = montar_regulares(d)
+    cof = cofinanciamento()
+    cons = constitucionais()
+    emp_np = emp_nao_pago_convenios(d)
+    os.makedirs(os.path.join(SAIDA, "m"), exist_ok=True)
+    mun = c.municipios()
+    m = cv[cv.tipo_conv == "municipal"]
+    resumo = []
+    for info in mun:
+        nome = info["nome"]
+        mm = m[m.municipio == nome]
+        vig = mm[mm.situacao.isin(["Vigente", "A iniciar"])]
+        vig_r = vig[vig.rastreavel]
+        rel = mm[mm.situacao.isin(["Vigente", "A iniciar"]) | (mm.pago_ano > 0) | ((mm.situacao == "Vigência encerrada") & (mm.fim.dt.year == ANO))]
+        inst = [instrumento(r, emp_np) for _, r in rel.sort_values(["situacao", "fim"], ascending=[False, True]).iterrows()]
+        a = {
+            "n_vigentes": int(len(vig)), "pactuado_vigentes": r2(vig.pactuado.sum()),
+            "pago_acum_vigentes": r2(vig_r.pago_acum.sum()), "saldo_a_liberar": r2(vig_r.saldo_a_liberar.sum()),
+            "n_vigentes_nao_rastreaveis": int((~vig.rastreavel).sum()), "pactuado_nao_rastreavel": r2(vig[~vig.rastreavel].pactuado.sum()),
+            "empenhado_a_pagar": r2(sum(min(emp_np.get(i, 0.0), s if s == s else 1e18) for i, s in zip(vig.index, vig.saldo))),
+            "pago_ano": r2(mm.pago_ano.sum()), "n_novos_ano": int((mm.celebracao.dt.year == ANO).sum()),
+            "pactuado_novos_ano": r2(mm[mm.celebracao.dt.year == ANO].pactuado.sum()),
+            "n_sem_vigencia": int((mm.saldo_sem_vigencia > 0).sum()), "saldo_sem_vigencia": r2(mm.saldo_sem_vigencia.sum()),
+            "saldo_por_termino": {
+                "ate_" + str(ANO): r2(vig_r[vig_r.fim.dt.year <= ANO].saldo_a_liberar.sum()),
+                str(ANO + 1): r2(vig_r[vig_r.fim.dt.year == ANO + 1].saldo_a_liberar.sum()),
+                "depois": r2(vig_r[vig_r.fim.dt.year > ANO + 1].saldo_a_liberar.sum())},
+            "por_concedente": [
+                {"concedente": k, "n": int(len(g)), "pactuado": r2(g.pactuado.sum()), "saldo": r2(g.saldo_a_liberar.sum())}
+                for k, g in sorted(vig.assign(ug=vig.ugNome.map(ug_curta)).groupby("ug"), key=lambda kv: -kv[1].pactuado.sum())],
+            "emenda_pactuado_vigentes": r2(vig[vig.emenda].pactuado.sum()), "emenda_n_vigentes": int(vig.emenda.sum()),
+        }
+        rg = reg[reg.municipio == nome]
+        linhas = []
+        for (ug, acao, mod), g in rg.groupby(["ug", "acao", "Modalidade"]):
+            linhas.append({"ug": ug_curta(ug), "acao": titulo(acao) if acao.isupper() else acao,
+                           "modalidade": "Fundo a fundo" if "FUNDO A FUNDO" in mod else "Transferência a município",
+                           "empenhado": r2(g.ValorEmpenho.sum()), "pago": r2(g.ValorPago.sum()), "pago_rap": r2(g.ValorRap.sum()),
+                           "a_pagar": r2(g.a_pagar.sum())})
+        linhas.sort(key=lambda x: -(x["pago"] + x["pago_rap"]))
+        suas = float(cof.get(nome, 0.0))
+        b = {"linhas": linhas, "empenhado": r2(rg.ValorEmpenho.sum()), "pago": r2(rg.ValorPago.sum()), "pago_rap": r2(rg.ValorRap.sum()),
+             "a_pagar": r2(rg.a_pagar.sum()), "cofinanciamento_suas_plano": r2(suas),
+             "pago_emendas_ano": r2(d[(d.municipio == nome) & (d.ano == ANO) & d.emenda].pago_total.sum())}
+        cc = cons.loc[info["ibge"]] if info["ibge"] in cons.index else None
+        det = {"ibge": info["ibge"], "nome": nome, "micro": info["micro"], "meso": info["meso"], "convenios": a, "instrumentos": inst,
+               "regulares": b, "constitucionais": {"total": r2(cc.total) if cc is not None else None, "ate_mes": int(cc.mes) if cc is not None else None}}
+        json.dump(det, open(os.path.join(SAIDA, "m", f"{info['ibge']}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+        resumo.append({"ibge": info["ibge"], "nome": nome, "micro": info["micro"], **{k: v for k, v in a.items() if not isinstance(v, (list, dict))},
+                       "saldo_por_termino": a["saldo_por_termino"], "b_pago": b["pago"], "b_pago_rap": b["pago_rap"], "b_empenhado": b["empenhado"],
+                       "b_a_pagar": b["a_pagar"], "suas_plano": b["cofinanciamento_suas_plano"], "pago_emendas_ano": b["pago_emendas_ano"],
+                       "constitucionais": det["constitucionais"]["total"]})
+    sem_mun = d[(d.ano == ANO) & d.municipio.isna()]
+    consorcios = cv[(cv.tipo_conv == "consorcio") & cv.situacao.isin(["Vigente", "A iniciar"])]
+    estado = {
+        "gerado_em": HOJE.strftime("%Y-%m-%d"), "ano": ANO,
+        "fontes": ["Portal de Dados Abertos do ES: Convênios do Estado (SIGEFES): cadastro, aditivos e execução por convênio",
+                   "Portal de Dados Abertos do ES: Despesas, execução orçamentária e financeira (SIGEFES), modalidades 40 e 41",
+                   "Portal de Dados Abertos do ES: Emendas parlamentares do Estado (convênios)",
+                   "Portal de Dados Abertos do ES: Cofinanciamento estadual (SETADES)",
+                   "Portal de Dados Abertos do ES: Transferências para municípios (constitucionais)"],
+        "totais": {k: r2(sum((x[k] or 0) for x in resumo)) for k in
+                   ("pactuado_vigentes", "pago_acum_vigentes", "saldo_a_liberar", "pactuado_nao_rastreavel", "empenhado_a_pagar", "pago_ano",
+                    "saldo_sem_vigencia", "b_pago", "b_pago_rap", "b_empenhado", "b_a_pagar", "suas_plano", "pago_emendas_ano", "constitucionais")},
+        "n_vigentes": int(sum(x["n_vigentes"] for x in resumo)),
+        "sem_municipio_b": {"pago": r2(sem_mun.pago_total.sum()), "linhas": int(len(sem_mun))},
+        "consorcios_vigentes": {"n": int(len(consorcios)), "pactuado": r2(consorcios.pactuado.sum()), "pago_ano": r2(consorcios.pago_ano.sum())},
+    }
+    json.dump({"estado": estado, "municipios": resumo}, open(os.path.join(SAIDA, "index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return cv, d, estado, resumo
+
+
+if __name__ == "__main__":
+    cv, d, estado, resumo = principal()
+    print(json.dumps(estado["totais"], indent=1))
+    print(estado["sem_municipio_b"], estado["consorcios_vigentes"], estado["n_vigentes"])
