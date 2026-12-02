@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-02",
- "gerado_em": "2026-12-02T13:53:46Z",
+ "gerado_em": "2026-12-02T15:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 19,
+   "lidos": 18,
    "aceitos": 6,
    "possiveis": 3
   },
@@ -25,15 +25,15 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
-   "aceitos": 20,
-   "possiveis": 9
+   "lidos": 25,
+   "aceitos": 13,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 8,
+   "lidos": 7,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 2,
-   "possiveis": 3
+   "lidos": 14,
+   "aceitos": 1,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -74,7 +74,7 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 5,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 36,
-   "aceitos": 7,
+   "lidos": 40,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 4,
-   "possiveis": 10
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 17,
-   "aceitos": 2,
+   "lidos": 19,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 58,
    "aceitos": 1,
    "possiveis": 4
   },
@@ -145,23 +145,23 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 39,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 56,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 100,
+   "lidos": 54,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 8,
+   "lidos": 10,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 11,
+   "lidos": 12,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -234,8 +234,8 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 5,
-   "possiveis": 1
+   "aceitos": 4,
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,22 +278,76 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 358,
-  "possivel": 41,
+  "sem_contexto": 368,
+  "possivel": 37,
   "generico_sem_ancora": 6,
-  "oficial_sem_tema": 2,
-  "veiculo_excluido": 51,
-  "excluir": 33,
-  "sem_contexto_com_tema": 13,
-  "outro_estado": 29,
+  "oficial_sem_tema": 3,
+  "excluir": 35,
+  "veiculo_excluido": 62,
+  "sem_contexto_com_tema": 17,
+  "outro_estado": 30,
   "caixa_alta": 2,
   "exterior_sem_ancora": 3,
-  "sigla_sem_ancora": 5,
-  "veiculo_outra_praca": 12
+  "veiculo_outra_praca": 17,
+  "sigla_sem_ancora": 6
  },
  "itens": [
+  {
+   "id": "3506ecc924b0",
+   "titulo": "Luciano Machado diz que parceria turística entre ES e MG deve continuar após transição de governo",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/turismo/2026/12/parceria-turistica-es-mg/",
+   "data": "2026-12-02T15:01:17Z",
+   "coletado_em": "2026-12-02T15:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "f707ff2e0499",
+   "titulo": "Senappen formaliza repasse de R$ 8,24 milhões do Funpen ao fundo penitenciário do Espírito Santo",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN0p4eFBDNlo0VzNvcHhMZGVlazYwTjkzS2w1aC1XXzVpT1g5aGxtUUk3Yl9lT1B1QVBFMXViRHg5ZDZVNUJBQjhvenpOTXpHVEl1cmFuUm5JSEs0MjRXVnBpVU9EQTB2NkdfdlFRdFlUYUVLQnhJM25KcUJlM3BZR2ZZSTJJeVV5Z3EzWHJMcDMwWXZrR2hOUllvZ1BEM1pLQ19YZg?oc=5",
+   "data": "2026-12-02T14:38:33Z",
+   "coletado_em": "2026-12-02T15:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "a520ff3f1344",
+   "titulo": "Braide anuncia novos nomes para as secretarias de Contratações, Iema e Infraestrutura",
+   "veiculo": "John Cutrim",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYTY0N2w2SllJSW9JUlZFdE52MGU4OTBRaTUtNHdQdnJqV3ZQcTVYR3hZSnFyMXhkUFBwaXFuUVNyUm5hckVtSzB2TVBsTVJYYjBlQ2JzVkk4d3VOeVpFU1dTQklCd2xsTldteFJXZXZBTE8xcmttcGg4Ti1UMFRwYzN5UXpVUHVBZ1FkMGVVOVM4R2I4ODVuMVpXdGJ5NGYxNGRLUFpLSFgteEFGaURnSW54QUJnQQ?oc=5",
+   "data": "2026-12-02T14:36:50Z",
+   "coletado_em": "2026-12-02T15:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "b9ca8ce04a60",
+   "titulo": "Ufes leva seis servidores ao exterior em programa de formação",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/espirito-santo/2026/12/ufes-exterior-servidores/",
+   "data": "2026-12-02T13:57:32Z",
+   "coletado_em": "2026-12-02T15:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "96efa1f21700",
    "titulo": "O pacote de Lorenzo Pazolini para o PL",
@@ -307,6 +361,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "bc6b8cdce87c",
+   "titulo": "Leilão Detran Alagoas 2026: veja lista e como participar",
+   "veiculo": "BR104",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONWNaZmZ0QVNJQ0pDNmV5Um9BQVF3MHdEcVRGZkNIS05VS19MSHBLNzV4WE5kT2xib0tmRXczLTUtcEJMUUtFTkJnQ1FKdmVWdUNnMFFkX1NxMnVsTHRqNTI0d0J5ZnZSQXpwN3lVNExsQklMMDRGRXVCV2huM3lhZzlXMUw2eXFDbUhuc19ZOFozcXM?oc=5",
+   "data": "2026-12-02T13:09:39Z",
+   "coletado_em": "2026-12-02T15:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "69895e0fda15",
