@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-03",
- "gerado_em": "2026-12-03T16:17:18Z",
+ "gerado_em": "2026-12-03T17:17:17Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -27,7 +27,7 @@
    "ok": true,
    "lidos": 26,
    "aceitos": 16,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 5,
+   "lidos": 7,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 16,
+   "lidos": 19,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 12,
+   "lidos": 13,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,9 +89,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 46,
    "aceitos": 7,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 6,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 12,
-   "aceitos": 3,
+   "lidos": 14,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 61,
    "aceitos": 2,
    "possiveis": 5
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 33,
    "aceitos": 0,
    "possiveis": 7
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 64,
-   "aceitos": 8,
-   "possiveis": 6
+   "lidos": 31,
+   "aceitos": 6,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 2,
+   "lidos": 6,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 8,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -280,18 +280,58 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 365,
+  "sem_contexto": 361,
   "possivel": 29,
-  "sem_contexto_com_tema": 17,
-  "generico_sem_ancora": 7,
-  "excluir": 24,
-  "veiculo_excluido": 51,
+  "sem_contexto_com_tema": 16,
+  "excluir": 25,
+  "veiculo_excluido": 44,
   "caixa_alta": 3,
-  "outro_estado": 29,
-  "veiculo_outra_praca": 27,
-  "sigla_sem_ancora": 11
+  "outro_estado": 21,
+  "veiculo_outra_praca": 23,
+  "sigla_sem_ancora": 8,
+  "generico_sem_ancora": 6
  },
  "itens": [
+  {
+   "id": "742dda4d9094",
+   "titulo": "Mendonça mantém caso Lulinha no STF e prorroga inquéritos da Polícia Federal",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/mendonca-mantem-caso-lulinha-no-stf-e-prorroga-inqueritos-da-policia-federal-1226",
+   "data": "2026-12-03T17:14:39Z",
+   "coletado_em": "2026-12-03T17:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "af10e1273075",
+   "titulo": "Detran-ES suspende provas práticas de direção e transferências de veículos no fim do ano",
+   "veiculo": "A Notícia do Caparaó",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPczFxemRhYTFIRzFES1ZyaVVZNUY3R0hIdXB1dEZqeUFXTV9QTlVQWnJONTBpVTJDaUVuRUZDVDRLRm4xYm41RkxLTVl0cy1vdldxM2hTWFIzWXBwenB6TEV0b3VGdE04c2VpWnQ5VWRzanFMY01TTDBTbFBPUURrb3RwbVJCWjZUYnlKUUNHNjZkOVM3STZob3ZWLWFCeFY2YnFXZmtKVEphcFlUN1BqbFBwR3ZsQmNhU2pockRTR0FuZVhiSlpramE3OTZiS2hMa0Zv?oc=5",
+   "data": "2026-12-03T17:01:12Z",
+   "coletado_em": "2026-12-03T17:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "904de4935734",
+   "titulo": "Cachoeiro rompe contrato com empresa de coleta de lixo e aciona Justiça",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcGJmVUJVT2s5RjFOc01nem5vbUZxMHJQWmdFWFYtTVA4aWJWVnhIcnlsNDlFeWtBc3VrRm05QlN3QmFlbjc0SjB3U19hY2hhMVdTdFgxSUZuYlByNW1nbTFVQnZYbTBqS2tsTVhnQThZUWExUUloMDlQZ2Y3djFJVG5IQVdtYURqSWotMF9lSGtMNlFpYTZIR3hn?oc=5",
+   "data": "2026-12-03T16:43:24Z",
+   "coletado_em": "2026-12-03T17:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
   {
    "id": "4af06d727e8f",
    "titulo": "Governo Brandão suspende programa de intercâmbio para 100 estudantes da rede estadual",
