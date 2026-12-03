@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-03",
- "gerado_em": "2026-12-03T15:17:16Z",
+ "gerado_em": "2026-12-03T16:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 26,
-   "aceitos": 16,
+   "lidos": 24,
+   "aceitos": 15,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 49,
-   "aceitos": 25,
-   "possiveis": 4
+   "lidos": 26,
+   "aceitos": 16,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 18,
+   "lidos": 16,
    "aceitos": 2,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 12,
+   "lidos": 13,
+   "aceitos": 11,
    "possiveis": 1
   },
   {
@@ -145,17 +145,17 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 32,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 30,
-   "aceitos": 5,
-   "possiveis": 1
+   "lidos": 64,
+   "aceitos": 8,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 3,
+   "lidos": 5,
+   "aceitos": 2,
    "possiveis": 2
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 1
   },
   {
@@ -280,19 +280,30 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 371,
-  "possivel": 30,
-  "sem_contexto_com_tema": 18,
-  "oficial_sem_tema": 1,
-  "outro_estado": 24,
+  "sem_contexto": 365,
+  "possivel": 29,
+  "sem_contexto_com_tema": 17,
   "generico_sem_ancora": 7,
-  "excluir": 21,
-  "veiculo_excluido": 47,
+  "excluir": 24,
+  "veiculo_excluido": 51,
   "caixa_alta": 3,
-  "veiculo_outra_praca": 24,
-  "sigla_sem_ancora": 6
+  "outro_estado": 29,
+  "veiculo_outra_praca": 27,
+  "sigla_sem_ancora": 11
  },
  "itens": [
+  {
+   "id": "4af06d727e8f",
+   "titulo": "Governo Brandão suspende programa de intercâmbio para 100 estudantes da rede estadual",
+   "veiculo": "O Observador Maranhense",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPblUweGFVaTFLRE5IWTlkRGVLWUZ5RHh3UXFIam5COGtaWVJYV2xZakVVenBGR25ZakU3M1RIT0tqNEptcUl1RVpEeVptM2EzdUFiWEtQUzI3Ty1CNmVCTXF5bXdKZDRFX0hEeFc2aFJLMk1tc3pYdTA3X1dxLU5YVWFhYWtxanVCSXpFOFZRaTlMOHJDUzJ0dkNITEpxZHhvRlA2ejZwR0NNci1MUDBObW1XTmRSMW9xUzZUX2ZLLWZydnBM?oc=5",
+   "data": "2026-12-03T16:10:54Z",
+   "coletado_em": "2026-12-03T16:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "a9ec6544ea18",
    "titulo": "Gilson Daniel propõe “GPS interno” para guiar visitantes na Câmara dos Deputados",
@@ -1165,6 +1176,10 @@
     {
      "veiculo": "Jornal Espírito Santo Notícias",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSFFvRnlzamtNV2NQV1pQdlNMRlI0QTYwN3pOUERyQzMyMVRhQ3BpRk1pNXpnTmo3VDZLVkdrSGZtMjY3cjZhUUlhRUg2aUVIa0lPNGwzRjRUQzNuOHo5SFNhNGg1NjdGeC0xOXc4Z01EN2Q4TkM5SzhVbThFNC1GNkt4MEdRU28zNG5pMEpDQ282bTg0aDRYTGhWRV9weEdCM0tMQnNDcEwycnlLYzVwTG5zd0g0RU1BZ1JkOEZEWURUNm5CRXJzQnZXNA?oc=5"
+    },
+    {
+     "veiculo": "Governo ES",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3FNYXVlY3UzWnh2U2MwR0FyRGluYWptZmgzUzV0WHM1Yk1fcWkwd2ZpOGc3bURkcDFXdkw4S1c2YUV2d2hkUWFwNHdNVVZHdjVSTkZzeWZIS1FFaW5YdktsYVBGaHVEbnhfemdWYnBIOHlKWXQ4dXR0Y0RsaE9RS0xIREw1dnhibC10X3hoWTUzMGdrNHpISUp0VDNxZnh1Wl9QbG1vV2RNX1RZcEJyWm82cWdIdw?oc=5"
     }
    ],
    "possivel": false,
@@ -2135,6 +2150,18 @@
    "temas": [
     "contratos"
    ]
+  },
+  {
+   "id": "8cb18440626a",
+   "titulo": "Detran|ES divulga recesso de provas práticas e interrupção das transferências de veículos de outros estados",
+   "veiculo": "Detran-ES",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY2FYMVM4N3lJNGQ1WlZBbWxpbU14R1ZMQXJGT0JDSWpOalRCWUo1TEpMcEFCZkpOcnFJZGExNW5rSmI4djg1VDc0TnU1eEJIbHowb2xBclhIRHIxS3lBamhPVmxJS3QwVnM2VGNETWVtOWJ3dW1KZnFHSm81eW5yN1A5Q0lNeV9PejdnaEd0R3h5Y2JQUkdvSUxQUmI5Nm5OUmcxTElJNmxfMENxOFh5cU16MHlQVTc3NGJrNVEtMWdvOXc0YkVpQXVLNk4?oc=5",
+   "data": "2026-12-01T17:54:00Z",
+   "coletado_em": "2026-12-03T16:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "e55dff47cab9",
