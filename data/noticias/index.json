@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-03",
- "gerado_em": "2026-12-03T09:17:17Z",
+ "gerado_em": "2026-12-03T10:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 19,
+   "lidos": 18,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 4,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 4,
-   "possiveis": 2
+   "lidos": 13,
+   "aceitos": 3,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 0,
-   "possiveis": 2
+   "lidos": 60,
+   "aceitos": 1,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 34,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 60,
    "aceitos": 7,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 1,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -278,20 +278,46 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
   "possivel": 32,
-  "sem_contexto": 354,
-  "sem_contexto_com_tema": 16,
-  "generico_sem_ancora": 10,
-  "outro_estado": 25,
+  "sem_contexto": 357,
+  "sem_contexto_com_tema": 20,
+  "generico_sem_ancora": 9,
+  "outro_estado": 28,
   "excluir": 29,
+  "veiculo_excluido": 61,
   "caixa_alta": 1,
-  "veiculo_excluido": 57,
-  "veiculo_outra_praca": 11,
-  "sigla_sem_ancora": 7
+  "veiculo_outra_praca": 24,
+  "sigla_sem_ancora": 11
  },
  "itens": [
+  {
+   "id": "26d098ad1a62",
+   "titulo": "Detran fecha unidade no Aeroporto e transfere atendimentos para Asa Sul",
+   "veiculo": "Metrópoles",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWERSdi0zNmVpMjRfRWVGNl82ZnRwbk03RUpHc0dSSDhlYjhtb2tJQ3NWYk1fWDgzQ2ZDRjFIcW15TDQtdmVSVWVUd0EzOUtDd3d1YkM1UnFqSFppNktqd1RYWnFRNFNhNDRhdm1KeXFMTHVTTXBtd2wzRTk5aktENVlpN0xORHZ4N3FZNXE2MURIT2xCbXd2QkpVQlJJNWE2MnVlYVNaVFNhWWJaaS1lQ3VTbnF6QQ?oc=5",
+   "data": "2026-12-03T10:01:00Z",
+   "coletado_em": "2026-12-03T10:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "9962fb223956",
+   "titulo": "MPF defende autonomia e proteção legal de pessoas com deficiência",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/inclusao/mpf-defende-autonomia-e-protecao-legal-de-pessoas-com-deficiencia/",
+   "data": "2026-12-03T10:00:29Z",
+   "coletado_em": "2026-12-03T10:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
   {
    "id": "f1f9c4cc0816",
    "titulo": "As 5 justificativas do chefe do MPES para a criação de 570 cargos comissionados",
@@ -783,6 +809,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "24bac803a747",
+   "titulo": "Blitz da Sefaz na Rodovia do Sol resulta em R$ 120 mil em autuações",
+   "veiculo": "www.giroes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOV9LU3QxRzdhQnlSV29heUx5OWZ1dTNCTE9BUWsydHUtc3FoNXl1Mk1NZk1mZWpFYklPSlhoM1ZyQ051VllneWhHbVhfUHZZbzJ1blNuU2xvY3VRUWNwTnB6dTZHLXhBTVJmM2E0czVZcWR5RUlReFRMSFlrYWQxdDNaZ1JrRXlLaTFFb2pabVl1MUQ2RC1oTW5mYXhuMUpnN016dVZxV0RHQQ?oc=5",
+   "data": "2026-12-02T19:36:55Z",
+   "coletado_em": "2026-12-03T10:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "afef02db4077",
@@ -1760,6 +1800,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "f08249ce41a3",
+   "titulo": "Justiça manda bloquear R$ 3,6 mi de condenados por fraude na Sefaz",
+   "veiculo": "MidiaNews",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeF9PWXpjdWQtdlloNGZjZGJRYmlHd0NHeVlWdU9KWG4xYzZ4VkRPaXNOTGxzb0pSdC1wbEQ5OEhwV0swaTVFM2l1OTU3eHdPeks3bVZpUk9qeVZuQjdNeUtBVnBCc1l1MWhKQjg3cENjMFVTSWZpNzl3aThaOU9aa3dKdzRZNWZTd0pZM2l1WnFLTkhfX2RQdjlJLTMwcVRjVTd2UmtjVkR4NmxiZ05zNQ?oc=5",
+   "data": "2026-12-01T18:55:00Z",
+   "coletado_em": "2026-12-03T10:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
    ]
   },
   {
