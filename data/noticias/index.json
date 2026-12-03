@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-03",
- "gerado_em": "2026-12-03T13:17:14Z",
+ "gerado_em": "2026-12-03T15:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 24,
+   "lidos": 26,
    "aceitos": 16,
    "possiveis": 1
   },
@@ -26,14 +26,14 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 49,
-   "aceitos": 24,
-   "possiveis": 5
+   "aceitos": 25,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 19,
+   "lidos": 18,
    "aceitos": 2,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 13,
-   "aceitos": 11,
+   "lidos": 14,
+   "aceitos": 12,
    "possiveis": 1
   },
   {
@@ -74,14 +74,14 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 7,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 11,
+   "lidos": 12,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 43,
-   "aceitos": 8,
+   "lidos": 44,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 6,
-   "possiveis": 5
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 14,
+   "lidos": 12,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 32,
    "aceitos": 0,
    "possiveis": 6
   },
@@ -161,8 +161,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
-   "aceitos": 1,
+   "lidos": 100,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 7,
+   "lidos": 8,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 10,
+   "aceitos": 8,
    "possiveis": 2
   },
   {
@@ -234,8 +234,8 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 4,
-   "possiveis": 0
+   "aceitos": 1,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -266,7 +266,7 @@
    "consulta": "https://simnoticias.com.br/politica/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -278,20 +278,33 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 362,
-  "possivel": 27,
-  "sem_contexto_com_tema": 19,
-  "generico_sem_ancora": 9,
-  "outro_estado": 25,
-  "excluir": 24,
+  "sem_contexto": 371,
+  "possivel": 30,
+  "sem_contexto_com_tema": 18,
+  "oficial_sem_tema": 1,
+  "outro_estado": 24,
+  "generico_sem_ancora": 7,
+  "excluir": 21,
+  "veiculo_excluido": 47,
   "caixa_alta": 3,
-  "veiculo_excluido": 43,
-  "veiculo_outra_praca": 21,
-  "sigla_sem_ancora": 5
+  "veiculo_outra_praca": 24,
+  "sigla_sem_ancora": 6
  },
  "itens": [
+  {
+   "id": "a9ec6544ea18",
+   "titulo": "Gilson Daniel propõe “GPS interno” para guiar visitantes na Câmara dos Deputados",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/gilson-daniel-propoe-gps-interno-camara-dos-deputados/",
+   "data": "2026-12-03T14:23:48Z",
+   "coletado_em": "2026-12-03T15:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "651faae465a3",
    "titulo": "Criação de centenas de comissionados no MPES repete roteiro do passado",
@@ -710,6 +723,18 @@
     "transicao",
     "governador"
    ]
+  },
+  {
+   "id": "e6aca134087e",
+   "titulo": "Ação de sindicato retira mais de 200 ônibus do Transcol de circulação na Grande Vitória",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZ0RtUFhISU9GQmlLdGZvcFBUamJkenNRNWtuT0kwRzgwZWFiTWprTGtPYzJzM0hYLWwtckZwcklOSG1wRnY2bmdiM0VsRS13dVpOZEtsbTl5Sm1ZT3JELVM1UFF2YkdaUkdBVTZoMEJ3ZlY2MnB2bE50RDlTV0Q5eWM1dVY2eWkwRllCNXFneGJySkdEWElNNFQycU5wc0pGVnA1bHYweGpwbjdWbWYtQXZFVVhLX2tmMUF3Q1B0Rld0SHFXVzRaUnV5c0cweE1QTExpSG1lc0xNZ1ZPUUlmSjNwaWZ4WWhUTUJraE1QSjRKMzBhOUdVMTlKRkxjMzItRHREUmpxaUZvM0HSAYsCQVVfeXFMTWdEbVBYSElPRkJpS3Rmb3BQVGpiZHpzUTVrbk9JMEc4MGVhYk1qa0xrT2MyczNIWC1sLXJGcHJJTkhtcEZ2Nm5nYjNFbEUtd3VaTmRLbG05eUptWU9yRC1TNVBRdmJHWlJHQVU2aDBCd2ZWNjJwdmxOdEQ5U1dEOXljNXVWNnlpMEZZQjVxZ3hickpHRFhJTTRUMnFOcHNKRlZwNWx2MHhqcG43Vm1mLUF2RVVYS19rZjFBd0NQdEZXdEhxV1c0WlJ1eXNHMHhNUExMaUhtZXNMTWdWT1FJZkozcGlmeFloVE1Ca2hNUEo0SjMwYTlHVTE5SkZMYzMyLUR0RFJqcWlGbzNB?oc=5",
+   "data": "2026-12-02T22:06:37Z",
+   "coletado_em": "2026-12-03T15:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "3e103afcebe5",

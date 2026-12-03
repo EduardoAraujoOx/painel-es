@@ -1,12 +1,12 @@
 {
- "ref": "2026-11-27",
- "gerado_em": "2026-11-27T21:20:20Z",
+ "ref": "2026-12-03",
+ "gerado_em": "2026-12-03T15:20:15Z",
  "primeiro_levantamento": "2026-10-30",
  "baseline": false,
  "contagem": {
   "suspenso": 25,
   "rescindido": 77,
-  "anulado": 52
+  "anulado": 53
  },
  "serie": [
   {
@@ -44,6 +44,12 @@
    "suspenso": 25,
    "rescindido": 77,
    "anulado": 52
+  },
+  {
+   "data": "2026-12-03",
+   "suspenso": 25,
+   "rescindido": 77,
+   "anulado": 53
   }
  ],
  "por_orgao": [
@@ -244,6 +250,13 @@
    "valor": 68600.0
   },
   {
+   "orgao": "SECRETARIA DE ESTADO DE GESTÃO E RECURSOS HUMANOS",
+   "suspenso": 0,
+   "rescindido": 0,
+   "anulado": 1,
+   "valor": 7180.0
+  },
+  {
    "orgao": "SECRETARIA DE ESTADO DO TURISMO",
    "suspenso": 0,
    "rescindido": 0,
@@ -258,7 +271,9 @@
    "valor": 21980.0
   }
  ],
- "novos": [],
+ "novos": [
+  "22|Empenho 2026.000227.28101.02|Empenho|12639832000131|2026-11-12"
+ ],
  "saidas": [],
  "itens": [
   {
@@ -2042,6 +2057,24 @@
    "categoria": "rescindido",
    "ano": "2025",
    "visto_em": null
+  },
+  {
+   "id": "22|Empenho 2026.000227.28101.02|Empenho|12639832000131|2026-11-12",
+   "orgao": "SECRETARIA DE ESTADO DE GESTÃO E RECURSOS HUMANOS",
+   "orgao_id": "22",
+   "documento": "Empenho 2026.000227.28101.02",
+   "tipo": "Empenho",
+   "fornecedor": "DPCC - CURSOS E TREINAMENTOS LTDA - ME",
+   "cnpj": "12639832000131",
+   "objeto": "Contratação de vagas para o curso de IA em Contratações Públicas.",
+   "valor_inicial": 7180.0,
+   "valor_final": 7180.0,
+   "celebracao": "2026-11-12",
+   "fim": null,
+   "situacao": "Instrumento Contratual Revogado",
+   "categoria": "anulado",
+   "ano": "2026",
+   "visto_em": "2026-12-03T15:20:15Z"
   },
   {
    "id": "168|Ordem de Execução de Serviço 288019/2024|Ordem de Execução de Serviço|00092633000177|2024-05-07",
