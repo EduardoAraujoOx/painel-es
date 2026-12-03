@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-03",
- "gerado_em": "2026-12-03T10:17:16Z",
+ "gerado_em": "2026-12-03T11:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,24 +17,24 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 22,
-   "aceitos": 15,
+   "lidos": 24,
+   "aceitos": 16,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 51,
-   "aceitos": 24,
-   "possiveis": 7
+   "lidos": 26,
+   "aceitos": 15,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 6,
+   "lidos": 8,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -49,16 +49,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 18,
+   "lidos": 19,
    "aceitos": 1,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 3,
+   "lidos": 9,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 38,
    "aceitos": 8,
    "possiveis": 1
   },
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
-   "possiveis": 6
+   "aceitos": 5,
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 13,
-   "aceitos": 3,
+   "lidos": 14,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,8 +137,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
-   "aceitos": 1,
+   "lidos": 62,
+   "aceitos": 2,
    "possiveis": 4
   },
   {
@@ -153,15 +153,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
-   "aceitos": 7,
-   "possiveis": 7
+   "lidos": 30,
+   "aceitos": 5,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 100,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 8,
+   "lidos": 7,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 10,
+   "aceitos": 9,
    "possiveis": 2
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -278,20 +278,75 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "possivel": 32,
-  "sem_contexto": 357,
-  "sem_contexto_com_tema": 20,
-  "generico_sem_ancora": 9,
-  "outro_estado": 28,
-  "excluir": 29,
-  "veiculo_excluido": 61,
-  "caixa_alta": 1,
-  "veiculo_outra_praca": 24,
-  "sigla_sem_ancora": 11
+  "sem_contexto": 342,
+  "possivel": 33,
+  "sem_contexto_com_tema": 18,
+  "oficial_sem_tema": 1,
+  "generico_sem_ancora": 6,
+  "excluir": 26,
+  "caixa_alta": 2,
+  "outro_estado": 22,
+  "veiculo_excluido": 49,
+  "veiculo_outra_praca": 23,
+  "sigla_sem_ancora": 5
  },
  "itens": [
+  {
+   "id": "17e64468c68c",
+   "titulo": "Orçamento de R$ 36 bilhões do ES vai a plenário em nova data; saiba qual",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/orcamento-de-r-36-bilhoes-do-es-vai-a-plenario-em-nova-data-saiba-qual/",
+   "data": "2026-12-03T11:16:54Z",
+   "coletado_em": "2026-12-03T11:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "9c48f9230fba",
+   "titulo": "Juliana Rohsner será a secretária de Educação do ES",
+   "veiculo": "ES Brasil",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BMHpKZ252OEdBUUo2TmNXX1lfT1MteGdpcks1MmtNcXVETUx4Z3RKQ2JESmJwS29rQXZjVm1UV0RNa2ZKRFYybUhXWElmLW9LTkV6UGw0LTJQZmpZSzZEOE80dHVqQWdfLWRKSTkzdGU?oc=5",
+   "data": "2026-12-03T11:00:00Z",
+   "coletado_em": "2026-12-03T11:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "49a40cd0fe86",
+   "titulo": "Justiça pode anular dívidas de 40 mil aposentados no ES",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYXJtVzBMb3JBX2pLVFk3YzA0V1NWcEVudjZtZi1TWFk1MGJoRlBVcWJUeldrZGJoNTZDZ2JiNk1CelQ3TGk1MlNDZWxpMy1ZR2dwQTc5Y2gwUU9Vd2RXUlllM1R4RklValF0Mm5OajQ5X0NKU2M2SHFkZ0dvT3RyRXBRNTRJdTlINVVEQkVzOEZ4b3lUMUYxQ19B?oc=5",
+   "data": "2026-12-03T10:51:40Z",
+   "coletado_em": "2026-12-03T11:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "f36d8a9e7777",
+   "titulo": "Delegado linha-dura vai comandar a Segurança Pública do governo Pazolini",
+   "veiculo": "Blog do Elimar Cortes",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHcyeXdhckc3TkVUdGUxUVRxVUVOdmVkSlk5VnN0bUUxalFNYWFEZHVvMDRLQzRWN1YxUG5lVEYzYnV0UmNZUTFyOEIxb3VsQnZNTllwRTg1ejZhM25ZaTBzd21jZ0JERDMwNlVpa3dxNmNwdlJnTlg3aUt0V2lJUV9oWTJhVWplWW52SXFsdFc4WTA3V09ZUTliam8tVGdLc0tkU0FfdGNMdUpuTHJTZGlB?oc=5",
+   "data": "2026-12-03T10:34:05Z",
+   "coletado_em": "2026-12-03T11:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "26d098ad1a62",
    "titulo": "Detran fecha unidade no Aeroporto e transfere atendimentos para Asa Sul",
