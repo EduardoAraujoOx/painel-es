@@ -1,17 +1,20 @@
 {
- "ref": "2026-12-02",
- "gerado_em": "2026-12-02T09:17:27Z",
+ "ref": "2026-12-03",
+ "gerado_em": "2026-12-03T09:17:34Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-10-31",
  "baseline": false,
  "contagem": {
   "paralisacao": 6,
-  "suspensao": 3,
-  "rescisao": 26,
+  "suspensao": 4,
+  "rescisao": 27,
   "cancelamento": 6,
   "anulacao": 1
  },
- "novos": [],
+ "novos": [
+  "2074863",
+  "2074931"
+ ],
  "edicoes_lidas": [
   11522,
   11528,
@@ -59,9 +62,34 @@
   11688,
   11693,
   11694,
-  11695
+  11695,
+  11701
  ],
  "itens": [
+  {
+   "id": "2074931",
+   "edicao": 11701,
+   "data": "2026-12-03",
+   "tipo": "suspensao",
+   "alvo": "contrato",
+   "titulo": "DIOES - Suspensão e Impedimento à ESTRELA ALIMENTAÇÃO - CONTRATO 006.2022",
+   "orgao": "Secretaria de Estado de Direitos Humanos - SEDH",
+   "setor": "Comunicado",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2074931/11701",
+   "visto_em": "2026-12-03T09:17:34Z"
+  },
+  {
+   "id": "2074863",
+   "edicao": 11701,
+   "data": "2026-12-03",
+   "tipo": "rescisao",
+   "alvo": "contrato",
+   "titulo": "Resumo da Rescisão Amigável - CT 068-2021 - ZACHÉ",
+   "orgao": "Secretaria de Estado de Mobilidade e Infraestrutura - SEMOBI",
+   "setor": "Termos",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2074863/11701",
+   "visto_em": "2026-12-03T09:17:34Z"
+  },
   {
    "id": "2072244",
    "edicao": 11694,
