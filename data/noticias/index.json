@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-04",
- "gerado_em": "2026-12-04T11:17:14Z",
+ "gerado_em": "2026-12-04T12:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 16,
+   "lidos": 32,
+   "aceitos": 17,
    "possiveis": 2
   },
   {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 57,
-   "aceitos": 30,
+   "aceitos": 31,
    "possiveis": 6
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 14,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 58,
-   "aceitos": 8,
+   "lidos": 56,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 8,
-   "possiveis": 8
+   "aceitos": 9,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -137,25 +137,25 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 62,
    "aceitos": 3,
-   "possiveis": 5
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 8,
-   "possiveis": 4
+   "lidos": 59,
+   "aceitos": 7,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 8,
+   "lidos": 12,
+   "aceitos": 9,
    "possiveis": 2
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 14,
+   "lidos": 15,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 10,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -278,22 +278,76 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 370,
-  "possivel": 31,
-  "veiculo_outra_praca": 27,
-  "sem_contexto_com_tema": 18,
-  "oficial_sem_tema": 3,
-  "outro_estado": 19,
-  "generico_sem_ancora": 7,
-  "veiculo_excluido": 36,
-  "excluir": 28,
-  "caixa_alta": 4,
-  "sigla_sem_ancora": 9,
+  "sem_contexto": 375,
+  "possivel": 30,
+  "veiculo_outra_praca": 30,
+  "sem_contexto_com_tema": 23,
+  "oficial_sem_tema": 4,
+  "outro_estado": 28,
+  "veiculo_excluido": 41,
+  "generico_sem_ancora": 8,
+  "excluir": 27,
+  "caixa_alta": 3,
+  "sigla_sem_ancora": 8,
   "exterior_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "0abce5f40089",
+   "titulo": "Malévola Alves tem visto cancelado para o Afeganistão e diz que recebeu ameaças",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/hz/tv-e-famosos/malevola-alves-tem-visto-cancelado-para-o-afeganistao-e-diz-que-recebeu-ameacas-1226",
+   "data": "2026-12-04T11:55:15Z",
+   "coletado_em": "2026-12-04T12:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "785301b83889",
+   "titulo": "Sedurb divulga funcionamento dos shoppings populares e mercados públicos no feriado e na véspera",
+   "veiculo": "BigPB",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNVRFYTl3Y0UzTmM2RmlQNUFSci15QkhQZjNDSXptQ0JsRVVmdVBVM0RCb1czR3lEdEJfLVJra1J2UjZQaXhETmdqLTh1enhoaFgzdm9ZNXlrVXA0R3NsMGM0WjV0ZldncXl3U1ZYeXN5aUNtd2ltRlVfNHh5WGJzZWhsdUl5RGgycmhsU0xDVEllTklPaTdlOW1kRENFMmdIcENta0luUUNuc093VnhtN1J2MGpmRHZHMnc?oc=5",
+   "data": "2026-12-04T11:52:30Z",
+   "coletado_em": "2026-12-04T12:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "8a1fa730d43b",
+   "titulo": "Pazolini anuncia Erick Musso para chefiar a Casa Civil do Espírito Santo",
+   "veiculo": "ES Fala",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeVo5RkU2VkRaekhVZGR2dUN0T2NuT1NMUGtYV05fUlJ1UnV2SkpkblVkQTQydTM4MERrMHZSMGR2N0o2ZkFjNHI5RkpZamJaWWo0SjFNckdIRFllLTJLc0p0NXlCdC1VTmRkbjdLZFZZaVl2UnpGbHMxWUdmYWRWT1B2bFU5Q3JsZW9aWVNQX0gtSThlaUpNTW1pRkxyb3FqZnV4U2ZSYUhWaWJQb1VB?oc=5",
+   "data": "2026-12-04T11:49:00Z",
+   "coletado_em": "2026-12-04T12:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "46267b340384",
+   "titulo": "Dennis DJ manda recado para DJ capixaba após polêmica por hit: “A dívida cai”",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cultura/famosos/dennis-dj-manda-recado-para-dj-capixaba-apos-polemica-por-hit-a-divida-cai/",
+   "data": "2026-12-04T11:42:38Z",
+   "coletado_em": "2026-12-04T12:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "6762efdc0310",
    "titulo": "Árvore fotovoltaica vai carregar celulares e bike elétricas de servidores do TJES",
@@ -786,6 +840,18 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRE83QTZQUWJIQnNEcFB1aEZoa2QtcTdCQ1AtM3lKMTFYR1d0NWJZU0pxV1Y5NUw1MHpYREczM1VWWmNLdm9WNmptUnFNMnVtRHNXbldzbWkxdFFBYjQ4cmZ6MFJqN3Zvc3g4YzRNMW41a0gxQWxCcUVrX1JaYlN4SlBjcHZUd0xk?oc=5",
    "data": "2026-12-03T19:00:00Z",
    "coletado_em": "2026-12-03T19:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "c10b5ced1619",
+   "titulo": "Parceria entre Iema, Prefeitura de Fundão e Ufes abre caminho para o astroturismo no Pico do Goiapaba-Açu",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR05QY0E3MnJ3Z2loeDBKbjlPQ3ZSbGZST18zTy1TVmNMWkR0S05kYm1FaVg4MW5qYzR2cWNuN2pnVjdWUUZOZ19WY1gtZS1fcDljX2std0MzYkZUYnBhN0pvbFJqN3ZIb0VCUzVoLUpqN2JHOTdWWmIwVzEtdnJSczc5aktpTzJ6NmtOTmlLSmZuWXBHcFg1c3dBX2hZWVVtbWN2bmN3VFl3TDMxOFR5SDZDbDNYbmRmN2h4akszNGQzU1c4?oc=5",
+   "data": "2026-12-03T18:58:00Z",
+   "coletado_em": "2026-12-04T12:17:14Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
