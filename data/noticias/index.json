@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-04",
- "gerado_em": "2026-12-04T09:17:19Z",
+ "gerado_em": "2026-12-04T10:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 26,
+   "lidos": 27,
    "aceitos": 16,
    "possiveis": 1
   },
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 26,
-   "aceitos": 20,
+   "lidos": 27,
+   "aceitos": 21,
    "possiveis": 2
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 17,
+   "lidos": 18,
    "aceitos": 3,
    "possiveis": 3
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 9,
-   "possiveis": 9
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 9,
+   "lidos": 11,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
-   "aceitos": 2,
-   "possiveis": 6
+   "lidos": 29,
+   "aceitos": 1,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 30,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 31,
    "aceitos": 8,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 7,
+   "lidos": 11,
+   "aceitos": 8,
    "possiveis": 2
   },
   {
@@ -267,7 +267,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 2,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Sim Notícias",
@@ -280,19 +280,31 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "veiculo_outra_praca": 26,
-  "sem_contexto": 354,
+  "sem_contexto": 350,
+  "veiculo_outra_praca": 15,
   "possivel": 29,
-  "sem_contexto_com_tema": 17,
-  "generico_sem_ancora": 9,
-  "veiculo_excluido": 41,
+  "sem_contexto_com_tema": 13,
+  "generico_sem_ancora": 8,
+  "veiculo_excluido": 25,
   "excluir": 28,
   "caixa_alta": 3,
-  "outro_estado": 31,
-  "sigla_sem_ancora": 9,
+  "outro_estado": 15,
+  "sigla_sem_ancora": 6,
   "exterior_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "1b0258281f4e",
+   "titulo": "Hudson Leal: o único deputado que recusou entrevista",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/politica/hudson-leal-o-unico-deputado-que-recusou-entrevista/",
+   "data": "2026-12-04T10:00:26Z",
+   "coletado_em": "2026-12-04T10:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "6e2e4da28ec3",
    "titulo": "Greve dos rodoviários: impacto no Transcol e nos passageiros",
