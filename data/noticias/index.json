@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-04",
- "gerado_em": "2026-12-04T12:17:14Z",
+ "gerado_em": "2026-12-04T13:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,32 +17,32 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 32,
-   "aceitos": 17,
+   "lidos": 36,
+   "aceitos": 19,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 57,
-   "aceitos": 31,
-   "possiveis": 6
+   "lidos": 26,
+   "aceitos": 21,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 8,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 8,
+   "lidos": 10,
+   "aceitos": 9,
    "possiveis": 1
   },
   {
@@ -57,7 +57,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 54,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 9,
-   "possiveis": 7
+   "aceitos": 7,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 4,
+   "lidos": 11,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
-   "aceitos": 3,
-   "possiveis": 3
+   "lidos": 29,
+   "aceitos": 1,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 61,
    "aceitos": 7,
    "possiveis": 5
   },
@@ -161,17 +161,17 @@
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
-   "aceitos": 1,
+   "lidos": 100,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 1,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 15,
+   "lidos": 14,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 10,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Folha Vitória",
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -278,22 +278,89 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "sem_contexto": 375,
+  "sem_contexto": 364,
   "possivel": 30,
-  "veiculo_outra_praca": 30,
-  "sem_contexto_com_tema": 23,
-  "oficial_sem_tema": 4,
-  "outro_estado": 28,
-  "veiculo_excluido": 41,
-  "generico_sem_ancora": 8,
+  "veiculo_outra_praca": 17,
+  "sem_contexto_com_tema": 17,
+  "generico_sem_ancora": 9,
+  "veiculo_excluido": 30,
   "excluir": 27,
-  "caixa_alta": 3,
-  "sigla_sem_ancora": 8,
-  "exterior_sem_ancora": 4
+  "outro_estado": 25,
+  "caixa_alta": 2,
+  "sigla_sem_ancora": 7,
+  "exterior_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "07a5ebd0c58b",
+   "titulo": "Globo rejeita pedidos de participação especial de atores da primeira versão em 'Avenida Brasil 2'",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/hz/tv-e-famosos/globo-rejeita-pedidos-de-participacao-especial-de-atores-da-primeira-versao-em-avenida-brasil-2-1226",
+   "data": "2026-12-04T13:11:05Z",
+   "coletado_em": "2026-12-04T13:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "59b9e87df40f",
+   "titulo": "Pazolini anuncia Erick Musso para comandar a Casa Civil do Governo do ES",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSm14b05GRndXSmoyT2RpWGlnWWRhNm9oV3I2TENFTGhkUGl0U3phSF83RnJzaEFNUHlWX2htTjFlYVRBQlRWaWx2MEczMFc4bVZFeW54dkx5aVJYWHF3UjA1SmljRFlyUGdRek5peXVQaFdhOUttQThzelBkN28xN2E5Z1o1Skw3Nnh3eEtLQkJFdC1PWlFtWlhZX1I2ck0?oc=5",
+   "data": "2026-12-04T13:09:02Z",
+   "coletado_em": "2026-12-04T13:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "624e8f57ed4d",
+   "titulo": "O MDB já ensaia um futuro com Lorenzo Pazolini",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/bastidores-da-politica/2026/12/mdb-republicanos-pazolini/",
+   "data": "2026-12-04T12:58:44Z",
+   "coletado_em": "2026-12-04T13:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "5d33436f75cb",
+   "titulo": "Justiça Eleitoral condena Ricardo Ferraço por divulgação de fake news contra Pazolini",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV1BYY2daLTN4cGZfbVlSMmJGalJTS3FPaUQ5UlR2a0JQUVl1WWt4MVVDd1BVaktaZ2VwaVFiUE10R056T3Babl8wbUpBanctdHFZQnFUNXN5enB6eXdNcDhXQjZNWkRVb2tHVGtzcE5EdE9sbHBLcUk5Sjhja1Z3NG1pbVFLVnF6VjVlRFBEcmVvQldlYk16QjJWZjdzOW9SS29pMkNWTmk5SGxCNzU4?oc=5",
+   "data": "2026-12-04T12:37:09Z",
+   "coletado_em": "2026-12-04T13:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "4c5368272627",
+   "titulo": "Cleitinho escolhe ex-chefe da Polícia Civil para comandar o Detran de Minas Gerais",
+   "veiculo": "Plox",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTXJUNXZMTE9jTWJCZTlFOFZBaTNsaVVtWWJxbFNFYXM2ejd4U2NrWXJJUFAtb3g4M3VZS19RZzZDWnZTbVFNRGR3SzVqX2N5QjJaVzlacjlOYzA4bDRiSXo3eVVLVm4ybzFPYmd1YlVDQU1tUk5WX3BVYzNCdlZLU2hSLXduZW90bVRhakdLS3VKZ0xXV3AxbFRkVlRSaHhn?oc=5",
+   "data": "2026-12-04T12:24:00Z",
+   "coletado_em": "2026-12-04T13:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "0abce5f40089",
    "titulo": "Malévola Alves tem visto cancelado para o Afeganistão e diz que recebeu ameaças",
@@ -469,6 +536,20 @@
    ]
   },
   {
+   "id": "2c0691831b6c",
+   "titulo": "Aleto e Governo discutem melhorias no sistema de emendas impositivas – GS Notícias",
+   "veiculo": "Portal Gilberto Silva",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbGZhbThtV2tFSGY4OHJZWVpfSm9GV0RPWlFfVmpfMHJwWXdJMUU3czJPNjltbkY1ZEtSdXg5OFhDejc2bDhxWlRidktYTlh2aHR6MTF1NEYwVENKaWtxanZxY1RiU2VKSDRnR1hwUEpSTnFqSVA0LVRCek41S0I4cW45a05JVmd0QWtPNUVscFV2aVJ3TU1LTFFJUkZjRnhaYUFhMEJUbC1hTGZoYUtJeEtvNExHdw?oc=5",
+   "data": "2026-12-03T23:48:25Z",
+   "coletado_em": "2026-12-04T13:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
    "id": "0b2d005b520c",
    "titulo": "Entenda a regulação concorrencial que mobiliza governo Lula e preocupa big techs",
    "veiculo": "A Gazeta",
@@ -487,7 +568,12 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdk5lWG5aVVRqZ3ZlNmd6dEhVbDNrWGZJamNPODQ5R1V4OC1Pc3hSSlRQX08tLVJyRVVIckxGbVphV2lYd3lIQmFnOE5Ub2lIUTRJY29lQTlheVdIbnY2NkdvNjJwWGo0bERUVTRoZFd5T28wOHNWM1Uwdnd1VTE5QnhUNUkzOVNxb1BrWS1FdWRzWVBHZ2xoNnlVMzZDWFBUN3UtbQ?oc=5",
    "data": "2026-12-03T23:16:51Z",
    "coletado_em": "2026-12-04T00:17:16Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Aqui Notícias",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTWFyUHZRX00xX0kwUGpIRnJCYjZZQ0p1Tnpxc0V0dnhEcGdWUTlNODhUaUxoemlKcnBCNklwVmpxQ2xyWmM1Sk5vZW90TURjVzZ5TG1SWUluMnMtVElLQnVtN1ZqMXpTckNGeXJNN2o1ajJQbDU1WWdfcW1wYi1DMDNEbjRYbDdyVV95WXhsVXlHcS0tNXJTN21QZldvaUlnQlVDOWQ2SXJSYUpUb0xIbg?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
