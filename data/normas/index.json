@@ -1,6 +1,6 @@
 {
- "ref": "2026-12-03",
- "gerado_em": "2026-12-03T09:18:09Z",
+ "ref": "2026-12-04",
+ "gerado_em": "2026-12-04T09:10:42Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-11-05",
  "baseline": false,
@@ -8,9 +8,11 @@
   "decreto": 22,
   "transicao": 1,
   "fiscal": 19,
-  "lei": 13
+  "lei": 14
  },
- "novos": [],
+ "novos": [
+  "2075894"
+ ],
  "edicoes_lidas": [
   11522,
   11524,
@@ -85,7 +87,8 @@
   11693,
   11694,
   11695,
-  11701
+  11701,
+  11705
  ],
  "ignoradas": [
   "2040862",
@@ -107,6 +110,20 @@
   "2066600"
  ],
  "itens": [
+  {
+   "id": "2075894",
+   "edicao": 11705,
+   "data": "2026-12-04",
+   "tipo": "lei",
+   "temas": [
+    "outro"
+   ],
+   "titulo": "LEI Nº 12.990",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Cria, no âmbito do Poder Executivo, o Cartão Reconstrução ES para o ciclo 2026/2027.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2075894/11705",
+   "visto_em": "2026-12-04T09:10:42Z"
+  },
   {
    "id": "2073833",
    "edicao": 11695,

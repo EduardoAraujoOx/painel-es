@@ -1,17 +1,21 @@
 {
- "ref": "2026-12-03",
- "gerado_em": "2026-12-03T10:17:34Z",
+ "ref": "2026-12-04",
+ "gerado_em": "2026-12-04T09:10:29Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-10-31",
  "baseline": false,
  "contagem": {
   "paralisacao": 6,
   "suspensao": 4,
-  "rescisao": 27,
+  "rescisao": 30,
   "cancelamento": 6,
   "anulacao": 1
  },
- "novos": [],
+ "novos": [
+  "2075169",
+  "2075170",
+  "2075174"
+ ],
  "edicoes_lidas": [
   11522,
   11528,
@@ -60,9 +64,46 @@
   11693,
   11694,
   11695,
-  11701
+  11701,
+  11705
  ],
  "itens": [
+  {
+   "id": "2075174",
+   "edicao": 11705,
+   "data": "2026-12-04",
+   "tipo": "rescisao",
+   "alvo": "contrato",
+   "titulo": "Extrato - Rescisão Unilateral - Contrato 2025.000058.44928.01 - Viver Bem",
+   "orgao": "Secretaria de Estado da Saúde - SESA -",
+   "setor": "Termos",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2075174/11705",
+   "visto_em": "2026-12-04T09:10:29Z"
+  },
+  {
+   "id": "2075170",
+   "edicao": 11705,
+   "data": "2026-12-04",
+   "tipo": "rescisao",
+   "alvo": "contrato",
+   "titulo": "Extrato - Rescisão Unilateral - Contrato 2024.000141.44928.01 - Viver Bem",
+   "orgao": "Secretaria de Estado da Saúde - SESA -",
+   "setor": "Termos",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2075170/11705",
+   "visto_em": "2026-12-04T09:10:29Z"
+  },
+  {
+   "id": "2075169",
+   "edicao": 11705,
+   "data": "2026-12-04",
+   "tipo": "rescisao",
+   "alvo": "contrato",
+   "titulo": "Extrato - Rescisão Unilateral - Contrato 2025.000017.44928.01 - Viver Bem",
+   "orgao": "Secretaria de Estado da Saúde - SESA -",
+   "setor": "Termos",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2075169/11705",
+   "visto_em": "2026-12-04T09:10:29Z"
+  },
   {
    "id": "2074931",
    "edicao": 11701,
