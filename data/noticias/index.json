@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-04",
- "gerado_em": "2026-12-04T09:10:15Z",
+ "gerado_em": "2026-12-04T09:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 20,
+   "lidos": 17,
    "aceitos": 3,
    "possiveis": 3
   },
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 8,
-   "possiveis": 7
+   "aceitos": 9,
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -153,16 +153,16 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 60,
    "aceitos": 8,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 15,
+   "lidos": 14,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -278,18 +278,18 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "veiculo_outra_praca": 25,
-  "sem_contexto": 350,
-  "possivel": 27,
-  "sem_contexto_com_tema": 15,
+  "veiculo_outra_praca": 26,
+  "sem_contexto": 354,
+  "possivel": 29,
+  "sem_contexto_com_tema": 17,
   "generico_sem_ancora": 9,
-  "veiculo_excluido": 37,
+  "veiculo_excluido": 41,
   "excluir": 28,
   "caixa_alta": 3,
-  "outro_estado": 21,
-  "sigla_sem_ancora": 8,
+  "outro_estado": 31,
+  "sigla_sem_ancora": 9,
   "exterior_sem_ancora": 4
  },
  "itens": [
@@ -461,7 +461,12 @@
    "url": "https://www.folhavitoria.com.br/politica/pazolini-anuncia-erick-musso-como-secretario-chefe-da-casa-civil/",
    "data": "2026-12-03T22:23:17Z",
    "coletado_em": "2026-12-03T23:17:14Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDR4ZVYzUXh1aG5RSzN5YzBBWE52am9iSURmR1NxMjN6N1duVWx5ZUQyYTN4dE9wWHd3M1MtcVVBLWk1X1BnOFExTXlhWGdINTU1NVFuTF9VNkhOUDlCZm92bGlyUUNvNURHd2tOeXc3eWNBVWNPN21pVmdtbW5hVFF2bWdhUHZhSDZNLUtmR0cyRmdKWHNJQW1kV3VCcjhYRWc?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -1001,6 +1006,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "1083ddc36692",
+   "titulo": "Rede de supermercados fechou 9 lojas em 10 dias e agora pede a própria falência com quase R$ 150 milhões em dívidas",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNERMUmNFLVdsUTJvU0lvc251UmlYLXlwYlpOcnhwSzdmaXhkLV93UTdIRWZSeDUxMGpkXzBJOFMtdGI2NFp5WS0xRzhWemptbzlLT0xkOXgweHFIUklKQmZUVDlVbUpGekhPYXdVQXFRdXhNUTk1a2lGcGs3MmFmR25DM3h4X0U2Q0xYQXZzYlhVZjR0alN4S3M3TGpFVnNCWHhvd3NteXNnM29pVWxoSWxkME0zbURuZ3Ezd1hObkpnZDNBSEpuNU81TkhjcGttdkR3UmZ0QXNXTVl5SGxDMHBxQ3FYVUNHRjBz?oc=5",
+   "data": "2026-12-03T11:59:00Z",
+   "coletado_em": "2026-12-04T09:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "fca9ae110903",
