@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-04",
- "gerado_em": "2026-12-04T15:17:14Z",
+ "gerado_em": "2026-12-04T16:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 36,
+   "lidos": 38,
    "aceitos": 19,
    "possiveis": 2
   },
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 53,
-   "aceitos": 32,
-   "possiveis": 4
+   "lidos": 26,
+   "aceitos": 21,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -41,17 +41,17 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 7,
+   "lidos": 13,
+   "aceitos": 11,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 22,
+   "lidos": 24,
    "aceitos": 3,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -130,14 +130,14 @@
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
    "lidos": 3,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
+   "lidos": 63,
    "aceitos": 4,
    "possiveis": 4
   },
@@ -147,22 +147,22 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 0,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 32,
-   "aceitos": 5,
-   "possiveis": 4
+   "lidos": 60,
+   "aceitos": 6,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 100,
-   "aceitos": 0,
+   "lidos": 56,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 16,
+   "lidos": 14,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 12,
-   "possiveis": 6
+   "aceitos": 13,
+   "possiveis": 5
   },
   {
    "fonte": "Folha Vitória",
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 14,
+   "aceitos": 15,
    "possiveis": 2
   },
   {
@@ -278,22 +278,35 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 360,
-  "possivel": 31,
-  "veiculo_outra_praca": 28,
-  "sem_contexto_com_tema": 20,
-  "oficial_sem_tema": 1,
-  "outro_estado": 21,
-  "veiculo_excluido": 28,
-  "generico_sem_ancora": 9,
+  "sem_contexto": 358,
+  "possivel": 30,
+  "veiculo_outra_praca": 27,
+  "sem_contexto_com_tema": 21,
+  "veiculo_excluido": 36,
+  "generico_sem_ancora": 8,
   "excluir": 32,
+  "outro_estado": 33,
   "caixa_alta": 2,
-  "sigla_sem_ancora": 9,
-  "exterior_sem_ancora": 2
+  "sigla_sem_ancora": 11,
+  "exterior_sem_ancora": 1
  },
  "itens": [
+  {
+   "id": "1372675bacab",
+   "titulo": "Caso do microfone: TRE-ES multa Ricardo por vídeo sobre investigação contra Pazolini",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/caso-do-microfone-tre-es-multa-ricardo-por-video-sobre-investigacao-envolvendo-pazolini-1226",
+   "data": "2026-12-04T16:03:42Z",
+   "coletado_em": "2026-12-04T16:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "422230f61606",
    "titulo": "Pazolini é condenado por distorcer resultado de pesquisa eleitoral em post nas redes sociais",
@@ -427,6 +440,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "246f0bff87a2",
+   "titulo": "Detran anuncia leilão de veículos e sucatas com lances iniciais a partir de R$ 100",
+   "veiculo": "GP1",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa2tlSmFtLVRuYUFVMkdDQ19aNWVvaFRNaGgtS0ZiOGlidk02WktuZHBUVDBGMXVaZzl2VThENlhJWW1HZGlFRnNEbXFpUzFjYzI1LVNpY3pBcjNXSVJkNjNqSm1ERmQ2QkprSHhfWGdaSTFMbWV4a3NoMUFTd2VxRVZJUHphOVFFVHZfUUZMcl93RFdBNzJtWkk3cTdfcjFsN1Zuc2VMYmFQOVZpM3pOX3hoa1A2RjZGamlqb2hsZ254R0I0RGI4Q1d2d3hoamtZa0JQYmFhc19vRVZQODdFetIB4AFBVV95cUxNa2tlSmFtLVRuYUFVMkdDQ19aNWVvaFRNaGgtS0ZiOGlidk02WktuZHBUVDBGMXVaZzl2VThENlhJWW1HZGlFRnNEbXFpUzFjYzI1LVNpY3pBcjNXSVJkNjNqSm1ERmQ2QkprSHhfWGdaSTFMbWV4a3NoMUFTd2VxRVZJUHphOVFFVHZfUUZMcl93RFdBNzJtWkk3cTdfcjFsN1Zuc2VMYmFQOVZpM3pOX3hoa1A2RjZGamlqb2hsZ254R0I0RGI4Q1d2d3hoamtZa0JQYmFhc19vRVZQODdFeg?oc=5",
+   "data": "2026-12-04T12:29:00Z",
+   "coletado_em": "2026-12-04T16:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "4c5368272627",
@@ -1884,6 +1909,18 @@
    "temas": [
     "controle"
    ]
+  },
+  {
+   "id": "f797d545c7e1",
+   "titulo": "Sistema do Idaf restabelece operações e emite GTA normalmente",
+   "veiculo": "Acre Agora",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV1Y1SlBiNXJYVEQxdUFVdlV6MzdsWlJiSkgxcGlpUGItcTQ2NkhZaTYtM1N2YXI2VVJDT2FtNW11WnFhSnNCb1pkWHVzN0FYdUx5RUllcDlJZFFGd1VhWjJzMHpudzVIMGxYeFUyTWF4XzY3XzNhanczd0xoZVhEYTlSdlRjS244WGxqREZ2YzkxZlBWaUE2aXlmNNIBowFBVV95cUxOcHhjTVBTYzlsQzJLTnZFQndGRlN3Zk9zLTJIVVB2YW9MZ3phWmNZa3VONnJWdkFyZ2dNT29nWHVsVEk5RVpTNzFYcnkyLThOakpoN2szRHd1c1lPU2o4X0hiZ2hKTC1jS2tKTHBZZUF3SWhvSk42X0RGaHdIQlFnTG9qdnVUbXh4OEpLWUw4T0FzRWp6M1h6S05rTkJscDlJV3Y0?oc=5",
+   "data": "2026-12-02T20:35:35Z",
+   "coletado_em": "2026-12-04T16:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "9874e67cd265",
