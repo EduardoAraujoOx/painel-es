@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-04",
- "gerado_em": "2026-12-04T21:17:14Z",
+ "gerado_em": "2026-12-04T22:17:12Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,16 +18,16 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 35,
-   "aceitos": 10,
-   "possiveis": 1
+   "aceitos": 9,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 55,
-   "aceitos": 28,
-   "possiveis": 7
+   "aceitos": 30,
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 12,
+   "lidos": 15,
+   "aceitos": 13,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 25,
+   "lidos": 26,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -57,7 +57,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 100,
-   "aceitos": 4,
+   "lidos": 98,
+   "aceitos": 5,
    "possiveis": 5
   },
   {
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 4,
+   "lidos": 11,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -130,14 +130,14 @@
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
    "lidos": 4,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 51,
    "aceitos": 1,
    "possiveis": 7
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 26,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -154,7 +154,7 @@
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 54,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 4
   },
   {
@@ -162,7 +162,7 @@
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 13,
+   "aceitos": 12,
    "possiveis": 0
   },
   {
@@ -278,22 +278,93 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 6,
  "descartes_na_coleta": {
-  "sem_contexto": 379,
-  "possivel": 27,
-  "veiculo_outra_praca": 20,
-  "sem_contexto_com_tema": 21,
-  "oficial_sem_tema": 3,
-  "excluir": 37,
-  "outro_estado": 36,
-  "veiculo_excluido": 37,
+  "sem_contexto": 371,
+  "possivel": 29,
+  "veiculo_outra_praca": 21,
+  "sem_contexto_com_tema": 18,
+  "oficial_sem_tema": 4,
+  "outro_estado": 34,
+  "excluir": 39,
+  "veiculo_excluido": 41,
   "generico_sem_ancora": 8,
   "sigla_sem_ancora": 11,
   "caixa_alta": 1,
   "exterior_sem_ancora": 1
  },
  "itens": [
+  {
+   "id": "cf04892c80c9",
+   "titulo": "Greve no Transcol: trabalhador pode ser punido se não chegar ao serviço? Entenda",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/ta-no-lucro/greve-no-transcol-trabalhador-pode-ser-punido-se-nao-chegar-ao-servico-entenda-1226",
+   "data": "2026-12-04T22:12:48Z",
+   "coletado_em": "2026-12-04T22:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "33ce67530cde",
+   "titulo": "Governo amplia contrato e Cais das Artes pode ser entregue até setembro de 2027",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cultura/governo-amplia-contrato-e-cais-das-artes-pode-ser-entregue-ate-setembro-de-2027/",
+   "data": "2026-12-04T22:05:10Z",
+   "coletado_em": "2026-12-04T22:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "8092b3930052",
+   "titulo": "Pazolini anuncia nova diretora-presidente do Instituto Jones; veja quem é",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/pazolini-anuncia-nova-diretora-presidente-do-instituto-jones-veja-quem-e-1226",
+   "data": "2026-12-04T21:44:00Z",
+   "coletado_em": "2026-12-04T22:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "8725be47b1fc",
+   "titulo": "Planejamento governamental: Marília Silva comandará o IJSN",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPemZTRno2WDhzdldja3ZMQndhcG9vVE50cHkyZDVsZnRnUHBQSm1sQThiTVZLd2M0UmdhZFFaN19zZ3NMVU1sM01mQjZ6OGhFVWtMZ19CU01KeUNTanc0LWx1R0ctVEpSeGZjSGI5MTFxN2hIWlJidEdJVVkxb2hReUdZb2k1LUtDX2VxOA?oc=5",
+   "data": "2026-12-04T21:24:41Z",
+   "coletado_em": "2026-12-04T22:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "d6936577522f",
+   "titulo": "Pazolini anuncia Marília Silva como diretora-presidente do Instituto Jones dos Santos Neves",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/pazolini-anuncia-marilia-silva-como-diretora-presidente-do-instituto-jones-dos-santos-neves/",
+   "data": "2026-12-04T21:24:28Z",
+   "coletado_em": "2026-12-04T22:17:12Z",
+   "outras": [
+    {
+     "veiculo": "rede noticia es",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGg2TDcwZmU1SEEzS21VdnpKX0FuVE9LSzg4VXpzVVk3OTVWSW1kb3BVcFpiazFiV0t0UnM0aG5HR29JUEpKVGwzS25FbDVXTlhMeUxwa3liUHdIZndjZVNVTkFCUG5NRV9IellMV2M1ZW5wMlBvTld1YUEySTltLXAtelhsM3hOZnEzaWwtLUR5ZG8wdEZFUndEbEQ0OXZscW9EMEFwaXFIYVpSVEpiSnI2N29tQQ?oc=5"
+    }
+   ],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "b7b52cef86b1",
    "titulo": "“O governador Ricardo avalizou novos cargos no MPES”, diz Marcelo Santos",
@@ -1128,6 +1199,20 @@
    ]
   },
   {
+   "id": "ecd5e644a206",
+   "titulo": "Bancos anunciam paralisação completa dos serviços por 4 dias no Brasil",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2hhSmM2U21SZTlxaWFrVzFYRVVpT1JLSVA4MUpwNUtxTERSZGdZalhaNXdXMXNrOXQxRERqS3BuNzJheDNkTjcyeEYzT3dTd3NDWnNJOGplS240SGYxSlgyZjNVV0xBZ1k2TDV2QmpQSkFnQVFrTXF3U0E0cUhlSHJETDBVRE5WRUxvZ3lzSzB5SzBCR2JoY2pWbmlfWk9OTVVnU2gxV21TQVcxazc4Vg?oc=5",
+   "data": "2026-12-03T22:02:00Z",
+   "coletado_em": "2026-12-04T22:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao"
+   ]
+  },
+  {
    "id": "77a29c08d69f",
    "titulo": "Justiça aumenta para R$ 50 mil multa por bloqueio de garagens do Transcol",
    "veiculo": "A Gazeta",
@@ -1365,6 +1450,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "c824fd33d994",
+   "titulo": "Governo do Estado inaugura Campo Bom de Bola na comunidade do Palmito, em Jaguaré",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSDhyVEFEU2RXal9DbVRtMDRkME1pVl81UkM3Tk5XYV9IOVpHbWxjWE5SaVZmNDIyVzRBV29Vejg1a01zcDZCb1lsZTBpd1VoZFVDUUx2Z3RnVnU0YlZ6VnpRZEptZnM4NWJ4eWpJTXdkNUpqVTRyanNzZmpacElvWEVqRG1iWklTUW93ZWlnQ09BbHFBU3RyT3BaU3lZTmhJMl92Mg?oc=5",
+   "data": "2026-12-03T19:01:00Z",
+   "coletado_em": "2026-12-04T22:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
   },
   {
    "id": "2af25d5ca514",
