@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-04",
- "gerado_em": "2026-12-04T22:17:12Z",
+ "gerado_em": "2026-12-04T23:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 55,
-   "aceitos": 30,
-   "possiveis": 8
+   "lidos": 51,
+   "aceitos": 28,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 26,
+   "lidos": 25,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -66,7 +66,7 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 12,
+   "lidos": 11,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 98,
+   "lidos": 91,
    "aceitos": 5,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 11,
+   "lidos": 12,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -129,8 +129,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 4,
-   "aceitos": 1,
+   "lidos": 6,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 27,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -201,9 +201,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 4,
-   "aceitos": 3,
-   "possiveis": 1
+   "lidos": 2,
+   "aceitos": 2,
+   "possiveis": 0
   },
   {
    "fonte": "A Gazeta",
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 12,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -250,15 +250,15 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 15,
-   "possiveis": 2
+   "aceitos": 14,
+   "possiveis": 1
   },
   {
    "fonte": "A Gazeta",
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 12,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
@@ -278,22 +278,48 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 6,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 371,
-  "possivel": 29,
-  "veiculo_outra_praca": 21,
+  "sem_contexto": 366,
+  "possivel": 25,
+  "veiculo_outra_praca": 20,
   "sem_contexto_com_tema": 18,
-  "oficial_sem_tema": 4,
+  "oficial_sem_tema": 3,
   "outro_estado": 34,
-  "excluir": 39,
-  "veiculo_excluido": 41,
+  "excluir": 38,
+  "veiculo_excluido": 43,
   "generico_sem_ancora": 8,
   "sigla_sem_ancora": 11,
   "caixa_alta": 1,
   "exterior_sem_ancora": 1
  },
  "itens": [
+  {
+   "id": "a1d6dff9ab21",
+   "titulo": "Greve do Transcol: supermercados adotam plano para manter lojas abertas",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/greve-do-transcol-supermercados-adotam-plano-para-manter-lojas-abertas/",
+   "data": "2026-12-04T22:35:16Z",
+   "coletado_em": "2026-12-04T23:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "bb464bdd08c0",
+   "titulo": "TRE multa Ricardo Ferraço por vídeo sobre Lorenzo Pazolini",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYnlEZUx0OTB2RjExeG1WUW41bF9CdUtKZVhKcmY5Vm9WNm1TQk9icG82YmIxSTJ3MmFpZWV6WWJDY25lZ29WaVhTZ2xscGJQMTR2SU5BNXJuT2FqYzhyZ1JrOGN2Y2lSVTFuS0g5TDl1YzBJS3JmdThFaFZMQjk1TGNtMjVvVFVIdzA3eGF4em9wUHhKTEpjZFRqUGIyYThpbzlXOU9VM0JmWkdpbXpzdk5sSGZDTUlZSi1WZFRjTmZqTXhIek1lRko5cUQ4QWNYeGdFeVlR0gHkAUFVX3lxTE5lbTktZFFWNzRUSlk5RU9qM1Y4NUlVRTNZaDVoVDNEanpzOUdCYmRwYWo1Zk1qcUhmSFJ5Q3ZIem5jeUJHOTVST3U2TlhTOVhMeHJxZm5uZmVtMGtmQnBhdHV4SEt3cWtTNWZRQVRFUkF6NGcwdE93NGdCLU1PQ25vd25ycEpRNzBrT1d3RFBOM1ppdFFtdVdSQ21HSmp0TnlsaWJKN0p4bzVUZnVQWV8zSUJNMXktMVpwWUFGOTZ1bUxpd2pNUVpyNTN6SExJWEs0aWY3M09SWmtTTjN2NWUtcWVoUA?oc=5",
+   "data": "2026-12-04T22:29:32Z",
+   "coletado_em": "2026-12-04T23:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "cf04892c80c9",
    "titulo": "Greve no Transcol: trabalhador pode ser punido se não chegar ao serviço? Entenda",
@@ -629,7 +655,12 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeGpjeGlvZXFnd1BSaDFVOHpna2M5T1ZHTWhDcGlGTkVpZ3pGd05VeXlTWlZIVFpDcU1CTHlmVF9aLUNoaEZUVThfX1RLVGRSWnM5MVdpa2g3MWNYakRlaGFvYzdSX3g5Q3YwS2NreEl6elRSdlpXSDJsZVkzbHF1SzMteGJIbGQy?oc=5",
    "data": "2026-12-04T16:34:30Z",
    "coletado_em": "2026-12-04T17:17:14Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "TC Online",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUQyY2NmN0h4QzRpM1lkNTBCOWU5NjA0czYzYWRrajdyMlZXSW05RWZyanVVWHdrRFdHVGtFdHVaNXEwQ21oNTNrNnpDM25sZ0pocmxWd0F1M2J2blJtdXdRRlU1cFNtcWI5bHoySDdzZUtveGRwazh2RTdrNmw1OTNEcm9yZ05MVTNNRkdMdw?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
