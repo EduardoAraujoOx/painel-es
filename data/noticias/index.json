@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-04",
- "gerado_em": "2026-12-04T10:17:13Z",
+ "gerado_em": "2026-12-04T11:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 27,
+   "lidos": 31,
    "aceitos": 16,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 27,
-   "aceitos": 21,
-   "possiveis": 2
+   "lidos": 57,
+   "aceitos": 30,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -41,17 +41,17 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 9,
-   "possiveis": 0
+   "lidos": 9,
+   "aceitos": 8,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 18,
+   "lidos": 21,
    "aceitos": 3,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 15,
+   "lidos": 13,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -98,7 +98,7 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 9,
+   "aceitos": 8,
    "possiveis": 8
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 11,
+   "lidos": 8,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
-   "aceitos": 1,
-   "possiveis": 3
+   "lidos": 60,
+   "aceitos": 3,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 33,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -161,8 +161,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 100,
-   "aceitos": 0,
+   "lidos": 56,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 10,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Folha Vitória",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -266,7 +266,7 @@
    "consulta": "https://simnoticias.com.br/politica/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -278,21 +278,48 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 350,
-  "veiculo_outra_praca": 15,
-  "possivel": 29,
-  "sem_contexto_com_tema": 13,
-  "generico_sem_ancora": 8,
-  "veiculo_excluido": 25,
+  "sem_contexto": 370,
+  "possivel": 31,
+  "veiculo_outra_praca": 27,
+  "sem_contexto_com_tema": 18,
+  "oficial_sem_tema": 3,
+  "outro_estado": 19,
+  "generico_sem_ancora": 7,
+  "veiculo_excluido": 36,
   "excluir": 28,
-  "caixa_alta": 3,
-  "outro_estado": 15,
-  "sigla_sem_ancora": 6,
+  "caixa_alta": 4,
+  "sigla_sem_ancora": 9,
   "exterior_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "6762efdc0310",
+   "titulo": "Árvore fotovoltaica vai carregar celulares e bike elétricas de servidores do TJES",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/agora/arvore-fotovoltaica-vai-carregar-celulares-e-bike-eletricas-de-servidores-do-tjes-1226",
+   "data": "2026-12-04T11:09:49Z",
+   "coletado_em": "2026-12-04T11:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "b7af9c8ee3e8",
+   "titulo": "Erick Musso é anunciado como secretário da Casa Civil do Espírito Santo",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczhaeW8wNU9GVG5uYl9KLV9pV0Uwc1lWTlJIaEtQQ0NpVm5RTlFWMEJqYjM5YndzcWRIbXktSExxdENEcVFUMmVPektkMndpZmxUdnAzSWlvUWhTQzBxQ2xCa29iR0ZIU3FkN1V6T00tQTVWX2NHRVV2T1hBSC1PN2NvSk5GT0NENG5zczhmMDQ1V2NabGphWGhwVTRRUDhDZ25hM09SS0xCd3BqaXp3?oc=5",
+   "data": "2026-12-04T11:01:46Z",
+   "coletado_em": "2026-12-04T11:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "1b0258281f4e",
    "titulo": "Hudson Leal: o único deputado que recusou entrevista",
@@ -1354,6 +1381,20 @@
    ]
   },
   {
+   "id": "a21c45319c91",
+   "titulo": "Maioria dos registros de violência sexual contra crianças e adolescentes no ES ocorre em residências, aponta TCE-ES",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQkhYeVV1bk9WZ3pNVEttT1hlVjA0cE50WU9Xa292MXFHa3YzTUp6a3RwdDhQV0NfSDc4SFRmcm56YUJhM3FJd0xpOEFMeFBiZjJoQjVkb2M0SEI4ald6OTFyaVRJMHZaWkpPNWJqRDVUWHNnVDdrZm9DQ3FlcXpEU25OMEFYYnFCUWZNWnZkUmhXbXBfbHplRkxVNWNocERfV2gxQl9OaTFvQnlZTk1PQ0VfUEl1NVBtajgzNnZ0WW9iNG5zenpfVUhQd1dFc3YzeDBpS3E1d0ZFem9hcThIS2dKd00?oc=5",
+   "data": "2026-12-02T22:38:00Z",
+   "coletado_em": "2026-12-04T11:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
    "id": "20dc33d634a0",
    "titulo": "PEC do ajuste fiscal corta emendas e limita gastos",
    "veiculo": "Tribuna Online",
@@ -1443,7 +1484,12 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYXFYTG04NmEzVmxoZlpNNUdGa0dReXFNeG9ZUmVTbGxBcnFzMjFfYUc5RVdiSWdTdUhhc1JGeGdYZkt3YWRDVU1Kd1o0NElPMWJ0NUNNend1aTI3VDREUE9LLU1VY21VN3FjWnV2d2tVNHczZnU4SmxOYUh5X09Pc29qY2pNdjdfd3c2cXhWaG5EM055NHdYOFpCczhTUkxlU1FIRkxoTk9xcnQ1cS1pVGxoVWlfUzZiS0czeDZtWXRXbDVvMnE0?oc=5",
    "data": "2026-12-02T21:22:44Z",
    "coletado_em": "2026-12-02T22:17:14Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "SiteBarra",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONjJNU0Z4YlMzOXR2b2ZSdnZKVlJCWElzWmVXY25ZZFFKUlptTFFYNDROcFJoSU1xWERILWFWWk5zTE4zSE05YXlIeTd3OHNTRlpCOGlXMnA4bUtfQ0ZTOU8tQjVRTXFyRVJ5eklWMk5HdHAxWV8tbzRDRk1uTzBEODVZaDJMMnhrZTF4NFdMTl9wQ2tvTEVjNHdWdmdiQ0J5QndZUHJoY3JhNExwTW5JWGc1bXpaNGE5UUl3VGFyVUxYVW42U2ZKWWlJR2Q?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
