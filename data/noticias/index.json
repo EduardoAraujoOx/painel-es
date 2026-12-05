@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-05",
- "gerado_em": "2026-12-05T15:17:13Z",
+ "gerado_em": "2026-12-05T16:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 32,
+   "lidos": 31,
    "aceitos": 7,
    "possiveis": 2
   },
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 49,
-   "aceitos": 25,
+   "aceitos": 26,
    "possiveis": 9
   },
   {
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 12,
+   "lidos": 15,
+   "aceitos": 14,
    "possiveis": 1
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 22,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 68,
+   "lidos": 69,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -145,9 +145,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 21,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 16,
+   "lidos": 15,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 3,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -279,21 +278,47 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 303,
-  "possivel": 22,
-  "veiculo_outra_praca": 14,
-  "sem_contexto_com_tema": 21,
+  "sem_contexto": 329,
+  "possivel": 23,
+  "veiculo_outra_praca": 12,
+  "sem_contexto_com_tema": 22,
   "oficial_sem_tema": 4,
-  "excluir": 26,
-  "outro_estado": 37,
-  "veiculo_excluido": 45,
-  "generico_sem_ancora": 5,
+  "excluir": 22,
+  "outro_estado": 38,
+  "veiculo_excluido": 42,
+  "generico_sem_ancora": 4,
   "sigla_sem_ancora": 10,
   "exterior_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "8541cfaa0bfa",
+   "titulo": "Pazolini participa da Expo Vargem Alta e dialoga com representantes do Sul capixaba",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYk5GdVVvQkhidXdoeWFjRHE4TXRGQTl1MGFpbzh2QmozX1ROQWViYTBNV2toWHpid1l2cW5vUWRDVGpjdExBTWl3ZlE3QlZtM3JoNHIzU0doUDZWNEZqbmxKdXE0RTlKdHpkMFBsMmZqQ0JQcVJBdDFfRmNRWFBvbkhYekVnRFpUUzVPby1FYUlFSThzbms2Zkt6NlN1SHZWYmRMVjZZdXp5akpaQzBiZVpRSDB0ZHl6NzZrMHRPaw?oc=5",
+   "data": "2026-12-05T15:47:46Z",
+   "coletado_em": "2026-12-05T16:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "2369cca148ff",
+   "titulo": "Greve do Transcol: Justiça determina circulação de 70% da frota nos horários de pico",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/justica-determina-70-da-frota-do-transcol-nos-horarios-de-pico-durante-greve/",
+   "data": "2026-12-05T15:38:54Z",
+   "coletado_em": "2026-12-05T16:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "176fd0bd73ab",
    "titulo": "Greve do Transcol: Justiça determina circulação de 70% da frota no horário de pico",
