@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-05",
- "gerado_em": "2026-12-05T10:17:13Z",
+ "gerado_em": "2026-12-05T11:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 36,
+   "lidos": 35,
    "aceitos": 9,
    "possiveis": 2
   },
@@ -26,15 +26,15 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 49,
-   "aceitos": 27,
-   "possiveis": 7
+   "aceitos": 26,
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 9,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -50,7 +50,7 @@
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
    "lidos": 32,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 2
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 40,
+   "lidos": 39,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 72,
-   "aceitos": 4,
+   "lidos": 73,
+   "aceitos": 3,
    "possiveis": 3
   },
   {
@@ -138,7 +138,7 @@
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 49,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 6
   },
   {
@@ -195,14 +195,14 @@
    "ok": true,
    "lidos": 18,
    "aceitos": 3,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 2,
+   "lidos": 1,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -218,8 +218,8 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
-   "possiveis": 0
+   "aceitos": 2,
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,22 +279,86 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 346,
-  "possivel": 22,
+  "sem_contexto": 322,
+  "possivel": 25,
   "veiculo_outra_praca": 18,
-  "sem_contexto_com_tema": 20,
+  "sem_contexto_com_tema": 21,
   "oficial_sem_tema": 3,
-  "outro_estado": 37,
-  "excluir": 37,
-  "veiculo_excluido": 44,
+  "outro_estado": 38,
+  "excluir": 33,
+  "veiculo_excluido": 42,
   "generico_sem_ancora": 6,
   "sigla_sem_ancora": 9,
   "caixa_alta": 1,
   "exterior_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "c25012b9cf06",
+   "titulo": "Vandinho Leite inicia articulação para apoiar governo de Pazolini na Assembleia",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0F6STNCMV9jd2k5NGphaktZZEl5akNSV0s3UFgwZkxLQTBWY2pYMHZSSVhBc3MzYXh2ZFkxdXhVN3k2U0tMbEN0RUtjMnNqTktGbXliZjk3RC1Ldk8zLUhuTFZyNU9LdFRmVWNlZV83WjlFMGFTem9RVmkyUWlOLXdJMFdQM1NHYzEwNnV3aUI5NmJYNHZnaDM1Sk5aV0JhVVBNdGk5S2RiUkwxQTg2YjdFVQ?oc=5",
+   "data": "2026-12-05T11:08:01Z",
+   "coletado_em": "2026-12-05T11:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "653ccb6c3aae",
+   "titulo": "Horas extras e dobras de turno: entenda o que trava o acordo no Transcol",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/horas-extras-e-dobras-de-turno-entenda-o-que-trava-o-acordo-no-transcol/",
+   "data": "2026-12-05T11:00:00Z",
+   "coletado_em": "2026-12-05T11:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "59172196dc80",
+   "titulo": "Brasil precisa de um Ministério do Idoso ou do Cuidado? Como governo Lula deve enfrentar o desafio do envelhecimento",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/brasil-precisa-de-um-ministerio-do-idoso-ou-do-cuidado-como-governo-lula-deve-enfrentar-o-desafio-do-envelhecimento-1226",
+   "data": "2026-12-05T10:36:02Z",
+   "coletado_em": "2026-12-05T11:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "eb12a1faa4f5",
+   "titulo": "Reforma Tributária: por trás de todo CNPJ existe um CPF",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/empreendedorismo/reforma-tributaria-por-tras-de-todo-cnpj-existe-um-cpf/",
+   "data": "2026-12-05T10:31:00Z",
+   "coletado_em": "2026-12-05T11:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "09138dc9839f",
+   "titulo": "Defensoria Pública do ES recebe R$ 4,9 milhões do Governo",
+   "veiculo": "ES Brasil",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zSlpoLWVULW1OMWE1V3ZLbE1WSkdjRDFoQWdlYjRiTlRGX3Y4RVQtNnY0c0VNX0Z0c1RqbVlISHctYjBwUzVGcDA3SnRfQUY5QUJxd0VYU2pEdW1TSkpXNFA2aHdtYXpuaVdYcEJfYldCTjN5eE9KQ3c4WUFQOFE?oc=5",
+   "data": "2026-12-05T09:50:17Z",
+   "coletado_em": "2026-12-05T11:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "969a7433eb31",
    "titulo": "Muribeca quer disputar presidência da Assembleia... mas só com o aval de Pazolini",
