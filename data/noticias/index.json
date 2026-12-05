@@ -1,6 +1,6 @@
 {
- "ref": "2026-12-04",
- "gerado_em": "2026-12-04T23:17:13Z",
+ "ref": "2026-12-05",
+ "gerado_em": "2026-12-05T00:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 35,
-   "aceitos": 9,
+   "lidos": 33,
+   "aceitos": 8,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 51,
+   "lidos": 50,
    "aceitos": 28,
    "possiveis": 7
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 25,
+   "lidos": 23,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -57,16 +57,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 3,
+   "lidos": 5,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 6,
+   "lidos": 9,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 29,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 53,
    "aceitos": 1,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
@@ -280,20 +280,46 @@
  ],
  "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 366,
+  "sem_contexto": 364,
   "possivel": 25,
-  "veiculo_outra_praca": 20,
-  "sem_contexto_com_tema": 18,
+  "veiculo_outra_praca": 18,
+  "sem_contexto_com_tema": 17,
   "oficial_sem_tema": 3,
-  "outro_estado": 34,
-  "excluir": 38,
-  "veiculo_excluido": 43,
+  "outro_estado": 35,
+  "excluir": 39,
+  "veiculo_excluido": 44,
   "generico_sem_ancora": 8,
-  "sigla_sem_ancora": 11,
+  "sigla_sem_ancora": 10,
   "caixa_alta": 1,
   "exterior_sem_ancora": 1
  },
  "itens": [
+  {
+   "id": "47950cc7d6cb",
+   "titulo": "Ministério Público defende criação de 575 cargos em resposta à OAB-ES",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/ministerio-publico-defende-criacao-de-575-cargos-em-resposta-a-oab-es-1226",
+   "data": "2026-12-05T00:06:28Z",
+   "coletado_em": "2026-12-05T00:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "5b732693f242",
+   "titulo": "Quatro ônibus do Transcol são alvo de ataques em Vila Velha",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/quatro-onibus-do-transcol-sao-alvo-de-ataques-em-vila-velha-1226",
+   "data": "2026-12-05T00:01:03Z",
+   "coletado_em": "2026-12-05T00:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "a1d6dff9ab21",
    "titulo": "Greve do Transcol: supermercados adotam plano para manter lojas abertas",
