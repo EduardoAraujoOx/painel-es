@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-05",
- "gerado_em": "2026-12-05T14:17:14Z",
+ "gerado_em": "2026-12-05T15:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
+   "lidos": 49,
    "aceitos": 25,
-   "possiveis": 8
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -51,7 +51,7 @@
    "ok": true,
    "lidos": 29,
    "aceitos": 2,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 23,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 66,
+   "lidos": 68,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -139,7 +139,7 @@
    "ok": true,
    "lidos": 49,
    "aceitos": 0,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 55,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 15,
+   "lidos": 16,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 14,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Folha Vitória",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 4,
-   "possiveis": 1
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,18 +279,18 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 326,
-  "possivel": 25,
-  "veiculo_outra_praca": 16,
+  "sem_contexto": 303,
+  "possivel": 22,
+  "veiculo_outra_praca": 14,
   "sem_contexto_com_tema": 21,
-  "oficial_sem_tema": 3,
-  "excluir": 27,
+  "oficial_sem_tema": 4,
+  "excluir": 26,
   "outro_estado": 37,
-  "veiculo_excluido": 42,
-  "generico_sem_ancora": 6,
-  "sigla_sem_ancora": 9,
+  "veiculo_excluido": 45,
+  "generico_sem_ancora": 5,
+  "sigla_sem_ancora": 10,
   "exterior_sem_ancora": 3
  },
  "itens": [
@@ -304,6 +305,32 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "0ecc778af3f1",
+   "titulo": "Greve no Transcol: Justiça determina circulação de 70% da frota no horário de pico",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-do-transcol-justica-determina-circulacao-de-70-da-frota-no-horario-de-pico-1226",
+   "data": "2026-12-05T14:14:17Z",
+   "coletado_em": "2026-12-05T15:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "558af5384e04",
+   "titulo": "Concursos SEFAZ: veja os 10 maiores salários; iniciais ultrapassam R$ 40 mil!",
+   "veiculo": "Magistrar",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmoycDhKWEp1aW81bEVYTzJ3NmprSmd5UWhjNU5JaC1aajUzVGg5ejljRWFqRno2eFUtcXhiQy1Gbk1UYnY2OEllSHFMTFBncWVLWEtDeGNDMm80eGhBTldyVW5xc0E0MnJwRmJTbnEyN0NjRXNKOWNpdjE4Z1lmN01jSjNzVDQ?oc=5",
+   "data": "2026-12-05T14:09:46Z",
+   "coletado_em": "2026-12-05T15:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "f7cd6c920c31",

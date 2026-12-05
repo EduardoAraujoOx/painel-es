@@ -1,12 +1,12 @@
 {
- "ref": "2026-12-04",
- "gerado_em": "2026-12-04T15:20:11Z",
+ "ref": "2026-12-05",
+ "gerado_em": "2026-12-05T15:20:39Z",
  "primeiro_levantamento": "2026-10-30",
  "baseline": false,
  "contagem": {
   "suspenso": 25,
   "rescindido": 77,
-  "anulado": 52
+  "anulado": 51
  },
  "serie": [
   {
@@ -56,6 +56,12 @@
    "suspenso": 25,
    "rescindido": 77,
    "anulado": 52
+  },
+  {
+   "data": "2026-12-05",
+   "suspenso": 25,
+   "rescindido": 77,
+   "anulado": 51
   }
  ],
  "por_orgao": [
@@ -77,8 +83,8 @@
    "orgao": "SECRETARIA DE ESTADO DA SAÚDE",
    "suspenso": 0,
    "rescindido": 2,
-   "anulado": 14,
-   "valor": 2607947.4
+   "anulado": 13,
+   "valor": 2476250.04
   },
   {
    "orgao": "SECRETARIA DE ESTADO DA JUSTIÇA",
@@ -290,6 +296,25 @@
    "ano": "2026",
    "visto_em": "2026-12-03T15:20:15Z",
    "saiu_em": "2026-12-04T15:20:11Z"
+  },
+  {
+   "id": "67|Autorização de Compra/Ordem de Fornecimento 2026.004682.44101.05/2026|Autorização de Compra/Ordem de Fornecimento|02513899000414|2026-11-25",
+   "orgao": "SECRETARIA DE ESTADO DA SAÚDE",
+   "orgao_id": "67",
+   "documento": "Autorização de Compra/Ordem de Fornecimento 2026.004682.44101.05/2026",
+   "tipo": "Autorização de Compra/Ordem de Fornecimento",
+   "fornecedor": "GRIFOLS BRASIL LTDA",
+   "cnpj": "02513899000414",
+   "objeto": "REGISTRO DE PREÇOS DE MEDICAMENTOS – MANDADO JUDICIAL",
+   "valor_inicial": 131697.36,
+   "valor_final": 131697.36,
+   "celebracao": "2026-11-25",
+   "fim": null,
+   "situacao": "Instrumento Contratual Revogado",
+   "categoria": "anulado",
+   "ano": "2026",
+   "visto_em": "2026-11-27T15:20:24Z",
+   "saiu_em": "2026-12-05T15:20:39Z"
   }
  ],
  "itens": [
@@ -1444,24 +1469,6 @@
    "categoria": "anulado",
    "ano": "2024",
    "visto_em": null
-  },
-  {
-   "id": "67|Autorização de Compra/Ordem de Fornecimento 2026.004682.44101.05/2026|Autorização de Compra/Ordem de Fornecimento|02513899000414|2026-11-25",
-   "orgao": "SECRETARIA DE ESTADO DA SAÚDE",
-   "orgao_id": "67",
-   "documento": "Autorização de Compra/Ordem de Fornecimento 2026.004682.44101.05/2026",
-   "tipo": "Autorização de Compra/Ordem de Fornecimento",
-   "fornecedor": "GRIFOLS BRASIL LTDA",
-   "cnpj": "02513899000414",
-   "objeto": "REGISTRO DE PREÇOS DE MEDICAMENTOS – MANDADO JUDICIAL",
-   "valor_inicial": 131697.36,
-   "valor_final": 131697.36,
-   "celebracao": "2026-11-25",
-   "fim": null,
-   "situacao": "Instrumento Contratual Revogado",
-   "categoria": "anulado",
-   "ano": "2026",
-   "visto_em": "2026-11-27T15:20:24Z"
   },
   {
    "id": "667|Contrato 007/2023|Contrato|07122586000106|2023-08-14",
