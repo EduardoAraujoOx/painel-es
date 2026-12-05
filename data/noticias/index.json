@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-05",
- "gerado_em": "2026-12-05T19:17:15Z",
+ "gerado_em": "2026-12-05T20:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
+   "lidos": 49,
    "aceitos": 24,
    "possiveis": 8
   },
@@ -41,24 +41,24 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 13,
+   "lidos": 15,
+   "aceitos": 14,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 23,
+   "lidos": 22,
    "aceitos": 2,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 1,
+   "lidos": 2,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 68,
+   "lidos": 67,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -139,7 +139,7 @@
    "ok": true,
    "lidos": 47,
    "aceitos": 0,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 57,
    "aceitos": 0,
-   "possiveis": 4
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 12,
+   "lidos": 11,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 13,
+   "aceitos": 11,
    "possiveis": 2
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 11,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -278,19 +278,19 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 310,
+  "sem_contexto": 308,
   "possivel": 23,
   "veiculo_outra_praca": 11,
   "oficial_sem_tema": 3,
-  "excluir": 23,
+  "excluir": 22,
   "outro_estado": 32,
-  "veiculo_excluido": 43,
-  "sem_contexto_com_tema": 18,
-  "generico_sem_ancora": 4,
-  "sigla_sem_ancora": 11,
-  "exterior_sem_ancora": 4
+  "sem_contexto_com_tema": 19,
+  "veiculo_excluido": 47,
+  "sigla_sem_ancora": 13,
+  "generico_sem_ancora": 2,
+  "exterior_sem_ancora": 5
  },
  "itens": [
   {
@@ -481,6 +481,18 @@
    "temas": [
     "controle"
    ]
+  },
+  {
+   "id": "1ccc19c13667",
+   "titulo": "Golpe do Detran alerta no app oficial: criminosos usam WhatsApp para roubar dados com mensagens falsas sobre multas e CNH",
+   "veiculo": "Jean Brito Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOa1JsajAzYnpMaHVQRlVSdFFfU0RXQ1E0aGREY1FIZnpZYkVQMHQ5ZzVSc3ZBZ3lJQjJHUzNIYnpoT3lxUlpZTUs2MjhUbHlhZGlnQzNZYVc0cEVOVV9ocU5nRWtTSzhRNmlxRnlmVFliUjJVeU9XOVJ6aVFYS2F0WS0tV012UUxfc3VkXzNDa3dFMmVFeFdaM2V1czYtaFJvMUE3M3VSRXh4QU9PZG9mb2VxQmI4WVFtWHY3ZUo2d2lDbmFIa0YxNzE3bnV4RXZVMEVoalQ2d0UtWUlCQ184VmtvNVY2VTNKNjhwNW1HanE?oc=5",
+   "data": "2026-12-05T11:52:22Z",
+   "coletado_em": "2026-12-05T20:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "c25012b9cf06",
@@ -872,6 +884,18 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORGstYlBJMURnSXVESTBxTm9NOW5BcFpoZXpqZXBSMURlbjRmWWc0cFB2TkwyS0pyM0VaLWFlNXFTdjdidjFNakZnWEt0VUJ6NExuTVAyeHBQUDhyTENjb0xJdkxFNElTMnFicmIzWnRyVUREX3puSG00ZzVOYzMwNGJVRlRQSkZidTVEOHUxY3pTOXhobWNMNUNaclVybi1YZUVHemdNMUExMUs0d2c?oc=5",
    "data": "2026-12-04T18:54:00Z",
    "coletado_em": "2026-12-04T19:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "4da2ba0e3aac",
+   "titulo": "Exame toxicológico obrigatório impede 22.557 candidatos aprovados no Detran de receber a primeira CNH A e B",
+   "veiculo": "Mix Vale",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPanJRc0N0TC03RDBWNFFjTXl5bHY3UjVMOTNvX002dVRvSlNaVEViMmQ2YzIxY3cwNWVEdnBrNTBGSk1OeFNLUlBPbW4zX1BCX18zb1YxYm05UXZzQTJ5ZUpJLUdpTkgyZWFwS3pzOEh5NGFMcjNlSjZSTENWXzQ2MUpJYVQ4Y29XNlFoNG1TS1pVSHBqS1d0aVo4RWplUkk4REZxbVBUNWJtVm8tWW52aXVnc0VmaTBqd05ta3N1WUtmWGhxRHRYVnNZV0FUbkNYM1hyUk92anZWZE50U01N0gHkAUFVX3lxTE1aWE40TUxvNUw0bXdfVTF3My1vRnRibEc5SDRneHphWVJtQUpfQ2N4Z2liYzFxLWxYVFR5VzV0RFNqMi1IRm95RVIxQW96b2ZlMnlsWm5rSEJLUHpEVEJaNjRubmtGckFhbHZDalZLQlpRTTBOZE96ZlRKRkR6RHZyM01jcHdFeFJLdjBqT0V6MVh6aG9TVjZrNm1NRHZUVTRHeUIweDBoaFJNNi1Kc2hLZEtqcGRCMHBxWGh4eGFQMEtna0Z5U3R5M1BqcnVGTjNnNFJPS0xaVnlndEdpRUFUTF9LQw?oc=5",
+   "data": "2026-12-04T18:51:34Z",
+   "coletado_em": "2026-12-05T20:17:15Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
