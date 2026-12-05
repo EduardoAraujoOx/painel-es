@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-05",
- "gerado_em": "2026-12-05T20:17:15Z",
+ "gerado_em": "2026-12-05T21:17:12Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 28,
+   "lidos": 29,
    "aceitos": 6,
    "possiveis": 2
   },
@@ -26,14 +26,14 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 49,
-   "aceitos": 24,
+   "aceitos": 25,
    "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 7,
    "possiveis": 0
   },
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 14,
+   "lidos": 14,
+   "aceitos": 13,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 22,
+   "lidos": 20,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -57,7 +57,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 2,
+   "lidos": 1,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -66,23 +66,23 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 6,
+   "lidos": 9,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 1,
+   "lidos": 8,
+   "aceitos": 0,
    "possiveis": 1
   },
   {
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 67,
+   "lidos": 61,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 47,
+   "lidos": 46,
    "aceitos": 0,
    "possiveis": 7
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 19,
+   "lidos": 18,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 56,
    "aceitos": 0,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 11,
+   "lidos": 10,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -278,21 +278,35 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 308,
+  "sem_contexto": 295,
   "possivel": 23,
-  "veiculo_outra_praca": 11,
+  "veiculo_outra_praca": 12,
   "oficial_sem_tema": 3,
-  "excluir": 22,
-  "outro_estado": 32,
-  "sem_contexto_com_tema": 19,
+  "excluir": 20,
+  "outro_estado": 31,
+  "sem_contexto_com_tema": 17,
   "veiculo_excluido": 47,
-  "sigla_sem_ancora": 13,
+  "sigla_sem_ancora": 12,
   "generico_sem_ancora": 2,
   "exterior_sem_ancora": 5
  },
  "itens": [
+  {
+   "id": "20396b553420",
+   "titulo": "Pazolini anuncia Erick Musso como secretário da Casa Civil para gestão 2027",
+   "veiculo": "Serra Noticiário",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWVVLVnE5Tl8zWW1lWEI1SHNfNW9fanhqWkhHakx0X2UwcVkyRlRURnF1aHcyclJvOGlXcVlrZnFRQnZpS3NXQkoyZWtxRGJ6dl90ZmdrYlU1cVVZWjNmYW5ndExpLTYxckNSZHZIN3dzSzJwLVJ0NHAtNWt6Y0ZFekxzWVVsZzMyWmZwMm0yTGpQMGZPejc2QUx0TmowX3JORVFpaFRaT2NxV3c?oc=5",
+   "data": "2026-12-05T20:59:00Z",
+   "coletado_em": "2026-12-05T21:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "384cc8ca58f6",
    "titulo": "Sesp e Detran estabelecem regras para placas sigilosas em veículos usados em operações policiais",
