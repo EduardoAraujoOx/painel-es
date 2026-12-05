@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-05",
- "gerado_em": "2026-12-05T11:17:20Z",
+ "gerado_em": "2026-12-05T12:17:21Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 35,
-   "aceitos": 9,
+   "lidos": 34,
+   "aceitos": 8,
    "possiveis": 2
   },
   {
@@ -34,7 +34,7 @@
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 8,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 32,
+   "lidos": 30,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 39,
+   "lidos": 35,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 73,
+   "lidos": 69,
    "aceitos": 3,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 11,
+   "lidos": 10,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 28,
+   "lidos": 27,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 18,
+   "lidos": 17,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -232,18 +232,17 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 3,
+   "possiveis": 0
   },
   {
    "fonte": "G1 Espírito Santo",
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -279,22 +278,40 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 322,
-  "possivel": 25,
-  "veiculo_outra_praca": 18,
-  "sem_contexto_com_tema": 21,
+  "sem_contexto": 340,
+  "possivel": 24,
+  "veiculo_outra_praca": 20,
+  "sem_contexto_com_tema": 18,
   "oficial_sem_tema": 3,
-  "outro_estado": 38,
   "excluir": 33,
-  "veiculo_excluido": 42,
+  "outro_estado": 35,
+  "veiculo_excluido": 45,
   "generico_sem_ancora": 6,
   "sigla_sem_ancora": 9,
-  "caixa_alta": 1,
   "exterior_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "15220da3d627",
+   "titulo": "Ministério Público defende criação de 575 cargos em resposta à OAB-ES e aponta alta de 51% na demanda de trabalho",
+   "veiculo": "G1 Espírito Santo",
+   "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/05/ministerio-publico-defende-criacao-de-575-cargos-em-resposta-a-oab-es-e-aponta-alta-de-51percent-na-demanda-de-trabalho.ghtml",
+   "data": "2026-12-05T11:52:44Z",
+   "coletado_em": "2026-12-05T12:17:21Z",
+   "outras": [
+    {
+     "veiculo": "G1",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPbWpfdUNheXV6QWVJY2U2Z2lpS1dzNllySThMOVdVaVc4XzAzelNZeEpIa0Qwa2FKSnJTUUlpSFVad2k4YWM2eElyeUZOZEc3QmtFNUJvc3VmcFE2R1RQOEZydHBsWW03QjdPbG9LQzNHaUtGRDR0QXk0WkZDc3lLWTB2OGhNN0Q4b2g5WnRkYkpVTFkya29rR3VFLVdaVzV6VFJKR0d0bHh4MGxpZkVSOUduSDczeENEa0gtNWdRaUpEbFU3RjRHNVBESlU0V2FCdUcteXZHZDRJM29LTUdHN1psUHB5UnJIMDdBSHVXcXR3WFhQaDlUaVpYT3JDME1ZQkhaMEh4eE9kNmZuMkJZZtIBnwJBVV95cUxPQ3ZzZlR6cjl3Z2tOU1FJNG5hUTNQbFRPNWM3YmI1Sm5EZnIyZW5kcUtzTnE1NGl2WE9McVhnX0xBaVp1ZVdibzd3QnJwelFOQ01rT0xkeXozWTdyWUZPUTNsOG5HRUllY0Q2eHVTUzlJdWdhc2xtMjV1azEwa3Y3WVdYVG1La2h6d3ppTHpFeVE0QXJFV3NRNENWenRHQ2d0VlFtOFo4YThuRHhtbUdMZ2JfRTlJOHNwMWpPOFdJSV9ZZ3hDeTBzTHFjaGNkVGpCX19oaHFCbGQxMW05c0Z4VndULWNmS3VNZGM3bzBvbVA2ZnlVd21fd2VubFEyblZZX3FkNTU4X3pyZzlIdm5ramVCT0hPNEZWNVNScFdubw?oc=5"
+    }
+   ],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
   {
    "id": "c25012b9cf06",
    "titulo": "Vandinho Leite inicia articulação para apoiar governo de Pazolini na Assembleia",
@@ -346,6 +363,18 @@
    "temas": [
     "financas"
    ]
+  },
+  {
+   "id": "17a63532075d",
+   "titulo": "Governo destina R$ 4,9 milhões à Defensoria Pública do ES",
+   "veiculo": "ES Brasil",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zSlpoLWVULW1OMWE1V3ZLbE1WSkdjRDFoQWdlYjRiTlRGX3Y4RVQtNnY0c0VNX0Z0c1RqbVlISHctYjBwUzVGcDA3SnRfQUY5QUJxd0VYU2pEdW1TSkpXNFA2aHdtYXpuaVdYcEJfYldCTjN5eE9KQ3c4WUFQOFE?oc=5",
+   "data": "2026-12-05T09:50:17Z",
+   "coletado_em": "2026-12-05T12:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "09138dc9839f",
