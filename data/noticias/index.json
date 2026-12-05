@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-05",
- "gerado_em": "2026-12-05T00:17:13Z",
+ "gerado_em": "2026-12-05T00:59:04Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 23,
-   "aceitos": 2,
+   "lidos": 25,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 43,
+   "lidos": 42,
    "aceitos": 4,
    "possiveis": 2
   },
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 91,
-   "aceitos": 5,
+   "lidos": 88,
+   "aceitos": 4,
    "possiveis": 4
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 4,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 31,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 51,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -162,7 +162,7 @@
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -278,14 +278,14 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 364,
+  "sem_contexto": 362,
   "possivel": 25,
   "veiculo_outra_praca": 18,
   "sem_contexto_com_tema": 17,
   "oficial_sem_tema": 3,
-  "outro_estado": 35,
+  "outro_estado": 33,
   "excluir": 39,
   "veiculo_excluido": 44,
   "generico_sem_ancora": 8,
@@ -621,7 +621,12 @@
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNazczMUZ6ZFU1bXRYZU9MSHBvNkU2SlNCN19xTV85cGltek5WSGQwdGc2UVVLemhKMExUekt2MHByNl8xeUlGODQ4YzBXRjZnMV9GU0l5ZzBQVThTdnktdzM4NmdVS2RLclpmNEdrUm4wazFaNUJQalhVaUR6UDlEX1hXU3lhcFhyQVpTSWI3X3c1dEFzbWllOFpxOG9HMGFGRldXMUhVOFRNZERsTUNjZkpGM2ZLTWpHa0RnRVU0SERETy12R2FEMlJpNDJmdlc0WXBreG0yb29UQzBtRkFDaHhVYjRBbEpqOUtsbkNadmRhdw?oc=5",
    "data": "2026-12-04T17:44:00Z",
    "coletado_em": "2026-12-04T19:17:15Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Tribuna do Agreste",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMURrMVZVc252YlhGVURLbGJxbVVoZ1FMWW94TlpYY2k3S2lKUzZqVkwxam9oLWU5c3gyaV9jWUVlQjM3UWxRVTFYNWZodEJmcG1ra29HRkpDZDJHMk82ZlA3aVQ2VGdreTZUa29Ed1pwdmUwdmRGLURFYjZOYVVmMV9jbzdxYVkxUU1LMGppQ1Z0d3dBVnlGTUY5d2pZY3BpRF9MdkNtajlycTlFRmJBNDRTUlFvQXc1WERpQmlDZmNzU0hQeWlZUGV6alg3aWlWeTNtNllwZzA1WDJwOFllTWNyQjYxbGRQcDZUTjZweWdxNzA?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": [
