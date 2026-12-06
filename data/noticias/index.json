@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-06",
- "gerado_em": "2026-12-06T20:17:15Z",
+ "gerado_em": "2026-12-06T21:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 3,
+   "lidos": 11,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 39,
+   "lidos": 38,
    "aceitos": 16,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -66,7 +66,7 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 8,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -75,7 +75,7 @@
    "ok": true,
    "lidos": 8,
    "aceitos": 4,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 36,
+   "lidos": 38,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 42,
+   "lidos": 39,
    "aceitos": 0,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 4,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 1,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -264,33 +265,35 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 1,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 253,
-  "possivel": 14,
-  "outro_estado": 19,
+  "sem_contexto": 222,
+  "possivel": 11,
   "oficial_sem_tema": 1,
+  "outro_estado": 19,
   "generico_sem_ancora": 1,
-  "excluir": 10,
+  "excluir": 9,
+  "exterior_sem_ancora": 8,
   "veiculo_excluido": 28,
-  "veiculo_outra_praca": 7,
-  "sigla_sem_ancora": 9,
+  "sigla_sem_ancora": 8,
   "sem_contexto_com_tema": 8,
-  "exterior_sem_ancora": 8
+  "veiculo_outra_praca": 5
  },
  "itens": [
   {
@@ -965,6 +968,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "22caa56e5ee9",
+   "titulo": "Ex-PM com atuação no Sul do Espírito Santo é exonerada do cargo de delegada em SP por suspeita de ligação com o PCC",
+   "veiculo": "Sudeste Agora",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWVVzWGR5NkxWdXlDdW8zWHk5a3BFMFdZc3M5NjhzMGFOVmFEaWxKRzdSOGhHUkV6UXlSSXRvYmJqb01SV2duZHYzV0F1bE12bjlXSk5rZWtZVnk1aDdzUEk1cDVNdk4yeTRMalREOHZGTHQ5UFhGdm8wbk1fWlBKRXhVdTU3WlgyOFZpVVM3VmJkY2piZjRldjF4WUVnZDc3RDNFZ0VjWXVOMVFvNXM1aUpWT2JsN1R0RjhOUjljMHJKdS1iLTRYRFNHY2kxRkxVOHh2NUhqR09UbHdrY19JYl9CTjFNNnQ1bWpILWl30gHkAUFVX3lxTE5CYWRCTUxPdGZISnJoMUl3TC1BeHF6cWlLdFFsUlpoZHI2NUhYaVh3TFpVS2VLV01tSlZuQ3Z6WkNqNnljU2xPbVgtd0tORC1pNUVuQlpHTFhwS09yQ282WVZVY3llMUZjOVU1WmVJN19kdjJTMFc4YmoybWdZeTdZSU1MUTdkS1FFZm1LUWxYUGxkSVRlbmNWWEtWaldSV2hpUkZ1MFM0NXFUTzVqSXJFOGR4T3BlS19yWG5KNDUxcE1aclJScEZCQmF4M1Z4d0NfcXFZaXc5S1YzRm51TFM2VThRag?oc=5",
+   "data": "2026-12-04T23:15:00Z",
+   "coletado_em": "2026-12-06T21:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
   },
   {
    "id": "a1d6dff9ab21",
