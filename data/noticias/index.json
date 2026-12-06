@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-06",
- "gerado_em": "2026-12-06T16:17:13Z",
+ "gerado_em": "2026-12-06T17:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 4,
+   "lidos": 12,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 40,
+   "lidos": 39,
    "aceitos": 17,
    "possiveis": 7
   },
@@ -33,8 +33,8 @@
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 3,
+   "lidos": 2,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 2,
+   "lidos": 11,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -66,7 +66,7 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 9,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -81,9 +81,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 5,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 39,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 5,
+   "lidos": 7,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 15,
+   "lidos": 13,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 50,
    "aceitos": 0,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -169,16 +169,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 1,
-   "aceitos": 1,
+   "lidos": 0,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 5,
+   "lidos": 4,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 12,
+   "aceitos": 11,
    "possiveis": 2
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -227,7 +227,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "ES Hoje",
@@ -280,19 +280,47 @@
  ],
  "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 272,
-  "veiculo_outra_praca": 12,
-  "possivel": 15,
+  "sem_contexto": 265,
+  "veiculo_outra_praca": 10,
+  "possivel": 16,
   "oficial_sem_tema": 5,
   "excluir": 15,
   "oficial_divulgacao": 1,
   "outro_estado": 23,
-  "veiculo_excluido": 28,
-  "sigla_sem_ancora": 12,
+  "veiculo_excluido": 27,
+  "sigla_sem_ancora": 13,
   "sem_contexto_com_tema": 9,
   "exterior_sem_ancora": 7
  },
  "itens": [
+  {
+   "id": "26c3a5b6f093",
+   "titulo": "Aprovação de Ferraço fica em 49,2% e chega a 59% nas respostas válidas",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN1RWSWo4NEtueG80NHlscG14RzlKcnVEOFFmdEpPZDdEcWVYLU51d1IxMkFYNVo2dF9OLWRPSVd3dk5vNzlsUXNJWFVkaEc2STRMOTFGUThuWUNfYTVfeUx4b2hBWEVoVEg2a0FMZS1KeDNZamJUdndGc2RHNTZwd05GQnRfMTBYNnNUanFwaWpjQmpCc3lN?oc=5",
+   "data": "2026-12-06T16:29:05Z",
+   "coletado_em": "2026-12-06T17:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "5ea66f6a672d",
+   "titulo": "Lula diz que vai anunciar mais nomes do novo governo a partir da próxima semana",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/lula-diz-que-vai-anunciar-mais-nomes-do-novo-governo-a-partir-da-proxima-semana/",
+   "data": "2026-12-06T16:19:35Z",
+   "coletado_em": "2026-12-06T17:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
   {
    "id": "57fcebd23d44",
    "titulo": "Greve do Transcol: vai ter aula nas unidades de ensino da Grande Vitória?",
