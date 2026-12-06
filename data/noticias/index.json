@@ -1,6 +1,6 @@
 {
- "ref": "2026-12-05",
- "gerado_em": "2026-12-05T22:17:15Z",
+ "ref": "2026-12-06",
+ "gerado_em": "2026-12-06T00:06:27Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,24 +25,24 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
-   "aceitos": 24,
-   "possiveis": 8
+   "lidos": 47,
+   "aceitos": 23,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 6,
+   "lidos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 12,
-   "aceitos": 11,
+   "lidos": 11,
+   "aceitos": 10,
    "possiveis": 1
   },
   {
@@ -74,8 +74,8 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 9,
-   "aceitos": 4,
-   "possiveis": 0
+   "aceitos": 3,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 18,
+   "lidos": 12,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 61,
+   "lidos": 60,
    "aceitos": 2,
-   "possiveis": 3
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 46,
+   "lidos": 47,
    "aceitos": 0,
    "possiveis": 7
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 55,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -169,16 +169,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 2,
+   "lidos": 1,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 8,
+   "lidos": 10,
+   "aceitos": 9,
    "possiveis": 1
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 13,
+   "aceitos": 12,
    "possiveis": 2
   },
   {
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 2
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 10,
+   "aceitos": 8,
    "possiveis": 2
   },
   {
@@ -278,21 +278,33 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
   "sem_contexto": 303,
-  "possivel": 24,
-  "veiculo_outra_praca": 12,
+  "possivel": 22,
+  "veiculo_outra_praca": 10,
   "oficial_sem_tema": 3,
-  "excluir": 20,
+  "excluir": 18,
   "outro_estado": 25,
+  "veiculo_excluido": 52,
   "sem_contexto_com_tema": 15,
-  "veiculo_excluido": 51,
-  "sigla_sem_ancora": 12,
-  "generico_sem_ancora": 2,
+  "generico_sem_ancora": 1,
+  "sigla_sem_ancora": 13,
   "exterior_sem_ancora": 5
  },
  "itens": [
+  {
+   "id": "3ae721224f82",
+   "titulo": "Vídeo Mostra Agentes Do Detran Agredidos Durante Abordagem Em Ananindeua",
+   "veiculo": "Portal & TV Gurupi",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY0wyTUJSN092RjYzNi1XWnBBckFmMGFlNFR3SW1RV0JTdVdwb2phSU95dG1HVDRWUUlhOHByMlg4SEZEc1J6VTExOWF6M2dkS0t5YWlNSElGVkE1QUcteXM1Y3dTTy1FbDlRbzdJM3VDaGVlMVBtY0ltdjFVY3dGUlJZcGdWZmlzaHRGTlp3Qm1SVTVidHZMUTBpTU15S3p2b0pr?oc=5",
+   "data": "2026-12-05T23:18:58Z",
+   "coletado_em": "2026-12-06T00:06:27Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "2c5de653b6f1",
    "titulo": "Mais Médicos Especialistas no SUS supera 2.036 contratos",
