@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-06",
- "gerado_em": "2026-12-06T21:17:14Z",
+ "gerado_em": "2026-12-06T22:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 11,
+   "lidos": 10,
    "aceitos": 4,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 38,
-   "aceitos": 16,
+   "lidos": 39,
+   "aceitos": 14,
    "possiveis": 3
   },
   {
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 6,
+   "lidos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 10,
+   "lidos": 11,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -73,8 +73,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 4,
+   "lidos": 7,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 38,
-   "aceitos": 3,
+   "lidos": 37,
+   "aceitos": 2,
    "possiveis": 2
   },
   {
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 42,
    "aceitos": 2,
    "possiveis": 4
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 39,
+   "lidos": 45,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -210,15 +210,15 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 10,
-   "possiveis": 2
+   "aceitos": 8,
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 0
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -251,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -265,37 +264,77 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 222,
+  "sem_contexto": 245,
+  "outro_estado": 22,
   "possivel": 11,
   "oficial_sem_tema": 1,
-  "outro_estado": 19,
   "generico_sem_ancora": 1,
-  "excluir": 9,
-  "exterior_sem_ancora": 8,
-  "veiculo_excluido": 28,
+  "exterior_sem_ancora": 9,
+  "veiculo_excluido": 32,
   "sigla_sem_ancora": 8,
+  "excluir": 10,
   "sem_contexto_com_tema": 8,
-  "veiculo_outra_praca": 5
+  "veiculo_outra_praca": 3
  },
  "itens": [
+  {
+   "id": "1efe8c6869ee",
+   "titulo": "Opositor de Netanyahu, Gadi Eisenkot afirma ter conseguido acordo para formar novo governo em Israel",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/opositor-de-netanyahu-gadi-eisenkot-afirma-ter-conseguido-acordo-para-formar-novo-governo-em-israel-1226",
+   "data": "2026-12-06T22:10:16Z",
+   "coletado_em": "2026-12-06T22:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "ee0dc38048cd",
+   "titulo": "Tribunal de Contas, Banestes e educação: veja 14 concursos com salário de até R$ 19,5 mil",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/trabalho/concursos/tribunal-de-contas-banestes-e-educacao-veja-14-concursos-com-salario-de-ate-r-195-mil/",
+   "data": "2026-12-06T22:02:03Z",
+   "coletado_em": "2026-12-06T22:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "9a3406171df6",
+   "titulo": "Bancada do ES e empresários debatem reforma tributária e portos",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/reforma-tributaria-e-portos/",
+   "data": "2026-12-06T20:20:05Z",
+   "coletado_em": "2026-12-06T22:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "f328803e3526",
    "titulo": "Greve do Transcol: veja o que está previsto para segunda",
