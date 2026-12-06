@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-06",
- "gerado_em": "2026-12-06T18:17:15Z",
+ "gerado_em": "2026-12-06T19:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 38,
+   "lidos": 39,
    "aceitos": 17,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 8,
+   "lidos": 9,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 39,
+   "lidos": 38,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 45,
    "aceitos": 2,
    "possiveis": 4
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 50,
+   "lidos": 49,
    "aceitos": 0,
-   "possiveis": 8
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 4,
-   "aceitos": 4,
+   "lidos": 3,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 6,
+   "lidos": 5,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 11,
+   "aceitos": 10,
    "possiveis": 2
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -278,21 +278,33 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 259,
-  "veiculo_outra_praca": 10,
+  "sem_contexto": 256,
   "possivel": 14,
-  "oficial_sem_tema": 4,
+  "oficial_sem_tema": 3,
   "excluir": 13,
   "oficial_divulgacao": 1,
-  "outro_estado": 23,
-  "veiculo_excluido": 27,
-  "sigla_sem_ancora": 11,
-  "sem_contexto_com_tema": 9,
+  "outro_estado": 22,
+  "veiculo_excluido": 31,
+  "veiculo_outra_praca": 8,
+  "sigla_sem_ancora": 9,
+  "sem_contexto_com_tema": 8,
   "exterior_sem_ancora": 7
  },
  "itens": [
+  {
+   "id": "d0bd3f8a8e3e",
+   "titulo": "Estado planeja operação do Transcol para esta segunda-feira (07)",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNODNaZFl2ZVhOSDFKZzh6amlSMmtEd0hUQ2pvLTFzZU1sR1FEQUMwRDNnd2drSGVsTG4yQlRNYkRXeFcxeWMtRlNsRzkwRUNvdTA3TXJMN1JfT09XR2hjNUlBSnRWbFYyLVc2bXNkQm96OHdXZVRIQ1dPNDhWYTVmWUZYR2RuakRUWExCYQ?oc=5",
+   "data": "2026-12-06T17:27:00Z",
+   "coletado_em": "2026-12-06T19:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "26c3a5b6f093",
    "titulo": "Aprovação de Ferraço fica em 49,2% e chega a 59% nas respostas válidas",
@@ -1184,6 +1196,10 @@
     {
      "veiculo": "Portal AL 7",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmtIS205UW1fOTlBSktCVXBzelE3RElVS3dneXhXbVZDVFhYWnZaWGZBY185MGZYZGpyWXRQNlY1d3h2cktDc1F4V2JvczBJNEh2WnhvdTRsUWttdXE5bkZPRXF4a2pTbUxqZkZzY2phNXh2UEYzRVBEM09ScVlBMWcxUXpLS3FmN2VwaTNHeUpDVldrRHk2YkM5REMtQUk5SEdv?oc=5"
+    },
+    {
+     "veiculo": "Correio dos Municípios",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeGZwNEt0SE83TjY2UHkyaEhnQTNXTHd3c3BlV3dtcmZsZmctOVJMMzR6UzlFaVpEWG1oMEc3SkNZbzd2bDdXWmJzbmQ2dVNFWDI1WkZsdXo4bDNZVmdhQ2JPb2dSNlVPVlhCU25PeEQ3Q0J3WWlMVXhpbkRvd05fZkplZVBCVUVXdEpzdlhxTXM4WjRKWDRuUnJiTG16ZVFWaEFMMTBsMHQtN01jTW9mTGNPWTZtNVlfckFfQlRIVWlUdUdPN3VicTZiUEJfaWt5dFRVTQ?oc=5"
     }
    ],
    "possivel": true,
