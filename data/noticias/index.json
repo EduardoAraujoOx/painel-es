@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-06",
- "gerado_em": "2026-12-06T17:17:13Z",
+ "gerado_em": "2026-12-06T18:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 12,
+   "lidos": 13,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 39,
+   "lidos": 38,
    "aceitos": 17,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 11,
+   "lidos": 10,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -67,7 +67,7 @@
    "ok": true,
    "lidos": 9,
    "aceitos": 6,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -89,9 +89,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 2,
-   "possiveis": 1
+   "lidos": 4,
+   "aceitos": 1,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -139,13 +139,13 @@
    "ok": true,
    "lidos": 44,
    "aceitos": 2,
-   "possiveis": 6
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 10,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -280,15 +280,15 @@
  ],
  "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 265,
+  "sem_contexto": 259,
   "veiculo_outra_praca": 10,
-  "possivel": 16,
-  "oficial_sem_tema": 5,
-  "excluir": 15,
+  "possivel": 14,
+  "oficial_sem_tema": 4,
+  "excluir": 13,
   "oficial_divulgacao": 1,
   "outro_estado": 23,
   "veiculo_excluido": 27,
-  "sigla_sem_ancora": 13,
+  "sigla_sem_ancora": 11,
   "sem_contexto_com_tema": 9,
   "exterior_sem_ancora": 7
  },
@@ -332,6 +332,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "165d3db6e8e8",
+   "titulo": "Pazolini anuncia Marília Silva como nova diretora-presidente do Instituto Jones dos Santos Neves",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeUpvdjJzRmRzTEtNdG9Vc2ZkSjZJRnhZa3lDaHUtOU9fQzJJLXJaaFc4NHlGOTFmWDhkbVR4empFZHQ4SDZzaFl3a0NGaHRoZzhxakRRUlFob1Z0NFVYSjVreC0wTzF6SXNFbTh4RGlqR05rV3R4dURsQVdMZnJFZHdSSlpja2dOVEEyUW1IejMwMm15QWZqa3MyWWlMZ2w4VC1wZjNsTHFDZG5RNDAybWNYVUpWSlYwdERtTW9DYXRsa3ZzNXd5LTJCWEI?oc=5",
+   "data": "2026-12-06T15:15:00Z",
+   "coletado_em": "2026-12-06T18:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
   },
   {
    "id": "67ff38d6babd",
