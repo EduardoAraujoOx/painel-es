@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-06",
- "gerado_em": "2026-12-06T11:17:13Z",
+ "gerado_em": "2026-12-06T12:17:12Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,24 +17,24 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 23,
-   "aceitos": 6,
+   "lidos": 22,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 46,
-   "aceitos": 22,
+   "lidos": 45,
+   "aceitos": 20,
    "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 5,
+   "lidos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -42,14 +42,14 @@
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
    "lidos": 9,
-   "aceitos": 9,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 14,
+   "lidos": 13,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 12,
+   "lidos": 8,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 51,
+   "lidos": 48,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -137,25 +137,25 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 45,
+   "lidos": 46,
    "aceitos": 0,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 14,
+   "lidos": 13,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 55,
    "aceitos": 0,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 8,
+   "lidos": 7,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -278,21 +278,36 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 281,
+  "sem_contexto": 274,
   "veiculo_outra_praca": 8,
-  "possivel": 18,
-  "oficial_sem_tema": 3,
-  "excluir": 17,
-  "outro_estado": 29,
-  "sem_contexto_com_tema": 11,
-  "veiculo_excluido": 44,
+  "possivel": 17,
+  "oficial_sem_tema": 4,
+  "excluir": 16,
+  "outro_estado": 26,
+  "oficial_divulgacao": 1,
+  "veiculo_excluido": 47,
   "generico_sem_ancora": 1,
-  "sigla_sem_ancora": 12,
+  "sigla_sem_ancora": 11,
+  "sem_contexto_com_tema": 9,
   "exterior_sem_ancora": 6
  },
  "itens": [
+  {
+   "id": "2c027af63a4f",
+   "titulo": "Governo do Piauí descarta estudo de PPP no Detran e confirma transferência do órgão para Segurança Pública",
+   "veiculo": "Portal O Dia",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS2JURmZ1S2xsQmRCYVI0ZUo5bzdoR1E5ZVFPTTAtZk80cmFLclZsNjF0QzZWd0JpRG5lbE1VakpiVWUyZGFsazE5WlNMZzBsbzRuWGRNc0NJdl9yUEhleUlGVFdtQVN6XzRXc3p2ejF3YUVZcUdLdmt1M0NKY1VvT3gwNjFFTVdKRlhjUzdQTGN6Q3NWcDFVTTNWSHdhMkpySXJZem9oNFpqTHlJUElMcnNZVUdCS2tsS3NNa01kTGZHYXRYUzloRXRIbGpPd3owRlJyaExJNHFIajF0cFNna3M4R3VBblM3TWpicmhwbUhIT25Y?oc=5",
+   "data": "2026-12-06T11:35:11Z",
+   "coletado_em": "2026-12-06T12:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
   {
    "id": "e273a3779124",
    "titulo": "Show de João Gomes é suspenso em Sertânia pelo MPPE",
@@ -1004,6 +1019,18 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORGstYlBJMURnSXVESTBxTm9NOW5BcFpoZXpqZXBSMURlbjRmWWc0cFB2TkwyS0pyM0VaLWFlNXFTdjdidjFNakZnWEt0VUJ6NExuTVAyeHBQUDhyTENjb0xJdkxFNElTMnFicmIzWnRyVUREX3puSG00ZzVOYzMwNGJVRlRQSkZidTVEOHUxY3pTOXhobWNMNUNaclVybi1YZUVHemdNMUExMUs0d2c?oc=5",
    "data": "2026-12-04T18:54:00Z",
    "coletado_em": "2026-12-04T19:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "793d3358f071",
+   "titulo": "Estudantes de Baixo Guandu conhecem na prática serviços de TI do Prodest",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZjdoQ3J1NGlYLXhNd0tJaVNjMmRvc1h5SlFrQkg2bko3NkFzSHoweFl0Q3RsUHliZDhKZG1LQ2hZc2FaTWJIakI5aXBtVE40Sko1T3JNNG9wcTRBX1RrLTg4VWV4QTFmTkpsdnpiVnh3cm5pQzdnOTluNFBubk9LVHBXUWJPZ0xhbDRKV04xY2p1cU1haHdLNGpn?oc=5",
+   "data": "2026-12-04T18:52:00Z",
+   "coletado_em": "2026-12-06T12:17:12Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
