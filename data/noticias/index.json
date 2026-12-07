@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-07",
- "gerado_em": "2026-12-07T10:17:16Z",
+ "gerado_em": "2026-12-07T11:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,15 +18,15 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 42,
-   "aceitos": 11,
+   "lidos": 41,
+   "aceitos": 10,
    "possiveis": 2
   },
   {
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 43,
+   "lidos": 44,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 2,
+   "lidos": 12,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -129,23 +129,23 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 14,
    "aceitos": 1,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 35,
+   "lidos": 33,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 50,
    "aceitos": 1,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -210,16 +210,16 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 8,
-   "possiveis": 3
+   "aceitos": 11,
+   "possiveis": 2
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
-   "possiveis": 0
+   "aceitos": 4,
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -280,19 +280,131 @@
  ],
  "novos_na_coleta": 6,
  "descartes_na_coleta": {
-  "sem_contexto": 271,
+  "sem_contexto": 273,
   "veiculo_outra_praca": 4,
   "oficial_sem_tema": 1,
-  "outro_estado": 20,
+  "outro_estado": 22,
   "generico_sem_ancora": 1,
-  "possivel": 9,
-  "excluir": 10,
-  "exterior_sem_ancora": 8,
-  "veiculo_excluido": 27,
-  "sem_contexto_com_tema": 8,
-  "sigla_sem_ancora": 8
+  "possivel": 11,
+  "excluir": 9,
+  "exterior_sem_ancora": 7,
+  "veiculo_excluido": 26,
+  "sigla_sem_ancora": 10,
+  "sem_contexto_com_tema": 8
  },
  "itens": [
+  {
+   "id": "1928e71f2390",
+   "titulo": "Greve no Transcol deixa passageiros sem ônibus no ES",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/espirito-santo/2026/12/greve-transcol-onibus-no-es/",
+   "data": "2026-12-07T11:10:14Z",
+   "coletado_em": "2026-12-07T11:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "dae602e80fc6",
+   "titulo": "Rodoviário é detido durante greve do Transcol na Grande Vitória",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/rodoviario-e-detido-durante-greve-do-transcol-na-grande-vitoria-1226",
+   "data": "2026-12-07T11:08:16Z",
+   "coletado_em": "2026-12-07T11:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "d9e11a286c12",
+   "titulo": "“Sindicato rasgou decisão da Justiça”, diz secretário sobre greve do Transcol no ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/sindicato-rasgou-decisao-da-justica-diz-secretario-sobre-greve-do-transcol-no-es/",
+   "data": "2026-12-07T11:06:04Z",
+   "coletado_em": "2026-12-07T11:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "040fc3fcbac1",
+   "titulo": "Aulas são mantidas nas redes estadual e municipal durante a greve de rodoviários",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOFlVZ0ZaaVVIYVdMd0ZXajRxdEYwcTZ2alBPZjBUeDBtVEZBclFXMDJpNUY4RDI0N3dCUWQ1VGVUMVA3aUtLeldVWnloWmNUS2pkODNXZEhXVUZHUlZwaloyanh3VUxCZUNoS0F2RzdKdmVHYnUyU25VMGJ3R2paZnZZU2xGVEJpcW94REJTR1g5NGh1ZVVEVlhUWGR0NkxkeEZVY2tHX1VaRGFaNlBRaDk1WGlMUmY3S0NtOTcwSnRBVmNaZkEtMnNTam5HTWI1Z0JXNTlkSTFFVzRTSmxFOXFlR0o2RURVNjA2N2p2TdIB_gFBVV95cUxPN2pmbEhzR2tyOVRReE9CTU1BRU1wc3d6OVZ1OTVQdmx3XzBtcHZJU2k1MFIzOXFRYy05VEl3VWFuZW1HRmY5OC1aUlg4S2dESlVraE94TkF1YkxacFktTFYxRmlJYWU4d0lJMEUyTWF3RkZxV0NxWXN1d3RiWEZKaE9oU18zSjNfRHFQenA4R1ZaaDgxX0c4Q2w1WkxjMnBuRDZ2aE9zbHRkb0RDTncyaTFhbjV1TTNNaDhQc25nUEZSWk84TUg1bjZWYVFGRFpBYjgxSXlJV2lqMFN4QUYwdTdVRFBsbWgyNnluS1JGaGpDU2pSMkFjTm82Uk1YZw?oc=5",
+   "data": "2026-12-07T10:49:59Z",
+   "coletado_em": "2026-12-07T11:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "e1efecb54f92",
+   "titulo": "Transcol: TRT marca audiência de conciliação para a tarde desta segunda (7)",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/transcol-trt-marca-audiencia-de-conciliacao-para-a-tarde-desta-segunda-7-1226",
+   "data": "2026-12-07T10:40:49Z",
+   "coletado_em": "2026-12-07T11:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "c92b1d309166",
+   "titulo": "Reforma tributária: reta final preocupa contribuintes",
+   "veiculo": "Folha Vitória",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdWFjLXFnNWhiVHBsX1M4d1IxQVM0aFBWbmExMjh2OUFQby1yelNRM0hrUkF5Y0RNWnBubERvbFVlM3RtNGxWSjVxQ2NwY3pxTWxENXlZRVVkRVQtaTJycEkyOGxRRkRZYlVUZ1ZhSUZVc29pZ1pOZk52MVRwZjM5U3NkY0k3ZlJLUlZ2SlF3R09aU00tY0NDRVI0OGFySmc?oc=5",
+   "data": "2026-12-07T10:31:00Z",
+   "coletado_em": "2026-12-07T11:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "1512ee68f9fc",
+   "titulo": "Reforma tributária: a segurança jurídica não pode esperar",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/reforma-tributaria-a-seguranca-juridica-nao-pode-esperar/",
+   "data": "2026-12-07T10:31:00Z",
+   "coletado_em": "2026-12-07T11:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "26fda35d8282",
+   "titulo": "\"Isso não pode acontecer\", diz secretário de Mobilidade sobre paralisação total no Transcol",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/isso-nao-pode-acontecer-diz-secretario-de-mobilidade-sobre-paralisacao-total-no-transcol-1226",
+   "data": "2026-12-07T10:18:26Z",
+   "coletado_em": "2026-12-07T11:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "a4dc8e4c3d3f",
+   "titulo": "Motociclista foge de abordagem do Detran entre Alvorada e Dom Pedro, em Manaus",
+   "veiculo": "Portal Remador",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPenB4d1N2ekxWY0dqVlRBLU84ZW1hc2VPR3hNalNFaHZvZ2J3NDZJdFkxWUhlM0F6YUNIaVloMUhHSEpCa1ZOZ0lWcmlJQVJ5QTduSmw2LWZ6dWotb3JMaUhFMUtoY1MtRm41QjZpRjV1QjY2cmpqS2h1dExUd1JRaXZ6UHYtZ0FybjlwMUFYVmMyYnVfQVNBOHdmY0paVmVVSVhR?oc=5",
+   "data": "2026-12-07T10:00:00Z",
+   "coletado_em": "2026-12-07T11:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "1da7e0b45b28",
    "titulo": "Greve do Transcol: terminais amanhecem sem ônibus e com plataformas vazias",
@@ -300,6 +412,18 @@
    "url": "https://www.folhavitoria.com.br/cotidiano/greve-do-transcol-terminais-amanhecem-sem-onibus-e-com-plataformas-vazias/",
    "data": "2026-12-07T09:56:00Z",
    "coletado_em": "2026-12-07T10:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "e71d39876e16",
+   "titulo": "Greve no Transcol começa com pontos cheios e terminais vazios",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-no-transcol-comeca-com-pontos-cheios-e-terminais-vazios-1226",
+   "data": "2026-12-07T09:49:07Z",
+   "coletado_em": "2026-12-07T11:17:15Z",
    "outras": [],
    "possivel": false,
    "triagem": 9,
