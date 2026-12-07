@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-07",
- "gerado_em": "2026-12-07T21:17:16Z",
+ "gerado_em": "2026-12-07T22:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 4,
+   "lidos": 6,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 8,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 51,
    "aceitos": 4,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -139,13 +139,13 @@
    "ok": true,
    "lidos": 55,
    "aceitos": 0,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 12,
+   "lidos": 14,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 63,
+   "lidos": 65,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 3
   },
   {
@@ -242,7 +242,7 @@
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -278,20 +278,75 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 8,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
   "sem_contexto": 302,
   "oficial_sem_tema": 4,
+  "excluir": 22,
   "veiculo_excluido": 60,
-  "excluir": 21,
   "veiculo_outra_praca": 12,
-  "outro_estado": 26,
-  "sem_contexto_com_tema": 7,
-  "possivel": 13,
+  "outro_estado": 27,
+  "sem_contexto_com_tema": 6,
+  "possivel": 12,
   "exterior_sem_ancora": 1,
-  "sigla_sem_ancora": 10
+  "sigla_sem_ancora": 12,
+  "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "55ef64d56b4f",
+   "titulo": "Atendimento em posto da Sefaz na Acrissul é transferido para Agenfa",
+   "veiculo": "Bonito Informa",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGd5ZEJlT053cWZ5ZHByY2JvUUJFMER2eElFa1d5YzBrS2EyWUpuU3FkVE9Pdk5aaG8zak1OQUJrZjBTVjg4Z0hBQ2xwMWcwTlIyZjZXbFZjdTJCQ0Q1OEZpN1Ffa0FXc1VTRC14YXY4QXI2U2ZaNzd5YnpzelhUUmF5Qk9UWk5CSHZKRHNUcXpZeUhLWndMUXJGeTV4TVE1cUNod0JCNEtVS0dLUmNhZUc5akswdjJ4?oc=5",
+   "data": "2026-12-07T21:53:23Z",
+   "coletado_em": "2026-12-07T22:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "0520838aaf5e",
+   "titulo": "Com MDB rumo a Pazolini, líder do governo freia projeto com gastos do Palácio: “Não faz sentido”",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/com-mdb-rumo-a-pazolini-lider-do-governo-freia-projeto-com-gastos-do-palacio-nao-faz-sentido/",
+   "data": "2026-12-07T21:40:25Z",
+   "coletado_em": "2026-12-07T22:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "40612a776c10",
+   "titulo": "Greve do Transcol: Justiça aciona PF para investigar descumprimento de liminar",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/greve-do-transcol-justica-aciona-pf-para-investigar-descumprimento-de-liminar/",
+   "data": "2026-12-07T21:28:32Z",
+   "coletado_em": "2026-12-07T22:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "6b8d491989bc",
+   "titulo": "Servidor da Secretaria da Justiça morre após acidente entre carro e moto na BR-101, em Fundão",
+   "veiculo": "G1 Espírito Santo",
+   "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/07/servidor-da-secretaria-da-justica-morre-apos-acidente-entre-carro-e-moto-na-br-101-em-fundao.ghtml",
+   "data": "2026-12-07T21:25:51Z",
+   "coletado_em": "2026-12-07T22:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "f26176fea4e8",
    "titulo": "Sem Transcol: motoristas não cumprem decisão da Justiça e ônibus continuam nas garagens",
@@ -885,6 +940,10 @@
     {
      "veiculo": "rede noticia es",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNFBjQ3Z6cGxmUnBJOEh6a01vaXlmbTJ5Z2RKVXA3MWVHMmU2ZUFHVjN3dlU2Zl9OMV8tRHAyZFlGRjhQMWppMFRNR3A0U2Vudi0zZkx3SF9KLW1NZG9LNHBhVm91U2puek5hUEp4MWlrTkN0elR2VmdZdEVWUlpkQi10ZGRfOXFZMDk0R004MDVmUkY5VTRhOFBKRjI1STM2YnhGd2ptUVFGcWlCcF9hNXktdkNtZmI4dmdYM2U5NkRoUQ?oc=5"
+    },
+    {
+     "veiculo": "Aqui Notícias",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX3NqOGctZkYta25ha3dHVVBBejVicWdyLS1sX3FCcmpubV9SYjhtZFFzR0ktb1hnQ19aSFVCblF2WnBLTHk5M3lqbUVSQjVlaFEzZWhIdVNxN0NyR0hlcktXWUNLQmxFLTRaeEdiczhhbXg3SGhVcjdnVVJFUGFxRjBGUTRPejF0T1VyV29RQl9laDNxaHlROTg2M1Zpbm5GTElpMjNlSnlhWWdobWk2V0Q3cGhWNzVNLXdxcFl2a0x4Sl9nNVBQLUdHWjBUUQ?oc=5"
     }
    ],
    "possivel": false,
