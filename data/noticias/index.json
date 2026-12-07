@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-07",
- "gerado_em": "2026-12-07T20:17:16Z",
+ "gerado_em": "2026-12-07T21:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 46,
+   "lidos": 49,
    "aceitos": 10,
    "possiveis": 4
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 7,
+   "lidos": 9,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 51,
-   "aceitos": 3,
+   "lidos": 53,
+   "aceitos": 4,
    "possiveis": 3
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 55,
    "aceitos": 0,
    "possiveis": 7
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 12,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 3,
+   "lidos": 2,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 13,
+   "aceitos": 14,
    "possiveis": 4
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -234,8 +234,8 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 1
+   "aceitos": 6,
+   "possiveis": 3
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,20 +278,150 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 10,
+ "novos_na_coleta": 8,
  "descartes_na_coleta": {
-  "sem_contexto": 309,
-  "excluir": 21,
+  "sem_contexto": 302,
   "oficial_sem_tema": 4,
-  "veiculo_excluido": 58,
-  "veiculo_outra_praca": 9,
-  "outro_estado": 24,
+  "veiculo_excluido": 60,
+  "excluir": 21,
+  "veiculo_outra_praca": 12,
+  "outro_estado": 26,
   "sem_contexto_com_tema": 7,
-  "possivel": 11,
-  "exterior_sem_ancora": 2,
+  "possivel": 13,
+  "exterior_sem_ancora": 1,
   "sigla_sem_ancora": 10
  },
  "itens": [
+  {
+   "id": "f26176fea4e8",
+   "titulo": "Sem Transcol: motoristas não cumprem decisão da Justiça e ônibus continuam nas garagens",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/sem-transcol-motoristas-nao-cumprem-decisao-da-justica-e-onibus-continuam-nas-garagens/",
+   "data": "2026-12-07T21:09:28Z",
+   "coletado_em": "2026-12-07T21:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "52303ba3d4fb",
+   "titulo": "Servidores da Educação em Cariacica terão abono de R$4 mil, anunciou Euclério",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/servidores-da-educacao-em-cariacica-terao-abono-de-r4-mil-anunciou-euclerio/",
+   "data": "2026-12-07T21:08:05Z",
+   "coletado_em": "2026-12-07T21:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "8a0eaca30df1",
+   "titulo": "Greve do Transcol: como fica a volta para casa nesta segunda (7)",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-do-transcol-como-fica-a-volta-para-casa-nesta-segunda-7-1226",
+   "data": "2026-12-07T21:05:14Z",
+   "coletado_em": "2026-12-07T21:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "10dbc3e94a83",
+   "titulo": "Contorno Norte de Aracruz: obras 80% concluídas, diz DER-ES",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0td05GbVpQUTUxSDZYLVNRYmlBRW5wMEh4SlZtT1lFa09HZGJHZk90bXJfVlJWN2NkWHBLR1Bic25iRGEtR3VnWlZJZENSSXdtY3VWNFVzWlo5MVFwcXlxSXlEOU9iX2tuZzZwS0FONjRqZ00xUFE?oc=5",
+   "data": "2026-12-07T21:04:49Z",
+   "coletado_em": "2026-12-07T21:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "2cc07c540f8d",
+   "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula-1226",
+   "data": "2026-12-07T21:01:25Z",
+   "coletado_em": "2026-12-07T21:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "3739b31dab55",
+   "titulo": "Ex-servidores do STJ alvos de inquéritos sobre Willer Thomaz e venda de decisões negociam delação",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/seguranca/justica/2026/12/ex-servidores-do-stj-alvos-de-inqueritos-sobre-willer-thomaz-e-venda-de-decisoes-negociam-delacao/",
+   "data": "2026-12-07T20:47:16Z",
+   "coletado_em": "2026-12-07T21:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "add176299323",
+   "titulo": "Prefeito capixaba e ex-secretário do atual Governo do ES na mira da Federal",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/bastidores-da-politica/2026/12/prefeito-capixaba-e-ex-secretario-do-atual-governo-do-es-na-mira-da-federal/",
+   "data": "2026-12-07T20:43:40Z",
+   "coletado_em": "2026-12-07T21:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "93d1a9b60a43",
+   "titulo": "Ales aprova novas regras para captar recursos no esporte do Espírito Santo",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/esportes/2026/12/ales-aprova-novas-regras-para-captar-recursos-no-esporte-do-espirito-santo/",
+   "data": "2026-12-07T20:27:00Z",
+   "coletado_em": "2026-12-07T21:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "53adad8116ee",
+   "titulo": "Greve do Transcol continua: audiência de conciliação termina sem acordo",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/audiencia-de-conciliacao-termina-sem-acordo-e-greve-do-transcol-continua/",
+   "data": "2026-12-07T20:25:21Z",
+   "coletado_em": "2026-12-07T21:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "a2a2efd8c3d6",
+   "titulo": "Transcol: motoristas se recusam a cumprir ordem da Justiça e mantêm greve",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/espirito-santo/2026/12/motoristas-mantem-greve/",
+   "data": "2026-12-07T20:23:39Z",
+   "coletado_em": "2026-12-07T21:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "dd384bd4e966",
    "titulo": "Greve do Transcol: perdi minha consulta médica. Como remarcar?",
