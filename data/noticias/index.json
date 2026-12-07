@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-07",
- "gerado_em": "2026-12-07T17:17:16Z",
+ "gerado_em": "2026-12-07T18:18:44Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 39,
+   "lidos": 42,
    "aceitos": 10,
    "possiveis": 2
   },
@@ -33,8 +33,8 @@
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 2,
+   "lidos": 3,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 17,
+   "lidos": 18,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 8,
    "possiveis": 0
   },
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 6,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 15,
+   "lidos": 18,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 46,
+   "lidos": 50,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 18,
+   "lidos": 19,
    "aceitos": 6,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
-   "aceitos": 1,
-   "possiveis": 5
+   "lidos": 55,
+   "aceitos": 0,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 64,
+   "lidos": 65,
    "aceitos": 1,
    "possiveis": 4
   },
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 14,
-   "possiveis": 2
+   "possiveis": 4
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -251,14 +251,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "A Gazeta",
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -278,21 +278,112 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 5,
  "descartes_na_coleta": {
-  "sem_contexto": 302,
-  "veiculo_outra_praca": 7,
+  "sem_contexto": 313,
+  "veiculo_outra_praca": 8,
   "oficial_sem_tema": 1,
-  "veiculo_excluido": 51,
-  "outro_estado": 23,
+  "veiculo_excluido": 54,
+  "outro_estado": 22,
   "generico_sem_ancora": 1,
-  "sem_contexto_com_tema": 11,
-  "excluir": 14,
-  "possivel": 7,
-  "exterior_sem_ancora": 3,
-  "sigla_sem_ancora": 10
+  "sem_contexto_com_tema": 9,
+  "excluir": 16,
+  "possivel": 8,
+  "exterior_sem_ancora": 2,
+  "sigla_sem_ancora": 12
  },
  "itens": [
+  {
+   "id": "3d96f333c2ce",
+   "titulo": "Dois anos depois, Neymara Carvalho retorna ao estadual direto para o topo do pódio",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/esportes/dois-anos-depois-neymara-carvalho-retorna-ao-estadual-direto-para-o-topo-do-podio-1226",
+   "data": "2026-12-07T18:13:07Z",
+   "coletado_em": "2026-12-07T18:18:44Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "0bdf15a6bf35",
+   "titulo": "Trabalhadores se revoltam com falta de ônibus durante greve do Transcol",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/trabalhadores-se-revoltam-com-falta-de-onibus-durante-greve-do-transcol/",
+   "data": "2026-12-07T18:12:57Z",
+   "coletado_em": "2026-12-07T18:18:44Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "e654f7fbeef9",
+   "titulo": "Instituto Viva Vida conquista o título em quatro categorias do Estadual de Basquete masculino",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/esportes/instituto-viva-vida-conquista-o-titulo-em-quatro-categorias-do-estadual-de-basquete-masculino-1226",
+   "data": "2026-12-07T18:07:24Z",
+   "coletado_em": "2026-12-07T18:18:44Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "7b18a54ab0e5",
+   "titulo": "IPVA 2027 Paraná calendário: SEFAZ confirma desconto de 6% e datas de pagamento",
+   "veiculo": "FiiBrasil",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81RThuM0hLMndBMWFDLWtGWWd6ajRvNWpPb1RLTjN6aHh3by1hVm9lal9JdElkM29tTVVsYUd1MUM5bk1RZ2FQelQyN1N4aGRjNkRhQmEtOGlKVlU2ZjdNc3hSbHBlWnZEOUZZZlF4TWJkdHNlTXRuR2Vn?oc=5",
+   "data": "2026-12-07T17:58:00Z",
+   "coletado_em": "2026-12-07T18:18:44Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "d14677e4d1dc",
+   "titulo": "Greve do Transcol: apenas 191 dos 1.156 ônibus saíram das garagens na Grande Vitória",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/greve-do-transcol-apenas-191-dos-1-156-onibus-sairam-das-garagens-na-grande-vitoria/",
+   "data": "2026-12-07T17:44:49Z",
+   "coletado_em": "2026-12-07T18:18:44Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "562f5c45e71c",
+   "titulo": "Servidores da Educação cobram diárias atrasadas após capacitação em Palmas; processo está na Sefaz",
+   "veiculo": "AF Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQanZPM2FPMXg4cktrd1V0UkIza1FPUUp4aDM1cjllbjd1dmVjU28zVkRyaFkxZ0JCdnpkRUJEbU5JTjZQdkdHX0NJd1dRdkJTcktlYmdEX1RfczN4UGR2TDBaQjUxbFRtUUx3RmhPR1hCb2RoaHFJTXhLamphQmJuTmJJYzZ2d3ZWdzQ3dU1qMFVoMUs2M2lMV0hpMHdaaFRtWnFFUUx0ZmF5ajFBWFVsUmQ2Mjhvdng0MUJadS14bHNYWDRSVHpsak5n?oc=5",
+   "data": "2026-12-07T17:35:00Z",
+   "coletado_em": "2026-12-07T18:18:44Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "pessoal"
+   ]
+  },
+  {
+   "id": "dd15bd08644f",
+   "titulo": "PGE e Fazenda do ES permitem usar créditos de ICMS para quitar até 75% de dívida ativa em transações",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlFxa3pmWVNCWHFodHdERjRMempLYjVHMGMzTkNoU2QzdHFpMTUzcnpDTjlKbV9LZXdPdXlPTUZGQnFNc0ZZZllHbnMzZk5jZUFBQ3QybnBmdlAxX2UtTlNoWHZxTXJvLXNEYUplemdsZXJxTHJkNTdkVk1ZdFB0eEIyZ1Q3NDRQaktDV3RxMlNZcmdDWDd2X2hnUFhGVmhUcUw1bjRJaDg5X0Y0dmx3?oc=5",
+   "data": "2026-12-07T17:13:01Z",
+   "coletado_em": "2026-12-07T18:18:44Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "37fce1405dd1",
    "titulo": "Creche tem aulas suspensas após furto de fios e vandalismo em Marataízes",
@@ -468,7 +559,12 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVU1CS1NJb1BsancxUFExTjlVQmZRbzRKMFMtYmt6VTdWYkFpWDdNNDZ2SVZnbkFia3FpYlduMzFVOXN4QVdMdmxZY0RRd245SW1iVnVDcm1JUmxyYjJUOVdJaVNPVUlFNDhKUFg5RmJjUUpScVRfRVRjMkNNMmhPOWlzclA4aFJjNkVCNWlwQWZmRmRETmhhV2pQbHVyUGxuNDJJZ3RRc29NOHVZVFJBRi1WdDJXa2RmeFcwVkRqcHIyWE0?oc=5",
    "data": "2026-12-07T13:12:46Z",
    "coletado_em": "2026-12-07T13:17:15Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "rede noticia es",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNFBjQ3Z6cGxmUnBJOEh6a01vaXlmbTJ5Z2RKVXA3MWVHMmU2ZUFHVjN3dlU2Zl9OMV8tRHAyZFlGRjhQMWppMFRNR3A0U2Vudi0zZkx3SF9KLW1NZG9LNHBhVm91U2puek5hUEp4MWlrTkN0elR2VmdZdEVWUlpkQi10ZGRfOXFZMDk0R004MDVmUkY5VTRhOFBKRjI1STM2YnhGd2ptUVFGcWlCcF9hNXktdkNtZmI4dmdYM2U5NkRoUQ?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -878,6 +974,20 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZk1qWGQ1ZU5mSFFXYm9JSVJVOGRpQzQxRmh4YnJFWUdhZUdNOXM1YXZQRUx4c2NEVGpiZmFnLU5XSFlyV0d2Q3l4Q3hNa21PVmY3OG42aF81SF9tMlJyX0hoWVhXQlZ3ZmlZQ1pGLXFGZ1ozdjREaUpCTFZtdVFxZTJ5TTh5cGxJMEN2X1psemhzaTM3QkZDaWhvakNYVU5SQWtuMnZR?oc=5",
    "data": "2026-12-07T00:52:16Z",
    "coletado_em": "2026-12-07T01:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "981aef7c8b8e",
+   "titulo": "CNI, FINDES e governo do ES firmam acordo para estudo sobre reúso de água na indústria",
+   "veiculo": "Agência de Notícias da Indústria",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNmFNV1QyYjNpcjdQcFA2NU03SE5pLW5rYmJ5dUVRSXZPdktrMXhWZ01sR2owcG5IZ1JGUzJSc0RoaWNncEpOSFZpYm45RlN6UUNZOUhZVlNyY1Z6clJTM2NRY1BmcEZWbG1uNjVhclZ5YklvdERlanlzTGpsY0g2ZWJrLVY1dmNHM3JVbDVoeUM3U2xQNzlvdHk2d1JqcXc5V1R4OWd1cnRYX0Vxb29NNG0zaGxDWWoxeUZ0dGxBSDNsX1hRWndhOFd6YU4xLWdwVFZhazN1SEJDWUZ1MHd1MGVlQkZrM2FRU2c?oc=5",
+   "data": "2026-12-07T00:00:00Z",
+   "coletado_em": "2026-12-07T18:18:44Z",
    "outras": [],
    "possivel": false,
    "triagem": 9,
