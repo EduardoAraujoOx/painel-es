@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-07",
- "gerado_em": "2026-12-07T09:17:15Z",
+ "gerado_em": "2026-12-07T10:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 41,
-   "aceitos": 10,
-   "possiveis": 3
+   "lidos": 42,
+   "aceitos": 11,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -50,7 +50,7 @@
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
    "lidos": 12,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -66,7 +66,7 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 7,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 41,
+   "lidos": 43,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 1,
+   "lidos": 11,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 12,
+   "lidos": 13,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 35,
    "aceitos": 1,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 42,
-   "aceitos": 0,
-   "possiveis": 5
+   "lidos": 44,
+   "aceitos": 1,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 2,
+   "lidos": 1,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 8,
    "possiveis": 3
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -278,21 +278,83 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 6,
  "descartes_na_coleta": {
-  "sem_contexto": 266,
-  "veiculo_outra_praca": 5,
+  "sem_contexto": 271,
+  "veiculo_outra_praca": 4,
   "oficial_sem_tema": 1,
-  "possivel": 11,
-  "outro_estado": 21,
+  "outro_estado": 20,
   "generico_sem_ancora": 1,
+  "possivel": 9,
   "excluir": 10,
   "exterior_sem_ancora": 8,
   "veiculo_excluido": 27,
-  "sigla_sem_ancora": 8,
-  "sem_contexto_com_tema": 8
+  "sem_contexto_com_tema": 8,
+  "sigla_sem_ancora": 8
  },
  "itens": [
+  {
+   "id": "1da7e0b45b28",
+   "titulo": "Greve do Transcol: terminais amanhecem sem ônibus e com plataformas vazias",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/greve-do-transcol-terminais-amanhecem-sem-onibus-e-com-plataformas-vazias/",
+   "data": "2026-12-07T09:56:00Z",
+   "coletado_em": "2026-12-07T10:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "346f52bd1c44",
+   "titulo": "Greve no Transcol começa com pontos cheios e teminais vazios",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-no-transcol-comeca-com-pontos-cheios-e-teminais-vazios-1226",
+   "data": "2026-12-07T09:49:07Z",
+   "coletado_em": "2026-12-07T10:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "89d1975343a6",
+   "titulo": "\"Hoje é dia de tirar o 13º\", diz motociclista de app com greve do Transcol",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/agora/hoje-e-dia-de-tirar-o-13-diz-motociclista-de-app-com-greve-do-transcol-1226",
+   "data": "2026-12-07T09:43:10Z",
+   "coletado_em": "2026-12-07T10:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "69593545befe",
+   "titulo": "Orçamento de 2027 é prioridade no Congresso antes do recesso",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYlVVTXlvTHNUZXg1a2g4Z29ZbUEtTVdFbncyLTAwWWJCNlljRW9UN2NDQ2FrS2N3MEF1cmNZS2NZUF9tRkNBNzcxb2dGY2RmdGI4TWI4NzZudS1QX24zYmdfUFYtNGtrSmRKYzZNVk1ic29TUWh6MWxhUVI4aGgxdU1XV1R3d3U4SGdfWnBOOVU?oc=5",
+   "data": "2026-12-07T09:28:19Z",
+   "coletado_em": "2026-12-07T10:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "615fae075287",
+   "titulo": "Greve do Transcol começa nesta segunda-feira: “Ninguém vai sair da garagem”, diz sindicalista",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/greve-do-transcol-comeca-nesta-segunda-feira-ninguem-vai-sair-da-garagem-diz-sindicalista/",
+   "data": "2026-12-07T09:21:02Z",
+   "coletado_em": "2026-12-07T10:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "6259f53598f5",
    "titulo": "Assembleia aprova lei para “blindar” Estado Presente antes da chegada de Pazolini",
@@ -306,6 +368,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "bf9d8ef6b1e6",
+   "titulo": "Detran recolhe bicicleta motorizada após jovens fazerem \"grau\" na frente de viatura no Parque Mosaico, em Manaus",
+   "veiculo": "Portal Remador",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVUtiME5UMEtHV21LLTNNbTZFV2pZVWhkMng4bWdGcDVEQVMxdmNxb19HM3E4QnA5UXZRQllHeEJHcW8zVnlmUUVSV0h6aFppa252dlVIVkZMSmxfdjktUXJQeFFFMFh1ejhPbHBiNVcteUpackRyc0h2TzFpbEFYYVU0QzR5dExkdFNwUHFWZjJTZWZmZnBEUWhGUjZneVI3OWJzRlI2aWkxTjZ3aVBTajhFaEF5YklRTGtvRkdYT2xHWDhvLXdKMGxQTlRHZw?oc=5",
+   "data": "2026-12-07T08:41:00Z",
+   "coletado_em": "2026-12-07T10:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "c280b24a4185",
@@ -332,6 +406,18 @@
    "temas": [
     "contratos"
    ]
+  },
+  {
+   "id": "772c5c4dec37",
+   "titulo": "Detran|ES suspende provas práticas e transferências de veículos de outros estados no fim do ano",
+   "veiculo": "Norte Notícia",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVU03eEh4OWlISDhlWVpnUFgxYkZEZjhkQWV3Zk94TElnbWF4Z0pacHdXOXNUTi1Ib0VsT0R3RnFCNDJZa0NhYnl5cmxmVDV5VWlTSEgtajQ2YTB2ZEJrOXZyNGFZZWIwbDhHZkdCaTRaUkt6bmZINVlFME5tUU5JWGR2ZnR0SU12cGZPNXYtS19DTmt3YWpJWmlmT3AwRWo4aW9oYnN2OFZWcV9nbFZRM2ZFRDd0dzZicnU5RXhJTHY?oc=5",
+   "data": "2026-12-07T06:06:01Z",
+   "coletado_em": "2026-12-07T10:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "939949d59925",
