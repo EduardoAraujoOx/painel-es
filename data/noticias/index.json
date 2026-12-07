@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-07",
- "gerado_em": "2026-12-07T11:17:15Z",
+ "gerado_em": "2026-12-07T12:17:25Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 41,
-   "aceitos": 10,
+   "lidos": 39,
+   "aceitos": 9,
    "possiveis": 2
   },
   {
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 12,
-   "aceitos": 2,
+   "lidos": 11,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -89,15 +89,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 2,
+   "lidos": 8,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 45,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 12,
-   "aceitos": 3,
+   "lidos": 14,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -130,14 +130,14 @@
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
    "lidos": 14,
-   "aceitos": 1,
-   "possiveis": 1
+   "aceitos": 0,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 32,
    "aceitos": 1,
    "possiveis": 4
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 50,
+   "lidos": 51,
    "aceitos": 1,
    "possiveis": 7
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 11,
+   "aceitos": 12,
    "possiveis": 2
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
@@ -242,7 +242,7 @@
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -278,21 +278,74 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 6,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "sem_contexto": 273,
+  "sem_contexto": 278,
   "veiculo_outra_praca": 4,
   "oficial_sem_tema": 1,
-  "outro_estado": 22,
-  "generico_sem_ancora": 1,
-  "possivel": 11,
-  "excluir": 9,
+  "outro_estado": 23,
+  "generico_sem_ancora": 2,
+  "possivel": 10,
+  "excluir": 7,
   "exterior_sem_ancora": 7,
-  "veiculo_excluido": 26,
-  "sigla_sem_ancora": 10,
-  "sem_contexto_com_tema": 8
+  "sem_contexto_com_tema": 8,
+  "veiculo_excluido": 27,
+  "sigla_sem_ancora": 9
  },
  "itens": [
+  {
+   "id": "330f404ca658",
+   "titulo": "Motorista do Transcol é detido pela PM durante greve dos rodoviários",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/motorista-do-transcol-e-detido-pela-pm-durante-greve-dos-rodoviarios/",
+   "data": "2026-12-07T12:05:45Z",
+   "coletado_em": "2026-12-07T12:17:25Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "e9b574630f4f",
+   "titulo": "Greve no Transcol gera impacto no trânsito da Grande Vitória",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/agora/greve-no-transcol-gera-impacto-no-transito-da-grande-vitoria-1226",
+   "data": "2026-12-07T11:50:36Z",
+   "coletado_em": "2026-12-07T12:17:25Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "37af44290593",
+   "titulo": "“Sindicato rasgou decisão da Justiça”, diz secretário de Mobilidade sobre greve do Transcol no ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/sindicato-rasgou-decisao-da-justica-diz-secretario-sobre-greve-do-transcol-no-es/",
+   "data": "2026-12-07T11:37:17Z",
+   "coletado_em": "2026-12-07T12:17:25Z",
+   "outras": [
+    {
+     "veiculo": "Folha do ES",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDRlUlFlbnc3MERZSFpadEJfZ2xHSzloU0d0dVNRaS1CVFpMbk1LeGxveGpTSlJmQ2dIUWpfOWZyRnNlVFVBeUl4enRlYW1DVVFKNWRRWmpfQkREcTlNMHFWejRwMTlOeHowb2otOGM3ak54UG9ERHNBTTEtU245Q0stTVM5Q29EVWJaMnNTTERwNUQyaGdsejQydkxfRHlfNlJrOHR2c0VjRHFiQWc2VF9qTUVuWHRS?oc=5"
+    }
+   ],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "81ace9f03cfc",
+   "titulo": "Greve do Transcol: Justiça marca audiência de conciliação para a tarde desta segunda",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/greve-do-transcol-justica-marca-audiencia-de-conciliacao-para-a-tarde-desta-segunda/",
+   "data": "2026-12-07T11:30:14Z",
+   "coletado_em": "2026-12-07T12:17:25Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "1928e71f2390",
    "titulo": "Greve no Transcol deixa passageiros sem ônibus no ES",
@@ -300,7 +353,12 @@
    "url": "https://eshoje.com.br/espirito-santo/2026/12/greve-transcol-onibus-no-es/",
    "data": "2026-12-07T11:10:14Z",
    "coletado_em": "2026-12-07T11:17:15Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Folha do ES",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNamZZZXRSTzJKQVdsXy1TNFB1TXp1dFR2a3dXR3hCbjVlVGdTbkdFUldVcTNoM0N3UFNFUVNmUzdDYU9yXzhPOFpnVWt5VHRpdjFpQmRsMkJ4aEpCa3M4dWdJQjZOUnpraU1meU41dUdWS0xhLTRpTjN1Q3ByMWVFMw?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": []
@@ -438,6 +496,18 @@
    "coletado_em": "2026-12-07T10:17:16Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "6f67dc0c5fdb",
+   "titulo": "Secretaria de Educação tem seleção aberta para agente de integração escolar com bolsa de R$ 2,3 mil",
+   "veiculo": "Portal Tempo Novo",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSm5BanZkYmFQYlAxcXNXNDlDUzcwazk4TUMzb05zT1hGTW00N201Yml5cXR6M0JRY1hFazFuTTZReHdZQjdmX2pFZm1TUGd0TlNVSmxEMlJvQ0xjVzJXNHBHWElzcFpKc2ppa0NCRVNzVDdPSmIwTmxUaHV0QmRXRERtbmtyZUpSMEVkSTFJLXhKSnFXeFZwQ1E1aFcyMmRDSzdLWmJSREt1dElSMkhXbFZ2TjVwM0JoS2lZczYwNGNzVFpxZkY0b0w4M1oxQQ?oc=5",
+   "data": "2026-12-07T09:46:00Z",
+   "coletado_em": "2026-12-07T12:17:25Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": []
   },
