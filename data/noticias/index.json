@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-07",
- "gerado_em": "2026-12-07T15:17:14Z",
+ "gerado_em": "2026-12-07T16:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 1,
+   "lidos": 15,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 12,
+   "lidos": 13,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 45,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 16,
-   "aceitos": 6,
+   "lidos": 17,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 46,
+   "lidos": 49,
    "aceitos": 1,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 11,
+   "lidos": 10,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 61,
    "aceitos": 1,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 0,
+   "lidos": 1,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -278,21 +278,35 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 295,
-  "veiculo_outra_praca": 6,
+  "sem_contexto": 300,
+  "veiculo_outra_praca": 8,
   "oficial_sem_tema": 1,
-  "outro_estado": 24,
-  "generico_sem_ancora": 2,
+  "outro_estado": 23,
+  "generico_sem_ancora": 1,
   "excluir": 13,
   "possivel": 6,
-  "exterior_sem_ancora": 4,
+  "exterior_sem_ancora": 3,
   "sem_contexto_com_tema": 9,
-  "veiculo_excluido": 33,
-  "sigla_sem_ancora": 14
+  "veiculo_excluido": 41,
+  "sigla_sem_ancora": 13
  },
  "itens": [
+  {
+   "id": "7077524ce313",
+   "titulo": "Braide anuncia Azzolini para a Sefaz, Simão Cirineu para a Seplan e Ronaldo Carmona para a Secties",
+   "veiculo": "Gilberto Léda",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV0JUZkFFMEhXTEt5RUlXV2d4U1JRTFVzeXluUzhRYUp0enp3dGpoLXlZYWNrWXd6VUdlNFFFZ0txa0V6U0JKSDJ4MHBDMjNWY2J2OVh0eF9PenJrLUplUmRzOW83VmE5bzQ4cFhfTVNEOVJNNEt4ZHd1UVV4MTRnUV9LVHdkbVF1WDBoTk1UVEhWUktOc0paNzEtN2ZJMlhlTUZpa09CMmtPWnpiZjZsVW5JS3l3Sk96bUNqclRvOG9nczUzTGVKdzlHaFM3Q2pjMF9B?oc=5",
+   "data": "2026-12-07T15:07:44Z",
+   "coletado_em": "2026-12-07T16:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "38e66155561a",
    "titulo": "Braide anuncia Azzolini para a Sefaz, Simão Cirineu para a Seplan e Ronaldo Cramona para a Secties",
