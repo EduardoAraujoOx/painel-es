@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-07",
- "gerado_em": "2026-12-07T00:14:13Z",
+ "gerado_em": "2026-12-07T00:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 0
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -279,16 +278,16 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 231,
-  "possivel": 11,
+  "sem_contexto": 255,
   "outro_estado": 23,
-  "exterior_sem_ancora": 9,
+  "possivel": 11,
+  "exterior_sem_ancora": 10,
   "generico_sem_ancora": 1,
   "veiculo_excluido": 31,
   "sigla_sem_ancora": 8,
-  "excluir": 5,
+  "excluir": 8,
   "sem_contexto_com_tema": 9,
   "veiculo_outra_praca": 2
  },
