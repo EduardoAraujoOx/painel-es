@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-07",
- "gerado_em": "2026-12-07T01:17:12Z",
+ "gerado_em": "2026-12-07T08:22:12Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,16 +18,16 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 39,
-   "aceitos": 15,
-   "possiveis": 2
+   "lidos": 41,
+   "aceitos": 12,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 11,
+   "lidos": 12,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 7,
    "possiveis": 0
   },
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 8,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 41,
+   "lidos": 40,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 0,
+   "lidos": 9,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -130,16 +130,16 @@
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 38,
-   "aceitos": 2,
-   "possiveis": 4
+   "lidos": 36,
+   "aceitos": 1,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 45,
+   "lidos": 42,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 3
   },
   {
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 1
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -278,20 +278,61 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 253,
+  "sem_contexto": 261,
+  "oficial_sem_tema": 1,
   "possivel": 11,
-  "outro_estado": 22,
+  "outro_estado": 20,
   "generico_sem_ancora": 1,
-  "exterior_sem_ancora": 9,
-  "veiculo_excluido": 31,
-  "sigla_sem_ancora": 8,
-  "excluir": 8,
+  "excluir": 10,
+  "exterior_sem_ancora": 8,
+  "veiculo_excluido": 27,
   "sem_contexto_com_tema": 9,
+  "sigla_sem_ancora": 7,
   "veiculo_outra_praca": 2
  },
  "itens": [
+  {
+   "id": "33bb70590056",
+   "titulo": "Médico envenenado no ES: advogado suspenso pela OAB tenta adiar novo júri",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/vilmara-fernandes/medico-envenenado-no-es-advogado-suspenso-pela-oab-tenta-adiar-novo-juri-1226",
+   "data": "2026-12-07T06:30:00Z",
+   "coletado_em": "2026-12-07T08:22:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "939949d59925",
+   "titulo": "ES Hoje 07/12: Temporários têm direitos após contrato terminar",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/edicao-digital/2026/12/es-hoje-07-12-temporarios-tem-direitos-apos-contrato-terminar/",
+   "data": "2026-12-07T03:00:28Z",
+   "coletado_em": "2026-12-07T08:22:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "ff414973aec5",
+   "titulo": "Greve do Transcol nesta segunda (7): o que abre, o que fecha e como sair de casa",
+   "veiculo": "Capixaba da Gema",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXBnbTNKdWxkc19pdUk1NTM1RGhPcGpJQUFROWI0SzZmLUU1VTFUaFhYWE8xR3RleTQ3em9IMFd0Rzl2NzZva0ZWUGxCdzhyUnJSWTI3VHpJUVBwOUlOOVRDZXVLRzZZYWFQTS03b1FKUEg3UDRaSnZfQW9CQTEtUzBB?oc=5",
+   "data": "2026-12-07T02:05:03Z",
+   "coletado_em": "2026-12-07T08:22:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "952f6c0852cf",
    "titulo": "Ricardo Ferraço participa de premiação nacional que avalia gestão dos estados",

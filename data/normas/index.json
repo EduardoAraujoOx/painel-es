@@ -1,16 +1,19 @@
 {
- "ref": "2026-12-04",
- "gerado_em": "2026-12-04T21:17:41Z",
+ "ref": "2026-12-07",
+ "gerado_em": "2026-12-07T08:22:46Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-11-05",
  "baseline": false,
  "contagem": {
-  "decreto": 22,
+  "decreto": 24,
   "transicao": 1,
   "fiscal": 19,
   "lei": 14
  },
- "novos": [],
+ "novos": [
+  "2076632",
+  "2077090"
+ ],
  "edicoes_lidas": [
   11522,
   11524,
@@ -87,7 +90,8 @@
   11695,
   11701,
   11705,
-  11707
+  11707,
+  11710
  ],
  "ignoradas": [
   "2040862",
@@ -109,6 +113,34 @@
   "2066600"
  ],
  "itens": [
+  {
+   "id": "2077090",
+   "edicao": 11710,
+   "data": "2026-12-07",
+   "tipo": "decreto",
+   "temas": [
+    "cargos"
+   ],
+   "titulo": "DECRETO Nº 6536-R - Extinção de cargos vagos - 30_11_26_atualizado_18h_SEG - DIO",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Extingue vagas e cargos de provimento em comissão, vagos, da estrutura de órgãos da Administração Direta e de entidades da Administração Indireta do Poder Executivo Estadual.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2077090/11710",
+   "visto_em": "2026-12-07T08:22:46Z"
+  },
+  {
+   "id": "2076632",
+   "edicao": 11710,
+   "data": "2026-12-07",
+   "tipo": "decreto",
+   "temas": [
+    "tributario"
+   ],
+   "titulo": "DECRETO Nº 6537-R - Altera RICMS - 2026-BFGGN",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Introduz alterações no RICMS/ES, aprovado pelo Decreto nº 1.090-R, de 25 de outubro de 2002, relativas à complementação e à restituição do ICMS devido por substituição tributária em razão da não definitividade da base de cálculo presumida.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2076632/11710",
+   "visto_em": "2026-12-07T08:22:46Z"
+  },
   {
    "id": "2075894",
    "edicao": 11705,
