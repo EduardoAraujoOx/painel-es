@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-08",
- "gerado_em": "2026-12-08T00:17:16Z",
+ "gerado_em": "2026-12-08T01:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,16 +25,16 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 51,
-   "aceitos": 11,
-   "possiveis": 4
+   "lidos": 56,
+   "aceitos": 13,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 3,
+   "lidos": 2,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 8,
+   "lidos": 7,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 61,
    "aceitos": 5,
    "possiveis": 3
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 58,
    "aceitos": 0,
-   "possiveis": 7
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 64,
+   "lidos": 65,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 0,
+   "lidos": 1,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 13,
+   "aceitos": 11,
    "possiveis": 4
   },
   {
@@ -278,21 +278,48 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 308,
-  "oficial_sem_tema": 4,
+  "sem_contexto": 320,
   "excluir": 24,
-  "veiculo_excluido": 56,
+  "oficial_sem_tema": 4,
+  "veiculo_excluido": 54,
   "veiculo_outra_praca": 13,
   "outro_estado": 28,
-  "sem_contexto_com_tema": 9,
+  "generico_sem_ancora": 2,
+  "sem_contexto_com_tema": 10,
   "possivel": 14,
   "exterior_sem_ancora": 1,
-  "sigla_sem_ancora": 11,
+  "sigla_sem_ancora": 13,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "4e1166c8e60a",
+   "titulo": "Detran de Alagoas homologa R$ 6,66 milhões para solução de vistoria eletrônica",
+   "veiculo": "Tribuna do Sertão",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY2pPMFZOeW96SGNZNTZYamI2Qm83ZWNlUTlqc1RNRU92cGJIU3BxOTBSNUgzVmlRQ01iZnJ4dTBYUVk5RVlEYV9IVWhVN3dJWEo1OFlqVHM4OXVLd3dyUjBIMFFBaXdrSi1FMWtlUHpyUTdRdTNuS2g4bW9VblhuTGRjZ0Z4U2VHSTJWeUZHZFY2cmNBYnlaaU9WdkFMcTFTdW9TUFJRYTVxY3lMQ1JtZUJmVU5ZMGhwRHljM2hSNHlTN0Z4NjlVUDMzN1h0VmVBRm5kTw?oc=5",
+   "data": "2026-12-08T00:47:00Z",
+   "coletado_em": "2026-12-08T01:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "d78048555c8c",
+   "titulo": "Governo do ES devolve a São Mateus terreno de 343 mil m² para implantação de novo polo empresarial",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUXZLQUlYcUxYdzd5LVpPUGNETlR1Tkh5ZDZ0M2E1NUsyTXQwUV8wamIzRUhSWU9ETTl1bWs4b01wbVZ0UDljaEdiM0diRVNzRkpWOUtjaU5qa1hFQXFfT1dxUWREWjhIZWpHTHNuVHlXWi12b2xld1Y5UW1GVkowc2F4S1d5dVBzWVJFT2VYdU05ZEpMQlRGUGllTll5akV6SnZKNlZlbVFnc3NHU2tYWjhkTk5vYVBHUDNYZkczTzNOaGNPWFdv?oc=5",
+   "data": "2026-12-08T00:17:27Z",
+   "coletado_em": "2026-12-08T01:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "aab88edda4af",
    "titulo": "IOF sobre LCI e LCA: decreto para novas aplicações",
@@ -421,6 +448,20 @@
    "triagem": 9,
    "temas": [
     "controle"
+   ]
+  },
+  {
+   "id": "8ac4c86fe13c",
+   "titulo": "Governo do Estado doa terreno de 343 mil m² para implantação de novo polo empresarial em São Mateus",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYlFKU0FXRU5UVUJxX1o5UnJrbHAxNDhFanQ2aFBzQmdTR0F1M2o0RzdvaE95TEc2RDAwZE5PYkd5N09ac2FwT0s1SXpxbk5mUFEzSHNWUHdxMjhUZVcxOUpELXVTVWZYNmMtSkRKNTFEQ0UtcDVCdHhRc2RsR1lLZjdad2syWmlXWG1XeUVVR3pjVDA0WDMzLUx2LW1wVFdBMGJLQjZLdlAzLXoySFM3NUlvRkVWa2xaRmR6VEdyTWt6U2tlWm5GTlk1czVBY211Q1U0ME9lVQ?oc=5",
+   "data": "2026-12-07T22:31:00Z",
+   "coletado_em": "2026-12-08T01:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "governador"
    ]
   },
   {
@@ -789,6 +830,20 @@
    "temas": []
   },
   {
+   "id": "a99b1a2ffde2",
+   "titulo": "STF retoma nesta quarta julgamento da diminuição das emendas impositivas dos deputados",
+   "veiculo": "Olhar Direto",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQUxZTnFOazRvbmNrSjBOcGF4RWhZTVdpcmNRbHk1U1BtdHVOeXpfUjdhNE96ZTVJekVDd3lhc1Z0VXZzNmd3RllRS1pRZXRSR193ZzYyNWFMdU00QUdnV0lOMlhCelBoQ1M2eThIaXZReEVuWFhrVmNwOXhsYU9wZzRhU3YzQzVxaHdicHhfVGpELU9uQU44UHlaajF0QXhsdlR1aUQ5aGVSWmJoREZydlBlWUtqejVjQ1FsWkthbGZGU2hhTEg3WDhlTzZRZTdp?oc=5",
+   "data": "2026-12-07T18:42:00Z",
+   "coletado_em": "2026-12-08T01:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
    "id": "dcc110a7e9ae",
    "titulo": "MAES celebra 28 anos com retrospectiva de sua trajetória e ativação da memória institucional",
    "veiculo": "Governo ES",
@@ -811,6 +866,21 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "3b3634d96b10",
+   "titulo": "Servidores, advogados e empresários: Justiça absolve oito acusados por propina na Sefaz em benefício da Caramuru",
+   "veiculo": "Olhar Direto",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN041UHlEbHphMW9naWgwQXp3d2RLMWl0eng2QXlnOGdXVkd3V0FJSWhPaDhpaEVuUnNRalBSd1RSZjRVTDd0UnhZTmNMX3dDUDdHcG83Z2Vkam41V3d5cjR5WEJWSV9mbjFicFdhdUZDSmM5RURlRFQwWE1zVHZXczNtdmMxTDdnWUVFTm1fSlRRcllIeGgxVmgzdlNjNVFnVEplUVdranVuZFVQaDRlaWtiSHoxa0V5aUd5Rk9VZUhLank1dWkwOVhNdFUwS2RLbU1xam4yQXBqWURkdHpsZEp0QTdKVGRzc1FSQnJmWS1aVU1QazkxdElnOUVIYjg?oc=5",
+   "data": "2026-12-07T18:16:00Z",
+   "coletado_em": "2026-12-08T01:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "pessoal"
+   ]
   },
   {
    "id": "3d96f333c2ce",
@@ -896,6 +966,20 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlFxa3pmWVNCWHFodHdERjRMempLYjVHMGMzTkNoU2QzdHFpMTUzcnpDTjlKbV9LZXdPdXlPTUZGQnFNc0ZZZllHbnMzZk5jZUFBQ3QybnBmdlAxX2UtTlNoWHZxTXJvLXNEYUplemdsZXJxTHJkNTdkVk1ZdFB0eEIyZ1Q3NDRQaktDV3RxMlNZcmdDWDd2X2hnUFhGVmhUcUw1bjRJaDg5X0Y0dmx3?oc=5",
    "data": "2026-12-07T17:13:01Z",
    "coletado_em": "2026-12-07T18:18:44Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "9328072ae840",
+   "titulo": "PGE e Fazenda do ES permitem usar créditos de ICMS para quitar até 75% do saldo de dívida ativa em transações",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlFxa3pmWVNCWHFodHdERjRMempLYjVHMGMzTkNoU2QzdHFpMTUzcnpDTjlKbV9LZXdPdXlPTUZGQnFNc0ZZZllHbnMzZk5jZUFBQ3QybnBmdlAxX2UtTlNoWHZxTXJvLXNEYUplemdsZXJxTHJkNTdkVk1ZdFB0eEIyZ1Q3NDRQaktDV3RxMlNZcmdDWDd2X2hnUFhGVmhUcUw1bjRJaDg5X0Y0dmx3?oc=5",
+   "data": "2026-12-07T17:13:01Z",
+   "coletado_em": "2026-12-08T01:17:14Z",
    "outras": [],
    "possivel": false,
    "triagem": 9,
