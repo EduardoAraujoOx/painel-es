@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-08",
- "gerado_em": "2026-12-08T12:17:15Z",
+ "gerado_em": "2026-12-08T13:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 49,
+   "lidos": 48,
    "aceitos": 14,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 6,
+   "lidos": 7,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 21,
+   "lidos": 20,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -67,7 +67,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 6,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -89,15 +89,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 19,
-   "aceitos": 5,
+   "lidos": 21,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 94,
+   "lidos": 97,
    "aceitos": 10,
    "possiveis": 3
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 57,
    "aceitos": 0,
    "possiveis": 8
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 11,
+   "lidos": 14,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
+   "lidos": 62,
    "aceitos": 0,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -234,8 +234,8 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 3
+   "aceitos": 2,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,22 +278,83 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 6,
+ "novos_na_coleta": 5,
  "descartes_na_coleta": {
   "sem_contexto": 356,
-  "oficial_sem_tema": 5,
-  "excluir": 29,
-  "veiculo_excluido": 38,
-  "veiculo_outra_praca": 12,
-  "outro_estado": 24,
+  "oficial_sem_tema": 6,
+  "excluir": 30,
+  "veiculo_excluido": 41,
+  "oficial_divulgacao": 1,
+  "outro_estado": 23,
+  "veiculo_outra_praca": 13,
   "generico_sem_ancora": 2,
-  "possivel": 18,
-  "caixa_alta": 3,
-  "exterior_sem_ancora": 1,
+  "exterior_sem_ancora": 2,
+  "possivel": 15,
+  "caixa_alta": 4,
   "sem_contexto_com_tema": 11,
-  "sigla_sem_ancora": 15
+  "sigla_sem_ancora": 14
  },
  "itens": [
+  {
+   "id": "c59d2b6734a5",
+   "titulo": "Sistema E-Docs amplia em quase 15% a economia de papel nos órgãos públicos em 2026",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU04yZ0lTcWZyZ1FLd1JlQjJNcTQxTG9sTTZjdmdNUEJ3bVUxOF9zV2IwWE5FdlN5dGxKeXdSOHFnN3JlbkRQRWtGNDFCbzhTSU5OVnBIU09UTFM5MlFjeGJ6RS1LcHozQmJiejU4ZW94Z1lSVm5JUlFycHZxeWhOc0xKMEc3S0lHOHViVWZMaUxWd3NrN2pvaHVGRVFPbEZpN2hzVmRn?oc=5",
+   "data": "2026-12-08T13:12:00Z",
+   "coletado_em": "2026-12-08T13:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "dbe26a86bb2d",
+   "titulo": "Greve do Transcol: Justiça autoriza contratação temporária de trabalhadores para colocar ônibus nas ruas",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/justica/greve-do-transcol-justica-autoriza-contratacao-temporaria-de-trabalhadores-para-colocar-onibus-nas-ruas/",
+   "data": "2026-12-08T12:42:34Z",
+   "coletado_em": "2026-12-08T13:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "c7d1c0868923",
+   "titulo": "Greve no Transcol: TRT autoriza contratação emergencial para garantir circulação de ônibus",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-no-transcol-trt-autoriza-contratacao-emergencial-para-garantir-circulacao-de-onibus-1226",
+   "data": "2026-12-08T12:39:47Z",
+   "coletado_em": "2026-12-08T13:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "e6ff56da3630",
+   "titulo": "Ônibus do Transcol são usados para bloquear Avenida Carlos Lindenberg, em Vila Velha",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/espirito-santo/2026/12/onibus-transcol-lindenberg/",
+   "data": "2026-12-08T12:36:08Z",
+   "coletado_em": "2026-12-08T13:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "cf2f972a59c0",
+   "titulo": "Greve do Transcol: deputada cobra explicações sobre subsídios",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb3RjR0V5SmZvRWdXVW9LcVVCU0xlaFJ4bVFIbWtpaG92ZDBUUEZKVnd6Wi1HV0FKeDNGQ3hNWXFtQkpZSTAwaVhkSFl3cmtfOG9GeVVPZHlsUWoxVDJpU3RwMVJWcS13VDJ6VGMtZFZXbi0xWGJYS05WRGpSajRyb0U3SjNXM0tsMTF3?oc=5",
+   "data": "2026-12-08T12:34:48Z",
+   "coletado_em": "2026-12-08T13:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "66d0736eb2be",
    "titulo": "Greve do Transcol: motociclista e rodoviários se envolvem em briga durante bloqueio na Lindenberg",
@@ -303,6 +364,18 @@
    "coletado_em": "2026-12-08T12:17:15Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "75f4ccad10d3",
+   "titulo": "Laice Souza encerra ciclo na Secom e Carol Sanford assume em janeiro",
+   "veiculo": "SEMANA 7",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORTVnWS1ScmZlOWNDRTlNT1R4bi1ZV0ZUYzdOZDhMdjl4dW9FaDRReTlLQkhuT2lHZERjOGJUUkRsZ08tdXNEcHh6Z3NpZTc2U2JmSmhlME11cF90SW5FczRLajVmM3IyYXhsbDlhYk5sRnFKUU5EU3dmNThjUllDNVgwTDhmVDA2cllaNlpETHB3S0J6TjVabTQ3YUd1MkRvYXJrZEVuRlR6eEtzX2NV?oc=5",
+   "data": "2026-12-08T12:08:00Z",
+   "coletado_em": "2026-12-08T13:17:13Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": []
   },
