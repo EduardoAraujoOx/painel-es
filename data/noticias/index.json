@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-08",
- "gerado_em": "2026-12-08T17:17:25Z",
+ "gerado_em": "2026-12-08T18:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 12,
+   "lidos": 11,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -25,15 +25,15 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
+   "lidos": 46,
    "aceitos": 9,
-   "possiveis": 8
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 4,
+   "lidos": 5,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 17,
+   "lidos": 15,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -57,9 +57,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -67,7 +67,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 4,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -81,15 +81,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 1,
+   "lidos": 8,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 22,
+   "lidos": 23,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 83,
+   "lidos": 80,
    "aceitos": 6,
    "possiveis": 2
   },
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 20,
+   "lidos": 21,
    "aceitos": 6,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 60,
    "aceitos": 0,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
-   "aceitos": 1,
-   "possiveis": 5
+   "lidos": 59,
+   "aceitos": 0,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 9,
+   "aceitos": 10,
    "possiveis": 6
   },
   {
@@ -278,23 +278,100 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
   "sem_contexto": 360,
-  "oficial_sem_tema": 7,
+  "oficial_sem_tema": 9,
+  "veiculo_excluido": 42,
   "oficial_divulgacao": 1,
-  "excluir": 25,
-  "outro_estado": 26,
-  "veiculo_excluido": 47,
-  "veiculo_outra_praca": 14,
+  "excluir": 21,
+  "veiculo_outra_praca": 15,
+  "outro_estado": 27,
   "generico_sem_ancora": 2,
-  "possivel": 17,
   "exterior_sem_ancora": 1,
+  "possivel": 19,
   "caixa_alta": 3,
-  "sem_contexto_com_tema": 12,
+  "sem_contexto_com_tema": 13,
   "sigla_sem_ancora": 12
  },
  "itens": [
+  {
+   "id": "bd0b82ab3050",
+   "titulo": "Águas do Campo já instalou 561 biodigestores em municípios da região do Rio Doce e leva dignidade às famílias rurais do Espírito Santo",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcWZEcERlalhPYjBHLUV4RmZUU2tiTFpaaVNPbG91UlFmc29PRXVFcWxudDlyam5BNzllMWlmZ3F1QXctYnFiNldzd3pvVlZ2Nm9POHVXMTFubVFOTzNPX3prdDZQanNlMVFQVTduRXJGSFVSQ3Z3S1NRbGNHdFBTbHM0c0tSQmpDSy1IajFwWUFZMFllY0N1VDVLdkJybmFyUTJoLXBFb2haekp3TUxCaEFuZWVYXzJPb1hZX19JaGd2MXc4cVdOSkNVZ29abk9qSk9WRHd5ejBrLWc4X2FfX29BaG40ZGcyWXRvVQ?oc=5",
+   "data": "2026-12-08T18:02:00Z",
+   "coletado_em": "2026-12-08T18:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "1d5ee3d95a88",
+   "titulo": "ICVC, Aest e Selca são campeões estaduais de vôlei; confira a classificação",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/esportes/icvc-aest-e-selca-sao-campeoes-estaduais-de-volei-confira-a-classificacao/",
+   "data": "2026-12-08T18:00:00Z",
+   "coletado_em": "2026-12-08T18:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "456aae056d97",
+   "titulo": "Ciretran de Alegre suspende atendimentos para mudança",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa0lBOTJMbE1FTjRGbmtxOFpIdzBYX3ZWQXJMS3ltUzlYQmxrWmJva3ZnM2J1ZXhJY0lqdVhSXzlaX1doN1RPMERxcE9Mc3BieG56MUpQeEZNM3Y3YXVqVlRYNHZJM1NLclBkcXlNNXc5UHlTWkdKU25pSWNQcFZxOA?oc=5",
+   "data": "2026-12-08T17:58:00Z",
+   "coletado_em": "2026-12-08T18:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "ef54b4b75dd5",
+   "titulo": "Sindiupes critica não votação do novo Estatuto do Magistério na Ales",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaVdJa2EzRzJlYzJ3TTlnbnpXZVZqVGtJb2lJRTBGLUNjRWJKcFNsR282bDd2bVhMa3Y4cU9TUWRvajVxNnFNYlFtMm52em8xS1puM180S1JQaUE2STM1QTZNSldCRHZmWWNXOWk2S1AyM1phTUNDOVBVSEpnYjFKUzV6TVlRZWNwVFBwRDF1U3dCcURCdDFuc0F0SmRFUXdIRUZsOE12c3VKQQ?oc=5",
+   "data": "2026-12-08T17:57:57Z",
+   "coletado_em": "2026-12-08T18:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "9556ac2a5bed",
+   "titulo": "Greve do Transcol faz preço de corridas por aplicativo triplicar na Grande Vitória",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-do-transcol-faz-preco-de-corridas-por-aplicativo-triplicar-na-grande-vitoria-1226",
+   "data": "2026-12-08T17:36:17Z",
+   "coletado_em": "2026-12-08T18:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "4ec84224b44b",
+   "titulo": "Entenda suspensão de contrato de R$ 222,9 mi do Complexo de Saúde Norte",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/seguranca/justica/2026/12/entenda-suspensao-de-contrato-de-r-2229-mi-do-complexo-de-saude-norte/",
+   "data": "2026-12-08T17:27:54Z",
+   "coletado_em": "2026-12-08T18:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao",
+    "contratos"
+   ]
+  },
   {
    "id": "76f2242556b0",
    "titulo": "Governo amplia renegociação de dívida rural; entenda",
@@ -307,6 +384,20 @@
    "triagem": 9,
    "temas": [
     "financas"
+   ]
+  },
+  {
+   "id": "700123f78c05",
+   "titulo": "Motoristas relatam prejuízos por falhas e atrasos nos serviços do Detran",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTGVoMHhaZG5oUkNxTUV5TW80Z3M3em1nUHk5NnlHXzZnSFpaMGFVVmxsbTZwbVloMUowbC0tSzYxNkd2eXExWjhmUDlQR1IyY1FESWd1ekdIWWxOalJtRWlBenRWWGRGc0I2VjRqSHZWTkdUdGpBQzJic1hRRTdzZTBLT1dnMTlMT19SbFJlVmxwSTFmbGR3a0otMXRiaklsel9TX0ZPWm41a2tBZ0tqb1NkREpPdldRRkgwYnNWZHBqT254OEc0MVZBT3NhTzJiUXlxRDQxNFpqUU9WZ2FnU3NONHVjSEZoeDZvY2tHZElWZVXSAYICQVVfeXFMT1Q2V0FtVDNOd1B6elFRY01LUFZWbHZTcDhsZUxkRmFuMGZVdFQwQTV5YnJpZnFKQUlRT0tmLTFCalVjTVFEc0hnY0liekhydzdJcWtzTDBhRzVDcmtvQzdLanRua0pMYUM5TXJzb1UyLVdVZEltVEhlZGdNYTBsLVotcl8yeFBoRzdIVENxVmJ3c2NZd0Z5M1d0UmQxSURPQk1uS0RpX0FfSVEtZlF2cExPdEhSYS04ODlMb3pVLWR1by1kOUFEcFJUZXNjNmNzRTh4ZGROeFBKRlhVTXpQbkdiS1U4SlRkdTBxVVp5VU5FMng4OXJmT1hEZnJxdjF0RnJn?oc=5",
+   "data": "2026-12-08T16:59:25Z",
+   "coletado_em": "2026-12-08T18:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao"
    ]
   },
   {
