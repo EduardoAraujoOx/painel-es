@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-08",
- "gerado_em": "2026-12-08T21:23:12Z",
+ "gerado_em": "2026-12-08T22:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 16,
-   "aceitos": 6,
+   "lidos": 18,
+   "aceitos": 8,
    "possiveis": 2
   },
   {
@@ -26,15 +26,15 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 46,
-   "aceitos": 13,
-   "possiveis": 9
+   "aceitos": 14,
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 4,
+   "lidos": 9,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 14,
+   "lidos": 13,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -57,17 +57,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 1,
+   "lidos": 4,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 5,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 90,
-   "aceitos": 8,
+   "lidos": 97,
+   "aceitos": 9,
    "possiveis": 2
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 7,
    "possiveis": 1
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 61,
    "aceitos": 0,
    "possiveis": 8
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 18,
+   "lidos": 16,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 58,
    "aceitos": 1,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 16,
+   "aceitos": 17,
    "possiveis": 4
   },
   {
@@ -218,15 +218,15 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
-   "possiveis": 0
+   "aceitos": 2,
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,23 +278,102 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 5,
  "descartes_na_coleta": {
   "sem_contexto": 358,
-  "possivel": 17,
+  "possivel": 21,
   "generico_sem_ancora": 2,
   "oficial_sem_tema": 9,
-  "veiculo_excluido": 46,
+  "veiculo_excluido": 42,
   "oficial_divulgacao": 1,
-  "excluir": 27,
+  "excluir": 29,
   "veiculo_outra_praca": 13,
   "exterior_sem_ancora": 1,
   "caixa_alta": 3,
-  "sem_contexto_com_tema": 15,
+  "sem_contexto_com_tema": 14,
   "outro_estado": 27,
-  "sigla_sem_ancora": 12
+  "sigla_sem_ancora": 13
  },
  "itens": [
+  {
+   "id": "2426abe3b3f4",
+   "titulo": "Greve no Transcol: comércio calcula perda de até R$ 21,8 milhões por dia em vendas",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/economia/greve-no-transcol-comercio-calcula-perda-de-ate-r-21-8-milhoes-por-dia-em-vendas-1226",
+   "data": "2026-12-08T22:02:50Z",
+   "coletado_em": "2026-12-08T22:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "9351cc1f705d",
+   "titulo": "Governo cobra 70% dos ônibus nas ruas e diz que defende reajuste aos rodoviários",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/espirito-santo/2026/12/governo-cobra-70-dos-onibus/",
+   "data": "2026-12-08T21:53:06Z",
+   "coletado_em": "2026-12-08T22:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "140bcb022f7a",
+   "titulo": "Júri de ex-secretária acusada de envenenar médico de 90 anos é remarcado no ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/justica/juri-de-ex-secretaria-acusada-de-envenenar-medico-de-90-anos-e-remarcado-no-es/",
+   "data": "2026-12-08T21:43:32Z",
+   "coletado_em": "2026-12-08T22:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "be552a0bdbb3",
+   "titulo": "Reajuste pela inflação e benefícios mantidos a rodoviários no ES",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQekVZbERRTW9KaXU1VjFCd3pvQkRoOVRHZnpqdk5rd0tHcFVvV25UQm1IVnJUWDBEOFVvelVVUjdLb1AxbFJMamJ5VnRuYWVHdWY1TzBrMVJxMDdic2xsUktGWDAzSUZSeFNmQk5zOXNoUlYwX0ZmUVVLQVg3WEhEVHI5TQ?oc=5",
+   "data": "2026-12-08T21:41:48Z",
+   "coletado_em": "2026-12-08T22:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "b1587158ed70",
+   "titulo": "Governo do ES reduz de 160 para 136 o número de cargos comissionados extintos",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/governo-do-es-reduz-de-160-para-136-o-numero-de-cargos-comissionados-extintos/",
+   "data": "2026-12-08T21:38:57Z",
+   "coletado_em": "2026-12-08T22:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "pessoal"
+   ]
+  },
+  {
+   "id": "fb7afb564305",
+   "titulo": "Greve no Transcol: em reunião, secretário do ES diz a rodoviários que benefícios serão mantidos",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-no-transcol-em-reuniao-secretario-do-es-diz-a-rodoviarios-que-beneficios-serao-mantidos-1226",
+   "data": "2026-12-08T21:25:00Z",
+   "coletado_em": "2026-12-08T22:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "287c493befcb",
    "titulo": "Greve de ônibus: quanto custa ficar sem Transcol na Grande Vitória?",
@@ -667,6 +746,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "68f7125caba1",
+   "titulo": "TJ nega pagar indenização de R$ 600 mil a ex-servidora do Detran que teve condenação revertida",
+   "veiculo": "Olhar Direto",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYjRRcDhnREduOXVnSUNldjA0UTloSEI0WEljVDZBMFdxb1dydEdDS1pyMTV4N1ctZ3dMaGNUSmhQRUVhdDQteXlnY1ZqSUhPTHJCV3poZ0RzOHFUQTRUNmRtbFk5ZjdvRDJ6cGZBbG9uenBhNDBlcEtLMFA3OU5jbV9pOXdOQTVxRVQ1cnRucmFzcjhQeG9EdTRfellYaVlHcVptNFJGcUtCRW1ZLVo5UlN2NkU5OXZDbjYwVE9GMkZMOHdVNTUtVlNYZ25taWJXQ2Q5MktXUXRMZw?oc=5",
+   "data": "2026-12-08T15:50:00Z",
+   "coletado_em": "2026-12-08T22:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
   },
   {
    "id": "a8fd40abdbc3",
