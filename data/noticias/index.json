@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-08",
- "gerado_em": "2026-12-08T20:17:12Z",
+ "gerado_em": "2026-12-08T21:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 14,
+   "lidos": 16,
    "aceitos": 6,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 47,
-   "aceitos": 12,
-   "possiveis": 10
+   "aceitos": 13,
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -57,8 +57,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 0,
+   "lidos": 3,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 84,
-   "aceitos": 7,
+   "lidos": 89,
+   "aceitos": 8,
    "possiveis": 2
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 21,
+   "lidos": 20,
    "aceitos": 7,
    "possiveis": 1
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 65,
+   "lidos": 61,
    "aceitos": 0,
    "possiveis": 8
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 59,
    "aceitos": 1,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 12,
-   "aceitos": 0,
-   "possiveis": 1
+   "lidos": 14,
+   "aceitos": 1,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 14,
+   "aceitos": 16,
    "possiveis": 4
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,23 +278,114 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 8,
+ "novos_na_coleta": 6,
  "descartes_na_coleta": {
-  "sem_contexto": 355,
-  "generico_sem_ancora": 3,
+  "sem_contexto": 357,
+  "possivel": 17,
+  "generico_sem_ancora": 2,
   "oficial_sem_tema": 9,
   "veiculo_excluido": 47,
-  "possivel": 18,
   "oficial_divulgacao": 1,
-  "excluir": 25,
-  "outro_estado": 30,
-  "veiculo_outra_praca": 14,
+  "excluir": 27,
+  "sem_contexto_com_tema": 16,
+  "veiculo_outra_praca": 12,
   "exterior_sem_ancora": 1,
   "caixa_alta": 3,
-  "sem_contexto_com_tema": 15,
+  "outro_estado": 27,
   "sigla_sem_ancora": 12
  },
  "itens": [
+  {
+   "id": "67a52288e784",
+   "titulo": "Produtores rurais denunciam falha no sistema da Sefaz e temem atraso em pagamentos",
+   "veiculo": "Na Hora da Notícia",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbzZiSnZxd2h4SFpxWmpjaHpSNnk4N2tYcGQ5T2pCck1TT2lRelhtWXF0ZWJrOURVZGhnR09DU0h6N3poTC00MWpWbjFaMGl0YzBlV00yZ2dXbjZVVk9aakdGcHJZVDRrYkJLdHI2Unp5UHBZTEZlMFYtRXBjZE41RXB0YnZxV2ZWRzlyODJRZXR4V3VibTFlNlRkaE9lbE9JWHhIX1NjZXVVd1dQV1JrREFoeHE5eDMtbVZLajRYWmFGTm8?oc=5",
+   "data": "2026-12-08T21:15:54Z",
+   "coletado_em": "2026-12-08T21:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao",
+    "financas"
+   ]
+  },
+  {
+   "id": "54c39a6f4155",
+   "titulo": "Aos pés do segundo pico mais alto do Espírito Santo, com 2.039 metros, esta cidade capixaba tem a 6ª melhor qualidade de vida do estado",
+   "veiculo": "Correio Braziliense",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPUjh6TkNmUkxpQmRFVFFxeGdseEtIc2Y1N19GaTlyTHJZbk04WXJpci1uS2NLekZrMkZJZ0FmMHg5d01CVmF0SF9semdoWXcwWjlOX3NjR1VjMmtJWlNNVmU0aXlvTkxZbktTZFhZUkQzRHFna0lQaVNZRG1ZZ09zTUk0N3FCQW1hRUduT0thU1k4YnhsQUZkZm13ajZ5X1pUUTlHNElnbDZ4MW1rV0VzZnVoWmNxb0xLZjVlRjhQZGFSMTNmdGFtMy10Rzc2YWp1S3lzRFZEMEE4ZmdoaFVHN1BQTEJDOEhfQXNtN3l1aVo3MVc4aWdoUjJyeHRWQjQtMTBuakloZTFzRFls?oc=5",
+   "data": "2026-12-08T20:55:00Z",
+   "coletado_em": "2026-12-08T21:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "bcdd5f4f54b9",
+   "titulo": "Greve no Transcol: empresas abrem seleção emergencial para contratar motoristas",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/greve-no-transcol-empresas-abrem-selecao-emergencial-para-contratar-motoristas/",
+   "data": "2026-12-08T20:40:11Z",
+   "coletado_em": "2026-12-08T21:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "47e6dbbebd7f",
+   "titulo": "Viações do Transcol vão abrir processos seletivos para contratar motoristas",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/viacoes-do-transcol-vao-abrir-processos-seletivos-para-contratar-motoristas-1226",
+   "data": "2026-12-08T20:33:02Z",
+   "coletado_em": "2026-12-08T21:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "624bffceb29c",
+   "titulo": "Reforma tributária e arrecadação de 2026 no caixa futuro",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWnlob3N5ekJiVUtpZ0xkaGFaUGVDcmV2aFJWcV81Nkx1eTFjbDdaVUtlTTdYRUZrR2JUVlZjWnFCQ1JjN0hJOXMyU0JLNlhzWGxud3VmVllESDVCYllIb0p2M2JnNHNrOXhfbEEwQldHNXlXVFYtR0FoVE93ZWlzU001ajNjdXdwbWd4Z1BzSEk1Nkk?oc=5",
+   "data": "2026-12-08T20:31:58Z",
+   "coletado_em": "2026-12-08T21:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "21c30ad8d600",
+   "titulo": "Greve do Transcol: como fica a volta para casa nesta terça-feira (8)",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-do-transcol-como-fica-a-volta-para-casa-nesta-terca-feira-8-1226",
+   "data": "2026-12-08T20:26:36Z",
+   "coletado_em": "2026-12-08T21:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "88832ad7f1c5",
+   "titulo": "Incentivos fiscais até 2032 e infraestrutura no ES",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc19Wck1wY1g1OFV5cjJNOVhfcGxMdlNUVWxjU2ZvMktzeVRoZXdsa1kyang1WEdHdGJPOTU2cGZVdTRqMS1BZVFlaWFsMGR3c0xlMnFSWUdUeDk3QXFXN2xXY3lmSzZQeTl1MnpfaFViRTdQNVpTZmNTcW9ReGNLc1pTSjRVbTg?oc=5",
+   "data": "2026-12-08T20:25:08Z",
+   "coletado_em": "2026-12-08T21:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "52495c8b32da",
    "titulo": "Greve do Transcol: Justiça antecipa audiência para resolver dissídio e acabar com paralisação",
@@ -320,6 +411,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "b0196c9a0bad",
+   "titulo": "Selo Origem Capixaba contempla 20 novos empreendimentos e fortalece a identidade dos produtos do Estado",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmdwQUhNZmlSbFdld3dpWkM1M1o1TXg4aUFKRWdfZHdXOTVoVncyeGYtXzIxMzhMRE5GU09VQ29lWDBtRE9IZVg0LTJ4aVdnQzBkZ053QXlMX3BmSG9ZWnBTLWhlMjVBVjhhSk1pdWd6R1pwd0k4bXJmSF9jRDNKOVlzWnRlbW9wNmZ3RXlpenhjNmxoVzVlZ3padC1KTEVaOUd3MEJhQ0IxUERqU2FuMzl6R3BXZW1SdGwwbkUzUzdCUWM?oc=5",
+   "data": "2026-12-08T20:06:00Z",
+   "coletado_em": "2026-12-08T21:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "3998fbe900d9",
@@ -3466,9 +3569,14 @@
    "veiculo": "Governo ES",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM0FwZXpDVFNaWGE5RDIxMFN1YUNEdllTSzVGb1A1QVg5U1RBemNhdHJVeFRDYnZzdTk2WnZBd2s5RWphT0pfbi1PUGRsNVJaVXdGYnpoaXNBdkNPUm9mR0ZCTDdLZENZMXhxMGQ1M0lVd3duODdrcjRGVlpqcFNLV05zUmxBQ3NJTXk2ZkFMMWZkaER4MGZ6dEZLMmpXcDVGdlI0ZFhvSDNKWUZp?oc=5",
    "data": "2026-12-04T19:27:00Z",
-   "coletado_em": "2026-12-04T20:17:14Z",
-   "outras": [],
-   "possivel": true,
+   "coletado_em": "2026-12-08T21:17:13Z",
+   "outras": [
+    {
+     "veiculo": "ES1",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTTFyZFJMVDBtNk9iSDNCN3ZLbV84dVpWUDJ4VFoySTczY2tKOWNOUEFsaXJJazVjQ0xrMVcxNXVnR3FXMExwek94eDBncG5sQjNHNzlKWVVGV0NGVWNadUhqaElTMndnQlhYaXQxd1BSejdjd1BzMUN2eXJqbTFxX3ZnZ0g5U0pTdHVUZ1dVdnl3bVRqYzBaTnh4REtXN0g5RGtGLVpxMTB3Zw?oc=5"
+    }
+   ],
+   "possivel": false,
    "triagem": 9,
    "temas": []
   },
