@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-08",
- "gerado_em": "2026-12-08T09:17:16Z",
+ "gerado_em": "2026-12-08T10:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 12,
+   "lidos": 11,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 51,
-   "aceitos": 13,
+   "lidos": 49,
+   "aceitos": 12,
    "possiveis": 6
   },
   {
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 7,
+   "lidos": 6,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 20,
+   "lidos": 21,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 92,
+   "lidos": 99,
    "aceitos": 9,
    "possiveis": 4
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 60,
    "aceitos": 0,
    "possiveis": 8
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 2,
+   "lidos": 1,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 8,
    "possiveis": 5
   },
   {
@@ -274,26 +274,64 @@
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "sem_contexto": 350,
+  "sem_contexto": 361,
   "oficial_sem_tema": 5,
   "excluir": 29,
-  "veiculo_excluido": 47,
+  "veiculo_excluido": 43,
+  "outro_estado": 24,
   "veiculo_outra_praca": 14,
-  "outro_estado": 25,
   "generico_sem_ancora": 2,
   "possivel": 17,
   "caixa_alta": 3,
   "exterior_sem_ancora": 1,
-  "sem_contexto_com_tema": 11,
+  "sem_contexto_com_tema": 12,
   "sigla_sem_ancora": 14
  },
  "itens": [
+  {
+   "id": "410fe9e8a72b",
+   "titulo": "2º dia de greve no Transcol repete cenário de ônibus parados na Grande Vitória",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-dos-rodoviarios-segundo-dia-tem-terminais-vazios-e-onibus-fora-de-circulacao-1226",
+   "data": "2026-12-08T10:04:56Z",
+   "coletado_em": "2026-12-08T10:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "df70049f469b",
+   "titulo": "Pazolini monta base na Assembleia com antigos adversários",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/vinicius-baptista/pazolini-monta-base-na-assembleia-com-antigos-adversarios/",
+   "data": "2026-12-08T10:00:24Z",
+   "coletado_em": "2026-12-08T10:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "babc2658a5f1",
+   "titulo": "“Saia se for muito necessário”: presidente do sindicato faz alerta no segundo dia de greve do Transcol",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/saia-se-for-muito-necessario-presidente-do-sindicato-faz-alerta-no-segundo-dia-de-greve-do-transcol/",
+   "data": "2026-12-08T09:13:33Z",
+   "coletado_em": "2026-12-08T10:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "f8ff1c8d9a91",
    "titulo": "“Pazolini já amadureceu muito”, afirma Marcelo Santos",
@@ -306,6 +344,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "e48267486f38",
+   "titulo": "'Cortar R$ 3 trilhões em dez anos': ajuste fiscal defendido pela Faria Lima prevê revisão de benefícios e mudanças em educação e saúde",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/cortar-r-3-trilhoes-em-dez-anos-ajuste-fiscal-defendido-pela-faria-lima-preve-revisao-de-beneficios-e-mudancas-em-educacao-e-saude-1226",
+   "data": "2026-12-08T08:48:32Z",
+   "coletado_em": "2026-12-08T10:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
    ]
   },
   {
