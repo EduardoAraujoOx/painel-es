@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-08",
- "gerado_em": "2026-12-08T14:17:14Z",
+ "gerado_em": "2026-12-08T15:17:21Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,7 +18,7 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 11,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 50,
-   "aceitos": 11,
+   "aceitos": 9,
    "possiveis": 7
   },
   {
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 21,
-   "aceitos": 0,
-   "possiveis": 2
+   "lidos": 19,
+   "aceitos": 1,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -66,15 +66,15 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
-   "possiveis": 0
+   "aceitos": 4,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 92,
-   "aceitos": 9,
+   "lidos": 87,
+   "aceitos": 7,
    "possiveis": 2
   },
   {
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 53,
    "aceitos": 0,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 14,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
+   "lidos": 63,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -177,9 +177,9 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 2,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -201,7 +201,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 0,
+   "lidos": 1,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -280,21 +280,57 @@
  ],
  "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 358,
+  "sem_contexto": 364,
   "oficial_sem_tema": 6,
-  "veiculo_excluido": 42,
-  "excluir": 28,
   "oficial_divulgacao": 1,
-  "outro_estado": 23,
-  "veiculo_outra_praca": 13,
+  "veiculo_excluido": 43,
+  "excluir": 26,
+  "outro_estado": 25,
+  "veiculo_outra_praca": 12,
   "generico_sem_ancora": 2,
-  "exterior_sem_ancora": 2,
-  "possivel": 16,
+  "exterior_sem_ancora": 1,
+  "possivel": 17,
   "caixa_alta": 4,
-  "sem_contexto_com_tema": 11,
-  "sigla_sem_ancora": 14
+  "sem_contexto_com_tema": 10,
+  "sigla_sem_ancora": 13
  },
  "itens": [
+  {
+   "id": "a8fd40abdbc3",
+   "titulo": "ICVC, Selca e Aest conquistam títulos estaduais de vôlei nas categorias de base",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mais-esportes/icvc-selca-e-aest-conquistam-titulos-estaduais-de-volei-nas-categorias-de-base-1226",
+   "data": "2026-12-08T15:12:36Z",
+   "coletado_em": "2026-12-08T15:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "9d5e74c24503",
+   "titulo": "Sem ônibus para ir ao trabalho? Veja alternativas de transporte durante a greve do Transcol",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/transito/sem-onibus-para-ir-ao-trabalho-veja-alternativas-de-transporte-durante-a-greve-do-transcol/",
+   "data": "2026-12-08T14:34:25Z",
+   "coletado_em": "2026-12-08T15:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "5524af04acd6",
+   "titulo": "Prefeito do Caparaó e ex-secretário de Estado são alvos da PF por suposto esquema de corrupção",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSGwwTjR0RHc1bnVNXzJNRERwWTFFRVlVUl9OX0FiZzZnSWlVZEcwVVFDQVhVZmdQTFBnSVBpZlNFd1FrVU8xNVJWMXJreGcxQzRQTHhxVEZWcUFSV0lDSlZVaDFpazJOOVB2bDIwQVh4aE9RVGxGUzZTRm1kbm9hcEx5RlcxYzJPd00zRGQ3VVhKX2l6VThGd3FFa0dwWWNOdjdTbFIzT0l5MDBGV1k2RzRLcnM4T29ubWdPWjVMOEhHODhiR0VJ?oc=5",
+   "data": "2026-12-08T14:24:30Z",
+   "coletado_em": "2026-12-08T15:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "10181d81a2db",
    "titulo": "Imagens mostram ônibus parados nas garagens no 2º dia de greve no Transcol",
@@ -306,6 +342,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "59e8504b96c0",
+   "titulo": "PGE divulga resultado preliminar da prova prática do concurso para procurador",
+   "veiculo": "Ecos da Notícia",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ0xUb2RDU1lic1lkT18wNmo4M2pUaUo3aEh0ZU42T1otQmlJcEJ2SklpMmtRQjdMMUJLV082SzltWVZyVjhtSmtSb1dTb0EtY1Y0cnZRY2Mzc3FkZTdRNVFqbzgyd1JrcWhpX0lRV2VXdkZReU9JMS10ZE9kYTMzamdWZ3BCdFhIbGtjZ2xDaDZuQjRCYlBkUzJMc1Ryd0tKd3RyaURBbG5xcUFzLWsxN0Fn?oc=5",
+   "data": "2026-12-08T13:53:29Z",
+   "coletado_em": "2026-12-08T15:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
   },
   {
    "id": "62722e1b9256",
@@ -1688,6 +1738,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "602a8ee2f037",
+   "titulo": "Governo prevê enviar nova proposta de ajuste fiscal ao Congresso",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeGlOWm1BdUN4cE5zSnBhUjhJLTV1QzFvT014d3BtU0M5ZGRsQmVTSTJDdF9tS182M0hjOURsUS1KTk9YV2dmQzRGLU1KY0E3ZEV0ODZJdFA3Y3RPN1h2U2hqNFlRRFhxNVY4MTdZUDc1Vzl4U292Tms4aERGVkgwM0pGOTd3bldQcTBHeGNlU0RlaUlqS2c?oc=5",
+   "data": "2026-12-07T13:00:00Z",
+   "coletado_em": "2026-12-08T15:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
    ]
   },
   {
