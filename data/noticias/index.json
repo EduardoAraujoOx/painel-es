@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-08",
- "gerado_em": "2026-12-08T22:17:13Z",
+ "gerado_em": "2026-12-08T23:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,23 +17,23 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 18,
-   "aceitos": 8,
+   "lidos": 19,
+   "aceitos": 9,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 46,
+   "lidos": 47,
    "aceitos": 14,
-   "possiveis": 10
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 6,
    "possiveis": 0
   },
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 5,
+   "lidos": 6,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 5,
+   "lidos": 9,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 97,
-   "aceitos": 9,
+   "lidos": 100,
+   "aceitos": 10,
    "possiveis": 2
   },
   {
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 19,
-   "aceitos": 7,
+   "lidos": 20,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
+   "lidos": 59,
    "aceitos": 0,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 16,
+   "lidos": 18,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 61,
    "aceitos": 1,
    "possiveis": 6
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 2,
+   "lidos": 4,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 14,
+   "lidos": 16,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 17,
-   "possiveis": 4
+   "aceitos": 18,
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
@@ -278,23 +278,85 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 6,
  "descartes_na_coleta": {
-  "sem_contexto": 358,
-  "possivel": 21,
+  "sem_contexto": 360,
+  "possivel": 19,
   "generico_sem_ancora": 2,
   "oficial_sem_tema": 9,
-  "veiculo_excluido": 42,
+  "veiculo_excluido": 44,
   "oficial_divulgacao": 1,
-  "excluir": 29,
+  "excluir": 32,
   "veiculo_outra_praca": 13,
   "exterior_sem_ancora": 1,
   "caixa_alta": 3,
-  "sem_contexto_com_tema": 14,
-  "outro_estado": 27,
-  "sigla_sem_ancora": 13
+  "sem_contexto_com_tema": 15,
+  "outro_estado": 30,
+  "sigla_sem_ancora": 12
  },
  "itens": [
+  {
+   "id": "7cfa7c0217b7",
+   "titulo": "Governo faz proposta a rodoviários e tenta garantir volta dos ônibus no Transcol",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/governo-faz-proposta-a-rodoviarios-e-tenta-garantir-volta-dos-onibus-no-transcol/",
+   "data": "2026-12-08T23:01:19Z",
+   "coletado_em": "2026-12-08T23:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "57d64c079740",
+   "titulo": "Greve do Transcol: governo faz proposta a rodoviários",
+   "veiculo": "Folha Vitória",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZW9ROTQ0NkZ5NFE0YzVPdjdSY3JaemZKTVc4aHAxSl84cXhxcGdoUHl2NzlrQlRCRC04anV4T01GTVBreWlWVXdrZWdULWRqVktyN241YWtEcDg3T2RQMm80d08zQm55bHhrRGNxNzNocEllRmVJWVNPZVFkT19RS2s1Qks3bXR2S2NJZlF6a0o3ZmtfdExVc3RfY1pqdXd4bUNGRzNZRUFWVlNPVkpwOHhuOUxuamN0bHBjLWV2aW8?oc=5",
+   "data": "2026-12-08T23:01:19Z",
+   "coletado_em": "2026-12-08T23:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "50344fce49ab",
+   "titulo": "Greve do Transcol faz supermercados fecharem mais cedo; veja quais",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-do-transcol-faz-supermercados-fecharem-mais-cedo-veja-quais-1226",
+   "data": "2026-12-08T22:46:41Z",
+   "coletado_em": "2026-12-08T23:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "1c91c0efdaea",
+   "titulo": "Pazolini e Erick Musso articulam apoio para definir o comando da Assembleia",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMFVoNHhXdW9GMVVhaFdLVTd2MU1pdGxrckF1RF9YZFFGZkhRbWRqVjFKTWNLRC1jdGp4WlFPQjVXREV0Q25YNW81anZya1RKV05GZTFramp1cnJRS0tQTkphM2pfaDFJTi1MR0pQaHoxVkhfMnc2bG5uVUtTOVQtZ3Jtc3dTQnQyZGE3cEYtam1tc2J1U0hNX1l0U19abk5YZElRbmQ4N05uSWFHaXdIbg?oc=5",
+   "data": "2026-12-08T22:45:00Z",
+   "coletado_em": "2026-12-08T23:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "faffc423c28a",
+   "titulo": "Greve do Transcol precisa de solução célere",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/editorial/greve-do-transcol-precisa-de-solucao-celere-1226",
+   "data": "2026-12-08T22:21:27Z",
+   "coletado_em": "2026-12-08T23:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "2426abe3b3f4",
    "titulo": "Greve no Transcol: comércio calcula perda de até R$ 21,8 milhões por dia em vendas",
