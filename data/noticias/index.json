@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-08",
- "gerado_em": "2026-12-08T19:17:15Z",
+ "gerado_em": "2026-12-08T20:17:12Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 3,
+   "lidos": 14,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -26,15 +26,15 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 47,
-   "aceitos": 10,
+   "aceitos": 12,
    "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 3,
+   "lidos": 7,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 15,
+   "lidos": 13,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -66,7 +66,7 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 20,
-   "aceitos": 6,
+   "lidos": 21,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 64,
+   "lidos": 65,
    "aceitos": 0,
    "possiveis": 8
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 17,
+   "lidos": 18,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -154,7 +154,7 @@
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 59,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 6
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 10,
+   "lidos": 12,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 10,
+   "aceitos": 14,
    "possiveis": 4
   },
   {
@@ -218,8 +218,8 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
-   "possiveis": 1
+   "aceitos": 1,
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -278,23 +278,114 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 8,
  "descartes_na_coleta": {
-  "sem_contexto": 367,
+  "sem_contexto": 355,
   "generico_sem_ancora": 3,
   "oficial_sem_tema": 9,
-  "veiculo_excluido": 43,
-  "possivel": 19,
+  "veiculo_excluido": 47,
+  "possivel": 18,
   "oficial_divulgacao": 1,
-  "excluir": 24,
-  "veiculo_outra_praca": 15,
+  "excluir": 25,
   "outro_estado": 30,
+  "veiculo_outra_praca": 14,
   "exterior_sem_ancora": 1,
   "caixa_alta": 3,
   "sem_contexto_com_tema": 15,
   "sigla_sem_ancora": 12
  },
  "itens": [
+  {
+   "id": "52495c8b32da",
+   "titulo": "Greve do Transcol: Justiça antecipa audiência para resolver dissídio e acabar com paralisação",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/greve-do-transcol-justica-antecipa-audiencia-para-resolver-dissidio-e-acabar-com-paralisacao/",
+   "data": "2026-12-08T20:08:54Z",
+   "coletado_em": "2026-12-08T20:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "37414b05095d",
+   "titulo": "Governo do ES entrega 39 tratores agrícolas para 29 municípios capixabas",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWg2Y1cxcWx0SXJFcVh1WVo2UzFGcmZ1bEZJR3ZHeHVWTFRuWEstY09HUi1ZNDNpbDNVT1BFZFVaNmE4MVRLQk90RlQ0YzVER2JwOGlfaGJ5M3RDeDhtWS1sanZZZXUySTAtdzBRSHJRM09zMzJVSkRROUFRdkZDSjZHYUttaTYxVndEVUJaeS14OWJkYnJ6MS1EMmpRZVlwbWM1bk1FOUVKUlk2ZDNuQw?oc=5",
+   "data": "2026-12-08T20:08:46Z",
+   "coletado_em": "2026-12-08T20:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "3998fbe900d9",
+   "titulo": "Greve do Transcol aumenta procura por bicicletas e patinetes compartilhados",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-do-transcol-aumenta-procura-por-bicicletas-e-patinetes-compartilhados-1226",
+   "data": "2026-12-08T20:03:23Z",
+   "coletado_em": "2026-12-08T20:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "ad5d04c27fc1",
+   "titulo": "Greve no Transcol: Justiça mantém multa e antecipa audiência para tentar acordo",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/espirito-santo/2026/12/greve-no-transcol-justica/",
+   "data": "2026-12-08T19:49:02Z",
+   "coletado_em": "2026-12-08T20:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "397550baa239",
+   "titulo": "A Gazeta lança 22ª edição do Anuário Espírito Santo em almoço no Palácio Anchieta",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/hz/social/a-gazeta-lanca-22-edicao-do-anuario-espirito-santo-em-almoco-no-palacio-anchieta-1226",
+   "data": "2026-12-08T19:38:18Z",
+   "coletado_em": "2026-12-08T20:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "dd5bed85fb3b",
+   "titulo": "Governo do ES reduz extinção de cargos comissionados vagos de 160 para 136",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/leticia-goncalves/governo-do-es-reduz-extincao-de-cargos-comissionados-vagos-de-160-para-136-1226",
+   "data": "2026-12-08T19:38:00Z",
+   "coletado_em": "2026-12-08T20:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "pessoal"
+   ]
+  },
+  {
+   "id": "2c576ef2fd79",
+   "titulo": "Greve do Transcol: TRT reconhece descumprimento de ordem, mas marca decisão para sexta (11)",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-do-transcol-trt-reconhece-descumprimento-de-ordem-mas-marca-decisao-para-sexta-11-1226",
+   "data": "2026-12-08T19:07:05Z",
+   "coletado_em": "2026-12-08T20:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "167da7e10bb5",
    "titulo": "Polo empresarial em São Mateus recebe terreno do Estado",
@@ -1301,6 +1392,18 @@
    "temas": [
     "financas"
    ]
+  },
+  {
+   "id": "2280d4d2eb91",
+   "titulo": "“Nós tínhamos um Detran sucateado”, diz Sandro Rocha ao fazer balanço da gestão",
+   "veiculo": "Rondonoticias",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNci1GRV8ta2ttTm1xSXUza1hWRnJSNmJ5V2w3dnhXUmhreHVpNmQ2dm1GVHNaVmVIek9pbXU4NDRTUVFPWFQ2c2RwcjhKY2ZGVW9EbkRGVlVCWXZ4VjJGV09ZaE9XTTF1ZFdiWlB5UnA4YTVFYzd3Q0xfQVR6RnZJLU9aU3NtSVFfc0xxZHZXR05yVmJaR1NRVkFBaERHTHI4UnVPZWZtUXZFbElkM3ZuTmwtSGtWSm1HS3pveWVWOVJ5VjdOWmJv?oc=5",
+   "data": "2026-12-07T20:59:45Z",
+   "coletado_em": "2026-12-08T20:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "3739b31dab55",
