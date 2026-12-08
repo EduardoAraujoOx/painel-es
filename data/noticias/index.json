@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-08",
- "gerado_em": "2026-12-08T08:12:32Z",
+ "gerado_em": "2026-12-08T09:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 53,
-   "aceitos": 14,
+   "lidos": 51,
+   "aceitos": 13,
    "possiveis": 6
   },
   {
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 6,
+   "lidos": 7,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -51,7 +51,7 @@
    "ok": true,
    "lidos": 20,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 85,
-   "aceitos": 8,
+   "lidos": 92,
+   "aceitos": 9,
    "possiveis": 4
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 7,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 59,
    "aceitos": 0,
-   "possiveis": 9
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 61,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 7,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Folha Vitória",
@@ -278,22 +278,50 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 9,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 345,
+  "sem_contexto": 350,
   "oficial_sem_tema": 5,
   "excluir": 29,
-  "veiculo_excluido": 52,
-  "veiculo_outra_praca": 13,
-  "outro_estado": 24,
-  "generico_sem_ancora": 3,
-  "possivel": 15,
+  "veiculo_excluido": 47,
+  "veiculo_outra_praca": 14,
+  "outro_estado": 25,
+  "generico_sem_ancora": 2,
+  "possivel": 17,
+  "caixa_alta": 3,
   "exterior_sem_ancora": 1,
-  "sem_contexto_com_tema": 10,
-  "sigla_sem_ancora": 14,
-  "caixa_alta": 2
+  "sem_contexto_com_tema": 11,
+  "sigla_sem_ancora": 14
  },
  "itens": [
+  {
+   "id": "f8ff1c8d9a91",
+   "titulo": "“Pazolini já amadureceu muito”, afirma Marcelo Santos",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM01LbmxmeEFBX3BhVEVKa0tSM2xIOEE1WC1jTzEySm05X05oWDdYVE91bjJ2cEd0amxtWm5IQmhSanUxdjVRWjJnSklFeVIyM29yV0pfQmNvU09zSTBHWm82ODl2REhBQURuN3Vac3ZXYkZzakVlWlAzUFozV3lpTTJISW4wSC1XeGFxSFk0QXFCM0hGTUNCcHNRd1JMMzVYNC1mNWRB?oc=5",
+   "data": "2026-12-08T09:00:00Z",
+   "coletado_em": "2026-12-08T09:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "de7fa49e6283",
+   "titulo": "'Cortar R$ 3 trilhões em dez anos': ajuste fiscal que a Faria Lima quer prevê revisão de benefícios e mudanças em educação e saúde",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/cortar-r-3-trilhoes-em-dez-anos-ajuste-fiscal-que-a-faria-lima-quer-preve-revisao-de-beneficios-e-mudancas-em-educacao-e-saude-1226",
+   "data": "2026-12-08T08:48:32Z",
+   "coletado_em": "2026-12-08T09:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "4078859ba095",
    "titulo": "Governo do ES entrega 39 tratores para fortalecer produção rural em 29 municípios",
@@ -1644,7 +1672,12 @@
    "url": "https://www.folhavitoria.com.br/politica/assembleia-aprova-lei-para-blindar-estado-presente-antes-da-chegada-de-pazolini/",
    "data": "2026-12-07T09:00:00Z",
    "coletado_em": "2026-12-07T09:17:15Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZWs2VGlDZVhHeEhhSEVQOGpWOVlZSjZCUEsxOE1nSE9HRi1JMHEyYWpFZEhBUmc3Q0VqdXV1UHRzQ05wdmhyc3NZT3NYVXhxOGRIN1FQbzQtSkl4d1oyT1pYRXRxcUNxWnNHR3F6RnJoNnlnTjRhMVVWY0VURlIwcWFNYXVJM1Jhc3JsNGZ0c0RvWVBrTnZ1UEFZZU5wMWJGMjZQN0t5YWw0ejdMeXZMcnQzOE8wdw?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -1934,6 +1967,18 @@
    "coletado_em": "2026-12-06T15:17:14Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "beb0d4ae2afd",
+   "titulo": "Hugo Espírito Santo defende investimento nas infraestruturas e diz que o Governo está a preparar um Portugal “para além de 2035”",
+   "veiculo": "Publituris",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNN2pVN3VvcUlBblpzZi1VYlZIRmd1Zi1hcnZVb0ZUcjd1NW5Bc29vcXJUaS1qaWhubGxqcERldlN0cVNmN19hckU4WHI1ajU3SzBXejRQZGRBUERaWXV4VjZpeE1WY0NXelFOSV9QZWhrVzZCTHdWcXB2cjFJZnVzcjZCSHBvNTlabThSbW9hdkc1UHJjSXh1MXVUWGdhWUlQLWZlRER4ME4tLUFKc0t1STRyZkV0OXczTTBiSWlMTkVzZUpMYVZJRlE1NG1kNXl2TVRyVGRHSHZpVWs4dnhYNXJoZldqa0RXaUx2R1V0dWI?oc=5",
+   "data": "2026-12-06T14:59:15Z",
+   "coletado_em": "2026-12-08T09:17:16Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": []
   },
