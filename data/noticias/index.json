@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-08",
- "gerado_em": "2026-12-08T13:17:13Z",
+ "gerado_em": "2026-12-08T14:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
-   "aceitos": 14,
+   "lidos": 50,
+   "aceitos": 11,
    "possiveis": 7
   },
   {
@@ -34,22 +34,22 @@
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 4,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 7,
+   "lidos": 5,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 20,
+   "lidos": 21,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -66,7 +66,7 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 97,
-   "aceitos": 10,
-   "possiveis": 3
+   "lidos": 92,
+   "aceitos": 9,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 19,
+   "lidos": 20,
    "aceitos": 7,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 2,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 55,
    "aceitos": 0,
    "possiveis": 8
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 14,
+   "lidos": 13,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 61,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -234,8 +234,8 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 1
+   "aceitos": 3,
+   "possiveis": 3
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,23 +278,73 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 356,
+  "sem_contexto": 358,
   "oficial_sem_tema": 6,
-  "excluir": 30,
-  "veiculo_excluido": 41,
+  "veiculo_excluido": 42,
+  "excluir": 28,
   "oficial_divulgacao": 1,
   "outro_estado": 23,
   "veiculo_outra_praca": 13,
   "generico_sem_ancora": 2,
   "exterior_sem_ancora": 2,
-  "possivel": 15,
+  "possivel": 16,
   "caixa_alta": 4,
   "sem_contexto_com_tema": 11,
   "sigla_sem_ancora": 14
  },
  "itens": [
+  {
+   "id": "10181d81a2db",
+   "titulo": "Imagens mostram ônibus parados nas garagens no 2º dia de greve no Transcol",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/agora/imagens-mostram-onibus-parados-nas-garagens-no-2-dia-de-greve-no-transcol-1226",
+   "data": "2026-12-08T13:57:50Z",
+   "coletado_em": "2026-12-08T14:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "62722e1b9256",
+   "titulo": "Secretária acusada de envenenar médico em Vitória vai a júri após adiamento",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/seguranca/justica/2026/12/juri-apos-adiamento-vitoria/",
+   "data": "2026-12-08T13:49:47Z",
+   "coletado_em": "2026-12-08T14:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "e45f19ad3a59",
+   "titulo": "ICVC, Selca e Aest conquistam títulos estaduais de vôlei",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/esportes/2026/12/titulos-estaduais-de-volei/",
+   "data": "2026-12-08T13:40:11Z",
+   "coletado_em": "2026-12-08T14:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "c37643388b2e",
+   "titulo": "Alemanha elege primeiro governo estadual de extrema direita desde a Segunda Guerra Mundial",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/mundo/2026/12/alemanha-extrema-direita/",
+   "data": "2026-12-08T13:29:05Z",
+   "coletado_em": "2026-12-08T14:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "c59d2b6734a5",
    "titulo": "Sistema E-Docs amplia em quase 15% a economia de papel nos órgãos públicos em 2026",
