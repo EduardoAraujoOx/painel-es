@@ -1,6 +1,6 @@
 {
- "ref": "2026-12-07",
- "gerado_em": "2026-12-07T23:17:14Z",
+ "ref": "2026-12-08",
+ "gerado_em": "2026-12-08T00:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
+   "lidos": 51,
    "aceitos": 11,
    "possiveis": 4
   },
@@ -33,7 +33,7 @@
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 22,
+   "lidos": 23,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 6,
    "possiveis": 0
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 55,
    "aceitos": 5,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 20,
+   "lidos": 22,
    "aceitos": 6,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 1,
+   "lidos": 0,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 57,
    "aceitos": 0,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 12,
+   "lidos": 13,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 63,
+   "lidos": 64,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 1,
+   "lidos": 0,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 14,
+   "aceitos": 13,
    "possiveis": 4
   },
   {
@@ -278,21 +278,45 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 304,
+  "sem_contexto": 308,
   "oficial_sem_tema": 4,
-  "excluir": 23,
-  "veiculo_excluido": 52,
-  "veiculo_outra_praca": 15,
-  "outro_estado": 26,
-  "sem_contexto_com_tema": 8,
-  "possivel": 13,
+  "excluir": 24,
+  "veiculo_excluido": 56,
+  "veiculo_outra_praca": 13,
+  "outro_estado": 28,
+  "sem_contexto_com_tema": 9,
+  "possivel": 14,
   "exterior_sem_ancora": 1,
-  "sigla_sem_ancora": 12,
+  "sigla_sem_ancora": 11,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "aab88edda4af",
+   "titulo": "IOF sobre LCI e LCA: decreto para novas aplicações",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kVmN3elNRa05pZjNIU25sV0FGTXpoRWM5NlpueUszSV81T0dGV0xnYkw2cVh1M1N3VE43b09rYXdhTUpxYWw0WDlCNjlmdlV3ZlVnVlVOX1MzSGxNajdJTWtNM0pUSHZucnc?oc=5",
+   "data": "2026-12-07T23:56:28Z",
+   "coletado_em": "2026-12-08T00:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "f005cd201d70",
+   "titulo": "Greve do Transcol: veja como foi a volta para casa na Grande Vitória",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-do-transcol-veja-como-foi-a-volta-para-casa-na-grande-vitoria-1226",
+   "data": "2026-12-07T23:48:03Z",
+   "coletado_em": "2026-12-08T00:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "c199936ea6fd",
    "titulo": "Incentivo ao esporte: Ales aprova novas regras no ES",
