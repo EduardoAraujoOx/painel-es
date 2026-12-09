@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-09",
- "gerado_em": "2026-12-09T15:17:17Z",
+ "gerado_em": "2026-12-09T16:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 20,
-   "aceitos": 11,
+   "lidos": 23,
+   "aceitos": 12,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 46,
+   "lidos": 47,
    "aceitos": 14,
    "possiveis": 10
   },
@@ -66,22 +66,22 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 6,
+   "lidos": 10,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 9,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 24,
-   "aceitos": 3,
+   "lidos": 25,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 16,
+   "lidos": 17,
    "aceitos": 4,
    "possiveis": 2
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 21,
+   "lidos": 22,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 42,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -169,8 +169,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 4,
-   "aceitos": 3,
+   "lidos": 3,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -278,23 +278,67 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 365,
-  "generico_sem_ancora": 2,
+  "sem_contexto": 369,
   "possivel": 20,
+  "generico_sem_ancora": 2,
   "oficial_sem_tema": 10,
   "excluir": 28,
   "oficial_divulgacao": 1,
-  "veiculo_outra_praca": 17,
-  "sem_contexto_com_tema": 12,
+  "sem_contexto_com_tema": 11,
   "exterior_sem_ancora": 1,
   "caixa_alta": 5,
-  "veiculo_excluido": 36,
+  "veiculo_excluido": 37,
   "sigla_sem_ancora": 8,
-  "outro_estado": 24
+  "outro_estado": 23,
+  "veiculo_outra_praca": 16
  },
  "itens": [
+  {
+   "id": "5b7d9ad40651",
+   "titulo": "Polícia Federal investiga desvio de mais de R$ 110 mil do Fundo Partidário no ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/policia-federal-investiga-desvio-de-mais-de-r-110-mil-do-fundo-partidario-no-es/",
+   "data": "2026-12-09T15:48:15Z",
+   "coletado_em": "2026-12-09T16:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "0e856b9f8b4f",
+   "titulo": "Ales aprova abono de R$ 1 mil para servidores do ES",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Rb0VFTGt4Qy0yUVhULTJreG9BbTQ0TlNOY1YzUUhzcHY4dWFWREg5TWo4blNKQUYtbG9Xb2pzYnF4WmVCTTQyWGhZYUhLT3lBSFhYcnRXWF91d3VOQ1NQRWlvM3EzY0hvQ3p2Y2M1TzkzYkZtV2h2b2h6MTNjUQ?oc=5",
+   "data": "2026-12-09T15:46:45Z",
+   "coletado_em": "2026-12-09T16:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal",
+    "controle"
+   ]
+  },
+  {
+   "id": "640e0969759f",
+   "titulo": "Imprensa já pode se cadastrar para posse do governador na Ales",
+   "veiculo": "ES1",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTWcwUjUxRENuMXkzdDVTYkRZR1ZqQk82N2RPZEx3ZWpGMGxZMm1EVk05cVdXdDJraFNXWVY2TU9FeFVrdDBnWFVDaDlwRENCbnRtbGt2bWQ4VDI5T3BzQ3g4RG92Q0JkNnRsQUtVVDNmNWVaYkF6NXo4Z1VOa2ZLcndWNWY5X0VXbXc?oc=5",
+   "data": "2026-12-09T15:32:25Z",
+   "coletado_em": "2026-12-09T16:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "controle"
+   ]
+  },
   {
    "id": "bd18b1576da9",
    "titulo": "Vila Velha abre nova licitação para restaurar teatro municipal, fechado desde 2019",
