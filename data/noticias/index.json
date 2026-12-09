@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-09",
- "gerado_em": "2026-12-09T21:17:17Z",
+ "gerado_em": "2026-12-09T22:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,23 +17,23 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 23,
-   "aceitos": 13,
+   "lidos": 24,
+   "aceitos": 14,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
-   "aceitos": 24,
+   "lidos": 50,
+   "aceitos": 27,
    "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 12,
+   "lidos": 11,
    "aceitos": 7,
    "possiveis": 0
   },
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 20,
-   "aceitos": 8,
-   "possiveis": 1
+   "lidos": 22,
+   "aceitos": 10,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -65,16 +65,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 7,
+   "lidos": 10,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 7,
+   "lidos": 8,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 16,
+   "lidos": 17,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -145,9 +145,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 35,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -169,16 +169,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 3,
-   "possiveis": 1
+   "lidos": 6,
+   "aceitos": 4,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 3,
+   "lidos": 4,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 19,
+   "lidos": 17,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 12,
+   "aceitos": 9,
    "possiveis": 6
   },
   {
@@ -218,8 +218,8 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
-   "possiveis": 0
+   "aceitos": 2,
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -242,7 +242,7 @@
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -278,23 +278,174 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 9,
  "descartes_na_coleta": {
-  "sem_contexto": 369,
-  "generico_sem_ancora": 2,
-  "possivel": 27,
+  "sem_contexto": 370,
+  "generico_sem_ancora": 5,
+  "possivel": 28,
   "oficial_sem_tema": 6,
-  "excluir": 27,
-  "oficial_divulgacao": 2,
-  "sem_contexto_com_tema": 14,
+  "excluir": 23,
+  "oficial_divulgacao": 1,
+  "sem_contexto_com_tema": 17,
   "exterior_sem_ancora": 1,
-  "caixa_alta": 5,
+  "caixa_alta": 4,
   "veiculo_excluido": 46,
+  "outro_estado": 22,
   "sigla_sem_ancora": 7,
-  "outro_estado": 21,
-  "veiculo_outra_praca": 19
+  "veiculo_outra_praca": 17
  },
  "itens": [
+  {
+   "id": "47dd617a8b75",
+   "titulo": "Rodoviários ameaçam parar 100% do Transcol; entenda",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/espirito-santo/2026/12/rodoviarios-ameacam-parar-100-do-transcol-entenda/",
+   "data": "2026-12-09T21:59:37Z",
+   "coletado_em": "2026-12-09T22:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "e89d3bd4beb1",
+   "titulo": "Pazolini anuncia ex-secretário de Linhares para comandar a Agricultura do Espírito Santo",
+   "veiculo": "ES Fala",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQnpXYlVRRkJxOGNzRTgtMUt4MGFxdGJJR1JEZzBnb2lZVU5vVzhHRnpHZk5CaV9FV1FncWl4YTdHUDNpYUFrM2VjSko3XzRUOFpmNmhGM0swN3liWEhya19HX0ZkcXJuWGVNMWdpRnFHQ2szdDRuRmluVU1qcG9WVUJ5NnFxTHR1eWpDZDNUUVlmUVJWdVRuYnpib3Q2SDFPeWVuU2NTWkRRSURvN3psNA?oc=5",
+   "data": "2026-12-09T21:57:02Z",
+   "coletado_em": "2026-12-09T22:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "175e9b71b360",
+   "titulo": "Greve do Transcol: trabalhador pode ser punido se não chegar ao serviço?",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/greve-do-transcol-trabalhador-pode-ser-punido-se-nao-chegar-ao-servico/",
+   "data": "2026-12-09T21:44:50Z",
+   "coletado_em": "2026-12-09T22:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "86e7359fb149",
+   "titulo": "Comissão especial analisa 2 mil emendas ao Orçamento 2027 do Espírito Santo",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlqM3N4eHRjcUtfdDJsamctaGEzeDNyU1ZpN3c2cGJpUm1UR0dFM2JoMFNYd2xIQjdIbXh4SjNpS1VNOGdtc3l1ZEQ0T05Ld1V3enV1aXFoYkRFakZlcGhVRXJablJfZVNNRTVjVzVtTjRqMWE5M2R0YW9kZGVRVnoxNTdzNjRENmx3TEJ5UnIwano4ZVY1YkNxemlVc3FmNldB?oc=5",
+   "data": "2026-12-09T21:39:24Z",
+   "coletado_em": "2026-12-09T22:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "1e76fcf13f93",
+   "titulo": "Comissão especial analisa 2 mil emendas ao Orçamento 2027",
+   "veiculo": "ES1",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV3duZ3VRY0Z3ZkNVWVdTRUhKQTVLUkVrNEJUS3FjQVFya1ZFdkx1X0hhbFVQdTR5cWNJanRZZjNVc01BRDJPUmNqYWRHTHo3TU9sQkRDdmNiRF9GLUhva2VVVW1OVFhsRE1xSU5TZU1NUGlvcVlEeDN5dlQxOVFmOWZ1UQ?oc=5",
+   "data": "2026-12-09T21:33:44Z",
+   "coletado_em": "2026-12-09T22:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "4d4eddf1bcc3",
+   "titulo": "Governo do Estado avança com obras de recuperação viária em Urucará, por meio do programa Asfalta Amazonas",
+   "veiculo": "reconcavobahia.com.br",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdzJ5ZjlGbWxpRmRXVkRPaDlzVEZEMTh6N0dzNlN1YjlrYnRZMTJ1Wks0ZFFyV0VIaWVfNEE5QjR1NndEUHFuR3ZJOXotTUx4VkhlOUkxanlpejF0UUdPV3p5amVacVZmS29wbHd0YmIyLWlMNVMtYTVRSUV6N0I0dnBLTExmQ3NQZTFxa1NTZUwwcE82dnpUWEc1QmpEcnA3dWlHdlZtY0hKSlViOFJGbHZTNERzT1ZXaVIwMFBPZjJzNlNkdGZwd3hlaTBuNFNVWl9xQU1FTHFtN2U5WGcySzBDOA?oc=5",
+   "data": "2026-12-09T21:32:05Z",
+   "coletado_em": "2026-12-09T22:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "83c82039ab36",
+   "titulo": "Novo governo do ES terá de manter programa Estado Presente",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/novo-governo-do-es-tera-de-manter-programa-estado-presente/",
+   "data": "2026-12-09T21:23:50Z",
+   "coletado_em": "2026-12-09T22:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
+  {
+   "id": "5494919e8cad",
+   "titulo": "PL emplaca mais um nome no primeiro escalão de Pazolini",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/leticia-goncalves/pl-emplaca-mais-um-nome-no-primeiro-escalao-de-pazolini-1226",
+   "data": "2026-12-09T21:22:24Z",
+   "coletado_em": "2026-12-09T22:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "e84120b767ab",
+   "titulo": "Prefeitura de Linhares vai adiantar décimo terceiro salário para mais de 7,7 mil servidores",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/prefeitura-de-linhares-vai-adiantar-decimo-terceiro-salario-para-mais-de-77-mil-servidores/",
+   "data": "2026-12-09T21:22:13Z",
+   "coletado_em": "2026-12-09T22:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "de7c72a5128e",
+   "titulo": "Mauro Rossoni Junior vai comandar a Secretaria de Agricultura no governo Pazolini",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTDNVLVNIUE5qZVFrc21aRFJxd042TFJLVjRUMmNGaVgtdWQ4TzNkZzNBU2ZWSkZMX1hTc3lqNmJZSEdrNzkzX1lGUENpWkZnNHFTY1dDQjdxNS0zXzRnSnJ2RGxmWC1lclBaYUZtYVQ5RU53MDVJdXVTRTRNZm1rTzNUTFRaQnZHRUNXdWRDdi1RQXRVV3ctSm1MNGpYMVphbjZqVWVNZDZsaUk?oc=5",
+   "data": "2026-12-09T21:10:11Z",
+   "coletado_em": "2026-12-09T22:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "dba907c6d1a1",
+   "titulo": "Lorenzo Pazolini recebe título de Cidadão Vilavelhense",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZlF1d05sOHViYzJjWGlMN3pNSE53ZDRucXlpU0FjOFBiLUwwRS0yVkFiQjlkTHFlVktvY1VjQjRGWVlCb05LY1dQdk5HUHBsenVQZTE3Nmw4OEZSSzR6c285SjE0TnlaQVFHWlN2dFZfRmtyUV92TFRrQVdEWG4teU82bWN4XzQ?oc=5",
+   "data": "2026-12-09T20:52:32Z",
+   "coletado_em": "2026-12-09T22:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "89fe9cf96993",
    "titulo": "Evento sobre reforma tributária acontece na próxima terça-feira em Vitória",
@@ -479,6 +630,20 @@
    ]
   },
   {
+   "id": "332a4000a7ac",
+   "titulo": "Mauro Rossoni Junior assume a Agricultura do ES e sela espaço do PL no governo Pazolini",
+   "veiculo": "ES 24 Horas",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSFg0eFBHRE9kZ0RYcWhUU0hlVW5HdzdQT2t0aGVDRDRmQ1NGODl5aE1PTFFFd2xzRE5mUzlvelhSTXlYM0VPR0N0YU8yZmxCQnJNMnlVTzgtbmhJN09oa004WWxuWGRHZkdmdGE5OVR2cjdtNF96LW05czZ6alNZX3U2N3dDUW53VTVQRHo5bEFmc1FBOG1TUjdQdC1zMVJlUTdaQnNoUVhiT0tNM1dpYmdkdFRCT0stVGtjRUUyeUpFQkJkSHJoOExn?oc=5",
+   "data": "2026-12-09T19:27:22Z",
+   "coletado_em": "2026-12-09T22:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
    "id": "e8f820c4acad",
    "titulo": "Vila Velha abre nova licitação de R$ 5,7 milhões para restaurar Teatro Municipal fechado desde 2019",
    "veiculo": "Folha Vitória",
@@ -578,7 +743,12 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYU9KV3Zid2JvYVB1NGNqRmEtWkRqY3pyYlBqejhpeU56UkE2dVMzRGdESnNQWjRvOTRPTklBTG9sWTZGWG1IV0FFVEVMR2NtZThBZUR1bUJsSDk1Y09Tb25YMjZoZU02cVd3TE5hSHdxYkJMTnc0Z2pTUDRwUVdCc2ZkblI2RWs4ZmJFYTlGa1luRWM?oc=5",
    "data": "2026-12-09T18:42:22Z",
    "coletado_em": "2026-12-09T19:17:14Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "TC Online",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdWNnaGk3NXktUmhrQWZFVGplb1E0OENoUTBKS0pTQkh5NnYzYklXZUkyazg1aDQzcHNYN1hpUDdweUMtcnNPRkFtUlBidHBUeU1BaGdnWWZ4ZVY1WFJEdHZKMDhvcmNiczBKa2p1MFVnekhqcGVqZWNyQXdoOEJyYUZwUG9ZNWc?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
