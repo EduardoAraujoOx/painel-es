@@ -1,6 +1,6 @@
 {
- "ref": "2026-12-08",
- "gerado_em": "2026-12-08T23:17:13Z",
+ "ref": "2026-12-09",
+ "gerado_em": "2026-12-09T00:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 19,
+   "lidos": 20,
    "aceitos": 9,
    "possiveis": 2
   },
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 47,
+   "lidos": 48,
    "aceitos": 14,
    "possiveis": 9
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 12,
+   "lidos": 13,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -58,7 +58,7 @@
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
    "lidos": 4,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -66,7 +66,7 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 9,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -90,7 +90,7 @@
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 26,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 10,
-   "possiveis": 2
+   "aceitos": 11,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 20,
-   "aceitos": 8,
+   "lidos": 18,
+   "aceitos": 9,
    "possiveis": 1
   },
   {
@@ -139,7 +139,7 @@
    "ok": true,
    "lidos": 59,
    "aceitos": 0,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
+   "lidos": 60,
    "aceitos": 1,
    "possiveis": 6
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 16,
+   "lidos": 15,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -201,9 +201,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "A Gazeta",
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 18,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -278,23 +278,61 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 6,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 360,
-  "possivel": 19,
+  "sem_contexto": 357,
+  "possivel": 22,
   "generico_sem_ancora": 2,
   "oficial_sem_tema": 9,
-  "veiculo_excluido": 44,
+  "veiculo_excluido": 46,
   "oficial_divulgacao": 1,
-  "excluir": 32,
-  "veiculo_outra_praca": 13,
+  "excluir": 33,
+  "veiculo_outra_praca": 14,
   "exterior_sem_ancora": 1,
   "caixa_alta": 3,
   "sem_contexto_com_tema": 15,
-  "outro_estado": 30,
-  "sigla_sem_ancora": 12
+  "outro_estado": 29,
+  "sigla_sem_ancora": 11
  },
  "itens": [
+  {
+   "id": "d96aed3ded1b",
+   "titulo": "Greve do Transcol: como ficam o transporte público e as aulas nesta quarta-feira (9)",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-do-transcol-como-ficam-o-transporte-publico-e-as-aulas-nesta-quarta-feira-9-1226",
+   "data": "2026-12-08T23:59:58Z",
+   "coletado_em": "2026-12-09T00:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "dc927a3b0e01",
+   "titulo": "Câmara aprova urgência, e PL de ajuste fiscal do governo Lula fica pronto para votação",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/camara-aprova-urgencia-e-projeto-de-lei-de-ajuste-fiscal-do-governo-lula-fica-pronto-para-votacao-1226",
+   "data": "2026-12-08T23:58:13Z",
+   "coletado_em": "2026-12-09T00:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "e6b70d69e54d",
+   "titulo": "Empresas de ônibus do Transcol abrem seleção para contratar motoristas durante a greve",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTTRjQTlldVhlaXZmbEdXcGxDd0g3RGRKTFNlX1kxUFFzZ1c5cnpWRGlva0IxaW9Edkx4SDZ5MzRzdWNQdDl6dVFDb21lSmJ6NzJ3emU0VjlYa3h6RTNRc1Zwc1BlVUhIbVN4aGdqRHBnVVlUWmJoOFlQV0dFRTNaY2N5ZlJ6cncxSU1GQ0VsQnFRR25xTlJmOTFGNkc4VXZweWFVZ3BqallYeWZKRml2V0I0Nm9rc3NKMWZpNU5RdkdpdnNU?oc=5",
+   "data": "2026-12-08T23:34:53Z",
+   "coletado_em": "2026-12-09T00:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "7cfa7c0217b7",
    "titulo": "Governo faz proposta a rodoviários e tenta garantir volta dos ônibus no Transcol",
@@ -716,6 +754,20 @@
    "triagem": 9,
    "temas": [
     "controle"
+   ]
+  },
+  {
+   "id": "02c36e32cafc",
+   "titulo": "Aposentadoria especial e risco à saúde do trabalhador",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUjF4QkZCWmcyRmdnS0liTTd5c2VRYmlpam1na3dyY0hER2RpTzN0cmVUdjZpOEd6dXZNS2wxQkJQcjh2QzNqRDM5aWgyUEV5ZHAzUWpFS0NsRVpCZlU5YnI0MU5raXZHSmRwWFBzeE5HbkZRYVk3WGthTXhNblBwME82X012T1A4bmYxcFl5ZXdHZHJTSkdwMDRnT2Eyemc?oc=5",
+   "data": "2026-12-08T17:49:08Z",
+   "coletado_em": "2026-12-09T00:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
    ]
   },
   {
