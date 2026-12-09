@@ -1,17 +1,19 @@
 {
- "ref": "2026-12-08",
- "gerado_em": "2026-12-08T08:12:44Z",
+ "ref": "2026-12-09",
+ "gerado_em": "2026-12-09T06:46:35Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-10-31",
  "baseline": false,
  "contagem": {
-  "paralisacao": 6,
+  "paralisacao": 7,
   "suspensao": 4,
   "rescisao": 30,
   "cancelamento": 6,
   "anulacao": 1
  },
- "novos": [],
+ "novos": [
+  "2078629"
+ ],
  "edicoes_lidas": [
   11522,
   11528,
@@ -64,9 +66,22 @@
   11705,
   11707,
   11710,
-  11712
+  11712,
+  11714
  ],
  "itens": [
+  {
+   "id": "2078629",
+   "edicao": 11714,
+   "data": "2026-12-09",
+   "tipo": "paralisacao",
+   "alvo": "contrato",
+   "titulo": "Extrato 1ª Ordem de Paralisação CT069-2026",
+   "orgao": "Secretaria de Estado da Educação - SEDU -",
+   "setor": "Contrato",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2078629/11714",
+   "visto_em": "2026-12-09T06:46:35Z"
+  },
   {
    "id": "2075174",
    "edicao": 11705,
