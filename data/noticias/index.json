@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-09",
- "gerado_em": "2026-12-09T06:46:21Z",
+ "gerado_em": "2026-12-09T09:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,7 +18,7 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 21,
-   "aceitos": 10,
+   "aceitos": 11,
    "possiveis": 2
   },
   {
@@ -27,14 +27,14 @@
    "ok": true,
    "lidos": 49,
    "aceitos": 13,
-   "possiveis": 10
+   "possiveis": 11
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 5,
+   "lidos": 10,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 13,
+   "lidos": 15,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -57,15 +57,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 1,
+   "lidos": 2,
+   "aceitos": 0,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 8,
+   "lidos": 6,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 23,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 18,
+   "lidos": 21,
    "aceitos": 9,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -139,13 +139,13 @@
    "ok": true,
    "lidos": 59,
    "aceitos": 0,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,8 +153,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 50,
-   "aceitos": 1,
+   "lidos": 36,
+   "aceitos": 0,
    "possiveis": 3
   },
   {
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 18,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Folha Vitória",
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,23 +278,62 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 363,
+  "sem_contexto": 360,
   "possivel": 21,
   "generico_sem_ancora": 2,
   "oficial_sem_tema": 10,
-  "veiculo_excluido": 44,
+  "veiculo_excluido": 38,
   "oficial_divulgacao": 1,
-  "excluir": 35,
-  "veiculo_outra_praca": 12,
-  "exterior_sem_ancora": 1,
+  "excluir": 34,
+  "veiculo_outra_praca": 11,
   "sem_contexto_com_tema": 12,
+  "exterior_sem_ancora": 1,
   "caixa_alta": 4,
-  "outro_estado": 25,
-  "sigla_sem_ancora": 8
+  "outro_estado": 21,
+  "sigla_sem_ancora": 9
  },
  "itens": [
+  {
+   "id": "6e4877446428",
+   "titulo": "Greve do Transcol: rodoviários cumprem liminar e retomam circulação parcial dos ônibus",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/greve-do-transcol-rodoviarios-cumprem-liminar-e-retomam-circulacao-parcial-dos-onibus/",
+   "data": "2026-12-09T08:44:08Z",
+   "coletado_em": "2026-12-09T09:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "ddd94fe78869",
+   "titulo": "Greve no Transcol: rodoviários decidem cumprir liminar para parte da frota rodar",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-transcol-rodoviarios-cumprem-liminar-parte-frota-circular-1226",
+   "data": "2026-12-09T08:38:32Z",
+   "coletado_em": "2026-12-09T09:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "0891d4fc7ff7",
+   "titulo": "Sefaz acrescenta R$ 1,8 milhão a obra parada por 12 anos em Cuiabá",
+   "veiculo": "JBNEWS",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHFMRUk1VmR3TnhzaDgyZUlkR0lZNjVwN3lmUnF6MWNwS2RrOFZ6Y21ESjRVNzNRakNpZGhTRVFITVQ0czFmZ19pWXAta1JYc2lvZnNkNkMydUM1RFpqRlFYUWNwalVCbFBtZ3otak4zaEhNQ0hGMVVfdTlpQjV6NEhPV2IzRXAwcXZkRnpKbkNUQQ?oc=5",
+   "data": "2026-12-09T07:56:13Z",
+   "coletado_em": "2026-12-09T09:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "contratos"
+   ]
+  },
   {
    "id": "72cc78b2893f",
    "titulo": "Vai ter ônibus nesta quarta? Saiba o que esperar no terceiro dia da greve do Transcol",
@@ -1387,6 +1426,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "316747933fe6",
+   "titulo": "Conselho Estadual de Cultura reconhece Ticumbi de São Benedito como patrimônio imaterial do ES",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0RtX1AyNVJZNmdiLURkYWF3dU9hdEFTOUY2Z0FzeHluZ1RLbWhiTHljMmwyUktHa1JFcUM1aTFxUFQzRFR6YzNMUnZPcHNiN1IxbkxMYlBtbnJCOVU0aEg2LUJObTlsY0NZRTlCb29UM1BLVzhBREVfVllSTlotY0dwNFE2ZFg0MjNsV0VmWFItM00zMnpIeGNwR0s4SGhKLUVMU29HU3d4RXJf?oc=5",
+   "data": "2026-12-08T05:01:55Z",
+   "coletado_em": "2026-12-09T09:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "15b9d2f90f16",
