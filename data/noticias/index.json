@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-09",
- "gerado_em": "2026-12-09T10:17:12Z",
+ "gerado_em": "2026-12-09T11:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 8,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 8,
-   "possiveis": 4
+   "aceitos": 7,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 18,
+   "lidos": 17,
    "aceitos": 8,
    "possiveis": 2
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 1,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 60,
    "aceitos": 0,
    "possiveis": 7
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 19,
+   "lidos": 18,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 38,
+   "lidos": 37,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 2,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 19,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -278,23 +278,63 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "possivel": 21,
-  "sem_contexto": 362,
+  "sem_contexto": 361,
+  "possivel": 22,
   "generico_sem_ancora": 2,
   "oficial_sem_tema": 10,
   "oficial_divulgacao": 1,
   "excluir": 33,
-  "veiculo_excluido": 38,
-  "veiculo_outra_praca": 12,
-  "sem_contexto_com_tema": 11,
+  "veiculo_excluido": 37,
+  "veiculo_outra_praca": 13,
+  "sem_contexto_com_tema": 12,
   "exterior_sem_ancora": 1,
   "caixa_alta": 4,
-  "outro_estado": 23,
+  "outro_estado": 21,
   "sigla_sem_ancora": 9
  },
  "itens": [
+  {
+   "id": "a2f7b10b10e1",
+   "titulo": "O ajuste fiscal que o Brasil realmente precisa para voltar a crescer",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/dinheiro/felipe-storch/o-ajuste-fiscal-que-o-brasil-realmente-precisa-para-voltar-a-crescer-1226",
+   "data": "2026-12-09T11:16:01Z",
+   "coletado_em": "2026-12-09T11:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "2e69b0ea93a1",
+   "titulo": "Estudantes criam 8 negócios na faculdade e já conquistam lucros e contratos no ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/empreendedorismo/estudantes-criam-8-negocios-na-faculdade-e-ja-conquistam-lucros-e-contratos-no-es/",
+   "data": "2026-12-09T11:01:00Z",
+   "coletado_em": "2026-12-09T11:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "babf8bb1bc14",
+   "titulo": "Ônibus do Transcol voltam a circular, mas greve continua",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/espirito-santo/2026/12/onibus-do-transcol-greve/",
+   "data": "2026-12-09T10:50:46Z",
+   "coletado_em": "2026-12-09T11:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "a720ff0e1416",
    "titulo": "Com parte da frota circulando, terminais do Transcol voltam a receber passageiros",
@@ -2600,6 +2640,18 @@
    "coletado_em": "2026-12-07T12:17:25Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "90d1bdcd0c22",
+   "titulo": "“Nós tivemos uma irresponsabilidade do sindicato dos motoristas”, afirma secretário",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNHdwMGkwTXo0RUVkd25jdFhuSkk4NGhzYk1lVlFXSzFXREJwMWhwdjM3ZFZ5VkU3Tl9HSnRNc2l6V2h6azB5SXBlQy1wenB0SGZqdlFuRW0wdngyek1ORXNvcUJQQlBuTDFYT0hfbktmUDR5U19mSDRjMzZlZ3g1Q1RHTEdBV3ZPOTEwRDBsZ2tsV1hQRHFOXzhzMnVJLTRVOFhVRlZrXzZYSmxiTFBHa09QMVVLVlZZb0hrWA?oc=5",
+   "data": "2026-12-07T11:25:43Z",
+   "coletado_em": "2026-12-09T11:17:15Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": []
   },
