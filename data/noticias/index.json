@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-09",
- "gerado_em": "2026-12-09T22:17:15Z",
+ "gerado_em": "2026-12-09T23:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,24 +17,24 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 24,
+   "lidos": 23,
    "aceitos": 14,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 50,
-   "aceitos": 27,
-   "possiveis": 8
+   "lidos": 47,
+   "aceitos": 25,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 7,
+   "lidos": 12,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -49,15 +49,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 22,
-   "aceitos": 10,
-   "possiveis": 2
+   "lidos": 21,
+   "aceitos": 9,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 8,
    "possiveis": 1
   },
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 17,
+   "lidos": 21,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 39,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 4,
    "possiveis": 2
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 17,
+   "lidos": 16,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -210,24 +210,24 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 9,
-   "possiveis": 6
+   "aceitos": 8,
+   "possiveis": 7
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
-   "possiveis": 1
+   "aceitos": 1,
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
-   "possiveis": 0
+   "aceitos": 4,
+   "possiveis": 1
   },
   {
    "fonte": "ES Hoje",
@@ -278,23 +278,75 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 9,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 370,
-  "generico_sem_ancora": 5,
-  "possivel": 28,
+  "sem_contexto": 378,
+  "possivel": 30,
   "oficial_sem_tema": 6,
   "excluir": 23,
   "oficial_divulgacao": 1,
-  "sem_contexto_com_tema": 17,
+  "sem_contexto_com_tema": 16,
+  "generico_sem_ancora": 3,
   "exterior_sem_ancora": 1,
   "caixa_alta": 4,
-  "veiculo_excluido": 46,
-  "outro_estado": 22,
+  "veiculo_excluido": 47,
+  "outro_estado": 20,
   "sigla_sem_ancora": 7,
-  "veiculo_outra_praca": 17
+  "veiculo_outra_praca": 16
  },
  "itens": [
+  {
+   "id": "8eab69303d32",
+   "titulo": "Senado aprova alíquota de 10,5% para a CBS da reforma tributária em 2027",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/economia/senado-aprova-aliquota-de-10-5-para-a-cbs-da-reforma-tributaria-em-1226",
+   "data": "2026-12-09T23:13:30Z",
+   "coletado_em": "2026-12-09T23:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "7b942d27d051",
+   "titulo": "Prêmio Fapes de jornalismo científico reconhece Rede Tribuna",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80NGcwNkV4VEN2dWlySXcwNE5PSTZQYVdTUWVQUVdzamFEQVFZNlBYWFRWcTYwOUJFQnpIcGJCbmlNd2x2SFlUWm1PenJ1ejJoNTAwNE5hQ0VqX2FDWVJMYUtHRV8wZlFKZDB3T3JSM0F2OXVwU1djRHpCTTFYLUk?oc=5",
+   "data": "2026-12-09T23:09:41Z",
+   "coletado_em": "2026-12-09T23:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "4a0502efd0ec",
+   "titulo": "Greve do Transcol: pontos de ônibus e terminais ficam lotados na volta para casa",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/greve-do-transcol-pontos-de-onibus-e-terminais-ficam-lotados-na-volta-para-casa/",
+   "data": "2026-12-09T22:50:44Z",
+   "coletado_em": "2026-12-09T23:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "b8e80f58fde9",
+   "titulo": "Relator do ajuste fiscal propõe liberar cigarro eletrônico e sachês de nicotina",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/relator-do-ajuste-fiscal-propoe-liberar-cigarro-eletronico-e-saches-de-nicotina-para-arrecadar-imposto-1226",
+   "data": "2026-12-09T22:44:31Z",
+   "coletado_em": "2026-12-09T23:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "47dd617a8b75",
    "titulo": "Rodoviários ameaçam parar 100% do Transcol; entenda",
@@ -1274,6 +1326,20 @@
    "temas": []
   },
   {
+   "id": "25d574620cdc",
+   "titulo": "Boulos defende orçamento participativo federal a partir de 2027",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYlVkRkU1WnNFN2VUODhwNDdlMHB2bnM3V1pHTlVTaDZ0QTRBRnREaHpvTzh3MWFMRkRXNHBTVFd6cy1mejBWcVB5cVprUWQ0MHo3WktieWxWQkVOel9wQmF3cmwtcjBlZXp3NDU3N1ZaR1BCNHlvMDRNd0l2Tk8wdWJjWFFGQWM5MVhpc0dQS3k1Z0RX?oc=5",
+   "data": "2026-12-09T10:17:30Z",
+   "coletado_em": "2026-12-09T23:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
    "id": "a720ff0e1416",
    "titulo": "Com parte da frota circulando, terminais do Transcol voltam a receber passageiros",
    "veiculo": "A Gazeta",
@@ -1397,6 +1463,18 @@
    "coletado_em": "2026-12-09T00:17:15Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "94a28541eeb4",
+   "titulo": "Deputado do PL propõe que Lula faça um teste de DNA para provar que não é um sósia",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/deputado-do-pl-propoe-que-lula-faca-um-teste-de-dna-para-provar-que-nao-e-um-sosia/",
+   "data": "2026-12-08T23:24:00Z",
+   "coletado_em": "2026-12-09T23:17:15Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": []
   },
