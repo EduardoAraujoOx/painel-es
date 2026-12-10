@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-10",
- "gerado_em": "2026-12-10T15:17:13Z",
+ "gerado_em": "2026-12-10T16:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,23 +17,23 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 29,
-   "aceitos": 22,
+   "lidos": 31,
+   "aceitos": 23,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 49,
+   "lidos": 48,
    "aceitos": 30,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 6,
    "possiveis": 0
   },
@@ -41,16 +41,16 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 8,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
    "lidos": 25,
-   "aceitos": 11,
+   "aceitos": 12,
    "possiveis": 3
   },
   {
@@ -66,8 +66,8 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 9,
-   "aceitos": 8,
-   "possiveis": 1
+   "aceitos": 7,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 9,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -89,16 +89,16 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 32,
    "aceitos": 3,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 8,
+   "aceitos": 9,
    "possiveis": 2
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 17,
+   "lidos": 16,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 17,
+   "lidos": 19,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 27,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 42,
+   "lidos": 43,
    "aceitos": 1,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -169,9 +169,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 5,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -278,21 +278,61 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "possivel": 40,
-  "sem_contexto": 355,
+  "possivel": 42,
+  "sem_contexto": 364,
   "oficial_sem_tema": 5,
-  "excluir": 30,
-  "sem_contexto_com_tema": 17,
+  "excluir": 29,
+  "sem_contexto_com_tema": 14,
   "generico_sem_ancora": 2,
-  "caixa_alta": 4,
-  "outro_estado": 18,
+  "caixa_alta": 3,
+  "outro_estado": 20,
   "veiculo_excluido": 46,
-  "veiculo_outra_praca": 19,
-  "sigla_sem_ancora": 8
+  "veiculo_outra_praca": 18,
+  "sigla_sem_ancora": 7
  },
  "itens": [
+  {
+   "id": "8d9604483d4b",
+   "titulo": "Maurinho Rossoni será secretário de Agricultura do ES",
+   "veiculo": "ES Brasil",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDRFRIT2lpdEJIbzcyOWJYdzREaFFwNm1FamdrM1BVSXR0M2NjR0ZXeDBvX2FRY1dNQzZ0UDhLMmEwNDkxVGFiVmM1dWNlWWZtenlfVEpyMDQtSk5Ral9sT1NXeVpidW1JZmdvZk82MA?oc=5",
+   "data": "2026-12-10T15:51:03Z",
+   "coletado_em": "2026-12-10T16:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "117ee2d5a9de",
+   "titulo": "Fabrício troca planejamento de Raquel por secretaria da Fazenda do Espírito Santo",
+   "veiculo": "Blog Dellas",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVM4UUUxdXZ6S1dSbjk4NnZOVGM4bUR2RlhVY0hWeHNWN252cTV0SVNaLTZ6WHlKUmJ1dHVsc3NTT1JEV0ZWOG5PelFlVGY4ZEY1RHQ1MlI5a1p3c0FHZFVPQTJwUi1DbmVsdW1ydHNscDk3YTNIcEJMOXVYNDN6bDUybml1SURkVlJyTXN1NFJnSFlLMXNFTk5sbXFhVHkyd1E5ZlY3c2RxTzNL?oc=5",
+   "data": "2026-12-10T15:46:03Z",
+   "coletado_em": "2026-12-10T16:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "ebe5da5ba898",
+   "titulo": "Prefeitura de Cachoeiro esclarece sobre abono natalino dos servidores municipais",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOXhSckxuQ0V4cTdwMGl3ZUltN1ppLVNNZXNqY1JET0NpZEZxc1QtelNhTmNMZzNUVG14WnlwZHNLQWNkLUcxUF9GRU9oTnk3bVZkMlBmc01EZG02MnYtUUFRS0ZZcVRPT2t4VXRCS3ZEd2ZQQnhmNUpaQTdMU25uSlVJelU5MW1iS21jTHE2aTdNOGo2cHQ5cWNfSEIzb1JXRDNDajJR?oc=5",
+   "data": "2026-12-10T15:22:12Z",
+   "coletado_em": "2026-12-10T16:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "82782126dff9",
    "titulo": "Greve dos rodoviários atrasa saída dos ônibus e Transcol só atinge 70% da frota às 6h50",
