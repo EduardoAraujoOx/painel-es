@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-10",
- "gerado_em": "2026-12-10T22:17:17Z",
+ "gerado_em": "2026-12-10T23:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 27,
-   "aceitos": 22,
+   "lidos": 26,
+   "aceitos": 21,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 51,
+   "lidos": 50,
    "aceitos": 33,
    "possiveis": 8
   },
@@ -33,7 +33,7 @@
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 7,
    "possiveis": 0
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 33,
+   "lidos": 32,
    "aceitos": 17,
    "possiveis": 4
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 21,
-   "aceitos": 7,
+   "lidos": 20,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 18,
+   "lidos": 20,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 59,
    "aceitos": 0,
    "possiveis": 10
   },
@@ -177,9 +177,9 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 8,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 21,
+   "lidos": 19,
    "aceitos": 10,
    "possiveis": 2
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 8
+   "possiveis": 9
   },
   {
    "fonte": "Folha Vitória",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -251,7 +251,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 7,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "A Gazeta",
@@ -280,20 +280,49 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 369,
-  "possivel": 48,
+  "sem_contexto": 366,
+  "possivel": 50,
   "oficial_sem_tema": 3,
-  "excluir": 31,
+  "excluir": 30,
   "sem_contexto_com_tema": 13,
-  "outro_estado": 21,
-  "veiculo_excluido": 43,
+  "outro_estado": 22,
+  "veiculo_excluido": 41,
   "generico_sem_ancora": 2,
   "caixa_alta": 1,
+  "exterior_sem_ancora": 2,
   "veiculo_outra_praca": 18,
-  "sigla_sem_ancora": 13,
-  "exterior_sem_ancora": 1
+  "sigla_sem_ancora": 13
  },
  "itens": [
+  {
+   "id": "7b61174a3a6c",
+   "titulo": "Com contas em estado de alerta, Cachoeiro não vai pagar abono a servidores",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/com-contas-em-estado-de-alerta-cachoeiro-nao-vai-pagar-abono-a-servidores-1226",
+   "data": "2026-12-10T22:55:01Z",
+   "coletado_em": "2026-12-10T23:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "08aa7f4cd6ad",
+   "titulo": "Pazolini anuncia economista para comandar a Secretaria da Fazenda do Espírito Santo",
+   "veiculo": "ES Fala",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2JRN0t3a3N4LTJUUnV6OURhYVk0ckFhN29KSGVaU20tMU9EeTBySkoteHhPUDFGa2kxLVI2Rzd6Rm9kUG5md0dxVEFJTDFmbHlmeDM0WW9DVW9hOW1jWThPYmk0d0FLSkNSMXpZcXFvS21yTDE0Njdxbi1EbU0tOTVTNlJZSlNEWlc1ejJlRF82ZV9hNngyaXBwQjZPUU9MQkFZRy1WYWVnUQ?oc=5",
+   "data": "2026-12-10T22:47:56Z",
+   "coletado_em": "2026-12-10T23:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "financas"
+   ]
+  },
   {
    "id": "dc0db92a99f5",
    "titulo": "Servidores de TJES, MPES, TCES, Ales e Defensoria terão abono de R$ 1 mil",
