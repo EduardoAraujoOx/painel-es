@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-10",
- "gerado_em": "2026-12-10T14:17:14Z",
+ "gerado_em": "2026-12-10T15:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 30,
+   "lidos": 29,
    "aceitos": 22,
    "possiveis": 3
   },
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 49,
-   "aceitos": 31,
+   "aceitos": 30,
    "possiveis": 7
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 23,
+   "lidos": 25,
    "aceitos": 11,
    "possiveis": 3
   },
@@ -57,7 +57,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 4,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -74,14 +74,14 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 9,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 7,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 27,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 8,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -114,7 +114,7 @@
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
    "lidos": 17,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 60,
    "aceitos": 0,
    "possiveis": 7
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 45,
+   "lidos": 42,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -169,16 +169,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 4,
+   "lidos": 7,
+   "aceitos": 5,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 4,
-   "aceitos": 4,
+   "lidos": 5,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 18,
+   "lidos": 17,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 0,
+   "aceitos": 2,
    "possiveis": 3
   },
   {
@@ -251,7 +251,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 6,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "A Gazeta",
@@ -278,21 +278,76 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "possivel": 40,
-  "sem_contexto": 359,
+  "sem_contexto": 355,
   "oficial_sem_tema": 5,
-  "excluir": 26,
-  "sem_contexto_com_tema": 16,
+  "excluir": 30,
+  "sem_contexto_com_tema": 17,
   "generico_sem_ancora": 2,
   "caixa_alta": 4,
-  "outro_estado": 23,
-  "veiculo_excluido": 47,
-  "veiculo_outra_praca": 17,
-  "sigla_sem_ancora": 7
+  "outro_estado": 18,
+  "veiculo_excluido": 46,
+  "veiculo_outra_praca": 19,
+  "sigla_sem_ancora": 8
  },
  "itens": [
+  {
+   "id": "82782126dff9",
+   "titulo": "Greve dos rodoviários atrasa saída dos ônibus e Transcol só atinge 70% da frota às 6h50",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/espirito-santo/2026/12/greve-rodoviarios-atrasa-es/",
+   "data": "2026-12-10T15:12:27Z",
+   "coletado_em": "2026-12-10T15:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "77ccea4b2355",
+   "titulo": "Seis deputados capixabas apoiaram projeto de ajuste com tributos sobre big techs, LCIs e LCAs",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/ajuste-fiscal-deputados-es/",
+   "data": "2026-12-10T14:58:57Z",
+   "coletado_em": "2026-12-10T15:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "025bae60b36c",
+   "titulo": "Pivetta mantém demissão de dois ex-servidores do Detran e suspensão por assédio na Politec",
+   "veiculo": "AtualMT",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSXJ4S1owTGVna3lYQ3RiY1JUN1NGVV9mc1huZWx2YlppQkVKUFpDV0JRYVI4TXFMcmljNEY5ZnNyeV93cUJUOGVtajE3Vm5oR0hUV0VwaDQ1RW1PSTN2MDRseWFsTkxCRUpiN3hsUzA2V2djcWdDMVFKMDlfRjZQd3F2N2swalk1SEtJZTZ6M0RWQ0J3Z283YmhFbzRranRPdGhxXzlET2lyMWxWdzNvNmg5OTdXREF2UWcwV2U3VlNJZEU?oc=5",
+   "data": "2026-12-10T14:56:10Z",
+   "coletado_em": "2026-12-10T15:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos",
+    "pessoal"
+   ]
+  },
+  {
+   "id": "c5d3c48f8257",
+   "titulo": "Servidores da Câmara de Vila Velha vão receber auxílio-alimentação extra de R$ 2,5 mil",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/agora/servidores-da-camara-de-vila-velha-vao-receber-auxilio-alimentacao-extra-de-r-2-5-mil-1226",
+   "data": "2026-12-10T14:42:19Z",
+   "coletado_em": "2026-12-10T15:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "b2583e6c3425",
    "titulo": "Pivetta mantém demissão de dois ex-servidores do Detran e suspensão por assédio na Politec - HiperNotícias - Você bem informado",
@@ -307,6 +362,18 @@
     "contratos",
     "pessoal"
    ]
+  },
+  {
+   "id": "b1f2661bd2a3",
+   "titulo": "IntegraCAR une regularização ambiental e capacitação tecnológica de estudantes no Espírito Santo",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObkV3RFZrOXFnbUVjSUUyRnQ3T2VqMk1VVzhaWG55dmpjV1BfVzRWSTZDbGhIRkJjZ2JNelhmZEt2Z3BrejYzMVlnRXF1RWg5NlJaVkhqYW1vejRKejVZU0lJc29BNngxWHRlcmNuTFR5cmZGa0MwVzZWWU42dy1abzFmMEwxdUFxbzcyTkpZVC1PX0FLWVBPQnNGbkhnV0QxZWp6SWNJVGJWdXB2RjBFQUFNUWV3RTNKV2c?oc=5",
+   "data": "2026-12-10T13:45:00Z",
+   "coletado_em": "2026-12-10T15:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "1d5bae7f4872",
