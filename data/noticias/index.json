@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-10",
- "gerado_em": "2026-12-10T17:17:23Z",
+ "gerado_em": "2026-12-10T18:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -27,7 +27,7 @@
    "ok": true,
    "lidos": 49,
    "aceitos": 32,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -41,25 +41,25 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 8,
+   "lidos": 9,
+   "aceitos": 7,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 28,
-   "aceitos": 15,
+   "lidos": 31,
+   "aceitos": 16,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -81,16 +81,16 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 1,
+   "lidos": 8,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 36,
-   "aceitos": 4,
+   "lidos": 40,
+   "aceitos": 5,
    "possiveis": 3
   },
   {
@@ -114,8 +114,8 @@
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
    "lidos": 17,
-   "aceitos": 7,
-   "possiveis": 1
+   "aceitos": 8,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -139,13 +139,13 @@
    "ok": true,
    "lidos": 60,
    "aceitos": 0,
-   "possiveis": 9
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 24,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 45,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 19,
+   "lidos": 20,
    "aceitos": 7,
    "possiveis": 2
   },
@@ -201,17 +201,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "A Gazeta",
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
-   "possiveis": 9
+   "aceitos": 6,
+   "possiveis": 8
   },
   {
    "fonte": "Folha Vitória",
@@ -234,8 +234,8 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 4,
-   "possiveis": 2
+   "aceitos": 5,
+   "possiveis": 0
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 2
   },
   {
@@ -274,25 +274,83 @@
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 362,
-  "possivel": 45,
-  "oficial_sem_tema": 5,
-  "excluir": 28,
+  "sem_contexto": 368,
+  "possivel": 38,
+  "oficial_sem_tema": 3,
+  "excluir": 30,
   "sem_contexto_com_tema": 13,
   "generico_sem_ancora": 2,
   "caixa_alta": 2,
-  "outro_estado": 20,
+  "outro_estado": 22,
   "veiculo_excluido": 46,
   "veiculo_outra_praca": 18,
-  "sigla_sem_ancora": 9
+  "sigla_sem_ancora": 9,
+  "exterior_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "7fbe17b4bd54",
+   "titulo": "Pazolini busca em Pernambuco novo secretário da Fazenda",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/vinicius-baptista/pazolini-busca-em-pernambuco-novo-secretario-da-fazenda/",
+   "data": "2026-12-10T17:39:59Z",
+   "coletado_em": "2026-12-10T18:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "86c195737c4c",
+   "titulo": "STF analisa regra que pode aumentar o valor da aposentadoria de pessoas com deficiência",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUWxSczYzZ2F0M21EQkdla1dYUFg5d1dQRm92d3VCZTd3Yzk3OW5XV3dSMmE5cEVTRk9aaml2T19zRVg3SkdqOFRDM3FGZ3NHM2c5M2tmdG5oQmdvQUFfSXlWbU5NOS1reDRjQkc1QmtvVVBtU2FINmlNMm02M0J3S0dqUURzNl9JN1hiMDRzb3NJOGd2RGJCYXJJR29tSXh4MDZ5eS11R2pYT2tMMUhmU1pnang5LU8zZ2xVWnM3RE9iQTIyYWNF?oc=5",
+   "data": "2026-12-10T17:34:00Z",
+   "coletado_em": "2026-12-10T18:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "816d662bc34c",
+   "titulo": "Pazolini escala economista para a Secretaria da Fazenda; veja quem é",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/pazolini-escala-economista-para-a-secretaria-da-fazenda-veja-quem-e-1226",
+   "data": "2026-12-10T17:28:00Z",
+   "coletado_em": "2026-12-10T18:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "financas"
+   ]
+  },
+  {
+   "id": "7c22222c9ddb",
+   "titulo": "Pazolini, a cultura e a espera pelo novo secretário",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/colunistas/giuliano-de-miranda/2026/12/pazolini-cultura-secretario/",
+   "data": "2026-12-10T17:22:04Z",
+   "coletado_em": "2026-12-10T18:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "3e82d2286670",
    "titulo": "Governo prorroga isenção de tributos federais sobre a gasolina até o fim do ano",
@@ -394,6 +452,10 @@
     {
      "veiculo": "Aqui Notícias",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXkyWmpKVjZvajZBNXZ3U0daa1NMTlZJZ2ZoUUk2VWJVTFozR2hMRlZJWVZ5cW5UNmp6WTZRQ252Q3ZQeUZCSl9WbGp5WTZ2aFp2c19uVHpXM3ppNUZ1U054X3pUWUU4UWFON2trdGdPUVZFWjM0dFVlUWFuOFpOTjlnZmlTb3k1RjI5bzE4MXNEYVFaYzRqVHEwS3RJVlhKdWVSa1FGcw?oc=5"
+    },
+    {
+     "veiculo": "Folha do ES",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0wxdjl3bkgwcUJzWVBrOUFlaDRVeUhxV0dlVDNzSFJPbFB5a2tQZ1ZsZ1pkS1A0RXhzbVZtYzFiU3BENWFwM1E0RWl6NWdOcWRrbXk5OG9tQTJTaFlHUEk5d0YzWjdxdGFNY3JNSWF2X1lybnZRQ1dKWU5rcHIxQWVKLU1EbXd3Ym5zd1o3TlRtN2xiVUdVLQ?oc=5"
     }
    ],
    "possivel": false,
@@ -437,6 +499,20 @@
    "url": "https://www.agazeta.com.br/mundo/por-que-netflix-youtube-e-redes-sociais-vao-pagar-mais-impostos-no-brasil-e-o-que-muda-para-voce-1226",
    "data": "2026-12-10T16:31:13Z",
    "coletado_em": "2026-12-10T17:17:23Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "57a565d33886",
+   "titulo": "Senado aprova PEC do ajuste fiscal do governo Lula que corta 10% de emendas",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/senado-aprova-pec-do-ajuste-fiscal-do-governo-lula-que-corta-10-de-emendas/",
+   "data": "2026-12-10T16:26:00Z",
+   "coletado_em": "2026-12-10T18:17:16Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
