@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-10",
- "gerado_em": "2026-12-10T10:17:15Z",
+ "gerado_em": "2026-12-10T11:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 22,
-   "aceitos": 16,
-   "possiveis": 1
+   "lidos": 29,
+   "aceitos": 21,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 49,
-   "aceitos": 29,
+   "lidos": 50,
+   "aceitos": 31,
    "possiveis": 6
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 22,
+   "lidos": 23,
    "aceitos": 11,
    "possiveis": 3
   },
@@ -73,15 +73,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 5,
-   "possiveis": 1
+   "lidos": 9,
+   "aceitos": 6,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 19,
-   "aceitos": 6,
+   "lidos": 20,
+   "aceitos": 7,
    "possiveis": 2
   },
   {
@@ -129,23 +129,23 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 21,
+   "lidos": 16,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 60,
    "aceitos": 0,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 32,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 40,
+   "lidos": 38,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 3,
+   "lidos": 4,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 6,
+   "lidos": 16,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 9,
-   "possiveis": 7
+   "aceitos": 8,
+   "possiveis": 8
   },
   {
    "fonte": "Folha Vitória",
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 2,
-   "possiveis": 0
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,23 +278,102 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 5,
  "descartes_na_coleta": {
-  "sem_contexto": 356,
-  "possivel": 32,
-  "oficial_sem_tema": 5,
+  "possivel": 35,
+  "sem_contexto": 353,
+  "oficial_sem_tema": 4,
   "excluir": 25,
-  "oficial_divulgacao": 1,
-  "sem_contexto_com_tema": 14,
+  "sem_contexto_com_tema": 16,
   "generico_sem_ancora": 2,
   "exterior_sem_ancora": 1,
   "caixa_alta": 4,
-  "outro_estado": 26,
-  "veiculo_excluido": 48,
-  "veiculo_outra_praca": 15,
-  "sigla_sem_ancora": 4
+  "outro_estado": 25,
+  "veiculo_excluido": 46,
+  "veiculo_outra_praca": 16,
+  "sigla_sem_ancora": 5
  },
  "itens": [
+  {
+   "id": "9d72346696af",
+   "titulo": "Álvaro Bezerra revoga corte de contrato da Gartner na Sefaz",
+   "veiculo": "Blog do Dina",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JcnF2OUVoaFJXSzdGMWRjZmFjaElYUUo0ZHhHS016QzVEZzg5Rm5HUmlHSVpOa3RPV2VFWGt4UWF6R3hyTWZ5U3pINmZpbzF3bmpraC1icWhGMkRfOUd1aGpJT1VKTU1HdFQ0MDZJU2NmVURhcnFhSlJIMA?oc=5",
+   "data": "2026-12-10T11:15:00Z",
+   "coletado_em": "2026-12-10T11:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao",
+    "financas",
+    "contratos"
+   ]
+  },
+  {
+   "id": "094cee7afdba",
+   "titulo": "Servidores do TJES terão abono de R$ 1 mil em dezembro",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/servidores-do-tjes-terao-abono/",
+   "data": "2026-12-10T11:11:03Z",
+   "coletado_em": "2026-12-10T11:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "d67dacf22221",
+   "titulo": "Câmara aprova projeto de ajuste fiscal que tributa bancos e big techs e cobra IR de LCI e LCA",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/economia/camara-aprova-projeto-de-ajuste-fiscal-que-tributa-bancos-e-big-techs-e-cobra-ir-de-lci-e-lca-1226",
+   "data": "2026-12-10T10:59:00Z",
+   "coletado_em": "2026-12-10T11:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "e3ca12393311",
+   "titulo": "Câmara aprova projeto de pacote fiscal do governo",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/pacote-fiscal-governo/",
+   "data": "2026-12-10T10:50:42Z",
+   "coletado_em": "2026-12-10T11:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "2ce9d68b0096",
+   "titulo": "Greve do Transcol, na Grande Vitória (ES), mantém risco de paralisação total; dissídio será julgado nesta sexta-feira (11)",
+   "veiculo": "Diário do Transporte",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbWhzYzRFa1NEOGdPWGNCa0N6UE9STy1NcnRhcmYzMmdKRldGOEZtdlpzeThLanR5anp5M2dHdTA1eGN5cjQ1VDdGWGtzSzN2QXJ0RmJPWkZkTVI1WVRvZDd6MW9MMUdzVjlaTU9WZjZKNldZejA3eWozWDI2ME1ZUWRsTzVoVkxaUlctOHJHR0ZDWjFRSTZVclR6c3RveUdmM1psYThTc3JoMGlqWlA3U1JFUkl3bXRRTXVCNHpKdkpNcExpUTlabDhjTVpCUS10Qm9MWUpWQWJaUjZWRlp4OWVHcjlxOS1Gc1lVU2p3MVZoNFHSAfgBQVVfeXFMT1luSEtYMG13VmdBa0lxNjdMaTEyS3hhSVNiMTl2UkttQXBuNHpWUFVWN1RIX01jQ2JONGFCbk14aGdKUGN4R05mWUVHQVRmczQ2OWRDRXlscTB1Y21TMVI3dWc4MWdNejZXTUxSUDI2WHN0clF2a1d4Vm9lNFhnTTN1d1R1TlQtRlFRVWlCZTJNa0VWYzRDNkJBTXlkeFM5LWZYcFFKdUJXOWt0NzJPQ2dJbUpUeFpmZ19ua2VIdWpMRDZRSmZrd0tCTkFfTXdMaVI5ZEtyeDJ1VjZPZkl2T0NHeWNPcWlyR1I0WUZuX2xqQXItYXloUGI?oc=5",
+   "data": "2026-12-10T10:37:50Z",
+   "coletado_em": "2026-12-10T11:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "81c0b5c7755b",
+   "titulo": "Mauro Rossoni Junior é anunciado como futuro secretário de Agricultura do ES em 2027",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSFhNX1VhVXJtbUtHd191QkhaVEVVM1JQcjl1Y3Npa0JkOEh5VG9vcW1uNkJ1STlCLUZqVEdIMnZ3dEdTLUNIT1VQTjJBdVlyS0Vyd19udTlQZGlWeXNndG81Z3Z6ZnhLWVdYWEZheUVXUXM5NkMyWWRIR2JtUnpOWnk4THFKdDhSb0VxcURfcGRmWVhSdjhlUGRKdTluVzdjdGNfeEQxYXVtTHJtTzQ3cEpkVzlNc2JVX2FQQ3AtbXM?oc=5",
+   "data": "2026-12-10T10:29:30Z",
+   "coletado_em": "2026-12-10T11:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "180df84abaad",
    "titulo": "Greve do Transcol entra no 4º dia: passageiros enfrentam filas e ônibus lotados",
@@ -318,6 +397,21 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "c2582c99acd4",
+   "titulo": "Pazolini define seis nomes para a equipe do futuro governo do ES",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN3dmbENSRHJkNy1qajhJTGJSQXRpOE5COUNtYWVhaE1mMUozVzI4cXJiSnlFdThtZjF5R0xOOEp3ejZfSWZYcUtCaGt4UXlKbjVIS3J6QWFZSVpCbk1VYW0ydTVSZ2xQM2RpOERSbmRFbHFVdUIzRTlEYTRFaVBzR19MUXA4LXBTNnBDc1JUa1ZJNDczVkE?oc=5",
+   "data": "2026-12-10T09:28:12Z",
+   "coletado_em": "2026-12-10T11:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
   },
   {
    "id": "c85dd5446243",
@@ -393,6 +487,32 @@
    "temas": []
   },
   {
+   "id": "f2294a5618f9",
+   "titulo": "Lei Complementar 1.162 muda Conselho Superior da Polícia Civil do ES e exige ressarcimento de formação",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSmY4T3hQWlF1allOOGNQbVpHV1Z1aG9tczA3LU40VkNXejdkdkdtNFRLQnRTaVZDNkZwVjhoRTU5SFFlVEMxUmFjWHAxRmpiOHgwZ1NWcS02NXl5T2RiV3VhRGYxN1dxLXlWd29QZElSSFVWb08tQkhwcmVnYUtKNkZaLTROazZvWHJxbHpSTzRkMzFrSGg0dGV5YTA2dng3Q2JEenNJalFJSFJIdzdaMw?oc=5",
+   "data": "2026-12-10T05:00:48Z",
+   "coletado_em": "2026-12-10T11:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "a7a3318f4c4c",
+   "titulo": "Lei do Espírito Santo concede abono de R$ 1.000 a servidores do Judiciário em dezembro de 2026",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWE13a2dJMnhtMF9hY05BZDJOTjN1R2VmN0dkVVRhMEJSSVZ3Y2lsVUdLRlFfbEtQTmpBRzJjNllWZkNScmItQWVHN2ZBMFhyT1NMMHZKZmJ2NDRIUDBBeThCTGNMeVRrV0cxUEstdnpMVUVqWFJZbDNmOWlLemlvWDBhR1d4NkpUVlR1dmtxbzM0eHc4MXhvbWhBMlRVekhfUzZIalpoSQ?oc=5",
+   "data": "2026-12-10T05:00:45Z",
+   "coletado_em": "2026-12-10T11:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
    "id": "39b12acae1c3",
    "titulo": "Lei sancionada no ES institui a Política do Estado Presente em Defesa da Vida, com quatro eixos",
    "veiculo": "atlaspublico.com.br",
@@ -403,6 +523,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "f3ed99adf34b",
+   "titulo": "Lei do Espírito Santo concede abono de R$ 1.000 a servidores, aposentados e pensionistas do Executivo",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaUdHYi1xd3ROVUpyR3ExZ0s3eXlaZV9qVWtGSUJiUHAwTkQ1WDdtaGRwbU1WLUlJTENoMWphdWtENURZV3FtcVRNaUk2TzNDZzdxdFBTc0NMLXNkWktkMlo5dVl5OUtENWVSakxEalFrS2NqOVNrdDJDa1VubFlsMUFhUkJBd09RTE8zWEhwU0xZazl1Y1R4Qi1JMVl3bkMzSW16dm0zRQ?oc=5",
+   "data": "2026-12-10T04:31:13Z",
+   "coletado_em": "2026-12-10T11:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
   },
   {
    "id": "1bfaf1ffcb54",
