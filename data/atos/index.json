@@ -1,17 +1,20 @@
 {
- "ref": "2026-12-09",
- "gerado_em": "2026-12-09T09:17:28Z",
+ "ref": "2026-12-10",
+ "gerado_em": "2026-12-10T09:17:32Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-10-31",
  "baseline": false,
  "contagem": {
   "paralisacao": 7,
   "suspensao": 4,
-  "rescisao": 30,
+  "rescisao": 32,
   "cancelamento": 6,
   "anulacao": 1
  },
- "novos": [],
+ "novos": [
+  "2078982",
+  "2079907"
+ ],
  "edicoes_lidas": [
   11522,
   11528,
@@ -65,9 +68,34 @@
   11707,
   11710,
   11712,
-  11714
+  11714,
+  11719
  ],
  "itens": [
+  {
+   "id": "2079907",
+   "edicao": 11719,
+   "data": "2026-12-10",
+   "tipo": "rescisao",
+   "alvo": "contrato",
+   "titulo": "2022-XX9D5 - DISTRATO - Contrato 010 2023 - EXTRATO PUBLICAÇÃO",
+   "orgao": "Secretaria de Estado da Agricultura, Abastecimento, Aquicultura e Pesca - SEAG -",
+   "setor": "Contrato",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2079907/11719",
+   "visto_em": "2026-12-10T09:17:32Z"
+  },
+  {
+   "id": "2078982",
+   "edicao": 11719,
+   "data": "2026-12-10",
+   "tipo": "rescisao",
+   "alvo": "contrato",
+   "titulo": "RESCISÃO DO CONTRATO DE CONCESSÃO DE USO Nº 02-2024 - PMVV x SEGER - PARQUE DA PRAINHA - 2023-X1JXX.rtf",
+   "orgao": "Secretaria de Estado de Gestão e Recursos Humanos - SEGER -",
+   "setor": "Contrato",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2078982/11719",
+   "visto_em": "2026-12-10T09:17:32Z"
+  },
   {
    "id": "2078629",
    "edicao": 11714,
