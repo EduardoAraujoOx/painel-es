@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-10",
- "gerado_em": "2026-12-10T20:17:16Z",
+ "gerado_em": "2026-12-10T21:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 27,
-   "aceitos": 22,
-   "possiveis": 3
+   "lidos": 28,
+   "aceitos": 23,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 49,
+   "lidos": 50,
    "aceitos": 34,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 34,
+   "lidos": 32,
    "aceitos": 17,
    "possiveis": 5
   },
@@ -57,7 +57,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 9,
-   "possiveis": 5
+   "aceitos": 7,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 19,
+   "lidos": 20,
    "aceitos": 8,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 21,
+   "lidos": 23,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 60,
    "aceitos": 0,
    "possiveis": 10
   },
@@ -145,15 +145,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 24,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 38,
+   "lidos": 35,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -185,24 +185,24 @@
    "fonte": "Google Notícias",
    "consulta": "\"próximo governador\" OR \"futuro governador\" Espírito Santo (contas OR caixa OR receita OR orçamento OR dívida OR \"bombas fiscais\")",
    "ok": true,
-   "lidos": 0,
+   "lidos": 1,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 22,
-   "aceitos": 10,
-   "possiveis": 3
+   "lidos": 19,
+   "aceitos": 9,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 0,
+   "lidos": 3,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -210,15 +210,15 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
-   "possiveis": 10
+   "aceitos": 4,
+   "possiveis": 8
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 1
   },
   {
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -278,22 +278,63 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 357,
-  "possivel": 51,
+  "sem_contexto": 368,
+  "possivel": 48,
   "oficial_sem_tema": 2,
-  "excluir": 32,
-  "sem_contexto_com_tema": 13,
+  "excluir": 30,
+  "sem_contexto_com_tema": 14,
   "generico_sem_ancora": 2,
   "caixa_alta": 1,
-  "outro_estado": 21,
-  "veiculo_excluido": 42,
-  "sigla_sem_ancora": 12,
-  "veiculo_outra_praca": 18,
+  "outro_estado": 19,
+  "veiculo_excluido": 41,
+  "sigla_sem_ancora": 13,
+  "veiculo_outra_praca": 17,
   "exterior_sem_ancora": 1
  },
  "itens": [
+  {
+   "id": "de3861e4de82",
+   "titulo": "Em audiência na ALMT, Sefaz esclarece finalidade de emenda ao orçamento do Tribunal de Contas",
+   "veiculo": "MT Esporte",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWh6YlhYS25wZTVGVzBrNzMyNjFRYlpTY0lNQ2c0UXlQQVl5NzJ4X3ktRVQtVkUxVXVEejBwdHlGYi0wM2VYYVVFMEpQbHhFTUV1VFRaTk14LTlYVFN6TDBVSlA5X0dVNExrQlBZakxDNVV1Y1ZmcjFmRTNKZU1HN25qZkI0bjZCRW55NFpiLWRkTGNxTHRCeHYtNGFxOEtmZnNkanN3aTNVLWNndWRaNnVGcjNBUVhPQmVTUndQNS1jSUtp?oc=5",
+   "data": "2026-12-10T20:53:46Z",
+   "coletado_em": "2026-12-10T21:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "controle"
+   ]
+  },
+  {
+   "id": "69414ee94e72",
+   "titulo": "Nova advogada de ex-secretária acusada de envenenar médico promete reviravolta em júri",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/justica/nova-advogada-de-ex-secretaria-acusada-de-envenenar-medico-promete-reviravolta-em-juri/",
+   "data": "2026-12-10T20:47:29Z",
+   "coletado_em": "2026-12-10T21:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "9ff34881eb3f",
+   "titulo": "Gadi Eisenkot substitui Netanyahu como primeiro-ministro de Israel após novo governo vencer votação no Parlamento",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/gadi-eisenkot-substitui-netanyahu-como-primeiro-ministro-de-israel-apos-novo-governo-vencer-votacao-no-parlamento-1226",
+   "data": "2026-12-10T20:40:46Z",
+   "coletado_em": "2026-12-10T21:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
   {
    "id": "a8b5bd44f2c4",
    "titulo": "Senado aprova PEC do ajuste após desidratação em corte de emendas e recuos do relator",
@@ -353,6 +394,18 @@
    "url": "https://www.folhavitoria.com.br/economia/agronegocio/credito-rural-e-menos-burocracia-estao-no-radar-do-futuro-secretario-de-agricultura-do-es/",
    "data": "2026-12-10T19:41:33Z",
    "coletado_em": "2026-12-10T20:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "d45341c12ea5",
+   "titulo": "Ex-secretário de Raquel é anunciado como titular da Fazenda no Espírito Santo",
+   "veiculo": "Jamildo",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ2tLdVg0UFV1VElmWktnR1dRT3dlYm9FU2FDT0llWXFQeEJ2aU9pUlZBRDZ6eEY2dnYyLW1ZX0VvaC1rd3BRaG4tTTI2NnRER25RRTJET3VaTXotVEMtWmFKQWlFY1VXSGJ6QnZlTEZaV2NRYkp2ai1vV1JrRkJiRnpYZ2NtWjBhTjNTNTZYUmlRYmZTLV90RUxRQzVnM1lHNkxXeEhvMEplN2N3Q1RZb9IBtgFBVV95cUxPZzQ0azI2TU5Jc0tpdm5vTU5WRm13dTU2Rms3V2ZkekRjeWQwcE0tbTNUdTNMT19lb3BHR0RPa3RKVDFnaEJQZWNQbUZDdGpqMjlFZnp2UjRJRVI3dmo0TldHREw1eEpZX2FsOFN2Mk1PWkIwX0JNLVY4RjVoMTNMTVNyYm9PR1A3RGc0MU16Y2JCSXhQR0tDN2habFpEX2pzb2lwVkxzY1MwTFV6OGI1aUdCaU9YZw?oc=5",
+   "data": "2026-12-10T19:40:31Z",
+   "coletado_em": "2026-12-10T21:17:15Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
@@ -1182,6 +1235,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "3c4513a47cb6",
+   "titulo": "SECULT Divulga Resultados Da Curadoria Do Prêmio Zeca Ságica 2026 Em Viseu",
+   "veiculo": "Portal & TV Gurupi",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc08xWjAzTU5OVDI4Z0ZEcVhaWWoyeEE1M1NLOTNTWmZiRVgyT3dUQjdjeklmVzVSdU10S1BHa3F5ZDJVLVhWSElpTFdVZFppbGU4VS1OX1luOEhxblVtellrSlZ5azlfcGNiTWM5eU1UYjFwNVl0ZmpwdFdidEw2SVluQWhVR25nWWNNTFhzYzhwUjBUNmRYYXFlS3BiUlZzM24zQUZR?oc=5",
+   "data": "2026-12-10T08:56:44Z",
+   "coletado_em": "2026-12-10T21:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "e37c4962a63f",
