@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-10",
- "gerado_em": "2026-12-10T19:17:15Z",
+ "gerado_em": "2026-12-10T20:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 30,
-   "aceitos": 24,
+   "lidos": 27,
+   "aceitos": 22,
    "possiveis": 3
   },
   {
@@ -26,15 +26,15 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 49,
-   "aceitos": 33,
-   "possiveis": 7
+   "aceitos": 34,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 8,
+   "lidos": 9,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -51,7 +51,7 @@
    "ok": true,
    "lidos": 34,
    "aceitos": 17,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 41,
+   "lidos": 42,
    "aceitos": 5,
    "possiveis": 4
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 9,
-   "possiveis": 3
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 18,
-   "aceitos": 7,
+   "lidos": 19,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 22,
+   "lidos": 21,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
+   "lidos": 62,
    "aceitos": 0,
-   "possiveis": 8
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 23,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 41,
+   "lidos": 38,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -177,9 +177,9 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 8,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -195,7 +195,7 @@
    "ok": true,
    "lidos": 22,
    "aceitos": 10,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 2
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -278,22 +278,129 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 364,
-  "possivel": 46,
-  "oficial_sem_tema": 3,
+  "sem_contexto": 357,
+  "possivel": 51,
+  "oficial_sem_tema": 2,
   "excluir": 32,
-  "sem_contexto_com_tema": 14,
+  "sem_contexto_com_tema": 13,
   "generico_sem_ancora": 2,
   "caixa_alta": 1,
-  "outro_estado": 20,
-  "veiculo_excluido": 44,
-  "sigla_sem_ancora": 9,
+  "outro_estado": 21,
+  "veiculo_excluido": 42,
+  "sigla_sem_ancora": 12,
   "veiculo_outra_praca": 18,
   "exterior_sem_ancora": 1
  },
  "itens": [
+  {
+   "id": "a8b5bd44f2c4",
+   "titulo": "Senado aprova PEC do ajuste após desidratação em corte de emendas e recuos do relator",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQUFiXy1JOG1TbFplREJSM1pENGpJQVVVdmpuSUZ2aHhaX3g5bEhJSjU4bmJLcEE4TVJtMDZLQzk5dlZIQk1uOHFDdHAybDJDMVFiaVBDN3J0TzBDWEgzRjB1LU05X0hjSGpfTG1yakNNMnk4dGtZSXJBWlU1TVhoRndaWEJZMGxhSVkyNlNac3BpblFYYjItNjd0cmtINHNGRTN2Rkk1cWFCTk9udVgyeXFQY2p4ckZQYkl2THZaQWx0QQ?oc=5",
+   "data": "2026-12-10T20:00:23Z",
+   "coletado_em": "2026-12-10T20:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "0721874eddfb",
+   "titulo": "Economista Fabrício Marques é anunciado para comandar a Fazenda no governo Pazolini",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORXlvOWQwX2NrMkJuSEFXUnBwYURkbGpaRFA0Zm1OU0JQTE5CUklkRkswYTBpX180b2lDbldyQzROZkgzNmVvWnN5RmtFaHNHQ3hpdU1VdHpNUnRTZDZNRDR4ZVRYZVo5YktteDlLQTRfdGR0LW9Kb2N0RDJ5MlpIWlZGNG9RSVM2QnBmQmREVWRHVnAzTVhLdG1hZ3FocnhXd0JRNFhEQUZtV1R1Ync?oc=5",
+   "data": "2026-12-10T19:59:47Z",
+   "coletado_em": "2026-12-10T20:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "2d3c8edfef0f",
+   "titulo": "Dedetização interrompe atendimento de seis secretarias municipais em Cachoeiro",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaVBiUHZEZGpEMGttVWJXWHFpUDZzZnhsOW10ZzB1Z1RBSmo5bklsTnFNUW9UcmVnUUZidkdrSXF4ZmlPTkduTl91UmJQSEI5T2cyQUhJZXUzdU5DQWdrSHBSMDRsa1Jua1hGY2ktSV8zcmwxNk91eXVFMXhoRmpTanNPRlBpdGhXY1V4bTBOVkVxUDdISUZVUGY0YnhJZHg2NnF0N3hGbw?oc=5",
+   "data": "2026-12-10T19:59:38Z",
+   "coletado_em": "2026-12-10T20:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "d5019bd19aa9",
+   "titulo": "Mutirão de renegociação de dívidas em Recife 2026",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWGFSTzNOVjFfdGRjX2lnSVlVQWRJekdtbFc0R0FwM05sZzRyUXZ3NDRNQ0tVVXljcGlBS3lqWGJzNWZZUUNWb1JxdVVTdHp4SzVUVWxNQjUzY1J4ZjlHUTJDWGRza25WZUNBWDM2NjA4MW15TUx6U0RHY3NNN2tSWGxSMWVscFZWRVE?oc=5",
+   "data": "2026-12-10T19:52:14Z",
+   "coletado_em": "2026-12-10T20:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "c713403d1107",
+   "titulo": "Crédito rural e menos burocracia estão no radar do futuro secretário de Agricultura do ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/agronegocio/credito-rural-e-menos-burocracia-estao-no-radar-do-futuro-secretario-de-agricultura-do-es/",
+   "data": "2026-12-10T19:41:33Z",
+   "coletado_em": "2026-12-10T20:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "6e1037e09636",
+   "titulo": "MPES deflagra operação que investiga aliança entre PCC e facção do ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/policia/mpes-deflagra-operacao-que-investiga-alianca-entre-pcc-e-faccao-do-es/",
+   "data": "2026-12-10T19:28:49Z",
+   "coletado_em": "2026-12-10T20:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "7f8cbf7d5fa6",
+   "titulo": "Sefaz atribui polêmica sobre aumento no orçamento do TCE a entendimento diverso",
+   "veiculo": "Muvuca Popular",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTURDSjBQRXFzVHZWVjZMS0VZa2t5bWdOdFA3S0p3aHp0N1FjemJHTjVhaE5rNFdsS0tSY3k3eVpWUGNNTU9KR1ZLSVlQdGxIcnJ2Y016Wmx1X2NRSkFHVVhiQ3lxZHhVRGdqdjR0WFVlR3dORDB5b09Bd0k2Sy1IN3FKSmtoLVRNOTlvZjF3LVNQZXZJd0sybk95QllobVZGcFBqU1QzRk5qQTRKaGtfTlRaOTFNX2NUZmwzdWlVbDlJOE1SMlhRRndTanFCZGJxUWc2ZQ?oc=5",
+   "data": "2026-12-10T19:21:51Z",
+   "coletado_em": "2026-12-10T20:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "controle"
+   ]
+  },
+  {
+   "id": "1e41c3d47ec1",
+   "titulo": "Ex-secretário de Raquel Lyra vai comandar a Sefaz do Espírito Santo",
+   "veiculo": "Blog Cenário",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZjJ4SFhKY0l4dDhOeE0tZ0Q0aXJDMVBPWS00bU5FY3d2azVVNVc0SS1kN1dwTElsRWtVdWxZM1VJbFB0dDBXSHhUazQ3SUJSUmRXbDY2X2R6MzRUYllCcTJXTHk0eVcyNUxGMGU5VUxaX3NUa0RyTC1lZmRVUDU1VWh2YkhDd0I4M3ozZ3hkTnItMk40U2Flbkp1ekk3Z1RNcGUwQkYyTmw?oc=5",
+   "data": "2026-12-10T19:15:00Z",
+   "coletado_em": "2026-12-10T20:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "cfbbd6191707",
    "titulo": "Equipe de transição de Pazolini prepara revisão da máquina pública do ES",
@@ -396,6 +503,21 @@
    ]
   },
   {
+   "id": "cc3bb0c1a9b9",
+   "titulo": "Secretário da Sefaz explica que emendas ao orçamento do TCE representaram ajustes orçamentários",
+   "veiculo": "LEIAGORA",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUVYTzZoaHIzZ0pVMnp4MWRRU1BpQkcweUFuLThsN2ljRDZtb0tGRFZmNnZmQ1hZYTNNbFZhUDhqTXk3WHZrSXEweGFkVVlHWFFXMUNQczhLRjFBLWFBRDBKakZJTjR0dU10M3pzWDBNdkZJMU5KazRQZmdYN1R4dWF5VHhKeTJfbDU2YWRSNmFvLU9wOG9PQ3VFb2R6ZVNtZUlkNUE3QUlkbnI5aTI4N3JycWJwOVowVnRGeg?oc=5",
+   "data": "2026-12-10T18:05:00Z",
+   "coletado_em": "2026-12-10T20:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "controle"
+   ]
+  },
+  {
    "id": "7fbe17b4bd54",
    "titulo": "Pazolini busca em Pernambuco novo secretário da Fazenda",
    "veiculo": "Sim Notícias",
@@ -451,6 +573,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "6f4224520889",
+   "titulo": "Detran suspende transferência de veículos",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ041SFNvUnVYWTlPcVdJcjdNcnNIbzhTVVF4VHBPY1VyZDdBMGhiQXdCREo1d1dCLUNfVFlWM3NwUzAzNmRkMUR5d3pYUTE3U2ZEUDQxdkNnZ0FZWWx3NG1EejFKM290Um5jbm9yT0NIa3oyY1pRVFdmcnRxaHpfazhvaHF5b3hnYjRXSTZpWU9XWGRxZ2Q5UnZMWDFrUG10bk11Uy16R2FONW83anpidThxTDRYMGVkZWVIUGlySEVDZDc5SWUwMFlB0gHYAUFVX3lxTFBSVXRaU1hxd2lWc2xJUlJCRTBDTGRobEZUa3BYdEdMdEk0YXZYclpuR2RjcUNxY2k5QS1UdkpMWFRMdzAxd3NtUTJ1YU1lZ21XbkRiUzJadFpxcy1GcmpmaWVMWVlFWFRkY2Z5b3BvWl80OWVRTV85TjR0UzJjU3JSYVE5MGs5X21tYl9iNWFYLXZUVFp6M19ucjI2TUNyNUl3dW0ybnVoMmdQYzhKRDZ4YjA1by16Rks1NlNnMllXZkNlRVdLVHkwZjVQSGE2SjNpZWNRS3pjOA?oc=5",
+   "data": "2026-12-10T17:16:00Z",
+   "coletado_em": "2026-12-10T20:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "3e82d2286670",
