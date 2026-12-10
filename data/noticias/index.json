@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-10",
- "gerado_em": "2026-12-10T16:17:15Z",
+ "gerado_em": "2026-12-10T17:17:23Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 23,
+   "lidos": 33,
+   "aceitos": 26,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
-   "aceitos": 30,
+   "lidos": 49,
+   "aceitos": 32,
    "possiveis": 8
   },
   {
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 25,
-   "aceitos": 12,
+   "lidos": 28,
+   "aceitos": 15,
    "possiveis": 3
   },
   {
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 7,
+   "lidos": 10,
+   "aceitos": 8,
    "possiveis": 2
   },
   {
@@ -89,9 +89,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 32,
-   "aceitos": 3,
-   "possiveis": 2
+   "lidos": 36,
+   "aceitos": 4,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 9,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 16,
-   "aceitos": 6,
+   "lidos": 17,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -139,13 +139,13 @@
    "ok": true,
    "lidos": 60,
    "aceitos": 0,
-   "possiveis": 7
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 25,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 43,
+   "lidos": 44,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 5,
+   "lidos": 7,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 17,
-   "aceitos": 5,
-   "possiveis": 1
+   "lidos": 19,
+   "aceitos": 7,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -234,8 +234,8 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 3
+   "aceitos": 4,
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,21 +278,172 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 5,
  "descartes_na_coleta": {
-  "possivel": 42,
-  "sem_contexto": 364,
+  "sem_contexto": 362,
+  "possivel": 45,
   "oficial_sem_tema": 5,
-  "excluir": 29,
-  "sem_contexto_com_tema": 14,
+  "excluir": 28,
+  "sem_contexto_com_tema": 13,
   "generico_sem_ancora": 2,
-  "caixa_alta": 3,
+  "caixa_alta": 2,
   "outro_estado": 20,
   "veiculo_excluido": 46,
   "veiculo_outra_praca": 18,
-  "sigla_sem_ancora": 7
+  "sigla_sem_ancora": 9
  },
  "itens": [
+  {
+   "id": "3e82d2286670",
+   "titulo": "Governo prorroga isenção de tributos federais sobre a gasolina até o fim do ano",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/governo-prorroga-isencao-de-tributos-federais-sobre-a-gasolina-ate-o-fim-do-ano/",
+   "data": "2026-12-10T17:12:38Z",
+   "coletado_em": "2026-12-10T17:17:23Z",
+   "outras": [
+    {
+     "veiculo": "Folha do ES",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVNWclpmWEJYYnVWTUJIQVBDekZCREJ3dGt2RXJ4V2t5NkpWeVY2ZURna21QLV9qSlB3ZDZVY0hRNy1QSHBpdC1lak52U0ltbG5MMk94Skh5QUdIWTVfTktRanE5RFVSRzJTenBxaTZ1LVNfcktiUEkwajg0VmNQNmZTZHlaRk44QVZRR2wzd0pfME8wazJKZHFORUV2MXphOVFueQ?oc=5"
+    }
+   ],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "cb023e14d9dd",
+   "titulo": "MPES terá abono de R$ 1 mil após criar 566 cargos no Estado",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/mpes-tera-abono-de-r-1-mil-apos-criar-566-cargos-no-estado/",
+   "data": "2026-12-10T17:06:43Z",
+   "coletado_em": "2026-12-10T17:17:23Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "e0c3416f1023",
+   "titulo": "Wilson cobra explicações e Sefaz diz por que verba extra entrou no orçamento do TCE",
+   "veiculo": "Estadão MT",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX0xmdnp1d0FycHc0dnUtNUFrV0NhQmdfY0NfYWh4NjJ4aWU3RTNHLUFGRl9fVkVtT1VlUVVhcHQ0a3RyYWRyMlJUcjM4MHlpNnBwUDluR3UyYVh6ejZDLWR0X19abDVWQWNIZ1hrZ3V1Ti1MX2kzV09Vcy0zZ1d4bEhRYXpWeHhRRUF4TEh5SDhnSHFJa0txeWtRTmg4R3Q3UERfSXE3ei1HalBWeXNtV2ExUGZyTEhQWHRlTmJtU1BEM2NzZFlWVGhpakFKWjFMV3c?oc=5",
+   "data": "2026-12-10T16:58:00Z",
+   "coletado_em": "2026-12-10T17:17:23Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "controle"
+   ]
+  },
+  {
+   "id": "37ebe9d610c2",
+   "titulo": "Mesmo com ES sendo referência fiscal no país, Pazolini busca em Pernambuco novo secretário da Fazenda",
+   "veiculo": "Portal Tempo Novo",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZkRXT0pVNUxBQ0U5TE1nNDBrVmx0bjRSWmY3TVlEdTR1TjRJRTh3RWVETnF5VXRMSXhCc3MzUW94cDQxYTFaRWNVcWxrQzVDa053aFZCTGxFbmFtejRhZ2ktUy1FSWlmSmhvWVRLY1JDX0hJbnNRLXFpNkd0dFA4b0p2Yy1udWRKTnRz?oc=5",
+   "data": "2026-12-10T16:50:00Z",
+   "coletado_em": "2026-12-10T17:17:23Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "682b4369b003",
+   "titulo": "Wilson cobra explicações sobre contas de 2027 e Sefaz nega ter subestimado receita",
+   "veiculo": "Estadão MT",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd3JVM19oUlJmNThUemxNb3RvR0tkWWhjNHltc1k5QkVHTVJnOWFMM1NkczdaYkFpSHBBTDhLLW5nUThHX0N5VWJGRWdDQjJqclRMSXFvSy0yUHl0d0pqdHpfal9td2MyS1k4TjFacnJnX3ZtWFJrYXFCOHlLRjhSVzNod0FUSVRsVXM2VHBsMFFmb3dwTmdzTXZKNVlRdGFvWi1CX0pJQXF5WGFzU3VjbU1pamlfUjBMeG4yMFBESFNwSm9mYkU0aEJrblZXTURE?oc=5",
+   "data": "2026-12-10T16:48:00Z",
+   "coletado_em": "2026-12-10T17:17:23Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "251659f6bb19",
+   "titulo": "Pazolini anuncia Fabrício Marques como futuro secretário da Fazenda do Espírito Santo",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGxHaTNRdTFwZDh5aVVialVnek9LbURXSmVPazN6MV90dHFyT2xIT0hSS3hiT194X21LaHI4ejBXemdEZTFHMUpEQWxFdjFHcHFpbktMYW80VmRvVnlvNVNaclYwWldqSFlQNkFfWldPQndGS3A0V0twMF85cHJHNkpqU2FydFZjVFI1RG4wY1pNUVNJandDNnFEdTRXcS1HTE5UbFFMR210Wm4tM3MteUk1dzY2TElMaEc3SkhodlQ3QQ?oc=5",
+   "data": "2026-12-10T16:43:35Z",
+   "coletado_em": "2026-12-10T17:17:23Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "f02ae6830e94",
+   "titulo": "Pazolini anuncia Fabrício Marques como secretário de Estado da Fazenda",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/pazolini-anuncia-fabricio-marques-como-secretario-de-estado-da-fazenda/",
+   "data": "2026-12-10T16:42:06Z",
+   "coletado_em": "2026-12-10T17:17:23Z",
+   "outras": [
+    {
+     "veiculo": "Aqui Notícias",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXkyWmpKVjZvajZBNXZ3U0daa1NMTlZJZ2ZoUUk2VWJVTFozR2hMRlZJWVZ5cW5UNmp6WTZRQ252Q3ZQeUZCSl9WbGp5WTZ2aFp2c19uVHpXM3ppNUZ1U054X3pUWUU4UWFON2trdGdPUVZFWjM0dFVlUWFuOFpOTjlnZmlTb3k1RjI5bzE4MXNEYVFaYzRqVHEwS3RJVlhKdWVSa1FGcw?oc=5"
+    }
+   ],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "ab579da1352e",
+   "titulo": "Secretaria da Fazenda: Fabrício Marques é o novo titular",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON254TGM4dWtQeU0wWEdfU2M1Z1N1WURhQ2pKSUZYRzY5UXJtS3RGMGg1SkdDVTA0M3JRd2VYTlpPa05RRjV3QUE4cGhyeS1KSUJJTHNZdjg3R2N2S3c3U1NHTDJXSGRjbTlxRG1iRVFBbUlCOVYtZmoyR1FvdEFJNU90U0JXZGFCZkVoRzd0V1NsWnBVT2c?oc=5",
+   "data": "2026-12-10T16:41:20Z",
+   "coletado_em": "2026-12-10T17:17:23Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "4fd43d142f32",
+   "titulo": "Pazolini anuncia Fabrício Marques para secretário estadual da Fazenda",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRjNPOExlZVVBUThWX2pjOVNUVUpieWVFakNRVlRCY21YdGRVaWwydXd4TEJJX2xEelJYdmEtMEJnUVVPOVRyWU4zNWFhVVZUYkFFbFpyNy1hSEZGNlJZQU9lZ2pTTl84Nk85Y1BxdFBTT1NrQ3RybUlvM3lsNk9HMmpVc1VlODdINXpsdjRKSGN3Zkw0c1lpSnpR?oc=5",
+   "data": "2026-12-10T16:37:49Z",
+   "coletado_em": "2026-12-10T17:17:23Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "4f8c632f090d",
+   "titulo": "Por que Netflix, YouTube e redes sociais vão pagar mais impostos no Brasil — e o que muda para você",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/por-que-netflix-youtube-e-redes-sociais-vao-pagar-mais-impostos-no-brasil-e-o-que-muda-para-voce-1226",
+   "data": "2026-12-10T16:31:13Z",
+   "coletado_em": "2026-12-10T17:17:23Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "8d9604483d4b",
    "titulo": "Maurinho Rossoni será secretário de Agricultura do ES",
@@ -340,7 +491,12 @@
    "url": "https://eshoje.com.br/espirito-santo/2026/12/greve-rodoviarios-atrasa-es/",
    "data": "2026-12-10T15:12:27Z",
    "coletado_em": "2026-12-10T15:17:13Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Folha do ES",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcTVmeDQzN2s1RjJrcVdNVDZtRk5mY3k4OGY3ajM1d2tvdERwTldWTDEtTWlBMzJJT0t6ZElQOVpGS2pzUmx1M0xzWV9qMVFhY3RXUHZhd1M4QS1CM3pmZzZxNHRlWi05emI5VlVQaTRMMGpVdHlJWTlQcEhhRjN6aGN6ZGIxSF8zamR4N3V0dmZaQmdONnRLZ3VqTUJyRmhBREtRUUFCSUxXWW1wSnc?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": []
@@ -531,6 +687,22 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JcnF2OUVoaFJXSzdGMWRjZmFjaElYUUo0ZHhHS016QzVEZzg5Rm5HUmlHSVpOa3RPV2VFWGt4UWF6R3hyTWZ5U3pINmZpbzF3bmpraC1icWhGMkRfOUd1aGpJT1VKTU1HdFQ0MDZJU2NmVURhcnFhSlJIMA?oc=5",
    "data": "2026-12-10T11:15:00Z",
    "coletado_em": "2026-12-10T11:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao",
+    "financas",
+    "contratos"
+   ]
+  },
+  {
+   "id": "5ca2fe2516b7",
+   "titulo": "Sefaz suspendeu contrato de R$ 979 mil por ano para economizar e recuou 24 dias depois: “ausência de economia efetiva”",
+   "veiculo": "Blog do Dina",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JcnF2OUVoaFJXSzdGMWRjZmFjaElYUUo0ZHhHS016QzVEZzg5Rm5HUmlHSVpOa3RPV2VFWGt4UWF6R3hyTWZ5U3pINmZpbzF3bmpraC1icWhGMkRfOUd1aGpJT1VKTU1HdFQ0MDZJU2NmVURhcnFhSlJIMA?oc=5",
+   "data": "2026-12-10T11:15:00Z",
+   "coletado_em": "2026-12-10T17:17:23Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
