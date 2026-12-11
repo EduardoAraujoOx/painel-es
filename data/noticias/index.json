@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-11",
- "gerado_em": "2026-12-11T15:17:21Z",
+ "gerado_em": "2026-12-11T16:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 33,
+   "lidos": 32,
    "aceitos": 22,
    "possiveis": 2
   },
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 57,
-   "aceitos": 35,
+   "lidos": 56,
+   "aceitos": 36,
    "possiveis": 7
   },
   {
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 35,
-   "aceitos": 22,
+   "lidos": 36,
+   "aceitos": 24,
    "possiveis": 3
   },
   {
@@ -66,22 +66,22 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 6,
-   "possiveis": 2
+   "aceitos": 5,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 6,
-   "possiveis": 0
+   "lidos": 10,
+   "aceitos": 5,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 7,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 24,
+   "lidos": 23,
    "aceitos": 8,
    "possiveis": 2
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 25,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -139,13 +139,13 @@
    "ok": true,
    "lidos": 54,
    "aceitos": 1,
-   "possiveis": 10
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 25,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 36,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 8,
+   "lidos": 7,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 26,
+   "lidos": 25,
    "aceitos": 12,
    "possiveis": 3
   },
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 4,
+   "possiveis": 5
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -251,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 8,
+   "aceitos": 9,
    "possiveis": 3
   },
   {
@@ -265,46 +264,89 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 3,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 371,
-  "possivel": 49,
+  "sem_contexto": 387,
+  "possivel": 56,
   "oficial_sem_tema": 3,
-  "excluir": 24,
-  "sem_contexto_com_tema": 14,
-  "outro_estado": 24,
-  "veiculo_excluido": 41,
+  "excluir": 25,
+  "sem_contexto_com_tema": 13,
+  "outro_estado": 25,
+  "veiculo_excluido": 40,
   "caixa_alta": 2,
   "exterior_sem_ancora": 1,
   "veiculo_outra_praca": 13,
-  "sigla_sem_ancora": 14,
+  "sigla_sem_ancora": 13,
   "generico_sem_ancora": 4
  },
  "itens": [
   {
+   "id": "2bea03cb6e52",
+   "titulo": "Vereador Deva pede a Pazolini apoio para a Quarta Ponte",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSHBWZEF2MGhUX2FMeEVJYXMwMkloWlYybzlnZDVUUVJ6cExhSlV2eEFkVGZVTTVYNVFFcHlxZkZiRzNwaXZwMnNNX2hxTTlrZ1hTNUlJV25uWVlmWHMybnV6YS0xZm9udEx3MG9pTGFYaWZqc3dWN3ZXTVpaYjJ0WmFhX20?oc=5",
+   "data": "2026-12-11T16:02:45Z",
+   "coletado_em": "2026-12-11T16:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "a6449536b5ba",
+   "titulo": "Ex-secretário de Paulo Hartung volta a comandar Planejamento no governo Pazolini",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/ex-secretario-de-paulo-hartung-volta-a-comandar-planejamento-no-governo-pazolini-1226",
+   "data": "2026-12-11T15:19:00Z",
+   "coletado_em": "2026-12-11T16:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "11c63a238ff6",
+   "titulo": "[Vídeo] Detran suspende transferência de veículos de outros estados até janeiro",
+   "veiculo": "7Segundos",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjlfallWY1JFUmhnTjllYkRPUndaam02cE5FeFdTcVNyTWFuMF9CZHRuSWh4cFFNNTB4TXZRLWlVTy1YZ2xFcjVLbE01aF9Ib0gwWnlpVV8xaDI3X1N6QUsyTnd0SHRQQUEzMkNCZDRnVUVNYWFKMjROZl9xc1pHVXhtVTBYVmVHaDV3VjR5Zk5vanIwbzRKU2l2UnpXdWNzR09jci11bTJmbVQtMUVIQy1aMl9aNE1tR2JoRzlJby1hSWhpdlBzR0pyZXlQbWZVWUE?oc=5",
+   "data": "2026-12-11T15:12:00Z",
+   "coletado_em": "2026-12-11T16:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "cf11b261771e",
    "titulo": "Pazolini anuncia Regis Mattos como secretário de Estado de Economia e Planejamento",
-   "veiculo": "TC Online",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYk5wTDNjV0N5aUMzbi1hWVNzbDUtTkV4M05fMklDRERpamIzZGdkSldMekpPZVRJeTZfeWt0TXM2UVVqWmtrVXFBNWp5Rk90M1lJdDBpLVpsVGJxOFhidHFjUFljSWFyQmY5SlBnbEJ6Y2dNOERWZnJRR0ktUl9kYS15aC1vX0pCclRsTVdYRHRhQ29XTzBvU1lBcENBVUZlYkRVMGtuR0VZNWM?oc=5",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/pazolini-anuncia-regis-mattos-como-secretario-de-estado-de-economia-e-planejamento/",
    "data": "2026-12-11T15:06:27Z",
    "coletado_em": "2026-12-11T15:17:21Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "TC Online",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYk5wTDNjV0N5aUMzbi1hWVNzbDUtTkV4M05fMklDRERpamIzZGdkSldMekpPZVRJeTZfeWt0TXM2UVVqWmtrVXFBNWp5Rk90M1lJdDBpLVpsVGJxOFhidHFjUFljSWFyQmY5SlBnbEJ6Y2dNOERWZnJRR0ktUl9kYS15aC1vX0pCclRsTVdYRHRhQ29XTzBvU1lBcENBVUZlYkRVMGtuR0VZNWM?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -315,7 +357,7 @@
    "id": "d38994be52f4",
    "titulo": "Saúde sob pressão: contratos de gestão “engolem” espaço do orçamento da Sesa em 2027",
    "veiculo": "ES Hoje",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzdnR5SlhWTXd5Mmo0UVkxZGhhOHN4UzVsbHNlLXdFYjdYZUwxdDh1bG9iWkh2NzdObzJBWXBYNnB5NjdUMVdVR09vZmR1YUpIY3l4S01NLVBaR2EtNjM0cm5zekoxYWYwTG9VdGxvQQ?oc=5",
+   "url": "https://eshoje.com.br/politica/2026/12/orcamento-sesa-em-2027/",
    "data": "2026-12-11T15:05:57Z",
    "coletado_em": "2026-12-11T15:17:21Z",
    "outras": [],
@@ -325,6 +367,18 @@
     "financas",
     "contratos"
    ]
+  },
+  {
+   "id": "8668cc080862",
+   "titulo": "Governo do Espírito Santo quer recuperar mais de R$ 25 milhões em gastos com medicamentos judicializados",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWFgzQmJuV3JaWks3VV9kbnNETHVJWGVubTVkQ0d4d2ZRcV9RVTFQYWxzSnRFbzNzUGxaeU1lVHFGS3daeXhWb2NQcGhGc1NzLXhRM2JZQ1o5YkVacHVYcTBNUnpyTVNnNGs2TVliX3RwU2lFUmxLbTFPRzlFS3NScm5QbU4yUi1IdWtsV0ptOE4xX3JveXNaUGI0RG45dXNjUHpxRGJGSGFhR1NSUGVBRExlWDNSVFExU0xkVC1fTGxCZnMyaUlXM3g1UFBJbmhvWGk1djB3?oc=5",
+   "data": "2026-12-11T14:59:00Z",
+   "coletado_em": "2026-12-11T16:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "ff4ccd7a75a8",
@@ -1853,6 +1907,20 @@
    "coletado_em": "2026-12-10T09:17:15Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "d857d75243e0",
+   "titulo": "Câmara aprova projeto que taxa big techs e eleva tributo dos bancos",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGg2WDY4TG9SWTFuQ0NjNkFNYnNMdTUzWm5XaDljZnFrT1lXZWFyNzYybkYtbXM0X3U4Qk8xTjdmVFY3NmNzQmRUSnIzR3ZHbkRBcm11aERpX0Q1Ny16dkFVcUtPTVZrUUJ3WFlIWHdyUmN0VGI3eUp1c19wWkV6amdCZnZZTDdnc0VkeWpDZ00tblZQVWxpY1F3?oc=5",
+   "data": "2026-12-10T07:18:19Z",
+   "coletado_em": "2026-12-11T16:17:14Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": [
     "financas"
