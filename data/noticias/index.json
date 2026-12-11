@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-11",
- "gerado_em": "2026-12-11T13:17:13Z",
+ "gerado_em": "2026-12-11T14:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 33,
+   "lidos": 34,
    "aceitos": 22,
    "possiveis": 2
   },
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 54,
-   "aceitos": 34,
+   "lidos": 55,
+   "aceitos": 35,
    "possiveis": 7
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 35,
+   "lidos": 33,
    "aceitos": 20,
    "possiveis": 4
   },
@@ -66,7 +66,7 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 2
   },
   {
@@ -74,14 +74,14 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 9,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 8,
+   "lidos": 7,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 43,
+   "lidos": 44,
    "aceitos": 4,
    "possiveis": 4
   },
@@ -129,15 +129,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 26,
    "aceitos": 1,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 58,
    "aceitos": 0,
    "possiveis": 10
   },
@@ -147,7 +147,7 @@
    "ok": true,
    "lidos": 22,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -170,7 +170,7 @@
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
    "lidos": 9,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -194,8 +194,8 @@
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
    "lidos": 26,
-   "aceitos": 13,
-   "possiveis": 2
+   "aceitos": 12,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -278,22 +278,78 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 397,
-  "possivel": 53,
+  "sem_contexto": 394,
+  "possivel": 54,
   "oficial_sem_tema": 3,
   "excluir": 25,
-  "sem_contexto_com_tema": 15,
-  "outro_estado": 23,
-  "veiculo_excluido": 31,
-  "generico_sem_ancora": 3,
+  "sem_contexto_com_tema": 14,
+  "outro_estado": 26,
+  "veiculo_excluido": 33,
+  "generico_sem_ancora": 5,
   "caixa_alta": 2,
   "exterior_sem_ancora": 1,
-  "veiculo_outra_praca": 18,
+  "veiculo_outra_praca": 19,
   "sigla_sem_ancora": 14
  },
  "itens": [
+  {
+   "id": "a70ce1cd377f",
+   "titulo": "Podcast explica como comunidades tradicionais gerenciam recursos do acordo do Rio Doce",
+   "veiculo": "bra1.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFNOUTBZMVQyQ1ExMVBuakZ1LWlFRmkxZlNvd1lpNk5xYklCT1BKNVRab0ZwUElqM2Q5TV9ZUjhaZnVrRXJVbXhSSm40SUxUSVowNzM5NUkxRVN4MHRldmMwYTBYTHJXNHJMRWxMbnFlc2FaaGpmTXZYMXB0UkpDQU9jRmt5VzRQenV0cFVMMkp3M2tXZTNtN2FBa0JYNlk0ci1sQ0REYVJwemxCTjVPdjh2XzZNeGgzOVJ5V0docjBnTEZXYWpkSA?oc=5",
+   "data": "2026-12-11T14:11:17Z",
+   "coletado_em": "2026-12-11T14:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "fd2601bb3a21",
+   "titulo": "Deva a Pazolini: a quarta ponte pode sair do papel com o modelo do Novo PAC",
+   "veiculo": "Jornal do ES",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVkxpemEzSGMxWDVsZU01Y1pxZ0JnaUswVjV6ZkZVejJtcjVncE84Y3JXclZXX2J6VnE5M1pxQ09sMkstSkxCUDYzcGJ6amVOd3NNR0Ytb2Q4emE1QzVjS0JvTVNVUU9HSFRjWEdDMDFkSF9ZdjQwUnJHNWFfdlZFdXF5UmVPZFVEZDJYVEZFSXBEMFh6RHRFcExMSWF3M2tNWFhV?oc=5",
+   "data": "2026-12-11T14:06:07Z",
+   "coletado_em": "2026-12-11T14:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "44418f37a52e",
+   "titulo": "Léo Bezerra exonera quatro secretários-vereadores para votação da LOA em João Pessoa",
+   "veiculo": "83 Agora",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdGZ4Z21kVFQ2cFNUOURTZ1hpSElWNVRnTW9QZ0I1RWxiOVpSb1hXNGlYQ1ZDa1lQQmpHU1lSV0dSYmJkYWlFZEVWaUhfQnJ0c1lyMGo5bTVkMlJNeDhMdllqN0xjR0xDendaVTQxZlZFbWVDQ0tyLW5fRWNfSHpzZmJweTlkS1BUaU9MWjdreU5VQ25SelNtUGZuNTBSdXd2MlBFSzlUWmRkUHdS?oc=5",
+   "data": "2026-12-11T13:34:50Z",
+   "coletado_em": "2026-12-11T14:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "57bbaeb9f97e",
+   "titulo": "MPES denuncia motorista por morte de adolescente em carreata pela vitória de Lula no ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/justica/mpes-denuncia-motorista-por-morte-de-adolescente-em-carreata-pela-vitoria-de-lula-no-es/",
+   "data": "2026-12-11T13:30:58Z",
+   "coletado_em": "2026-12-11T14:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
   {
    "id": "d7073ba2ddd8",
    "titulo": "Vereadores de Iconha aprovam emendas impositivas no orçamento de 2028",
@@ -1424,6 +1480,10 @@
     {
      "veiculo": "G1",
      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMXVUZFdlM3dCd0VoSEVCRTVFMTVCcXBLTmNIVWxpQks5TjNPLWtrWkloX2d6Z245ZXBOVnpfVFVWSkU4aGYwNHVsTDF5cFlTZzhhQ3lZZzRzTE1PVDlUN1lPRHY0RW13eHNmNGxJVGlLNkVuRVgyM004ZlFwdjd2bVdLc1pseGNRMEdfQjUtYmZqa1BkZkhJSUdUU284UTA3dUczMTZsVDhUbWNKOTY5ck5ua19fNEgyS04xNmRZQ1ZCMnZRQmd3QXpCa2JYMWdLZ2liMVRIZUdsVzBOMmgtVVV2OXhfVi1NUWs1WVNaRUpmaDZXUkRUUV8wa0I?oc=5"
+    },
+    {
+     "veiculo": "G1",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMXVUZFdlM3dCd0VoSEVCRTVFMTVCcXBLTmNIVWxpQks5TjNPLWtrWkloX2d6Z245ZXBOVnpfVFVWSkU4aGYwNHVsTDF5cFlTZzhhQ3lZZzRzTE1PVDlUN1lPRHY0RW13eHNmNGxJVGlLNkVuRVgyM004ZlFwdjd2bVdLc1pseGNRMEdfQjUtYmZqa1BkZkhJSUdUU284UTA3dUczMTZsVDhUbWNKOTY5ck5ua19fNEgyS04xNmRZQ1ZCMnZRQmd3QXpCa2JYMWdLZ2liMVRIZUdsVzBOMmgtVVV2OXhfVi1NUWs1WVNaRUpmaDZXUkRUUV8wa0LSAYsCQVVfeXFMTXVpd09EMzdpeFctSVpDR3hKNnZLbDBJbTh5bnM3dVgzc2xERUNrYUwyT2V4NURqY292UXpKUFE3dW03NW1JaXNxYUVRSFEybnhzendCWERua05pQkJjWFE5V0xXRE9PVkx2OU8zSVR2LXRSa3Zqd09LZ1N2OXhBLWdxMzVFSW41clZHeHJLQjFPSVJoYi1XUDEyLWk3eGNHN2Fyb2JUb1Y2dENUNEV1aXVrM3d6cF9ySnR5QUtwWTYtRXhUNkNIU1NNQzkxZ2lLVjVFTFplVVZKVmtGWGgwSmRnZGNBU3VJV18zUVJLdkJia0lsQmY5SHJoNHZQaDJ3MGZiVDZVVnMwWkFV?oc=5"
     }
    ],
    "possivel": true,
