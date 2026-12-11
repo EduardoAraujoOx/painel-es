@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-11",
- "gerado_em": "2026-12-11T22:17:12Z",
+ "gerado_em": "2026-12-11T23:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 37,
-   "aceitos": 23,
+   "lidos": 38,
+   "aceitos": 24,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 52,
-   "aceitos": 30,
+   "lidos": 51,
+   "aceitos": 29,
    "possiveis": 10
   },
   {
@@ -49,15 +49,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 33,
+   "lidos": 34,
    "aceitos": 17,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -66,7 +66,7 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 9,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 5
   },
   {
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
-   "possiveis": 7
+   "aceitos": 4,
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 21,
-   "aceitos": 8,
+   "lidos": 24,
+   "aceitos": 9,
    "possiveis": 1
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 22,
+   "lidos": 24,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 51,
+   "lidos": 52,
    "aceitos": 1,
    "possiveis": 7
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 28,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 40,
+   "lidos": 41,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -169,17 +169,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 6,
+   "lidos": 5,
    "aceitos": 2,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 11,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -227,7 +227,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 1,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "ES Hoje",
@@ -242,7 +242,7 @@
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 2
   },
   {
@@ -278,22 +278,67 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 6,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 382,
-  "excluir": 29,
-  "possivel": 56,
+  "sem_contexto": 383,
+  "excluir": 27,
+  "possivel": 58,
   "oficial_sem_tema": 4,
-  "outro_estado": 26,
+  "outro_estado": 28,
   "exterior_sem_ancora": 4,
-  "veiculo_excluido": 33,
+  "veiculo_excluido": 35,
   "sem_contexto_com_tema": 9,
   "caixa_alta": 2,
   "veiculo_outra_praca": 20,
   "sigla_sem_ancora": 14,
-  "generico_sem_ancora": 4
+  "generico_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "941adcc4d78a",
+   "titulo": "Congresso promulga emenda com novas regras de ajuste fiscal",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/congresso-promulga-emenda-com-novas-regras-de-ajuste-fiscal/",
+   "data": "2026-12-11T23:12:27Z",
+   "coletado_em": "2026-12-11T23:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "bab7ba96a15d",
+   "titulo": "Fim da greve: TRT-ES define jornada de 8 horas para motoristas do Transcol e multa sindicato",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/espirito-santo/2026/12/trt-es-jornada-de-8-horas/",
+   "data": "2026-12-11T22:33:22Z",
+   "coletado_em": "2026-12-11T23:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "835ecb496239",
+   "titulo": "Greve dos rodoviários é encerrada no ES; Justiça aprovou reajuste salarial de 5,49% e jornada diária de 8h",
+   "veiculo": "G1 Espírito Santo",
+   "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/greve-dos-rodoviarios-e-encerrada-no-es-justica-aprovou-reajuste-salarial-de-549percent-e-jornada-diaria-de-8h.ghtml",
+   "data": "2026-12-11T22:19:18Z",
+   "coletado_em": "2026-12-11T23:17:13Z",
+   "outras": [
+    {
+     "veiculo": "G1",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNc0IzZU4tMVBKeEFBbmNIVzRQVFNQd1Y1Z3pIb2wtdmt0Y2xPMHNpQ0oxbTRUX3FRQVJQZEFJdW92aXJYbFo1ZlJ0MktuZVdiUGhNOTd0QVJrYXVHaVE5ZkJzSDlja3pBRU1vQmtvTUc5NTdjQ3J3dFBvODM0ZnpUSVp2UnlWZHk0bG5TUkN6Y1dsRkhZNmhmakRfTTlkWGlNWlRfTHlUVWsybWhwR3d1ZkJ5M3FjSWJ4dkRrczR0Wi1vdDBwbkNHY0NodlRxTlhFSUdKZFpndE84WWV0WTlMMkFGVGdaa25VaF93aDRkT3ExV01xbC1zV0FIRjBpSE5jbjl6RjVsLWRSczQydEpzZWtZd9IBkwJBVV95cUxNc0IzZU4tMVBKeEFBbmNIVzRQVFNQd1Y1Z3pIb2wtdmt0Y2xPMHNpQ0oxbTRUX3FRQVJQZEFJdW92aXJYbFo1ZlJ0MktuZVdiUGhNOTd0QVJrYXVHaVE5ZkJzSDlja3pBRU1vQmtvTUc5NTdjQ3J3dFBvODM0ZnpUSVp2UnlWZHk0bG5TUkN6Y1dsRkhZNmhmakRfTTlkWGlNWlRfTHlUVWsybWhwR3d1ZkJ5M3FjSWJ4dkRrczR0Wi1vdDBwbkNHY0NodlRxTlhFSUdKZFpndE84WWV0WTlMMkFGVGdaa25VaF93aDRkT3ExV01xbC1zV0FIRjBpSE5jbjl6RjVsLWRSczQydEpzZWtZdw?oc=5"
+    }
+   ],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "7332bb2023b1",
    "titulo": "Greve do Transcol chega ao fim após definição de regras pela Justiça do Trabalho",
@@ -305,6 +350,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "53bb3b1c3af8",
+   "titulo": "Justiça fixa jornada de 8 horas e reajuste de 5,49% para rodoviários",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJZXBSZ3RvNmlCQWRSbDBRTzZ0aFFYRFcwdEM5cWxZN3BZc0NUem1CVGh3cTZEX3BwcDVQYXVmSzZPLTNaYjVVUEt3dU1meGRrRFBaTmJKcThiaWc1bVpwRDRsd0p4Y2NLVmpSN0pGdV9HTW5fMXBB?oc=5",
+   "data": "2026-12-11T22:11:31Z",
+   "coletado_em": "2026-12-11T23:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
   },
   {
    "id": "0e84eacae4a3",
