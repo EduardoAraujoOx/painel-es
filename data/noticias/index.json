@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-11",
- "gerado_em": "2026-12-11T17:17:14Z",
+ "gerado_em": "2026-12-11T18:17:22Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 32,
-   "aceitos": 22,
+   "lidos": 34,
+   "aceitos": 24,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 56,
-   "aceitos": 37,
+   "lidos": 57,
+   "aceitos": 39,
    "possiveis": 7
   },
   {
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 34,
-   "aceitos": 23,
+   "lidos": 36,
+   "aceitos": 25,
    "possiveis": 3
   },
   {
@@ -65,9 +65,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 4,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -89,9 +89,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 43,
+   "lidos": 41,
    "aceitos": 4,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 23,
+   "lidos": 22,
    "aceitos": 8,
    "possiveis": 2
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 25,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
-   "aceitos": 1,
+   "lidos": 52,
+   "aceitos": 2,
    "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 30,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 39,
    "aceitos": 1,
    "possiveis": 4
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 16,
-   "aceitos": 13,
+   "lidos": 17,
+   "aceitos": 14,
    "possiveis": 3
   },
   {
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 6,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 1
   },
   {
@@ -227,15 +227,16 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 2,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 4,
-   "possiveis": 4
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -264,36 +265,80 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
  "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 383,
-  "possivel": 58,
+  "sem_contexto": 355,
+  "possivel": 49,
   "oficial_sem_tema": 3,
-  "excluir": 25,
-  "sem_contexto_com_tema": 10,
-  "outro_estado": 28,
-  "veiculo_excluido": 38,
+  "excluir": 30,
+  "sem_contexto_com_tema": 9,
+  "outro_estado": 27,
+  "veiculo_excluido": 31,
   "caixa_alta": 2,
-  "exterior_sem_ancora": 1,
-  "veiculo_outra_praca": 16,
-  "sigla_sem_ancora": 13,
+  "exterior_sem_ancora": 2,
+  "veiculo_outra_praca": 18,
+  "sigla_sem_ancora": 14,
   "generico_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "2d4f588d3fad",
+   "titulo": "Pazolini anuncia Regis Mattos para comandar a Secretaria de Economia e Planejamento",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQmlUUDF3WmsxaGRSUndEd3FTaVFoa0hfUUtuYWkzaV9qcjZhVlpSWk5kR1lEVncwVzE2bm9UcGxJdk1naTNDNEN4Q2l4akxJLUFicXVkQ0ItZlNPSERpRXVibmdIR0xBZ0huWVBrOW44YjNRbjhhS1BVbUdBUGN5aFhvbkZoa1dZYkIwdklEQjJMZUM3WE0ycnVzOEdUaTZiYkpuWXdpWWw5ckRJM3c?oc=5",
+   "data": "2026-12-11T18:00:40Z",
+   "coletado_em": "2026-12-11T18:17:22Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "c7f2f3f62a4a",
+   "titulo": "Pazolini anuncia Regis Mattos para comandar a Secretaria de Economia e Planejamento do ES",
+   "veiculo": "ES Fala",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaS1fRkFsdE9iRTdzNDVHWUZVYXlHb19DUWhraFZQcGRDV0NVMkpCeE5Yc0pBZmFfUFAzM1VlWlc3RlZJWnZ6dEh2cGF2eWJyWTZyaFRtT1FJRDJrWmpMNUZDZktJR1M4eUNYQy1IU1VBT2JGelJZdmFMYng2dnVMZ1JXQ1d2X1JjNlgzeEU2cEFZMWdzeXlEWTdZY0FUMEJ0RTFvY05mUDA2dGRB?oc=5",
+   "data": "2026-12-11T17:54:26Z",
+   "coletado_em": "2026-12-11T18:17:22Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "38c73c0dabae",
+   "titulo": "Ponto turístico de Vila Velha suspende visitas para obras; veja as datas",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/ponto-turistico-de-vila-velha-suspende-visitas-para-obras-veja-as-datas/",
+   "data": "2026-12-11T17:37:54Z",
+   "coletado_em": "2026-12-11T18:17:22Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao"
+   ]
+  },
   {
    "id": "cb6e3388a01f",
    "titulo": "Câmara aprova em 2º turno PEC do ajuste fiscal e derruba travas a financiamento empresarial",
@@ -2946,6 +2991,10 @@
     {
      "veiculo": "SiteBarra",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc0M0QVE3Ql96MVZCeHBMOERuWGdGYTNqQ1BMS1dCMnpmSTVnRWE0ZXJIVUJKLU13RTdFQWFDbWZ4TXBmalVXVFFsaHZxSmplVkdmTXdZalBlUWh3U0xjbmpfNDhBM0xsdmlybVBhOVE1dmRtMmVFcFl3VkpGOEtuS0Jlb3A1TEFVZG1YS1h4Njh4NW41d21xSjlZeWk0SDhwRnlaaWRwTEZhZ2s5QjNVMThqU204U3c1ZUhYU21xVi0tWWUyVzhZ?oc=5"
+    },
+    {
+     "veiculo": "Jornal Espírito Santo Notícias",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd1d5bjVwVnRNX2JseXlhQi0tdTB5MGRUX3JLdHRzbUlJR29oc2hORGJGR1owZUpfMzE0LUJGUUdZMWJrcDRoUWtmc3NFa3dYM0U1dm1qNnN0emNMaFdFLU9GT1did3FXRkNtcF9kYVAxUDNxX1BvZ2I4WHJXWlZ2WEhJRjBsRS1DLXFQYWloNThXWUpmNzRBS0RaS0UxVm9nWVRCcXNqM1ZSY1JNOGRBMDlPX1RtWTFBVzN0TFlBS3RZdm1QRllYdkl6UkxkcmFQMS1r?oc=5"
     }
    ],
    "possivel": false,
