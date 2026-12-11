@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-11",
- "gerado_em": "2026-12-11T18:17:22Z",
+ "gerado_em": "2026-12-11T19:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -34,7 +34,7 @@
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 10,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -42,15 +42,15 @@
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
    "lidos": 10,
-   "aceitos": 9,
-   "possiveis": 1
+   "aceitos": 8,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 36,
-   "aceitos": 25,
+   "lidos": 35,
+   "aceitos": 23,
    "possiveis": 3
   },
   {
@@ -65,9 +65,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 4,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 41,
+   "lidos": 39,
    "aceitos": 4,
    "possiveis": 3
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
-   "aceitos": 2,
-   "possiveis": 8
+   "lidos": 53,
+   "aceitos": 1,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 23,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 39,
+   "lidos": 40,
    "aceitos": 1,
    "possiveis": 4
   },
@@ -177,9 +177,9 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 17,
-   "aceitos": 14,
-   "possiveis": 3
+   "lidos": 15,
+   "aceitos": 13,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -201,7 +201,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 2,
+   "lidos": 1,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -218,25 +218,24 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
-   "possiveis": 1
+   "aceitos": 1,
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 2
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 4,
+   "possiveis": 3
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -265,38 +264,88 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 355,
-  "possivel": 49,
-  "oficial_sem_tema": 3,
-  "excluir": 30,
-  "sem_contexto_com_tema": 9,
-  "outro_estado": 27,
-  "veiculo_excluido": 31,
+  "sem_contexto": 382,
+  "possivel": 53,
+  "oficial_sem_tema": 2,
+  "sem_contexto_com_tema": 10,
+  "outro_estado": 28,
+  "veiculo_excluido": 32,
+  "excluir": 28,
   "caixa_alta": 2,
   "exterior_sem_ancora": 2,
-  "veiculo_outra_praca": 18,
-  "sigla_sem_ancora": 14,
+  "veiculo_outra_praca": 16,
+  "sigla_sem_ancora": 13,
   "generico_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "f686915d47b7",
+   "titulo": "Greve do Transcol: como será o julgamento que pode acabar com a paralisação nesta sexta",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/greve-do-transcol-como-sera-o-julgamento-que-pode-acabar-com-a-paralisacao-nesta-sexta/",
+   "data": "2026-12-11T18:51:44Z",
+   "coletado_em": "2026-12-11T19:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "28b5cb30c683",
+   "titulo": "IPVA ES 2027: calendário, desconto de 15% e parcelamento em 6x",
+   "veiculo": "Webmotors",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTy00TXFGb1U5ckt0UnEzbHlHcmNycFpKa3dDRWJxMWVyM0pyOS14UGJMczBTZXRRdkY3NmNEd0VRQnp5Z3dWWU93N0NOOHprcllpTTF5OE0wekhoNTE4MXpIRkVJamNlRFZmajhJSkFpcFR0SXJCWVpLcTZRX3k1a1RUSmM?oc=5",
+   "data": "2026-12-11T18:20:03Z",
+   "coletado_em": "2026-12-11T19:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "b0f9fa9534b1",
+   "titulo": "PEC do ajuste fiscal é aprovada com apoio da maioria da bancada capixaba",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/pec-do-ajuste-fiscal/",
+   "data": "2026-12-11T18:10:47Z",
+   "coletado_em": "2026-12-11T19:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "66b7ce3720af",
+   "titulo": "49 mil cooperados: escolha de secretário agrada setor bilionário do agro capixaba",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/49-mil-cooperados-escolha-de-secretario-agrada-setor-bilionario-do-agro-capixaba/",
+   "data": "2026-12-11T18:04:56Z",
+   "coletado_em": "2026-12-11T19:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "2d4f588d3fad",
    "titulo": "Pazolini anuncia Regis Mattos para comandar a Secretaria de Economia e Planejamento",
