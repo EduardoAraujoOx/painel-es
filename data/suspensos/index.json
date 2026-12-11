@@ -1,11 +1,11 @@
 {
- "ref": "2026-12-05",
- "gerado_em": "2026-12-05T15:20:39Z",
+ "ref": "2026-12-11",
+ "gerado_em": "2026-12-11T15:27:36Z",
  "primeiro_levantamento": "2026-10-30",
  "baseline": false,
  "contagem": {
   "suspenso": 25,
-  "rescindido": 77,
+  "rescindido": 78,
   "anulado": 51
  },
  "serie": [
@@ -62,6 +62,12 @@
    "suspenso": 25,
    "rescindido": 77,
    "anulado": 51
+  },
+  {
+   "data": "2026-12-11",
+   "suspenso": 25,
+   "rescindido": 78,
+   "anulado": 51
   }
  ],
  "por_orgao": [
@@ -75,9 +81,9 @@
   {
    "orgao": "DIRETORIA DE SAUDE DA POLICIA MILITAR",
    "suspenso": 0,
-   "rescindido": 12,
+   "rescindido": 13,
    "anulado": 4,
-   "valor": 386683.9
+   "valor": 388267.72
   },
   {
    "orgao": "SECRETARIA DE ESTADO DA SAÚDE",
@@ -276,7 +282,9 @@
    "valor": 21980.0
   }
  ],
- "novos": [],
+ "novos": [
+  "181|Autorização de Compra/Ordem de Fornecimento 2026.000266.45105.05/2026|Autorização de Compra/Ordem de Fornecimento|53557733000198|2026-08-28"
+ ],
  "saidas": [
   {
    "id": "22|Empenho 2026.000227.28101.02|Empenho|12639832000131|2026-11-12",
@@ -2495,6 +2503,24 @@
    "categoria": "anulado",
    "ano": "2023",
    "visto_em": null
+  },
+  {
+   "id": "181|Autorização de Compra/Ordem de Fornecimento 2026.000266.45105.05/2026|Autorização de Compra/Ordem de Fornecimento|53557733000198|2026-08-28",
+   "orgao": "DIRETORIA DE SAUDE DA POLICIA MILITAR",
+   "orgao_id": "181",
+   "documento": "Autorização de Compra/Ordem de Fornecimento 2026.000266.45105.05/2026",
+   "tipo": "Autorização de Compra/Ordem de Fornecimento",
+   "fornecedor": "LIGHT BRASIL LTDA",
+   "cnpj": "53557733000198",
+   "objeto": "Aquisição de materiais hospitalares - EMBALAGEM DESCARTÁVEL PARA ESTERILIZAÇÃO",
+   "valor_inicial": 1583.82,
+   "valor_final": 1583.82,
+   "celebracao": "2026-08-28",
+   "fim": null,
+   "situacao": "Rescisão Contratual",
+   "categoria": "rescindido",
+   "ano": "2026",
+   "visto_em": "2026-12-11T15:27:36Z"
   },
   {
    "id": "168|Ordem de Execução de Serviço 285663/2024|Ordem de Execução de Serviço|39781356000145|2024-03-20",

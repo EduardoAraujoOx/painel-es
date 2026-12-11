@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-11",
- "gerado_em": "2026-12-11T14:17:18Z",
+ "gerado_em": "2026-12-11T15:17:21Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 34,
+   "lidos": 33,
    "aceitos": 22,
    "possiveis": 2
   },
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 55,
+   "lidos": 57,
    "aceitos": 35,
    "possiveis": 7
   },
@@ -42,16 +42,16 @@
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
    "lidos": 10,
-   "aceitos": 8,
-   "possiveis": 2
+   "aceitos": 9,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 33,
-   "aceitos": 20,
-   "possiveis": 4
+   "lidos": 35,
+   "aceitos": 22,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 9,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 46,
    "aceitos": 4,
    "possiveis": 4
   },
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
-   "possiveis": 5
+   "aceitos": 6,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 23,
-   "aceitos": 7,
-   "possiveis": 1
+   "lidos": 24,
+   "aceitos": 8,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 27,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
-   "aceitos": 0,
+   "lidos": 54,
+   "aceitos": 1,
    "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 22,
+   "lidos": 26,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 6,
-   "possiveis": 9
+   "possiveis": 8
   },
   {
    "fonte": "Folha Vitória",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 5
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -264,36 +265,79 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
  "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 394,
-  "possivel": 54,
+  "sem_contexto": 371,
+  "possivel": 49,
   "oficial_sem_tema": 3,
-  "excluir": 25,
+  "excluir": 24,
   "sem_contexto_com_tema": 14,
-  "outro_estado": 26,
-  "veiculo_excluido": 33,
-  "generico_sem_ancora": 5,
+  "outro_estado": 24,
+  "veiculo_excluido": 41,
   "caixa_alta": 2,
   "exterior_sem_ancora": 1,
-  "veiculo_outra_praca": 19,
-  "sigla_sem_ancora": 14
+  "veiculo_outra_praca": 13,
+  "sigla_sem_ancora": 14,
+  "generico_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "cf11b261771e",
+   "titulo": "Pazolini anuncia Regis Mattos como secretário de Estado de Economia e Planejamento",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYk5wTDNjV0N5aUMzbi1hWVNzbDUtTkV4M05fMklDRERpamIzZGdkSldMekpPZVRJeTZfeWt0TXM2UVVqWmtrVXFBNWp5Rk90M1lJdDBpLVpsVGJxOFhidHFjUFljSWFyQmY5SlBnbEJ6Y2dNOERWZnJRR0ktUl9kYS15aC1vX0pCclRsTVdYRHRhQ29XTzBvU1lBcENBVUZlYkRVMGtuR0VZNWM?oc=5",
+   "data": "2026-12-11T15:06:27Z",
+   "coletado_em": "2026-12-11T15:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "d38994be52f4",
+   "titulo": "Saúde sob pressão: contratos de gestão “engolem” espaço do orçamento da Sesa em 2027",
+   "veiculo": "ES Hoje",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzdnR5SlhWTXd5Mmo0UVkxZGhhOHN4UzVsbHNlLXdFYjdYZUwxdDh1bG9iWkh2NzdObzJBWXBYNnB5NjdUMVdVR09vZmR1YUpIY3l4S01NLVBaR2EtNjM0cm5zekoxYWYwTG9VdGxvQQ?oc=5",
+   "data": "2026-12-11T15:05:57Z",
+   "coletado_em": "2026-12-11T15:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "contratos"
+   ]
+  },
+  {
+   "id": "ff4ccd7a75a8",
+   "titulo": "Secretaria de Economia e Planejamento terá Regis Mattos",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92aEFGUlVFVUQyNEdCLThMRHEzcVBsZXVvNU45VjlPemtpS2h2Y3c0LUtoazk1ZVlsdWZteVhGTFJKS3RuWWlfLWlwbEJPd1VxM3JRVU83aXRZejd1Nm5HOFhUV0tna0xMZGhKbmtJNGw4d1dRdVFEVS0zWEwwMEE?oc=5",
+   "data": "2026-12-11T14:54:19Z",
+   "coletado_em": "2026-12-11T15:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "a70ce1cd377f",
    "titulo": "Podcast explica como comunidades tradicionais gerenciam recursos do acordo do Rio Doce",
