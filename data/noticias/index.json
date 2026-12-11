@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-11",
- "gerado_em": "2026-12-11T09:17:16Z",
+ "gerado_em": "2026-12-11T10:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 29,
+   "lidos": 30,
    "aceitos": 21,
    "possiveis": 2
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 33,
+   "lidos": 34,
    "aceitos": 18,
    "possiveis": 4
   },
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 7,
    "possiveis": 0
   },
@@ -114,7 +114,7 @@
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
    "lidos": 21,
-   "aceitos": 7,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
@@ -137,17 +137,17 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 58,
    "aceitos": 0,
-   "possiveis": 12
+   "possiveis": 11
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 24,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 22,
-   "aceitos": 11,
+   "lidos": 24,
+   "aceitos": 13,
    "possiveis": 2
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 6,
-   "possiveis": 8
+   "possiveis": 10
   },
   {
    "fonte": "Folha Vitória",
@@ -278,22 +278,48 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 392,
-  "possivel": 47,
+  "sem_contexto": 386,
+  "possivel": 49,
   "oficial_sem_tema": 3,
   "excluir": 26,
-  "sem_contexto_com_tema": 10,
-  "outro_estado": 23,
-  "veiculo_excluido": 32,
-  "generico_sem_ancora": 2,
+  "sem_contexto_com_tema": 11,
+  "outro_estado": 21,
+  "veiculo_excluido": 35,
+  "generico_sem_ancora": 3,
   "caixa_alta": 2,
   "exterior_sem_ancora": 2,
-  "veiculo_outra_praca": 22,
-  "sigla_sem_ancora": 17
+  "veiculo_outra_praca": 23,
+  "sigla_sem_ancora": 16
  },
  "itens": [
+  {
+   "id": "b31fe9f71e12",
+   "titulo": "Número de argentinos morando no Brasil mais que dobra no governo Milei",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/numero-de-argentinos-morando-no-brasil-mais-que-dobra-no-governo-milei-1226",
+   "data": "2026-12-11T10:11:07Z",
+   "coletado_em": "2026-12-11T10:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "2f0fe9acd25e",
+   "titulo": "Cidadania espanhola ficará mais distante para brasileiros com novo governo de direita?",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/cidadania-espanhola-ficara-mais-distante-para-brasileiros-com-novo-governo-de-direita-1226",
+   "data": "2026-12-11T10:01:06Z",
+   "coletado_em": "2026-12-11T10:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
   {
    "id": "0bfd33b6a820",
    "titulo": "“Espinha dorsal” do secretariado de Pazolini está encaminhada",
@@ -906,6 +932,18 @@
    "temas": []
   },
   {
+   "id": "be5867049b98",
+   "titulo": "IEMA fixa prazos de 90 dias para geradores e 30 dias para destinadores de resíduos no MTR-ES",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMlg3ZjcwRlBRVHdpZmdtLUtjMnFpWnJRRDgzVUhXNWEzUUpXRXlMR19YMTU3U01xbEdhcTEtb1h6WDhnTGQtSFNhQklmd3o1Zk9CTVlkdXI3TGJsUnlPME5odElWdzlIU1Y4cG03R0J4QkZKRlZNNG5FVjU2SU1oU3JkMk5NeXJFMVdQM082Wi1ENWluREZhYnlCQzBHcHRHZWFzeEpIOXFqVTB6VnVQWnBB?oc=5",
+   "data": "2026-12-10T17:13:41Z",
+   "coletado_em": "2026-12-11T10:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "3e82d2286670",
    "titulo": "Governo prorroga isenção de tributos federais sobre a gasolina até o fim do ano",
    "veiculo": "Folha Vitória",
@@ -923,6 +961,18 @@
    "temas": [
     "financas"
    ]
+  },
+  {
+   "id": "6ea48c4b1f1e",
+   "titulo": "Lei transfere do BANDES para a SEDES a análise e o acompanhamento de projetos do INVEST-ES",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSGx5Um5uSWV2UDdIWU9OMThRQ05nU05CMVpfVFFWRGlraWxSWmhkRnp4RjhZNTBOZW5rYkhPbW52LWkzZXZ6aEhtenUxZ0tDekdlczB5WnloT0N0OXRRdjByZmFnQTh4T1ZMTklwUGJhNmdZU3JqWG1WYmJRcEFpZDZzcl9FaWxoRWlZVXBQeE1hUklSSXNUWV9oSVlfNWtPajhKc09Xd0Y?oc=5",
+   "data": "2026-12-10T17:11:54Z",
+   "coletado_em": "2026-12-11T10:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "cb023e14d9dd",
