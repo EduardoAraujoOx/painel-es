@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-11",
- "gerado_em": "2026-12-11T21:17:24Z",
+ "gerado_em": "2026-12-11T22:17:12Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,15 +25,15 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 54,
-   "aceitos": 32,
+   "lidos": 52,
+   "aceitos": 30,
    "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 9,
    "possiveis": 0
   },
@@ -57,7 +57,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 3,
+   "lidos": 9,
+   "aceitos": 2,
    "possiveis": 5
   },
   {
@@ -98,7 +98,7 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 7
   },
   {
@@ -114,7 +114,7 @@
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
    "lidos": 21,
-   "aceitos": 9,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 51,
    "aceitos": 1,
    "possiveis": 7
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 26,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 40,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -170,7 +170,7 @@
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
    "lidos": 6,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
-   "possiveis": 8
+   "aceitos": 9,
+   "possiveis": 6
   },
   {
    "fonte": "Folha Vitória",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 1,
-   "possiveis": 0
+   "possiveis": 2
   },
   {
    "fonte": "Folha Vitória",
@@ -227,7 +227,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "ES Hoje",
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 4
   },
   {
@@ -258,44 +258,140 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 8,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 6,
  "descartes_na_coleta": {
-  "sem_contexto": 379,
-  "excluir": 27,
-  "possivel": 55,
+  "sem_contexto": 382,
+  "excluir": 29,
+  "possivel": 56,
   "oficial_sem_tema": 4,
-  "outro_estado": 29,
+  "outro_estado": 26,
   "exterior_sem_ancora": 4,
   "veiculo_excluido": 33,
-  "sem_contexto_com_tema": 8,
+  "sem_contexto_com_tema": 9,
   "caixa_alta": 2,
-  "veiculo_outra_praca": 18,
+  "veiculo_outra_praca": 20,
   "sigla_sem_ancora": 14,
   "generico_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "7332bb2023b1",
+   "titulo": "Greve do Transcol chega ao fim após definição de regras pela Justiça do Trabalho",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/greve-do-transcol-chega-ao-fim-apos-definicao-de-regras-pela-justica-do-trabalho-1226",
+   "data": "2026-12-11T22:16:35Z",
+   "coletado_em": "2026-12-11T22:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "0e84eacae4a3",
+   "titulo": "Jornada de motoristas do Transcol é fixada em 8 horas",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMHRtVDhwQVU2V0pjOHNZVHdEaC1RR0VDbHVZYzRodnZiX2NLSTRuMmZWX2VlRzdtel9LMHcwbWV4NHh3ZlllUC1MdUlBWDlkbXpGYVI0dzRNRVdGWGZucVQxTHBodDQ2Z25fRDdpcjlhVEw4VUVNcnZGNnBnMTV4bzdlMy0?oc=5",
+   "data": "2026-12-11T22:11:31Z",
+   "coletado_em": "2026-12-11T22:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "b72eec629b88",
+   "titulo": "Justiça do Trabalho decide que jornada de motoristas do Transcol será de 8h por dia",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/justica-do-trabalho-decide-que-jornada-de-motoristas-do-transcol-sera-de-8h-por-dia-1226",
+   "data": "2026-12-11T21:53:48Z",
+   "coletado_em": "2026-12-11T22:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "2b944a4d7cbf",
+   "titulo": "Justiça considera greve do Transcol abusiva e fixa multa de R$ 150 mil; entenda a decisão",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/justica-considera-greve-do-transcol-abusiva-e-fixa-multa-de-r-150-mil-entenda-a-decisao/",
+   "data": "2026-12-11T21:50:13Z",
+   "coletado_em": "2026-12-11T22:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "6d8479efb588",
+   "titulo": "Ajuste Fiscal: Câmara conclui votação de projeto que taxa big techs",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/ajuste-fiscal-camara-conclui-votacao-de-projeto-que-taxa-big-techs/",
+   "data": "2026-12-11T21:34:05Z",
+   "coletado_em": "2026-12-11T22:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "bda26ad58d9c",
+   "titulo": "Iema reconhece cinco novos Centros de Educação Ambiental",
+   "veiculo": "ES Brasil",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GeldTQUxJMUNQWlNMTHJGUHRuNS1UVGVKSlpCNkdTQUplR1B6Mk15ZzduREUtZmdMUzBIOThpRDNTSXVUSkdCRklNV2lOeUJLaU9keHlNMTVqYXQzbWEydVg3ZjJWYzJwdXRNWklrRXdJWnExYnVyWkVyemE?oc=5",
+   "data": "2026-12-11T21:26:00Z",
+   "coletado_em": "2026-12-11T22:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "aefe6f1e5d91",
+   "titulo": "Pacote fiscal: veja o que propôs o governo Lula e o que foi modificado pelo Congresso",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/pacote-fiscal-veja-o-que-propos-o-governo-lula-e-o-que-foi-modificado-pelo-congresso/",
+   "data": "2026-12-11T21:24:42Z",
+   "coletado_em": "2026-12-11T22:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "d4e4cc485042",
+   "titulo": "Transcol: \"Se trabalhador tem que pagar pelo benefício, não está sendo beneficiado\", diz MPT",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/transcol-se-trabalhador-tem-que-pagar-pelo-beneficio-nao-esta-sendo-beneficiado-diz-mpt-1226",
+   "data": "2026-12-11T21:21:06Z",
+   "coletado_em": "2026-12-11T22:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "71401e2ac209",
    "titulo": "Ajuste fiscal é apontado como saída para reduzir juros e destravar economia",
@@ -2580,7 +2676,12 @@
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdzJ5ZjlGbWxpRmRXVkRPaDlzVEZEMTh6N0dzNlN1YjlrYnRZMTJ1Wks0ZFFyV0VIaWVfNEE5QjR1NndEUHFuR3ZJOXotTUx4VkhlOUkxanlpejF0UUdPV3p5amVacVZmS29wbHd0YmIyLWlMNVMtYTVRSUV6N0I0dnBLTExmQ3NQZTFxa1NTZUwwcE82dnpUWEc1QmpEcnA3dWlHdlZtY0hKSlViOFJGbHZTNERzT1ZXaVIwMFBPZjJzNlNkdGZwd3hlaTBuNFNVWl9xQU1FTHFtN2U5WGcySzBDOA?oc=5",
    "data": "2026-12-09T21:32:05Z",
    "coletado_em": "2026-12-09T22:17:15Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Portal W&G",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTk9rVzhVT0ExdThkN0RjWmxCU3NQQV9MbERKY1lraHlFc2tfWTV1MFNod2lEXzlkV0VrVU5HdksyOFRmS2dkWGZUV3NEQ0JBbk9EMEI1Z3h4Z0h1MGxpOVQwclNqZnphUjFETWRyTkRIYTkzSzJwbTk3Q25XSWVPWEZDbHd1cm4zU3pXWlAtUzJuM0JSbDUwT3VBa3RzSFpxZ2RaVjB1c2duZFlucWVONU1UTDVVdmZjejFCeFJEYlJiTW4xTDNDNlZ3?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": [
