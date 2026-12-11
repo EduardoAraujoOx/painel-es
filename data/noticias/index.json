@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-11",
- "gerado_em": "2026-12-11T00:17:15Z",
+ "gerado_em": "2026-12-11T01:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 34,
+   "lidos": 33,
    "aceitos": 18,
    "possiveis": 4
   },
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
-   "possiveis": 5
+   "aceitos": 4,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 20,
-   "aceitos": 7,
+   "lidos": 22,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 58,
    "aceitos": 0,
    "possiveis": 10
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 35,
+   "lidos": 36,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 21,
-   "aceitos": 11,
+   "lidos": 22,
+   "aceitos": 12,
    "possiveis": 2
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 3,
-   "possiveis": 8
+   "possiveis": 10
   },
   {
    "fonte": "Folha Vitória",
@@ -278,22 +278,50 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 375,
-  "possivel": 48,
+  "sem_contexto": 377,
+  "possivel": 51,
   "oficial_sem_tema": 3,
-  "excluir": 29,
-  "sem_contexto_com_tema": 12,
+  "excluir": 26,
+  "sem_contexto_com_tema": 11,
   "outro_estado": 23,
   "veiculo_excluido": 40,
   "generico_sem_ancora": 2,
   "caixa_alta": 1,
   "exterior_sem_ancora": 2,
-  "veiculo_outra_praca": 20,
+  "veiculo_outra_praca": 19,
   "sigla_sem_ancora": 13
  },
  "itens": [
+  {
+   "id": "e204e042f67d",
+   "titulo": "Cade abre investigação contra iFood por suspeitas de venda casada e restrição à concorrência",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/cade-abre-investigacao-contra-ifood-por-suspeitas-de-venda-casada-e-restricao-a-concorrencia-1226",
+   "data": "2026-12-11T00:58:54Z",
+   "coletado_em": "2026-12-11T01:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "b873d6fe68bf",
+   "titulo": "Câmara começa a analisar PEC do ajuste fiscal após desidratação em corte de emendas",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/camara-comeca-a-analisar-pec-do-ajuste-fiscal-apos-desidratacao-em-corte-de-emendas-1226",
+   "data": "2026-12-11T00:35:37Z",
+   "coletado_em": "2026-12-11T01:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "8d148b21fb80",
    "titulo": "Deputada capixaba é cotada por Lula para assumir ministério",
@@ -360,6 +388,20 @@
    "temas": [
     "governador",
     "financas"
+   ]
+  },
+  {
+   "id": "5901e4bac46d",
+   "titulo": "Justiça Federal anula punição a professora do Ifes suspensa por produzir conteúdo adulto",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcG4zNS03VTkyTGFEQVNqcHFuVE9vbTNvbUxvTmVVMHljYVpHSVJjaEc0eWVtZS1UNVJRUkdkQkxNREc5cGFLb1YyYWJ6dmFKTi13c3JpWXZCMU1McjlpN2ptWVBTenBkZXhhYkl2amtRWG5tcS1lUXdYQS1Yb3p1RWtocV9PS1FJSUpEN3RzdlU1RU13ZFZjY2ZNVHREYl9PeG9wa21JNGEyX2ZHWEZGSlVrTXdFbTFrdnd5NVBCM0FpRGVRd24w?oc=5",
+   "data": "2026-12-10T22:22:15Z",
+   "coletado_em": "2026-12-11T01:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
    ]
   },
   {
@@ -1435,12 +1477,39 @@
    ]
   },
   {
+   "id": "457a72d02e15",
+   "titulo": "Governo do Espírito Santo concede abono de R$ 1.000 a servidores do MPES",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdGN0STBMTVF2TU9TTG9weC0yZElITVBwTUR5LVdXOTlaOHRVUFAzSk9Jd0M5NFB4clo5ak56ekFuSHdlR1duTDFzcmV1ZF9lWEhzQ2xWUW5wVnhtdDdoZS1DYjFjQjhPNDlBdnpSNDRDUzJoZ3NHSDhnblQydkhQQjg4dW50SGg0NWI0TDdFUE5wRzduNWhYdENYUzhXc0VLdEV6dy1FZmJnQlBS?oc=5",
+   "data": "2026-12-10T05:01:08Z",
+   "coletado_em": "2026-12-11T01:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal",
+    "controle"
+   ]
+  },
+  {
    "id": "f2294a5618f9",
    "titulo": "Lei Complementar 1.162 muda Conselho Superior da Polícia Civil do ES e exige ressarcimento de formação",
    "veiculo": "atlaspublico.com.br",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSmY4T3hQWlF1allOOGNQbVpHV1Z1aG9tczA3LU40VkNXejdkdkdtNFRLQnRTaVZDNkZwVjhoRTU5SFFlVEMxUmFjWHAxRmpiOHgwZ1NWcS02NXl5T2RiV3VhRGYxN1dxLXlWd29QZElSSFVWb08tQkhwcmVnYUtKNkZaLTROazZvWHJxbHpSTzRkMzFrSGg0dGV5YTA2dng3Q2JEenNJalFJSFJIdzdaMw?oc=5",
    "data": "2026-12-10T05:00:48Z",
    "coletado_em": "2026-12-10T11:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "0de23b5eb87e",
+   "titulo": "Secretaria da Educação do ES cria núcleos de EJA em 19 escolas estaduais a partir de 2027",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY2MzWDk3N0Y2MWxJQkUyejdFVEJjQ1kyN0M5c3VtRjhvd3ZWVDQtdEFBMEVlaFI4LVZNYWFRTHhRNzdWRGRIZ3pxcHFGMENJalFtNVZZcTVqTFFiUnhRQ1VJck9NMUdORVh6ZzZ5QWl0RXNNcF9zVV80Tk1jUnlwUlFRX1gyZjV2UlFiTmZueEVBOEFTcGpKMWxUdFpaSV8tQV9TSXVjRVBvMXM2VVE?oc=5",
+   "data": "2026-12-10T05:00:46Z",
+   "coletado_em": "2026-12-11T01:17:13Z",
    "outras": [],
    "possivel": false,
    "triagem": 9,
