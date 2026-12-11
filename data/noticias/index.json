@@ -1,6 +1,6 @@
 {
- "ref": "2026-12-10",
- "gerado_em": "2026-12-10T23:17:15Z",
+ "ref": "2026-12-11",
+ "gerado_em": "2026-12-11T00:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,16 +25,16 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 50,
-   "aceitos": 33,
-   "possiveis": 8
+   "lidos": 52,
+   "aceitos": 35,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 7,
+   "lidos": 10,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -49,17 +49,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 32,
-   "aceitos": 17,
+   "lidos": 34,
+   "aceitos": 18,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 8,
+   "lidos": 7,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 7,
    "possiveis": 0
   },
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
-   "possiveis": 4
+   "aceitos": 5,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -114,7 +114,7 @@
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
    "lidos": 20,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 20,
+   "lidos": 21,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 26,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 8,
+   "lidos": 11,
+   "aceitos": 9,
    "possiveis": 2
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 19,
-   "aceitos": 10,
+   "lidos": 21,
+   "aceitos": 11,
    "possiveis": 2
   },
   {
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
-   "possiveis": 9
+   "aceitos": 3,
+   "possiveis": 8
   },
   {
    "fonte": "Folha Vitória",
@@ -278,22 +278,46 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 366,
-  "possivel": 50,
+  "sem_contexto": 375,
+  "possivel": 48,
   "oficial_sem_tema": 3,
-  "excluir": 30,
-  "sem_contexto_com_tema": 13,
-  "outro_estado": 22,
-  "veiculo_excluido": 41,
+  "excluir": 29,
+  "sem_contexto_com_tema": 12,
+  "outro_estado": 23,
+  "veiculo_excluido": 40,
   "generico_sem_ancora": 2,
   "caixa_alta": 1,
   "exterior_sem_ancora": 2,
-  "veiculo_outra_praca": 18,
+  "veiculo_outra_praca": 20,
   "sigla_sem_ancora": 13
  },
  "itens": [
+  {
+   "id": "8d148b21fb80",
+   "titulo": "Deputada capixaba é cotada por Lula para assumir ministério",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUlRETS1LdVRJenR3NkV6bmpUdVkzQktPSjZNSE02bk50UHhuUWdBMDVTVV82amxrWVNJYzM0TGhwdWlHR0Y5b2Q1X1pzMXluRFJ2cWdtN2w1STBFZ2hPZzZmdGMxYmU5Q1hmZWRldHdKWU1ncU1zc2xQNVhqak94d2RBaDFWU2NtUmZlOWpCMHZVekYycTY4a2tMQ1NucW8?oc=5",
+   "data": "2026-12-10T23:40:37Z",
+   "coletado_em": "2026-12-11T00:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "65fcc1e4212f",
+   "titulo": "Lula nomeará Gleisi para ministério do Bolsa Família e Reginaldo Lopes para Secom, dizem aliados",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/lula-nomeara-gleisi-para-ministerio-do-bolsa-familia-e-reginaldo-lopes-para-secom-dizem-aliados-1226",
+   "data": "2026-12-10T23:38:46Z",
+   "coletado_em": "2026-12-11T00:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "7b61174a3a6c",
    "titulo": "Com contas em estado de alerta, Cachoeiro não vai pagar abono a servidores",
@@ -306,6 +330,21 @@
    "triagem": 9,
    "temas": [
     "pessoal"
+   ]
+  },
+  {
+   "id": "de4ba89feac3",
+   "titulo": "Governador eleito, Lorenzo Pazolini anuncia novo secretário da Fazenda",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbkpoUWJKQ3F0a0g5YUYzcC1WeElleEMtbVpXam92dk90bmNXTFZQclYxZDU1UHNzSWVZWGlqTV8yZjZTS3BtM2dJLXFLbjlkbGlTWmZlVWRjdkhMX2JzYkV2cE1BVFhZNXh5NUNESG9PQWE2Q19PNE4xY3dTRVh4bW5BbHZzY1pubkZhNWVOX0VtU2wtWHFpdW85T0ZjbE1VeW82VDRtX3J1T3hZUzVrWE50dVdwa3VEM1ZoSFE5T3o0UjAxN2xncHA4bDBqMnp3eGYydlBxZEcwbW13ZjhoRWpVTlTSAfMBQVVfeXFMTWVHM050aWJ6TVM4NTQ4LXp5b1FubVBhRTNLVVJjMURWUjNMR3dFdjFtanB5TU01cWFjcjRLT3V3VEcwaXdBbFVNSVBGY1hJbUVqX0pTMXEyZXdqb1dEcnJRbTYyRGNEWno4cTVjRFJTNE11WjU2bVd3X0VnRTNSQ2xubDgyTTM4NlZ3LTZKOElOQ0NZNEtIVXVOdE5qX1I0djQ4Zk9WcGxLMEV3Z1NET1pySGJSbUl3T1kzZDhMMHZYdno1Mm9FNWc5RVpBTVVBa3VETUstN05UVmVMWHhQRHRIOEh4SHg2TkhXZmVuOVYtZ3ZB?oc=5",
+   "data": "2026-12-10T22:48:32Z",
+   "coletado_em": "2026-12-11T00:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
    ]
   },
   {
@@ -1379,6 +1418,21 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "bf9608a6eb2e",
+   "titulo": "Lei do ES concede abono de R$ 1.000 a servidores do Tribunal de Contas em dezembro de 2026",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTM3d0t0WWdzV282VUlPZU5PWHdjVzMwZXJlUUwyUkgxSGJxNG5GMkNNV1hzVHZsNFY2Y0xQR0k0UGQ5SDhZa1liRm5YX0ZnMWUxNlBKWGRtaVdlc25ZcFpuanptaVJIaU9SN0hIYUNWb3RlQ1RKNFNnZURvZXdZbmRodFNrZ3I3S3gxVnFLSU1FeXN4dElzUnk4UTR2X2xqOVFMb005N29oZw?oc=5",
+   "data": "2026-12-10T05:01:12Z",
+   "coletado_em": "2026-12-11T00:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal",
+    "controle"
+   ]
   },
   {
    "id": "f2294a5618f9",
