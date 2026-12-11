@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-11",
- "gerado_em": "2026-12-11T12:17:15Z",
+ "gerado_em": "2026-12-11T13:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,7 +18,7 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 33,
-   "aceitos": 23,
+   "aceitos": 22,
    "possiveis": 2
   },
   {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 54,
-   "aceitos": 35,
+   "aceitos": 34,
    "possiveis": 7
   },
   {
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 36,
-   "aceitos": 21,
-   "possiveis": 3
+   "lidos": 35,
+   "aceitos": 20,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -98,7 +98,7 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 5
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 22,
+   "lidos": 23,
    "aceitos": 7,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 25,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 38,
+   "lidos": 37,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 27,
+   "lidos": 26,
    "aceitos": 13,
    "possiveis": 2
   },
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 3,
-   "possiveis": 1
+   "possiveis": 5
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,22 +278,77 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 400,
-  "possivel": 49,
+  "sem_contexto": 397,
+  "possivel": 53,
   "oficial_sem_tema": 3,
   "excluir": 25,
-  "sem_contexto_com_tema": 14,
-  "outro_estado": 21,
-  "veiculo_excluido": 35,
+  "sem_contexto_com_tema": 15,
+  "outro_estado": 23,
+  "veiculo_excluido": 31,
+  "generico_sem_ancora": 3,
   "caixa_alta": 2,
   "exterior_sem_ancora": 1,
-  "veiculo_outra_praca": 20,
-  "sigla_sem_ancora": 14,
-  "generico_sem_ancora": 2
+  "veiculo_outra_praca": 18,
+  "sigla_sem_ancora": 14
  },
  "itens": [
+  {
+   "id": "d7073ba2ddd8",
+   "titulo": "Vereadores de Iconha aprovam emendas impositivas no orçamento de 2028",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/iconha-emendas-impositivas/",
+   "data": "2026-12-11T13:15:03Z",
+   "coletado_em": "2026-12-11T13:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "d6bddf1033c0",
+   "titulo": "Canetas emagrecedoras: principal fornecedora de matéria-prima é suspensa",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/saude/2026/12/canetas-emagrecedoras-principal-fornecedora-de-materia-prima-e-suspensa/",
+   "data": "2026-12-11T13:07:46Z",
+   "coletado_em": "2026-12-11T13:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao",
+    "contratos"
+   ]
+  },
+  {
+   "id": "8ed5a432c26f",
+   "titulo": "PEC do ajuste fiscal abre caminho para R$ 1,5 bilhão em doações eleitorais",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/pec-do-ajuste-fiscal-abre-caminho-para-r-15-bilhao-em-doacoes-eleitorais/",
+   "data": "2026-12-11T13:02:30Z",
+   "coletado_em": "2026-12-11T13:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "0ad46a11850a",
+   "titulo": "Deputados aprovam projeto que proíbe venda de chumbinho no ES",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/deputados-aprovam-projeto-que-proibe-venda-de-chumbinho-no-es/",
+   "data": "2026-12-11T12:08:53Z",
+   "coletado_em": "2026-12-11T13:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "6fd516e68377",
    "titulo": "Sistema Transcol tem atrasos de até uma hora nesta sexta",
@@ -318,6 +373,22 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "59e130957500",
+   "titulo": "Tribunal de Contas suspende licitação do transporte escolar de R$ 12,6 milhões em Aracruz",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/tribunal-de-contas-suspende-licitacao-do-transporte-escolar-de-r-126-milhoes-em-aracruz/",
+   "data": "2026-12-11T11:35:39Z",
+   "coletado_em": "2026-12-11T13:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao",
+    "contratos",
+    "controle"
    ]
   },
   {
