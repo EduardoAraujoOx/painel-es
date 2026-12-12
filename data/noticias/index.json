@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-12",
- "gerado_em": "2026-12-12T13:17:14Z",
+ "gerado_em": "2026-12-12T14:17:12Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,24 +17,24 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 30,
-   "aceitos": 17,
+   "lidos": 31,
+   "aceitos": 18,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 53,
-   "aceitos": 27,
-   "possiveis": 13
+   "lidos": 54,
+   "aceitos": 28,
+   "possiveis": 11
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 9,
+   "lidos": 9,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 33,
+   "lidos": 34,
    "aceitos": 16,
    "possiveis": 3
   },
@@ -65,15 +65,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 3,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 22,
    "aceitos": 3,
    "possiveis": 3
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 29,
-   "aceitos": 11,
+   "lidos": 28,
+   "aceitos": 10,
    "possiveis": 3
   },
   {
@@ -129,23 +129,23 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 14,
+   "lidos": 13,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 49,
+   "lidos": 51,
    "aceitos": 1,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 27,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 39,
+   "lidos": 40,
    "aceitos": 0,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 3,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -243,7 +243,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "A Gazeta",
@@ -280,20 +280,34 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "possivel": 53,
-  "sem_contexto": 352,
-  "excluir": 33,
-  "oficial_sem_tema": 6,
-  "outro_estado": 26,
+  "possivel": 51,
+  "sem_contexto": 356,
+  "excluir": 31,
+  "oficial_sem_tema": 4,
+  "outro_estado": 30,
   "sem_contexto_com_tema": 13,
-  "exterior_sem_ancora": 5,
+  "exterior_sem_ancora": 6,
   "veiculo_excluido": 44,
-  "veiculo_outra_praca": 15,
-  "sigla_sem_ancora": 11,
+  "veiculo_outra_praca": 14,
+  "sigla_sem_ancora": 9,
   "caixa_alta": 1,
   "generico_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "b9f836529433",
+   "titulo": "Cris Samorini já articula substitutos e mudanças no secretariado",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/bastidores-da-politica/2026/12/cris-samorini-ja-articula-substitutos-e-mudancas-no-secretariado/",
+   "data": "2026-12-12T13:26:57Z",
+   "coletado_em": "2026-12-12T14:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
   {
    "id": "6ea602a0a747",
    "titulo": "Pazolini inaugura novo ciclo político no ES com perspectivas de desenvolvimento e diálogo",
@@ -345,6 +359,18 @@
    "coletado_em": "2026-12-12T12:17:15Z",
    "outras": [],
    "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "a5837af35ba3",
+   "titulo": "Greve do Transcol termina e governo prevê frota normal de sábado",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa203RkllUmRQdElZbjZYUnVuRHY1WGltVGFYdEF6c2p0TkRxa25DdC1UbHJGTVFBclBFSEZBN0M2OU1SV1ZsblpJTFI5SHEzeUFSN0FvdlFYZDZuSTZxcVJkVkwwNVdMbTRaaEloMVVaazRYelg5SUFKRml5VDhXNzZRYjNzVWRWMHFvd2NJbE9rNmhQcFE?oc=5",
+   "data": "2026-12-12T09:21:45Z",
+   "coletado_em": "2026-12-12T14:17:12Z",
+   "outras": [],
+   "possivel": false,
    "triagem": 9,
    "temas": []
   },
