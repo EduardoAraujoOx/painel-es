@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-12",
- "gerado_em": "2026-12-12T11:17:18Z",
+ "gerado_em": "2026-12-12T12:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 18,
+   "lidos": 30,
+   "aceitos": 17,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 51,
+   "lidos": 52,
    "aceitos": 27,
-   "possiveis": 11
+   "possiveis": 12
   },
   {
    "fonte": "Google Notícias",
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 7,
+   "lidos": 10,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 31,
+   "lidos": 32,
    "aceitos": 15,
    "possiveis": 3
   },
@@ -59,13 +59,13 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 3,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 3,
    "possiveis": 4
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 33,
-   "aceitos": 4,
+   "lidos": 25,
+   "aceitos": 3,
    "possiveis": 3
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 26,
+   "lidos": 27,
    "aceitos": 10,
    "possiveis": 3
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 22,
+   "lidos": 18,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 5
   },
   {
@@ -264,31 +264,30 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "possivel": 53,
-  "sem_contexto": 368,
-  "excluir": 36,
-  "oficial_sem_tema": 5,
-  "outro_estado": 26,
+  "possivel": 54,
+  "sem_contexto": 361,
+  "excluir": 34,
+  "oficial_sem_tema": 6,
+  "oficial_divulgacao": 1,
+  "outro_estado": 28,
   "sem_contexto_com_tema": 14,
-  "exterior_sem_ancora": 4,
+  "exterior_sem_ancora": 5,
   "veiculo_excluido": 43,
   "veiculo_outra_praca": 15,
   "sigla_sem_ancora": 11,
@@ -296,6 +295,32 @@
   "generico_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "931deb4f46bd",
+   "titulo": "Polícia Federal altera sistema para tirar passaporte mais rápido; veja o que muda",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/policia-federal-altera-sistema-para-tirar-passaporte-mais-rapido-veja-o-que-muda/",
+   "data": "2026-12-12T12:01:00Z",
+   "coletado_em": "2026-12-12T12:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "3165712cc715",
+   "titulo": "Ciro Nogueira antecipa saída do Senado para assumir Secretaria na prefeitura de Teresina",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSzRNaWVCN3lxVHprUjhnTFhZWGh5QmFTUllhb05oRGJ0ODFYZ1Z2ZWZjdTZnVXh0WnMtSExfWmI1OUQyLVNQQ3hDcTNNLTU5Wm9FWDhheVV6Vk9nNmJYN3F5NXNtUE1DYU8zbTdZTDRDTXN0dGpiWDlqclVtV1FsaHB0aWtTdkhiWmxsZzh4RjVrLVM1YlI5MUVLX2ozbmx6eU5DU2ZLTm5WQmJUMGhWS1R2c2hhZw?oc=5",
+   "data": "2026-12-12T11:15:00Z",
+   "coletado_em": "2026-12-12T12:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "f2f772735957",
    "titulo": "Cris Samorini tem questões para resolver no secretariado",
@@ -1563,6 +1588,18 @@
    "temas": [
     "transicao"
    ]
+  },
+  {
+   "id": "a415c7e57ebb",
+   "titulo": "Exportações do agro capixaba superam US$ 3 bilhões no acumulado do ano",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZFhPVVg1M0MyeDJEMS1EVVd4WkhRc2lUcGdabkhENWlEYmVjMm5Ra29vN2E3NmRCbDVKYldiWnZtSk1YbVNsVnVoTnI3ckItejk2YU54OE9GV2FraWRfNmU2WTQtQ1FyZXowcHZOS0YzWk5zWU4tOExzQnNOaG1vb2YtemNoSGI5V2NLSUtBaWdNMU5KYlE?oc=5",
+   "data": "2026-12-10T20:10:00Z",
+   "coletado_em": "2026-12-12T12:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "4c828d0be0cf",
