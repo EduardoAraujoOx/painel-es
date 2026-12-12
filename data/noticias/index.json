@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-12",
- "gerado_em": "2026-12-12T21:17:15Z",
+ "gerado_em": "2026-12-12T22:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 23,
+   "lidos": 25,
    "aceitos": 12,
    "possiveis": 1
   },
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 53,
+   "lidos": 55,
    "aceitos": 20,
    "possiveis": 12
   },
@@ -35,14 +35,14 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 7,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 9,
+   "lidos": 9,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -67,21 +67,21 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 2,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
-   "possiveis": 1
+   "aceitos": 2,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 3,
-   "possiveis": 8
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 20,
+   "lidos": 21,
    "aceitos": 8,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 11,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 51,
+   "lidos": 50,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 28,
+   "lidos": 29,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -280,17 +280,17 @@
  ],
  "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "possivel": 39,
-  "sem_contexto": 339,
-  "excluir": 36,
+  "excluir": 38,
+  "possivel": 41,
+  "sem_contexto": 335,
   "oficial_sem_tema": 4,
   "generico_sem_ancora": 6,
-  "sem_contexto_com_tema": 20,
-  "outro_estado": 40,
-  "exterior_sem_ancora": 5,
-  "veiculo_excluido": 60,
-  "sigla_sem_ancora": 8,
-  "veiculo_outra_praca": 13
+  "sem_contexto_com_tema": 23,
+  "outro_estado": 44,
+  "veiculo_outra_praca": 14,
+  "exterior_sem_ancora": 4,
+  "veiculo_excluido": 59,
+  "sigla_sem_ancora": 8
  },
  "itens": [
   {
@@ -1313,6 +1313,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "eeaea593768c",
+   "titulo": "Fim da isenção: carros elétricos acima de R$ 150 mil pagarão IPVA em Pernambuco",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX1JZdXRpdFZXbDRxdnhiNTN2M2E0SXhIUlFYYnNseWEtMk83bTU2WTVSa0ZBZ1lIU2xNZ3JDSDU1SldER2VhNzhHbmJycXNQLWtCZlBWQmJnR1AwT3h5SHRwcG9qZktVZ3NveUtaZ1RLS2NhN3RUc3BRV3FLTi15SFA0VUh4SEhRNWV2LWFtQnRBbGdZQUFUTkVHenZ5cFF2OHZHbUtVei1feHR3U05XVVUzNDU2TXVfdVpHTEotZDZ2MTAwZThJ?oc=5",
+   "data": "2026-12-11T14:32:11Z",
+   "coletado_em": "2026-12-12T22:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "c1da8033576d",
