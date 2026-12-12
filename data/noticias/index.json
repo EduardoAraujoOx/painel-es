@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-12",
- "gerado_em": "2026-12-12T20:17:12Z",
+ "gerado_em": "2026-12-12T21:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 26,
-   "aceitos": 13,
+   "lidos": 23,
+   "aceitos": 12,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 54,
+   "lidos": 53,
    "aceitos": 20,
    "possiveis": 12
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 31,
+   "lidos": 32,
    "aceitos": 11,
    "possiveis": 3
   },
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 3,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 19,
-   "aceitos": 7,
+   "lidos": 20,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 50,
+   "lidos": 51,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 28,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 63,
+   "lidos": 62,
    "aceitos": 1,
    "possiveis": 6
   },
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 3,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,21 +278,49 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "possivel": 37,
-  "sem_contexto": 341,
-  "excluir": 37,
+  "possivel": 39,
+  "sem_contexto": 339,
+  "excluir": 36,
   "oficial_sem_tema": 4,
   "generico_sem_ancora": 6,
   "sem_contexto_com_tema": 20,
-  "outro_estado": 37,
+  "outro_estado": 40,
   "exterior_sem_ancora": 5,
-  "veiculo_outra_praca": 14,
+  "veiculo_excluido": 60,
   "sigla_sem_ancora": 8,
-  "veiculo_excluido": 62
+  "veiculo_outra_praca": 13
  },
  "itens": [
+  {
+   "id": "fa34acbaf652",
+   "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal/",
+   "data": "2026-12-12T20:32:36Z",
+   "coletado_em": "2026-12-12T21:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "fb6eae72a35d",
+   "titulo": "Pacote de ajuste fiscal: teto de gastos e Cide-Digital",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3hPaDMtR3NuVlV5SGRQdGU0R09UY1JybmQweVZTaXJEQTZ0bDlsZWpydjNQa0NaZVJ3QWhCV3UybHdIR3FQRzlJWGZKSTA2QkVLWG0ta0hhbmRKaVdZM2lCeEdoU2EyMU5rMnNtZFpwZEsxOUdVS0hkSGlvUUhTdXRuUXF1Q1ZYZm9kMHNkNkEzUGRxMDVtSw?oc=5",
+   "data": "2026-12-12T20:20:34Z",
+   "coletado_em": "2026-12-12T21:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "dd567887a96d",
    "titulo": "No orçamento de 2027, Governo Pazolini herdará Saúde e Saneamento com perda de fôlego",
@@ -1196,6 +1224,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "fa5fab5df8d3",
+   "titulo": "[Vídeo] Detran suspende serviços de transferência de veículos de outros estados até janeiro",
+   "veiculo": "7Segundos",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNmdYUFBodnhmeU5qZmFNNjQzNU51bkIwSVpITVZ5cEExbEhQQzJGZ2N0WjRLdWR2YmplSFA2d2pNY093LWxnMm5KUHlMclRfenV1dE00Ykw1WmhyeTB4dThKNExaQzJvS3NlcmFjY2F0SWFoTmpRLUtPRElPV2I3WWhYTE1vcUQ0LVc1ZVY2YnVMZE42Z2I4cDQ4cDFRTm9EYUV2MXkwZU5QaEpKTVFXZkJla056bzZBOUFXWkxwdWkyLUNmeXhHdXRfT1RRaDlkNHpyNC02M1RVX0NlQ0ctbnBraVA0ckU?oc=5",
+   "data": "2026-12-11T15:12:00Z",
+   "coletado_em": "2026-12-12T21:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao"
    ]
   },
   {
