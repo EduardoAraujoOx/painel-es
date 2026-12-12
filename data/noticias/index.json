@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-12",
- "gerado_em": "2026-12-12T14:17:12Z",
+ "gerado_em": "2026-12-12T15:17:12Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 31,
+   "lidos": 30,
    "aceitos": 18,
    "possiveis": 1
   },
@@ -27,14 +27,14 @@
    "ok": true,
    "lidos": 54,
    "aceitos": 28,
-   "possiveis": 11
+   "possiveis": 12
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 8,
+   "lidos": 10,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -65,23 +65,23 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 3,
-   "possiveis": 3
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 3,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 8,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 28,
+   "lidos": 29,
    "aceitos": 10,
    "possiveis": 3
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 26,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 40,
+   "lidos": 38,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 8,
    "possiveis": 4
   },
   {
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 3,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -251,7 +251,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "A Gazeta",
@@ -280,20 +280,32 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "possivel": 51,
-  "sem_contexto": 356,
-  "excluir": 31,
-  "oficial_sem_tema": 4,
-  "outro_estado": 30,
+  "possivel": 52,
+  "sem_contexto": 350,
+  "excluir": 34,
+  "oficial_sem_tema": 5,
+  "outro_estado": 32,
   "sem_contexto_com_tema": 13,
   "exterior_sem_ancora": 6,
-  "veiculo_excluido": 44,
-  "veiculo_outra_praca": 14,
-  "sigla_sem_ancora": 9,
+  "veiculo_excluido": 45,
+  "veiculo_outra_praca": 11,
+  "sigla_sem_ancora": 8,
   "caixa_alta": 1,
   "generico_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "cd2fa14c6fe7",
+   "titulo": "Transcol opera normalmente no primeiro dia após fim da greve, diz GVBus",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/transcol-opera-normalmente-no-primeiro-dia-apos-fim-da-greve-diz-gvbus-1226",
+   "data": "2026-12-12T15:16:07Z",
+   "coletado_em": "2026-12-12T15:17:12Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "b9f836529433",
    "titulo": "Cris Samorini já articula substitutos e mudanças no secretariado",
@@ -738,6 +750,18 @@
    "temas": [
     "pessoal"
    ]
+  },
+  {
+   "id": "c670d0055e80",
+   "titulo": "Centro de Excelência recebe 5ª edição da Copa dos Campeões de Rubgy em Cadeira de Rodas",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWUlVZ1p3YzJsS2YwUTU1eFNnaWtfUTlMbVgwMEFSM0dNYlRmM2lkVTNhN2JMd3lEdDZYUzNvZGo5LTN0ZE1ORnF0bXFXelozY2NBaEREcXVwQXZaWU9OblBCRFZsenBYOVlTUWxtbnpSUkN6TTYzejQ4cnRFLTZzNl9STmFseVAyOVBkeEVZUDFtSjhDV0kwSllBSlpLbmViWk52amhBUkhoazVDVGc?oc=5",
+   "data": "2026-12-11T19:43:00Z",
+   "coletado_em": "2026-12-12T15:17:12Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "26cf1846599e",
