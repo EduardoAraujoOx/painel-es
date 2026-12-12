@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-12",
- "gerado_em": "2026-12-12T01:17:21Z",
+ "gerado_em": "2026-12-12T02:29:48Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 34,
-   "aceitos": 20,
+   "lidos": 36,
+   "aceitos": 21,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 53,
-   "aceitos": 28,
-   "possiveis": 11
+   "lidos": 52,
+   "aceitos": 29,
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 34,
+   "lidos": 33,
    "aceitos": 17,
    "possiveis": 4
   },
@@ -57,23 +57,23 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 3,
+   "lidos": 10,
+   "aceitos": 4,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 3,
+   "lidos": 10,
+   "aceitos": 4,
    "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 22,
-   "aceitos": 9,
-   "possiveis": 0
+   "lidos": 26,
+   "aceitos": 10,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 32,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 51,
    "aceitos": 1,
    "possiveis": 7
   },
@@ -145,15 +145,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
-   "aceitos": 0,
+   "lidos": 29,
+   "aceitos": 1,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 41,
+   "lidos": 42,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 12,
-   "aceitos": 11,
+   "lidos": 13,
+   "aceitos": 12,
    "possiveis": 1
   },
   {
@@ -264,36 +264,66 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 1,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 387,
+  "sem_contexto": 385,
   "excluir": 30,
   "possivel": 57,
-  "oficial_sem_tema": 5,
+  "oficial_sem_tema": 4,
   "outro_estado": 27,
-  "sem_contexto_com_tema": 10,
   "exterior_sem_ancora": 4,
-  "veiculo_excluido": 36,
+  "veiculo_excluido": 39,
+  "sem_contexto_com_tema": 10,
   "caixa_alta": 2,
-  "veiculo_outra_praca": 20,
-  "sigla_sem_ancora": 13,
+  "veiculo_outra_praca": 17,
+  "sigla_sem_ancora": 14,
   "generico_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "98ec88a69734",
+   "titulo": "Atraso de 60 dias na quinta faixa da Segunda Ponte joga inauguração para o governo Pazolini",
+   "veiculo": "Grafitti News",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZU9WY0dIUlVmSXgtQnhyNkliX0RlVlNXaXBJMUhkeDJURF9DMzMwVFEyMmZlc0JSRGk3Y2VlZGZIdkxjakpCYVNVbTJnaFJIaUFWTm51cjM0WVB6MDkzUldGOHdTQjZKSlFaaWZQbEZUM09QdmpPSC1RN0RhOFhiZ3UzSWdGQlBxOVVIZS1sb0s4cmhlT0V6bzYtZ01PODBtRWFfMDVCLUtmWnNkU0lqMUVkYnYtS1RhajZubw?oc=5",
+   "data": "2026-12-12T01:03:00Z",
+   "coletado_em": "2026-12-12T02:29:48Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "6bd5ba0f7fb4",
+   "titulo": "Comissionados custam R$ 37,7 milhões em vantagens na folha do ES; sindicato cobra redução de cargos e concursos",
+   "veiculo": "Grafitti News",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLUtfc1cxbnczTVJ6bDdlX3hHdXRKcmJmbXJhd2VCVEducUdLcHZxX1BxQndTS0dwVDUta0dzME5uMnRTQmJ0U0VMSFdXZlNDdjFaZUxsZlB5U2RjQnFRNElxcGV3Rng5R1AtQk01SHRYeUJXYUN2N1Y1OW9ZM0NwTVBEZjFEaDNxSFB4U295a0xxRXNUV2NOSWRLcmppNmtjUkNROW0xQ0wzMHdnQW0wa3J3c0taMmlGSzhxaUlkbi14UDl2M1JtZ3RnVjhkdnBGUGVB?oc=5",
+   "data": "2026-12-12T01:00:00Z",
+   "coletado_em": "2026-12-12T02:29:48Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "204715189c3a",
    "titulo": "Lorenzo Pazolini anuncia novo secretário de Economia do Espírito Santo",
