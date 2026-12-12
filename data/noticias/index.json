@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-12",
- "gerado_em": "2026-12-12T22:17:13Z",
+ "gerado_em": "2026-12-12T23:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 25,
-   "aceitos": 12,
+   "lidos": 24,
+   "aceitos": 11,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 55,
-   "aceitos": 20,
+   "lidos": 54,
+   "aceitos": 18,
    "possiveis": 12
   },
   {
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 8,
+   "lidos": 10,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 32,
+   "lidos": 33,
    "aceitos": 11,
    "possiveis": 3
   },
@@ -67,7 +67,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 2,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 3,
-   "possiveis": 9
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 21,
-   "aceitos": 8,
+   "lidos": 19,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -129,8 +129,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 1,
+   "lidos": 10,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 28,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 8,
+   "lidos": 7,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 7,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Folha Vitória",
@@ -251,7 +251,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 3,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "A Gazeta",
@@ -280,17 +280,17 @@
  ],
  "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "excluir": 38,
-  "possivel": 41,
-  "sem_contexto": 335,
+  "excluir": 39,
+  "possivel": 36,
+  "sem_contexto": 341,
   "oficial_sem_tema": 4,
   "generico_sem_ancora": 6,
-  "sem_contexto_com_tema": 23,
-  "outro_estado": 44,
-  "veiculo_outra_praca": 14,
+  "sem_contexto_com_tema": 24,
+  "outro_estado": 43,
   "exterior_sem_ancora": 4,
   "veiculo_excluido": 59,
-  "sigla_sem_ancora": 8
+  "sigla_sem_ancora": 8,
+  "veiculo_outra_praca": 11
  },
  "itens": [
   {
@@ -364,6 +364,18 @@
    "temas": [
     "financas"
    ]
+  },
+  {
+   "id": "cf3db0f680f4",
+   "titulo": "Calendário do licenciamento de veículos em 2027 é divulgado pelo Detran na Paraíba; veja as datas",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONzM4V1lYLW1ranZUSnl2N2o5MVRyXzVoRDVqLUlkckZpSHZzQWZrTmVOdlNwQnpNcTRrU04yZGUxSENtY2xIOU56dEhub2xKcGhaa1lXWDNTaExTRElmaWFzZkd6SkdGOG1uN0dranJwYmZ1NzRlbW0yMGxEbngwWWhBV0lra2pBVy1EcFFTVHBmXy1PQ005VldfNGhEaFpJMHN3QWV1U01NRVFiRTRFWUFCeXhOa0FnQ0xtRng5Y25jaGdWdklCMFkzUU9QeTllMk85UVVUanJmbWk1d0xITzhLcWpkYnV30gH3AUFVX3lxTE5aYjAwV3lnM1VtX04xTWJRRlRmRm1KcldsYVd2Y1RHbTA4SFN2dVliOFg2a1Npa2ZRY2ZWa01MaEV0Q25adlRpUzJFckVQQ2ZzeVFlbmxsZ0dWdmxtX3pDQmlGNkxuNExyUmlCSkpDUjBNdzYwRHo0SHNxWXpsRmZVOWRZWFBUNDlEZG5CX1ZCVXh0UWtyaGllZFpxbGVsN2k1b0I0WldXRzRQSHBmUTNZMUVsVlVGS056V2RpUnhoTmhpT0VEUTZKWmN3eFJMUVM2QVlHWExqRU12ZXNzU3ZOVmN6Y2xvajUwX2NiZ3UySmFwMGpBYzg?oc=5",
+   "data": "2026-12-12T18:00:43Z",
+   "coletado_em": "2026-12-12T23:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "46cbde72b066",
@@ -807,6 +819,20 @@
    "triagem": 9,
    "temas": [
     "contratos"
+   ]
+  },
+  {
+   "id": "31f0ddd4f677",
+   "titulo": "PF aponta repasse de R$ 60 mil de empresário condenado por elo com PCC à Cezinha de Madureira",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUI2RHk4a05xOVcxNWhLOEZ1TzY3ZzJVYUhxWU9zUUw4dTUwaEdvQW91S0s4MWVwQ1RzeEFjM1pQZWF4VmNRdV9MY04xVUVpdlBYM25NalNJVXBPM0N1NmlNM25oVVVhcEYzLTFXam5xOHFNdVYtRHEyWmhFSjlxYVA0ZUhSLVgtcFRoRXFudERuV0tMRl9ueEZCWkc1ZV83TWNTSG1uRE9laWxfd3Y4RU9JYWg5Z3ZBMmZz?oc=5",
+   "data": "2026-12-11T20:36:00Z",
+   "coletado_em": "2026-12-12T23:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
    ]
   },
   {
