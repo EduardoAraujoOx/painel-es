@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-13",
- "gerado_em": "2026-12-13T16:17:13Z",
+ "gerado_em": "2026-12-13T17:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 15,
+   "lidos": 13,
    "aceitos": 7,
    "possiveis": 1
   },
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
-   "aceitos": 10,
+   "lidos": 46,
+   "aceitos": 8,
    "possiveis": 9
   },
   {
@@ -42,14 +42,14 @@
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
    "lidos": 10,
-   "aceitos": 9,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 27,
+   "lidos": 28,
    "aceitos": 5,
    "possiveis": 2
   },
@@ -59,13 +59,13 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 2,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -75,7 +75,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 76,
+   "lidos": 72,
    "aceitos": 2,
    "possiveis": 5
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 47,
+   "lidos": 46,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 28,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 63,
+   "lidos": 62,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 7,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 4
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -279,21 +278,61 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 280,
-  "excluir": 32,
-  "possivel": 27,
+  "sem_contexto": 301,
+  "excluir": 31,
+  "possivel": 32,
   "oficial_sem_tema": 3,
   "veiculo_excluido": 55,
-  "outro_estado": 40,
+  "outro_estado": 39,
   "generico_sem_ancora": 4,
-  "sem_contexto_com_tema": 26,
-  "exterior_sem_ancora": 4,
-  "veiculo_outra_praca": 13,
-  "sigla_sem_ancora": 4
+  "sem_contexto_com_tema": 28,
+  "exterior_sem_ancora": 5,
+  "veiculo_outra_praca": 14,
+  "sigla_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "f7a5fa287910",
+   "titulo": "Pazolini participa do Jesus Vida Verão em Linhares",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPODgzQUV1X28xQkcyV0pZZ3QxMjBBOGs0RDdaVUpiWGl3dXc2V0JWeFM1YVotLVBzM3oxZ1R6cDFoZG02Sk9KWE5SWWY2Q0NURFVlOGlib1M5cjhJeEJXUTkzLS1MWmpraVJNUmZ3NkQyYlVwNlhZMnRWajZmY2hPZw?oc=5",
+   "data": "2026-12-13T16:16:27Z",
+   "coletado_em": "2026-12-13T17:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "0effd33b4180",
+   "titulo": "Estados terão de fazer ajuste fiscal e rever prioridades em 2027, diz secretária de Fazenda",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/estados-ajuste-fiscal-2027/",
+   "data": "2026-12-13T15:54:03Z",
+   "coletado_em": "2026-12-13T17:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "189858031506",
+   "titulo": "Cesan: aportes do Estado saltam quase sete vezes em 2026",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/cesan-investimento-2026/",
+   "data": "2026-12-13T15:18:09Z",
+   "coletado_em": "2026-12-13T17:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "98c0c5e15235",
    "titulo": "Iema reconhece mais cinco centros de educação ambiental no Espírito Santo",
@@ -563,6 +602,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "166e4eb48d9e",
+   "titulo": "Congresso promulga ajuste fiscal com gatilho para conter gastos",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTXNaZHliRHo3X3BvLTdQN2hUTzRVTXJMVUlmVzBfcEtVbTQzUTVIalBMZjByNlFiYUJ4WGFKTEdhTnQ5aXpjSmNNV2JDZTJxcWd3MEtWbk0tdDZKaUQxbTNnS3RUM1VGMEJ0dkNiNEJVQmZOX1l0aTlBTll2WGlTOHJ2cGQwNGM4Qnl1VTZaX3djMU5H?oc=5",
+   "data": "2026-12-12T09:39:53Z",
+   "coletado_em": "2026-12-13T17:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "a5837af35ba3",
@@ -956,6 +1009,21 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "b44a675e4220",
+   "titulo": "Festa para Lula após diplomação foi na casa de tributarista que quase virou ministro do STF",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRzRxSVZ6NXZ0X0lpOXZTM1lvbnVPVF9nMUI0b1Boa2xwTzhVWHc3OVU1NDd5ZFlCc1RsdGRYSjlQTVJUbmw1TF9RRGQ4V3Jhb25ZdVhEeGRWaVpXZUw5bFRnUUpCR052d0gwUlQ0TjJmU3BJRHZTRWRNa1BTNng2cm4td2dZeHFFRGxORTAwMmhqNThld1JfdVBNRzd2QVJicUwzVHYzdWhqRnp2UmJCcmgwZEpKVWZVWXc?oc=5",
+   "data": "2026-12-11T19:49:00Z",
+   "coletado_em": "2026-12-13T17:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "financas"
+   ]
   },
   {
    "id": "62256a01adbd",
