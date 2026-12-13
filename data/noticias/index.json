@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-13",
- "gerado_em": "2026-12-13T14:17:13Z",
+ "gerado_em": "2026-12-13T16:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,22 +18,22 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 15,
-   "aceitos": 8,
-   "possiveis": 0
+   "aceitos": 7,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 49,
-   "aceitos": 13,
-   "possiveis": 11
+   "lidos": 48,
+   "aceitos": 10,
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 8,
+   "lidos": 27,
+   "aceitos": 5,
    "possiveis": 2
   },
   {
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 2,
+   "lidos": 6,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -89,17 +89,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 1,
+   "lidos": 11,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 80,
+   "lidos": 76,
    "aceitos": 2,
-   "possiveis": 7
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 16,
-   "aceitos": 5,
+   "lidos": 15,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,25 +137,25 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 51,
-   "aceitos": 4,
+   "lidos": 47,
+   "aceitos": 2,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 25,
    "aceitos": 2,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 63,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 3
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -250,7 +251,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -278,21 +279,33 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "excluir": 33,
-  "sem_contexto": 305,
+  "sem_contexto": 280,
+  "excluir": 32,
+  "possivel": 27,
   "oficial_sem_tema": 3,
-  "possivel": 33,
+  "veiculo_excluido": 55,
   "outro_estado": 40,
-  "generico_sem_ancora": 3,
-  "sem_contexto_com_tema": 24,
+  "generico_sem_ancora": 4,
+  "sem_contexto_com_tema": 26,
   "exterior_sem_ancora": 4,
-  "veiculo_excluido": 60,
-  "veiculo_outra_praca": 15,
-  "sigla_sem_ancora": 5
+  "veiculo_outra_praca": 13,
+  "sigla_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "98c0c5e15235",
+   "titulo": "Iema reconhece mais cinco centros de educação ambiental no Espírito Santo",
+   "veiculo": "capixabadagema.com.br",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3WU1yZ1ladXBLT2YzOGpsMzhJcTJ4RG9ibW5sU0NIRDFUamJnb1FJQUE2ajB5UmFTaERxYnRFQVhsdHU1UndKUlBNWmRWTFIyWGdISVhvRTNwOUhlQ3RwMEg2cXRabldJclZHSzRmdGU3U2M?oc=5",
+   "data": "2026-12-13T15:16:17Z",
+   "coletado_em": "2026-12-13T16:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "c51d733ce166",
    "titulo": "Como organizar os gastos de fim de ano e evitar dívidas em janeiro",
@@ -320,6 +333,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "a2efedf73575",
+   "titulo": "Festival Estadual Seduc + Cultura reúne estudantes da rede estadual em Teresina nesta segunda-feira (14)",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeWdIV2NQUVVUUzhkN3BRUDhocHU4TE13NjYtUmUwS21vcTkwOGRRelBGMzN0b3FYWG8xMVVmNTNTZ0RWRGtlUEtGYzNBVHVvWEhLZmlOVjBZeEtSVzVUdk9STC1NaE04MzE4OU9iYzM5dXlUTExUQTBOMGtEWTZUdDJDMFNDMzJkZzVIa29adnlFdVROX0hIX0J4aTRqV2FPZkJORVh6cmw3cy1iRllRN2JBcTJPVnN3X2k5WTNubjVRbmQ4bHhPVEYwMElYVW1SQnF4MW5heUFuck02?oc=5",
+   "data": "2026-12-13T11:22:03Z",
+   "coletado_em": "2026-12-13T16:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "fa34acbaf652",
@@ -4114,6 +4139,10 @@
     {
      "veiculo": "Jornal Espírito Santo Notícias",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd1d5bjVwVnRNX2JseXlhQi0tdTB5MGRUX3JLdHRzbUlJR29oc2hORGJGR1owZUpfMzE0LUJGUUdZMWJrcDRoUWtmc3NFa3dYM0U1dm1qNnN0emNMaFdFLU9GT1did3FXRkNtcF9kYVAxUDNxX1BvZ2I4WHJXWlZ2WEhJRjBsRS1DLXFQYWloNThXWUpmNzRBS0RaS0UxVm9nWVRCcXNqM1ZSY1JNOGRBMDlPX1RtWTFBVzN0TFlBS3RZdm1QRllYdkl6UkxkcmFQMS1r?oc=5"
+    },
+    {
+     "veiculo": "Montanhas Capixabas",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdnE2TUkyanlDOVZwX05vNzhsRmprZU9sM2xVcm5ablZ5QVk2WGhvak9ncHF4ZlUzVmt3b3gwUm9pcW8zZEcxb2NycWtkRXJOXzktOTBWOHE2UmNSVWZGRGw3WFJWOEx3ZHg3ZnlDUkZDeXJGNjhNTktOQlRucVh4N2doLTRYS0Jrckh1OEYxQ3dCcFR2REg2eU1pMDZINXRseVBoLVFQNE9JS1M5c3Z0Ym1scjd6MjF0QkpiN3h6OXpDQ3dERWJCWmZfeGQ4NEVNZV9wOQ?oc=5"
     }
    ],
    "possivel": false,
