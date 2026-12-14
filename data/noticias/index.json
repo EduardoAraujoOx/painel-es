@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-14",
- "gerado_em": "2026-12-14T00:17:15Z",
+ "gerado_em": "2026-12-14T01:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,38 +18,38 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 34,
-   "aceitos": 7,
+   "lidos": 33,
+   "aceitos": 5,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 2,
+   "lidos": 5,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 6,
+   "lidos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 21,
+   "lidos": 20,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -57,16 +57,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 1,
+   "lidos": 5,
+   "aceitos": 0,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 4,
-   "aceitos": 1,
+   "lidos": 3,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 39,
+   "lidos": 40,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 1,
+   "lidos": 2,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -139,22 +139,22 @@
    "ok": true,
    "lidos": 42,
    "aceitos": 2,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 21,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 47,
-   "aceitos": 1,
+   "lidos": 45,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 1,
+   "lidos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -278,19 +278,35 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 250,
+  "sem_contexto": 252,
   "excluir": 26,
-  "possivel": 18,
-  "veiculo_outra_praca": 12,
-  "outro_estado": 29,
-  "sem_contexto_com_tema": 20,
+  "possivel": 17,
+  "veiculo_outra_praca": 13,
+  "outro_estado": 28,
+  "sem_contexto_com_tema": 21,
   "exterior_sem_ancora": 3,
-  "veiculo_excluido": 41,
-  "sigla_sem_ancora": 2
+  "veiculo_excluido": 38,
+  "sigla_sem_ancora": 1,
+  "caixa_alta": 1,
+  "generico_sem_ancora": 1
  },
  "itens": [
+  {
+   "id": "e47962d1cbc8",
+   "titulo": "ES reduziu quadro de servidores efetivos e ampliou dependência de temporários. Concursos não recompuseram estrutura",
+   "veiculo": "Grafitti News",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOHczTFVrU3p5QW0zekhZNW4yQVVuMkRvYlJDOWVwLTVieUJMR2VDelJoRUJMeFNTa0FKbmx6S2gzVzA2X05PSnFYLUYwRXJ2ZVhBajNSeVl6M0VwU0pKaFpBZ3dHWHVZYkJzbHdBSEJEdzU1YTMxU1JDUFV4NndGVnpROGh1b1UxTkRDUTI2dUl6Wk4xWFVIUkU0MGRmdDZRSEJ1Nmo3VmRlVjZadHRPNG1pc3l0aENPM1hVVzRqekt4UkNySVRlNEZZTUtTMG80a1Y3WHQ3d1BwM28?oc=5",
+   "data": "2026-12-14T01:04:00Z",
+   "coletado_em": "2026-12-14T01:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "43f3b41fde0c",
    "titulo": "Concurso do IFFar abre 30 vagas com inscrições até 21/12",
@@ -330,6 +346,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "86ebb637b4d1",
+   "titulo": "ALMT avança na análise da LOA 2027, que prevê orçamento de R$ 46,1 bilhões",
+   "veiculo": "Alochapada",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGRWbVJrQ0VIR3dIam1VQ1BJN0wtdmVXcC03WFYybGZZaTVUc3M5TjhmTC1uRmgwSHZYY09TNG1INV9SdWp6Q0c5dllmSUUyYWR1U0NrMm51SjI5eGxicWZ6N3ExY1RabnlNRW9ZRG9DVTFJX3BJdHdQVUZLdjU1b1dtUU5PUDV1MXFua1hmdFZHNWZCYmNsaWVuWHU5Qk1oclZ2SnlkMmkwSFJEMnZ6MVZBN0VUUlU?oc=5",
+   "data": "2026-12-13T18:00:00Z",
+   "coletado_em": "2026-12-14T01:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "f7a5fa287910",
