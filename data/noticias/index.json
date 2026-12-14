@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-14",
- "gerado_em": "2026-12-14T21:17:14Z",
+ "gerado_em": "2026-12-14T22:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -41,17 +41,17 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 9,
+   "lidos": 10,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 26,
+   "lidos": 14,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -73,8 +73,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 2,
+   "lidos": 4,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 64,
+   "lidos": 60,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 54,
    "aceitos": 2,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 25,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 59,
    "aceitos": 4,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 4,
-   "aceitos": 4,
+   "lidos": 5,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 3,
+   "lidos": 6,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -210,15 +210,15 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
-   "possiveis": 4
+   "aceitos": 5,
+   "possiveis": 5
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -250,15 +250,15 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
-   "possiveis": 2
+   "aceitos": 2,
+   "possiveis": 3
   },
   {
    "fonte": "A Gazeta",
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -278,22 +278,50 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "possivel": 11,
-  "sem_contexto": 292,
+  "possivel": 15,
+  "sem_contexto": 281,
   "oficial_sem_tema": 3,
-  "sem_contexto_com_tema": 15,
-  "outro_estado": 40,
-  "excluir": 26,
-  "generico_sem_ancora": 8,
-  "veiculo_excluido": 41,
+  "sem_contexto_com_tema": 12,
+  "outro_estado": 38,
+  "excluir": 27,
+  "veiculo_excluido": 45,
   "exterior_sem_ancora": 5,
   "caixa_alta": 1,
-  "veiculo_outra_praca": 14,
-  "sigla_sem_ancora": 5
+  "veiculo_outra_praca": 16,
+  "sigla_sem_ancora": 5,
+  "generico_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "3ea2448e8dcd",
+   "titulo": "Com apoio de aliados de Ricardo, Pazolini pavimenta base na Assembleia",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/leticia-goncalves/com-apoio-de-aliados-de-ricardo-pazolini-pavimenta-base-na-assembleia-1226",
+   "data": "2026-12-14T21:44:00Z",
+   "coletado_em": "2026-12-14T22:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "16676e7c5e85",
+   "titulo": "Servidores de alta patente do Estado poderão ganhar mais",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/vitor-vogas/servidores-de-alta-patente-do-estado-poderao-ganhar-mais-1226",
+   "data": "2026-12-14T21:42:00Z",
+   "coletado_em": "2026-12-14T22:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "358e3f44963a",
    "titulo": "Banestes lidera ranking nacional e lucra R$ 310 milhões",
@@ -456,9 +484,18 @@
    "veiculo": "Governo ES",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zVVUwSzZqVHh2X1pfVno4ZVU1VHRnamZ4Z01yTDQ0M0NKSnl1Ti1SWk5mYVYwZmZMVHNVOGhmWXZIYTZ6S05xUFZ0dzVpcGFZSnNVMkNMUnAtT3owamtzYWp4bHlwQUFGWmYzZU12NktTYkVaMFZFWmZ6T0c?oc=5",
    "data": "2026-12-14T19:31:00Z",
-   "coletado_em": "2026-12-14T20:17:14Z",
-   "outras": [],
-   "possivel": true,
+   "coletado_em": "2026-12-14T22:17:14Z",
+   "outras": [
+    {
+     "veiculo": "vamos adiante",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1dlUGRwU2ozTUk4UWJjNWZWVGJYRDduWkFGSU5FUGgyLW5HTF9DVHN2WGJwVTA4U2ZvMjAtSUh2Q2dUX3Z0dkpLVkdzaURqQUlzS2VRZ2luSjBDWVBqVW4xb3NWSkhvRkd1dFhaQ3g5eHl1eTZQRDZMTGZKcGZEOHpyQzNseDYtV25PYVBtaFBDZVM0amNSNzVB?oc=5"
+    },
+    {
+     "veiculo": "www.giroes.com.br",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV0VKVjdCTXVyRjhkTXFiYm1mR0NzUXl3VkxlUy1pVDRPWTRlcy1ySmxOVFJrMlFLVEszVzZvcW9wSE44V2xfd0pYbWZIdjY5Y2VnNHVManJLV0dKTlE4OFV4WU8xNUpBcmZpYUpnem9OM1pFc3J0MTd6YXBFQ0ZRUms4SlpENWUzWkJ0Yjk0VXpuOG1uR3c?oc=5"
+    }
+   ],
+   "possivel": false,
    "triagem": 9,
    "temas": []
   },
@@ -872,6 +909,20 @@
    "triagem": 9,
    "temas": [
     "pessoal"
+   ]
+  },
+  {
+   "id": "971f3ae4d95e",
+   "titulo": "Polícia do ES apura ameaça de morte contra Pazolini",
+   "veiculo": "SpaceMoney",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FeTBzcXpPMUx5UkFCMmZ5OG1OYlpGNThiY0E2YkpzMmlDZEFDWkFfdjVVU2l0bnNfQm55WTJhU1pNM2tDZVZzRmM2VDF1enZxLTA5Z1pqd3lmbW1tUV83Um56ZUJaRmlEbjhGcTZRcDJValR2MlJaMlE2Smo?oc=5",
+   "data": "2026-12-14T15:25:00Z",
+   "coletado_em": "2026-12-14T22:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
    ]
   },
   {
@@ -1480,6 +1531,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "8ec3f1848ae4",
+   "titulo": "Gabarito do concurso do IPSM de São José dos Campos: recursos até 17 de dezembro",
+   "veiculo": "Imprensa 24h",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbHZ3aWF3U1RGZGIzNDZpMW4xTDkzVWFKSnd3T2ZZdEZ0b2VSVy0yX0xjYkhmUnl5WnBqR1UyYXdwMFZCWlJ6Qy1EaThjd1gzTnNXSFNCVlpjTGczVmhxNllxYnE0REk2clBEa1RuX2Ztb1FWZGFCY0FtYS1iNGtlNktvWU1xNDlLSkVCbVh5ZkdKbWJxZEhJZVRHbw?oc=5",
+   "data": "2026-12-13T08:00:00Z",
+   "coletado_em": "2026-12-14T22:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
   },
   {
    "id": "8e186398311b",
