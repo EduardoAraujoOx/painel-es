@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-14",
- "gerado_em": "2026-12-14T14:17:16Z",
+ "gerado_em": "2026-12-14T15:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 35,
-   "aceitos": 4,
-   "possiveis": 3
+   "lidos": 38,
+   "aceitos": 6,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 2,
+   "lidos": 3,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 19,
+   "lidos": 24,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 16,
+   "lidos": 17,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 42,
-   "aceitos": 0,
+   "lidos": 41,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 47,
+   "lidos": 49,
    "aceitos": 2,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 14,
+   "lidos": 19,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -154,7 +154,7 @@
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 56,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 2
   },
   {
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 2
   },
   {
@@ -242,7 +242,7 @@
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -278,22 +278,122 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 5,
  "descartes_na_coleta": {
-  "possivel": 12,
-  "sem_contexto": 273,
-  "excluir": 25,
-  "veiculo_outra_praca": 10,
-  "oficial_sem_tema": 1,
-  "outro_estado": 36,
-  "sem_contexto_com_tema": 19,
-  "veiculo_excluido": 43,
-  "generico_sem_ancora": 4,
-  "exterior_sem_ancora": 2,
+  "possivel": 11,
+  "sem_contexto": 269,
+  "excluir": 26,
+  "veiculo_outra_praca": 12,
+  "oficial_sem_tema": 3,
+  "outro_estado": 35,
+  "veiculo_excluido": 48,
+  "sem_contexto_com_tema": 23,
+  "generico_sem_ancora": 5,
+  "exterior_sem_ancora": 3,
   "caixa_alta": 1,
-  "sigla_sem_ancora": 2
+  "sigla_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "81052c25fe7c",
+   "titulo": "Polícia investiga ameaça contra Pazolini em Vila Velha",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/seguranca/policia/2026/12/policia-investiga-ameaca-contra-pazolini-em-vila-velha/",
+   "data": "2026-12-14T15:14:04Z",
+   "coletado_em": "2026-12-14T15:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "74d18826a005",
+   "titulo": "Ameaça de morte contra Pazolini é investigada pela PC",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTHNwZ05mcG1FbjlINUVvVDVFUDhlTjgxLWZhejliZzRxOXk0MHlwWTBJRHE3bVBLaExGekdBMlpFcXB0STBFR3NSMFpJaUl4UU5JUW1hYVluLWFWdE1GLWZmQ3ZCcVFrN0dWc0JwX2p1eGlFeG9nSE1OdnVCT2QwWWFNemkzNTJFLUtqZjB3?oc=5",
+   "data": "2026-12-14T15:10:44Z",
+   "coletado_em": "2026-12-14T15:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "671364e05c5e",
+   "titulo": "Governador eleito do ES, Lorenzo Pazolini recebe ameaça de morte no X e polícia cumpre mandado em Vila Velha",
+   "veiculo": "G1 Espírito Santo",
+   "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/14/governador-eleito-do-es-lorenzo-pazolini-recebe-ameaca-de-morte-no-x-e-policia-cumpre-mandado-em-vila-velha.ghtml",
+   "data": "2026-12-14T14:44:01Z",
+   "coletado_em": "2026-12-14T15:17:20Z",
+   "outras": [
+    {
+     "veiculo": "G1",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQd1dsQnFvYy1SZFRkUVpkdlkxblExN2E0ZUtQRDhjWTNBLTlvTHgzTkpKR3ZlTFBOYXJMaGh5UVBhdnp5RFpvVXBVZXdpMngwVTVveFdqcFhXSm5NaU96Si1XTk1YMWU3bGR0QzFNUDJ5MGVBQjk3SXotSk0xOEdtTmVxWHdBV1pvYU9wLVV4TUZCTEoxY0Z3bUlMd1ZCUWJZckxmdW1oT1NMRVFqLVFCLXRUV2dvclFhRUZEeF8wYzNfbG4wTVl1aW5UNVZJZW41M25WTjJMRVVaakZITGo1YmVTd2hreWxURHl0T3NKWUdfX01nOVdIR2NUeEZjWHpR0gGPAkFVX3lxTE1TWS1BUXNSSWRPLWFkNVRLV3dHblh5dFVFSzF6N2NwSklkRWJWY1hNa3o5cDl5a3dfa3poakc1WG9DNWl4VFJ0SklBVEVoak16YjhsTjhtSnVBc1JYc3RUbm1ObWFUQ0lDa3p1NEsxc29BVUxPX3F4elYxY0FpdnNiM1E0NXEzWXhFd1p2MnJPUHNaVTk0eVQzTTZIcER3UkFUZGxPOEN3ZXNMWld1M0NWSXpxWFZnU1JwX084VndCNkJKNjAyYTRjUDhhQVlPN3hrZzlWQWF1YmRFbkd0Qm9rd2ZoWWw2ejZpeXdTeHN4WmtOd3FyRnNrLUxpQzcyNk5hRjY1ZmVkaFpSOU1mdTA?oc=5"
+    }
+   ],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
+  {
+   "id": "ec06b4090f7b",
+   "titulo": "Na reta final do governo Cidade, Detran reverte redução de 25% em contrato de vigilância e prevê gastos de R$ 33,7 milhões",
+   "veiculo": "portalofato.com.br",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNnp2emk0dFppSG85R0RnTUJHaHZDSGU0UG9CN1F2a1RaVnh3UzdYRk8xQVQ2ZHZvNEZrZDZ0eDdYak9pZHBxdlRJd25uMzY2RTVQQUdlOFBFTjc2dEMteDJFblgxMExuYjNaZTZjWk1JOThxblVkR01mNjQ5S01adzgzd0lYZ1Y1OVZoTVIzTFBvV0lvak9qU1A5Uk1fNVFWTjdwV1l4eXkwd0czTFRCTFZBaFdUX3VjTVBVYm5EelVpU3ZWYlpjeHBHVE1aR0ZMZ1dERmZGZ3FNQ2d6ZTZGVjlLZXJrZXVVeThDNWFn?oc=5",
+   "data": "2026-12-14T14:37:10Z",
+   "coletado_em": "2026-12-14T15:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "87a353acbecc",
+   "titulo": "Polícia faz busca e apreensão contra suspeita de ameaçar Pazolini de morte",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/vilmara-fernandes/policia-faz-busca-e-apreensao-contra-suspeita-de-ameacar-pazolini-de-morte-1226",
+   "data": "2026-12-14T14:36:51Z",
+   "coletado_em": "2026-12-14T15:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "e875633e1a16",
+   "titulo": "Confira o funcionamento dos parques estaduais durante as festas de fim de ano",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPemZGRDdadndzUzNfTV9qMGR6YUFHQ3JlaF9MS1EtbTJfeXpaQ1NSMGIxQmd5RUk3VlRUY3hqNzFDNmxpY3NqMS1VNmE1bEF1cGZNOHk3bTZnRU56RnIwblZwcWNJQ0FhanV4MTUzNzlKZVRub2JLNTBhbGNKYTRpZkJMNEMySnJfZnlDZk1RZHd3MXk4T3FmU2hXWFVOeDVr?oc=5",
+   "data": "2026-12-14T14:34:00Z",
+   "coletado_em": "2026-12-14T15:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "5a585958d3cf",
+   "titulo": "Coral Vozes que Inspiram se apresenta no Terminal do Ibes em homenagem ao Dia Nacional da Pessoa com Deficiência Visual",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT3dxVkZQOG03QXFPNi1SNFFtaW1MbGxSOGMxTk5rcDZjUk00QjFLZURDcU9tVGlPc1V4ZlVwRF9tck1ZN0RpUzVCSzg0aUlKUjA4dEJLcUhET0c3dDN2bFJURlYzaXBQcXlLZy01dHZRRWtoUkZrVjZvczdzUC0yRmw4cFNKY1V2T1l6dEN0YmpSNW9seHpXZXNPY25qZkRvYWwxLVRYM0wzYzV0MXNEMS1mYVBRZFF4RzNYY0lKR3hmRnhmMnJQOFBUMkU5Vk0zMm90UzR0OGQ?oc=5",
+   "data": "2026-12-14T14:32:00Z",
+   "coletado_em": "2026-12-14T15:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "afed707ee021",
    "titulo": "Erick Musso sinaliza união política e aponta atributos que farão Pazolini ser \"o melhor governador\"",
@@ -357,6 +457,10 @@
     {
      "veiculo": "www.giroes.com.br",
      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVk9qMkFxY3d3SHZ0U1JMNGZxSmJic29WLXlCQTk2WTN3cHpTd0FYOW5DemdKWDdhNlozWGlRVFJvWDh5em1pT3AyeGxxc0ctb21TVDBaSmtQZ29SbDF4Wmh4YmJ4d05EaDRzeVUxZ2R6V3hwdi0wNHhfX2JmeU5CM0xJT3NXU0QyU1FzaTdBQmNadTNZczg4NFlCUkdaTFZvc1V5TUg1Y0Exai0zSXlDb0ctRUdQN3dmemYyOHVfdzQyclBtV2ZwUWh3SGQ3b2p6MmFQUWlsQWR5bHFkQkdqLVYxSU0yYUZVTUViZmh3SjJkdTdBRVVv?oc=5"
+    },
+    {
+     "veiculo": "estadomaior.com.br",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdThIV1F3eWxMSHhkQm56Y2phNlpwaWpsRG56YV9vQU1KUlMxbjhXU0c2VFhtdnJHVEFYVmMzMEtNYWlaRTZYaERuS25Ya3NHZ1oyUm81bWllLU04a0JHY2pGT2FnWmJicmxEbGktaTU1aUtObG03Qy1GUmJSVV9KMmlUZ082cndPdXNCd0ptcnN0amQ1WlRjOE9OejhCczB6NlRORFJLaTVid1FJekhtcmVUN3JKeE5fNktXR1d1aFJlWUtCRlNtcXlUYVMzZEwyRXg1SEp2a3A0dzVCV3lfMTZrVTdBejQwMGF6dXAxejE2N0dYLXMwalJDSnZZOVk?oc=5"
     }
    ],
    "possivel": true,
@@ -661,6 +765,18 @@
    "coletado_em": "2026-12-13T16:17:13Z",
    "outras": [],
    "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "8e186398311b",
+   "titulo": "Quitou o financiamento do carro? Banco tem até 10 dias para informar o Detran e baixar o gravame; veja o que conferir",
+   "veiculo": "Imprensa 24h",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RZHZxM0dOTHMtOWJxMzk0elFVWVNrMm9GdkR6Q1pzQTllM1BaWm9aNi1ZM3ctUnQ0cGxmcHUyeFdndWRCbjRzaVBtS2NlM2M1RDhzVmhNUHNtNzBfZ2Q0X1Z6VnMtQ205Y2FsQS14Q3VvV0Exd255ZkFMSlM?oc=5",
+   "data": "2026-12-13T08:00:00Z",
+   "coletado_em": "2026-12-14T15:17:20Z",
+   "outras": [],
+   "possivel": false,
    "triagem": 9,
    "temas": []
   },
