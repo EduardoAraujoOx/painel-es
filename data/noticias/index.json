@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-14",
- "gerado_em": "2026-12-14T13:17:15Z",
+ "gerado_em": "2026-12-14T14:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 35,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 3
   },
   {
@@ -41,7 +41,7 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 18,
+   "lidos": 19,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 17,
+   "lidos": 16,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 34,
+   "lidos": 42,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 4,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 48,
+   "lidos": 47,
    "aceitos": 2,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 16,
+   "lidos": 14,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 56,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -278,22 +278,50 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
   "possivel": 12,
-  "sem_contexto": 265,
-  "excluir": 24,
-  "veiculo_outra_praca": 12,
+  "sem_contexto": 273,
+  "excluir": 25,
+  "veiculo_outra_praca": 10,
   "oficial_sem_tema": 1,
+  "outro_estado": 36,
+  "sem_contexto_com_tema": 19,
+  "veiculo_excluido": 43,
   "generico_sem_ancora": 4,
-  "sem_contexto_com_tema": 21,
-  "veiculo_excluido": 38,
-  "outro_estado": 35,
-  "exterior_sem_ancora": 3,
-  "caixa_alta": 2,
+  "exterior_sem_ancora": 2,
+  "caixa_alta": 1,
   "sigla_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "afed707ee021",
+   "titulo": "Erick Musso sinaliza união política e aponta atributos que farão Pazolini ser \"o melhor governador\"",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUDlIc3VGMnd4eXA0SFVYRWJTMkxUN01YNHNTMGNFenNRUXVmRmtHelN2akhBQkFzeHFUc0hEeURMVXItemJlc0NhTXRROWxYU0ZVaU9hUlhQSjl5WE9KTnZkWEJZX09jaEZENkVjWW5fblFxM2RfYy1lRXVfUFltVXl6d3pHQ2prekYyRTIwd2F2bnhoZnA4cm8wNjdoSWRhMnY1X2xfX3FyMnZramd0MTFRS1NiMkJsYVdDQkZ0aGFtYmxrRVRNQjdpTQ?oc=5",
+   "data": "2026-12-14T13:47:05Z",
+   "coletado_em": "2026-12-14T14:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "ed368a1f0dba",
+   "titulo": "Novo relatório da Receita do Orçamento de 2027 prevê acréscimo total de R$ 52,2 bilhões",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ0t3TWt6RzR2VTNGdTVvNHU4NXlOaWUyRjlWdUlRS2d2c1NPNTRWNHY2Mm5IZUFMeXFhenhRYTdLZVowZlpxRGhpZmRNdzlBRTQyeVdLMUxYcFJhTGhoWlR3UWNMd05zQWJWRFdvNEEzM1lMWkJ6b1I2dTNRa3dzd0dTc1U1VmxzRlVXSkVGeUd4RnlaSGlqNU9GQ05ZWnQ3RVI0b2FWc0FVeGYyeXIwVFc1aDJOWkNRVjJzVEhZZmpBTW94T1l6Sw?oc=5",
+   "data": "2026-12-14T13:46:10Z",
+   "coletado_em": "2026-12-14T14:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "489d0003ae6a",
    "titulo": "Imprensa Oficial inicia mudança para nova sede nesta segunda-feira (14)",
