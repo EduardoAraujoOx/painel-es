@@ -1,16 +1,19 @@
 {
- "ref": "2026-12-11",
- "gerado_em": "2026-12-11T07:38:01Z",
+ "ref": "2026-12-14",
+ "gerado_em": "2026-12-14T05:41:28Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-11-05",
  "baseline": false,
  "contagem": {
-  "decreto": 24,
+  "decreto": 26,
   "transicao": 1,
   "fiscal": 19,
   "lei": 28
  },
- "novos": [],
+ "novos": [
+  "2081931",
+  "2082053"
+ ],
  "edicoes_lidas": [
   11522,
   11524,
@@ -92,7 +95,8 @@
   11712,
   11714,
   11719,
-  11723
+  11723,
+  11727
  ],
  "ignoradas": [
   "2040862",
@@ -116,6 +120,34 @@
   "2079937"
  ],
  "itens": [
+  {
+   "id": "2082053",
+   "edicao": 11727,
+   "data": "2026-12-14",
+   "tipo": "decreto",
+   "temas": [
+    "tributario"
+   ],
+   "titulo": "DECRETO Nº 6538-R - Altera RICMS - Prorrogação prazo de homologação e adequação do decreto a Lei - 2026-6DDD4",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Introduz alterações no Decreto nº 6455-R, de 26 de junho de 2026, que dispõe sobre a dispensa do estorno do saldo credor acumulado de que trata o inciso I do § 1º do art. 3º da Lei nº 10.550, de 30 de junho de 2016, e estabelece os termos e as condições para a utilização e a transferência desses créditos.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2082053/11727",
+   "visto_em": "2026-12-14T05:41:28Z"
+  },
+  {
+   "id": "2081931",
+   "edicao": 11727,
+   "data": "2026-12-14",
+   "tipo": "decreto",
+   "temas": [
+    "tributario"
+   ],
+   "titulo": "DECRETO Nº 6539-R - Altera o RICMS ES - 2026-7024B (2)",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Altera o Regulamento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação do Estado do Espírito Santo - RICMS/ES, aprovado pelo Decreto nº 1.090-R, de 25 de outubro de 2002.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2081931/11727",
+   "visto_em": "2026-12-14T05:41:28Z"
+  },
   {
    "id": "2080066",
    "edicao": 11719,

@@ -1,17 +1,19 @@
 {
- "ref": "2026-12-11",
- "gerado_em": "2026-12-11T07:37:41Z",
+ "ref": "2026-12-14",
+ "gerado_em": "2026-12-14T05:41:16Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-10-31",
  "baseline": false,
  "contagem": {
   "paralisacao": 7,
   "suspensao": 4,
-  "rescisao": 32,
+  "rescisao": 33,
   "cancelamento": 6,
   "anulacao": 1
  },
- "novos": [],
+ "novos": [
+  "2081819"
+ ],
  "edicoes_lidas": [
   11522,
   11528,
@@ -67,9 +69,22 @@
   11712,
   11714,
   11719,
-  11723
+  11723,
+  11727
  ],
  "itens": [
+  {
+   "id": "2081819",
+   "edicao": 11727,
+   "data": "2026-12-14",
+   "tipo": "rescisao",
+   "alvo": "contrato",
+   "titulo": "Resumo Termo de Rescisão Amigável ao TO nº 1506.2025 EDITAL FAPES 13.2025 - UNIVERSAL - Hemily Batista da Silva",
+   "orgao": "Secretaria de Estado da Ciência, Tecnologia, Inovação e Educação Profissional - SECTI -",
+   "setor": "Termos",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2081819/11727",
+   "visto_em": "2026-12-14T05:41:16Z"
+  },
   {
    "id": "2079907",
    "edicao": 11719,
