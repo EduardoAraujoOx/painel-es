@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-14",
- "gerado_em": "2026-12-14T19:17:13Z",
+ "gerado_em": "2026-12-14T20:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 41,
-   "aceitos": 20,
-   "possiveis": 3
+   "lidos": 46,
+   "aceitos": 25,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -42,22 +42,22 @@
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
    "lidos": 9,
-   "aceitos": 8,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 13,
+   "lidos": 28,
    "aceitos": 1,
-   "possiveis": 0
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 0,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 49,
+   "lidos": 61,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -139,23 +139,23 @@
    "ok": true,
    "lidos": 50,
    "aceitos": 2,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 24,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
-   "aceitos": 3,
-   "possiveis": 3
+   "lidos": 60,
+   "aceitos": 4,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -169,9 +169,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 1,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
@@ -278,21 +278,151 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 6,
  "descartes_na_coleta": {
   "possivel": 12,
-  "sem_contexto": 268,
-  "excluir": 23,
-  "oficial_sem_tema": 2,
-  "sem_contexto_com_tema": 19,
-  "outro_estado": 33,
-  "veiculo_excluido": 45,
+  "sem_contexto": 292,
+  "oficial_sem_tema": 4,
+  "sem_contexto_com_tema": 14,
+  "outro_estado": 36,
+  "excluir": 25,
+  "generico_sem_ancora": 7,
+  "veiculo_excluido": 44,
   "exterior_sem_ancora": 5,
   "caixa_alta": 1,
-  "veiculo_outra_praca": 17,
-  "sigla_sem_ancora": 3
+  "veiculo_outra_praca": 16,
+  "sigla_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "ac057672eb74",
+   "titulo": "Suspeita de ameaçar governador do ES é detida pela Polícia Civil",
+   "veiculo": "boca.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRXBScVo1MEI3TVc3WWRnMzI3UkgzX0ppMzRlWHRnQkhEUW84T1ZsQ2xEdk5PZXg4TUN3TlBnOWo4VDVVaEgxTVhidEN3TnZacXFZUjJza09hdGw2YnZ3QTFLOEhfMDR4Zk1yUmlMVVZXbjlXWU8zZVVET1FEZ3hGeWRjeFZ0bVNN?oc=5",
+   "data": "2026-12-14T20:14:57Z",
+   "coletado_em": "2026-12-14T20:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "65a2f2424e4c",
+   "titulo": "Polícia Civil do Espírito Santo investiga ameaça contra governador eleito",
+   "veiculo": "Portal VV8",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb2hIeFpQUVd0MGJtV2h3MTQtS0QzT3hScEdxSTdTZHM4eVNMOVRjTTlac0JqRGhsRm1GTUxKRk8zdmMwUENQbk9xSjBLTkRMNFZ5Wjk0djhVRm0wSzZtVWpGam1vYUhLcmR6dHdaaE04dE5iNDU0VjBYeDBoeHZfSFd3eVdaMGg3OTh3X2xyYW9NLXlVQUpTQzZ2WXhiQng1RnFTNWtIVlI2YU90OWFWVXV3?oc=5",
+   "data": "2026-12-14T20:06:36Z",
+   "coletado_em": "2026-12-14T20:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "ee63b11bed7f",
+   "titulo": "Jovem investigada por ameaçar Pazolini se arrependeu, diz polícia",
+   "veiculo": "Folha Vitória",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGM3aC1LdF9QUGZad1gwcnpOQXRGRU51eTlsOUpXdmhPLXFpS0VBYmNEZVBMN09XLWQ1dXZlVi1SWXdEamdmNXkwMllWUDNvU0I5amRINk4wNmJualZ2WFh5Vko0T1pTZU0yNmRqQzdndGtzckRNZEpFejhUVTNhRlAxaktLeFJtbnZRWXhQNTJiTHF1WXhMdHY0SWM0aTlrVE83bG5VMlFUaXc?oc=5",
+   "data": "2026-12-14T20:02:10Z",
+   "coletado_em": "2026-12-14T20:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "e26634b3c6e7",
+   "titulo": "Jovem investigada por ameaçar Pazolini se arrependeu, diz delegado",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/jovem-investigada-por-ameacar-pazolini-se-arrependeu-diz-delegado/",
+   "data": "2026-12-14T20:02:10Z",
+   "coletado_em": "2026-12-14T20:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "60b35015e7b2",
+   "titulo": "Comissão Mista de Orçamento aprova revisão da receita prevista no Orçamento de 2027",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdW9wdDR0NnIxRzktNGEweW9CNUYwUHRtdUtaVjBYRWpQYnR0akMxc2lEcllPazQ2QlpKWEhOdXdmRVRGMGhfX0VGTVdibVZ6WGNhUmFpOUNiTDFXUExXc3M3S2sxZ3Nrd0tJWGw2UEhXc1h0SVd1LWR6Qk1xekd4Qlp1UlFNbG53ZXM1MFlzNndDazVQUUR1eUJqQXlBMVBEVXgyQi04cEdkZ1ViSkhGMlpCSkx6eGVWRWV3TVQta2hVT3Bq?oc=5",
+   "data": "2026-12-14T19:49:24Z",
+   "coletado_em": "2026-12-14T20:17:14Z",
+   "outras": [
+    {
+     "veiculo": "Agora ES",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOczREQnRGeXlaRGF2OTNZeEJmNzlwdUItenVnUUtpcF9CTGR6MVRGcENWTE5tcERiTG1lUE5qQUpkc1ZScThuZXFmNEt3TThTbFhhQXd5TXF3LUhFM1dKaG9WQ3ctcm9PaVNVT3p6Q1dWbGJ0WUNQZTVPTEozd0oyQ3JGWnltYkx4VG1DV0hUWl9LX0hHZzkzdGFiSjZ3OUFvUVI0WUdOT05zNmwyTDhnZ3M1RlItR3hOWm1BTg?oc=5"
+    }
+   ],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "ed82ed98ec9a",
+   "titulo": "Jovem de 18 anos é alvo de operação por ameaça a governador eleito do ES",
+   "veiculo": "www.correiodamanha.com.br",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMmhWYlFfOUdFZ3JFc21lYXNIUzZQYVExcmlGc0FYVkFUX0F5S3d2cjZlSXQ1aW5zc0lFUFlnVjRSTHVieklzcVU5MmNZMHNjQk1qckVCUzRKdm5kQ09Kajd3dUcySzZOQTIxei13bVczbXpJcjYwVEpKMzNreTZUaXFXdmIwS3RuZnhJMy0zaFN2SzUzcTdnQ2lDM04zOW1oU1dyRldfS25qRl9SR1BVUjBYa1JwZFRROEdfTWVzSTVncy0xQ2xzbmdYQzROZWxv?oc=5",
+   "data": "2026-12-14T19:46:00Z",
+   "coletado_em": "2026-12-14T20:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "7e388ce7ad99",
+   "titulo": "Polícia vai analisar celular de jovem investigada por ameaçar Pazolini",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/policia-vai-analisar-celular-de-jovem-investigada-por-ameacar-pazolini/",
+   "data": "2026-12-14T19:38:53Z",
+   "coletado_em": "2026-12-14T20:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "f4b004e3048e",
+   "titulo": "Reforma Tributária: Sefaz orienta sobre novas regras para emissão de documentos",
+   "veiculo": "CidadeVerde.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUVGVi10M3NHQlBTNXVBSlFZcnJzaHZJMWJaX0c1ZHpjZm5nT0FnQXA0bUJONkdiUWhQcjFMSHZjaEg2bFFMNVB2eXRFY04zVDk2aUJBZHhrX294UEVfaEw1cWk3YXR4bE9BeE0xVHFTc3p5UTM2MWt4R29JVTVsU0hHNjN1N281Nll1TUZZcERNNlhvTFBmYVJ1X0FuTUhMcDdJdGJTQmtnWG5JcEpKS183VTlFUjgwTVE?oc=5",
+   "data": "2026-12-14T19:33:00Z",
+   "coletado_em": "2026-12-14T20:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "2283dd526890",
+   "titulo": "APEES lança dois novos livros nesta terça-feira (15)",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zVVUwSzZqVHh2X1pfVno4ZVU1VHRnamZ4Z01yTDQ0M0NKSnl1Ti1SWk5mYVYwZmZMVHNVOGhmWXZIYTZ6S05xUFZ0dzVpcGFZSnNVMkNMUnAtT3owamtzYWp4bHlwQUFGWmYzZU12NktTYkVaMFZFWmZ6T0c?oc=5",
+   "data": "2026-12-14T19:31:00Z",
+   "coletado_em": "2026-12-14T20:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "b1701f922e87",
    "titulo": "Polícia cumpre mandado contra suspeita de ameaçar governador eleito do ES",
@@ -358,6 +488,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "d14b4b6f4b47",
+   "titulo": "Seduc divulga calendário de matrículas para 2027 com oferta de 173 mil vagas na rede estadual de ensino",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT1BfUHFzTXVFQ2MxdDVIX2xEOFI1SXRDSjdoV0tUdm5EVmlUb1Y2TkZNMlZJWGxnMnM4cnpKb25SckZXbjlpdjYtUjBlSmlSTVlPYVpTZkRlQzFadzNlbGtIazhsb2FTcll6NW8xdkJJaTQxNGIyZHlXY2VEd2wwdW1nVVhDeFR6eHZYcDlxOXRRb2hXZEczcm5NVUVONUh5eFJ3WGZHaGlqeUlQZUlVSkh2NHZUT2hmNjJyYzdGdWxWWVVYeHI2ekFXMGRDMUxjOUZWYlF2blJDSno4VTlr?oc=5",
+   "data": "2026-12-14T18:10:22Z",
+   "coletado_em": "2026-12-14T20:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "6a6e4414b61b",
@@ -625,7 +767,12 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSUgwVk9kWjBlSU5SUlVWQ1JQSVVKV3kySk9QQTcyTHlvM2k4MElTVFBXeURPV2tGeTVJdU1iM2I4MGt4eVlmNnlKUVpqeHpuay0xVmVvM2xsdTVZcFhmTkNBanBsa2Fhbk9Td3FOZFlEbmtMZXA3bGhnem8yRjU0QVlkTHVpeHp0UnEtb1FIS2Z5cm8?oc=5",
    "data": "2026-12-14T15:51:13Z",
    "coletado_em": "2026-12-14T18:17:14Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Revista Oeste",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeFVnVkZ4QmxQbzR0YVZoZEk1N3Z1SnZkZ0FIM3p1SXVnbkY4SU1yS2V3aS1yYkZPdU9zOFc2dDdodWx2R1RpejNaN1BCMEhodm1EZ1Vaa0NWakJMb3cxY0pndlptT1g2Zi1BWUdhaVVCc2MtTzY1S3hRYkxoQzJ6SC1DUXR3bGNGeFk3S2pqTEEweGZjazdxandTZVZvSkRy?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -796,7 +943,12 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FQ05UUnhiMDRDRi1UYUExTWpObEdiUDNfck5KbHFFRWxFb3hWUURGZExvVjZyN0hHUWl6X2tYYlJ6Q2xDUzAxWm1lX280ODZLM3BQWEoxMTBvVXBkQlptRENfZDFsbmFxNEF6RUFSR2hMQUw3bXB1Zkp1dHNVQQ?oc=5",
    "data": "2026-12-14T14:57:00Z",
    "coletado_em": "2026-12-14T17:17:15Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Agora ES",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTFBQeTdHMTBRZzFreGwwTU9MUE4xVnR2VlYxblVDNnBJOFU1emZ6QXctN0VXamZ6aEZPbFRPTFZRbjZzMTVIU0xzNGNUTmV0WjExbGtja0E2eG1nYUFaSG1OY09EVHUzWkJTNkg3SkMzUnB2YXRWVmtoMGozOVpvczJ3cWhrVHpPdDh1eHZn?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": []
@@ -906,7 +1058,12 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ0t3TWt6RzR2VTNGdTVvNHU4NXlOaWUyRjlWdUlRS2d2c1NPNTRWNHY2Mm5IZUFMeXFhenhRYTdLZVowZlpxRGhpZmRNdzlBRTQyeVdLMUxYcFJhTGhoWlR3UWNMd05zQWJWRFdvNEEzM1lMWkJ6b1I2dTNRa3dzd0dTc1U1VmxzRlVXSkVGeUd4RnlaSGlqNU9GQ05ZWnQ3RVI0b2FWc0FVeGYyeXIwVFc1aDJOWkNRVjJzVEhZZmpBTW94T1l6Sw?oc=5",
    "data": "2026-12-14T13:46:10Z",
    "coletado_em": "2026-12-14T14:17:16Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Agora ES",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQODgxLTB2UHJWRzlOcUF1eWhkWk1xNzFpLUQ1bTh1RzhTZlhONFh2Z2ZKYjc5dURJa1VsRWVkTUkwX0hraHZteEhjM29WLXNfeXR5NTBiaVNtV0o3VEFLYWlieTVzdm1oZm5KdXpDY29oUldXRVd0OF9qZTNXWGRvUnZZYWNYSUxzNFVEWTBmQjNLRUktb1NjSEFjSktZVUVzeEs5bmlUOE1FU0o3aHdUUWFBdURPbC10ZXo0Z0ZHd1k?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": [
