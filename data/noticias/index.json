@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-14",
- "gerado_em": "2026-12-14T16:17:15Z",
+ "gerado_em": "2026-12-14T17:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 39,
-   "aceitos": 10,
+   "lidos": 38,
+   "aceitos": 13,
    "possiveis": 5
   },
   {
@@ -41,17 +41,17 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 6,
+   "lidos": 7,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 21,
+   "lidos": 20,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -81,15 +81,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 16,
+   "lidos": 18,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 43,
+   "lidos": 44,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 51,
+   "lidos": 50,
    "aceitos": 2,
-   "possiveis": 5
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -154,8 +154,8 @@
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 56,
-   "aceitos": 2,
-   "possiveis": 2
+   "aceitos": 3,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -169,8 +169,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 1,
-   "aceitos": 0,
+   "lidos": 2,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 3,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
@@ -278,22 +278,117 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 8,
+ "novos_na_coleta": 6,
  "descartes_na_coleta": {
-  "possivel": 13,
+  "possivel": 15,
   "sem_contexto": 260,
-  "excluir": 29,
-  "veiculo_outra_praca": 12,
+  "excluir": 28,
+  "veiculo_outra_praca": 14,
   "oficial_sem_tema": 3,
-  "outro_estado": 34,
-  "veiculo_excluido": 49,
-  "sem_contexto_com_tema": 21,
-  "generico_sem_ancora": 6,
+  "veiculo_excluido": 45,
+  "outro_estado": 32,
+  "sem_contexto_com_tema": 20,
+  "generico_sem_ancora": 5,
   "exterior_sem_ancora": 3,
   "caixa_alta": 1,
-  "sigla_sem_ancora": 3
+  "sigla_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "9e62ae935e4d",
+   "titulo": "TV Ales libera sinal para retransmissão da posse do novo governador",
+   "veiculo": "ES1",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXBmcEFPTVVONTdqNGZ4RHViRU94WlZzV1d4RFNsUVFEN0hkYld4WV9kclM2MEFkSkNaYzFPTl9DVUltUEd4bDYySHdDaVNwN3lfSUc1S1pFbXJUX21lenMwUVpUU1lsck9xMDlxOTRZUFYtbnhaSGhTYnBfWWlzV2RHZFZnRlZFa1g0bEotSXM?oc=5",
+   "data": "2026-12-14T17:10:20Z",
+   "coletado_em": "2026-12-14T17:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "2539a3d881b1",
+   "titulo": "Governador eleito Lorenzo Pazolini participa de confraternização da Polícia Civil de Aracruz ao lado de lideranças políticas",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLU1mUkNOVEVuSmJ0UmowSmxDRDBMOFVEV2x4OFpjbllWazdLTGlIZ1BTRVpDeDJIb1ZZZzJaRzNaVnFQdUlGYW1nVFBjTFpjMWl0aUlTNkc1ZmUzbFoxWk1jRjRuUFhIaGgwX2Z2cU05NmVRZGdfYVZ5SVlEaUNlTWNBdVJjT3h4eUFmR01BUVl5QnIwZ011MkNBYjcwZXRxVzVVNUkwcU9iR0dCQ0JUdXNlbGN1REV3S0lNSUJtdEJIUlhpdEI4SlVvVl9TRW05QkJadGtXNVBqbEh1M2E1QzlRVmMybnBobmp0NHFTQWk5dw?oc=5",
+   "data": "2026-12-14T16:52:00Z",
+   "coletado_em": "2026-12-14T17:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
+  {
+   "id": "174f6d5d4d7d",
+   "titulo": "Operação da Polícia Civil apura ameaça de morte a governador eleito do ES",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYXNHdGUtS3p5c3dWWTh1NWtsek5xUTVldzF6U3NmVGVMZWpYa2xBTEx4Y1VnX3RPVFlGX2FlR3AxUFdVMHF6ZDZGX2IzeHZUWU5uVWZyQzNRNEYwR01LT3BUR3ByVGNoVTBRcGh0cW45QlJ6MTZzMUF6ZUw4YzB5ai1zeE1zUXNnTzU2QmZuU25MLXV5RVhwLUZqMG1lTUU?oc=5",
+   "data": "2026-12-14T16:47:35Z",
+   "coletado_em": "2026-12-14T17:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "e21164549f8a",
+   "titulo": "Mulheres capixabas cotadas para governo Lula",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMy1jMUlOUFlKcTF1MHM1aDlZSXdfb2lEaE94SmxySk9xbGxxVmJSaXdUNDhKVE11WEM0QzZJSFcyeHFMbGZnZFJudW9PWE4zcS0xd2FfaTBLU3hNdTQycXBSTEw5eTVEaUl6VjlTWjNIZUlLc3h1UG1CcUp5eTJWWVpWOGNOVkFlRFJsUVM4WVd5N3c?oc=5",
+   "data": "2026-12-14T16:41:27Z",
+   "coletado_em": "2026-12-14T17:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "5e459c5f2953",
+   "titulo": "Governo Lula não deve socorrer BRB após avaliação da Caixa e surpreende cúpula do Distrito Federal",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/governo-lula-nao-deve-socorrer-brb-apos-avaliacao-da-caixa-e-surpreende-cupula-do-distrito-federal/",
+   "data": "2026-12-14T16:39:10Z",
+   "coletado_em": "2026-12-14T17:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "fae90bb5ed27",
+   "titulo": "Novo ‘bug do milênio’? Empresas temem caos operacional na estreia da reforma tributária em janeiro",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/novo-bug-do-milenio-empresas-temem-caos-operacional-na-estreia-da-reforma-tributaria-em-janeiro/",
+   "data": "2026-12-14T16:27:40Z",
+   "coletado_em": "2026-12-14T17:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "04d9e1636d0f",
+   "titulo": "Reforma tributária: preparação do Espírito Santo até 2033",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ3p2c3lUY2ZXN2kwcUJoMG5HRGVOcGMtZ21RUzhMRGVKTEFRWWdKLVpxYVdkRU5xTUlneTJFZ0s1Y0xodkI4RUlDWjljREhqbWhwcFA1U2FBQWdXZk5MMC1NcFNhTkxZSktPeklVMGtCdGpWXzFyNXZKaXdIb1MzUFNBcExrWnRzTGtpclpSTQ?oc=5",
+   "data": "2026-12-14T16:25:29Z",
+   "coletado_em": "2026-12-14T17:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "940cb483d111",
    "titulo": "Pazolini recebe ameaça de morte no X e polícia faz busca em Vila Velha",
@@ -413,7 +508,12 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQendDbHlKUktGSmlJQkw3ODRHTDRBV1BnRTNfM0RQRThsRTVlYmsyQ3NjRGdVVFM0S3BhczF1U0M1aGMxVEhJZWdrcnR6eVNIX0hPcVZHcXJQcllkSFJlQkFjZzhHTHVoT2JXc1ItbVl2OVFBSjVqZWNSZlhydnRINm9TdXNrWEZBNWQ2amprMTI2NEZld1RrenpBNURCM2VhSEtFODdPVjJnMjF3M3VkQlA3U3hfV3Y5OExDWA?oc=5",
    "data": "2026-12-14T15:19:42Z",
    "coletado_em": "2026-12-14T16:17:15Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFJ1R1RhenRqTmxwS3N0RE9SelZiQjkxZzhJTlBqT2M0WUpJWTRYcUlhaEpFa3dmekp2Q2tIY1dRN2g5UkFIMEJPbTc0Ukp5T2UyaGhuRGN6ekRiTUFVeF9XODNSTHp0ZHQwbC1tTVRZY2tJbnV2Y0YtSWRtSXJraC1rbzRRZ2dhSWZYdHExSlRFamV3N1E4dUZEZ3AxY0dnNnZWNFBtX1FqaVZtMVVwNE4wZTF2ZXB5MVJhRkJkOA?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -431,6 +531,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "e28535882427",
+   "titulo": "Mapa das emendas parlamentares do ES",
+   "veiculo": "A Gazeta",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGFfQ1ZQeG1NOFVOY0t4czRzNlBqR3FRQ3g4a3JPakZ2OTRmeDRsR3liX3pwbjBjd2VGWFgyWE9iSEZmYnRndTd2MVlkRzlkbzl4Q3VXeUVPU2dXMnFBTlBpZ2RBc2V5UmtaY3dscnpFeFFzb0FtZVRJRmlhcWlmOVJWUm9oU2E1eXd1SWhVMlpLcVdDV2NKSzkyVURVN01Qc1dkQXVEMmwyUQ?oc=5",
+   "data": "2026-12-14T15:18:00Z",
+   "coletado_em": "2026-12-14T17:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "5d2c0f3e9477",
@@ -487,6 +601,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "e277d1c1bccd",
+   "titulo": "Detran|ES orienta sobre renovação on-line da CNH",
+   "veiculo": "Detran-ES",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FQ05UUnhiMDRDRi1UYUExTWpObEdiUDNfck5KbHFFRWxFb3hWUURGZExvVjZyN0hHUWl6X2tYYlJ6Q2xDUzAxWm1lX280ODZLM3BQWEoxMTBvVXBkQlptRENfZDFsbmFxNEF6RUFSR2hMQUw3bXB1Zkp1dHNVQQ?oc=5",
+   "data": "2026-12-14T14:57:00Z",
+   "coletado_em": "2026-12-14T17:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "671364e05c5e",
@@ -555,6 +681,18 @@
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT3dxVkZQOG03QXFPNi1SNFFtaW1MbGxSOGMxTk5rcDZjUk00QjFLZURDcU9tVGlPc1V4ZlVwRF9tck1ZN0RpUzVCSzg0aUlKUjA4dEJLcUhET0c3dDN2bFJURlYzaXBQcXlLZy01dHZRRWtoUkZrVjZvczdzUC0yRmw4cFNKY1V2T1l6dEN0YmpSNW9seHpXZXNPY25qZkRvYWwxLVRYM0wzYzV0MXNEMS1mYVBRZFF4RzNYY0lKR3hmRnhmMnJQOFBUMkU5Vk0zMm90UzR0OGQ?oc=5",
    "data": "2026-12-14T14:32:00Z",
    "coletado_em": "2026-12-14T15:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "84d612b54637",
+   "titulo": "Cadu Xavier anuncia gestores do Detran, Idema, Ipern, Cehab, Ceasa e Potigás",
+   "veiculo": "Blog do BG",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON0p6Wk1PZGF6TVRyUlhXamc2czlyVkhkRFdkZmoxNVItZmwwZFkxR2dlcF9HNFI3amEtN1BBcXcwaGpHdlE0LWlkV2hDTHNxbkJneEtRcXctblVCYnNKUEpxZXViM2huLVU0UXNGdmdQRmowZGx4NmpmRUdJeFBfZVBoWUxVSGE5RFNkUWF6QzRmbmtoRFJBdHV6U2Z1UEZHMm5N?oc=5",
+   "data": "2026-12-14T14:29:34Z",
+   "coletado_em": "2026-12-14T17:17:15Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
