@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-14",
- "gerado_em": "2026-12-14T10:17:14Z",
+ "gerado_em": "2026-12-14T11:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,25 +17,25 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 3,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 31,
+   "lidos": 32,
    "aceitos": 4,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 19,
+   "lidos": 18,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -57,15 +57,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 3,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -73,9 +73,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 3,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 45,
+   "lidos": 46,
    "aceitos": 2,
-   "possiveis": 3
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 46,
+   "lidos": 41,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -201,7 +201,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 1,
+   "lidos": 0,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 2,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Folha Vitória",
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,21 +278,59 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 254,
-  "excluir": 24,
+  "possivel": 14,
+  "sem_contexto": 247,
+  "excluir": 25,
   "veiculo_outra_praca": 10,
-  "sem_contexto_com_tema": 20,
-  "possivel": 11,
+  "sem_contexto_com_tema": 19,
   "outro_estado": 30,
+  "veiculo_excluido": 31,
   "exterior_sem_ancora": 4,
   "caixa_alta": 2,
-  "veiculo_excluido": 33,
   "sigla_sem_ancora": 1,
   "generico_sem_ancora": 1
  },
  "itens": [
+  {
+   "id": "c89194b77236",
+   "titulo": "Emendas de vereadores somam R$ 4,6 milhões em Venda Nova do Imigrante",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/vereadores-venda-nova-do-imigrante/",
+   "data": "2026-12-14T11:15:01Z",
+   "coletado_em": "2026-12-14T11:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "ff2ce99d4937",
+   "titulo": "Família teme transferência de paciente com fim de contrato",
+   "veiculo": "ES Hoje",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3SVc2X2l4Mmh6azh4Uld3cFQ5MmNGMGhtRmxmOWtEYm1IOGIwWmxwcGljWHU1d3NPd3JEbDF1UVM4dG1vUEpuNGZlWlBud2RILWttLVRYMm4zZFJUSk9hTmFWb0staThRQV92cUF2a2gtTlJMY2pmYw?oc=5",
+   "data": "2026-12-14T11:10:52Z",
+   "coletado_em": "2026-12-14T11:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "2762591d2f47",
+   "titulo": "Por que a Rússia pode estar por trás de ciberataque ao Reino Unido, segundo o governo britânico",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/por-que-a-russia-pode-estar-por-tras-de-ciberataque-ao-reino-unido-segundo-o-governo-britanico-1226",
+   "data": "2026-12-14T11:06:12Z",
+   "coletado_em": "2026-12-14T11:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "038fc80154e4",
    "titulo": "Ônibus retomam circulação normal no primeiro dia útil após greve do Transcol",
@@ -331,6 +369,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "7f69d8eef792",
+   "titulo": "Regulariza Sergipe bate recorde com R$ 70 milhões em ICMS",
+   "veiculo": "Imprensa 24h",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVGY0dmc4bTEyMDZnZUpfcXZKUTZfc2dmeUdSMmp1SDlSUTBNS1dTWWxtQ3VER0kzRHhyT3pDV1AzSXpnQW9wN3ZNTU9wR2x3ZkhJWGFUY2tuTU5iamh3ek11U0ZtV1IwSld3eFgzLWtXc19JMjNPNzRWQWJDM3ZXag?oc=5",
+   "data": "2026-12-14T06:58:31Z",
+   "coletado_em": "2026-12-14T11:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
    ]
   },
   {
