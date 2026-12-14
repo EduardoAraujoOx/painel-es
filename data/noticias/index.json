@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-14",
- "gerado_em": "2026-12-14T22:17:14Z",
+ "gerado_em": "2026-12-14T23:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,15 +18,15 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 47,
-   "aceitos": 27,
+   "lidos": 48,
+   "aceitos": 28,
    "possiveis": 4
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 14,
+   "lidos": 15,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 60,
-   "aceitos": 2,
+   "lidos": 65,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -115,7 +115,7 @@
    "ok": true,
    "lidos": 6,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 59,
    "aceitos": 4,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -169,9 +169,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 5,
+   "lidos": 3,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -194,7 +194,7 @@
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
    "lidos": 6,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Folha Vitória",
@@ -278,22 +278,64 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "possivel": 15,
+  "possivel": 16,
   "sem_contexto": 281,
   "oficial_sem_tema": 3,
-  "sem_contexto_com_tema": 12,
+  "veiculo_excluido": 46,
+  "sem_contexto_com_tema": 14,
   "outro_estado": 38,
   "excluir": 27,
-  "veiculo_excluido": 45,
   "exterior_sem_ancora": 5,
   "caixa_alta": 1,
-  "veiculo_outra_praca": 16,
-  "sigla_sem_ancora": 5,
+  "sigla_sem_ancora": 4,
+  "veiculo_outra_praca": 17,
   "generico_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "681db0e77449",
+   "titulo": "Jovem é alvo da Polícia Civil após ameaçar matar govenador eleitor Lorenzo Pazolini",
+   "veiculo": "Serra Noticiário",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalAxVlFnVUEzLUUzMHNlMTJUR2l0LUF1WXY0ZUptYVZNWmFYeWxYa19uZlJSd1JlOEdkdFBkU0tvTVhOdUFXYkJUUlljQmE2YWdxdWx4cXpDdnQyTlFPcUF5MGlZbWdXcjRvNmgtcVFzOTI3c2FfX3MwbkZHSlRHNWJidWsteXFoY3hXTG1VMXhJWXZYenhHalJ2MGJIajh1YzRiZVVMTThtWFdKYlRSN2NyZHFfdw?oc=5",
+   "data": "2026-12-14T23:03:00Z",
+   "coletado_em": "2026-12-14T23:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "a24c19b6a6b5",
+   "titulo": "Polícia investiga se outras pessoas participaram de ameaça contra Pazolini na internet",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcTEtUWVhYTVabWJrQ3V2TFBycmJnWXZOSkpPOVVWamNpaWZvR0c3cDh5X0RWT2tld3JjbFBwOERINzh0SWpua3RRX1g2Yi1pbG9jQ3BjM21YSV9HY0twWUlCVFE1WlZnWGZ5NDJGMzZ0bXl2YzFNTnJUYlQ2OXZvbWhMWFVTOW10UldhRmhodHlxaEZ2UWU0TkpuUU96ZzJBMWNtS2w5aTY0THUtd0tyTzlEM0RhaDV2YjI1azJfbVNMRFBLRWFtcU1aM1BTSFE?oc=5",
+   "data": "2026-12-14T22:34:30Z",
+   "coletado_em": "2026-12-14T23:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "19a9d56f9f0f",
+   "titulo": "Polícia Federal passa a exigir conta gov para emissão de passaporte",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/policia-federal-passa-a-exigir-conta-gov-para-emissao-de-passaporte-1226",
+   "data": "2026-12-14T22:22:55Z",
+   "coletado_em": "2026-12-14T23:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
   {
    "id": "3ea2448e8dcd",
    "titulo": "Com apoio de aliados de Ricardo, Pazolini pavimenta base na Assembleia",
@@ -1070,7 +1112,12 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV19sWXNJR0Q0MEtiVlozNUFRaktKYURUbk5YdF9aU2lUZXo5ekUyTy1oM1hEa0FmYldKdGhRcm5oSUw2VFJpYUxpbnJXSGVyVVdRM09xU2Jud2ttZ0FNOGZwRkhxakY2SkhmMi0zS0s2NWRHT083SlhfNW9Ia1lKck5tNjYtd1pETXNGZVVHa2VHTUI3cXRvX29TYlp2LUJJM1BzRTAzQ2ltWXdWQlE?oc=5",
    "data": "2026-12-14T14:41:25Z",
    "coletado_em": "2026-12-14T21:17:14Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Arena de Notícias",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSEFBYWhyNWg3RXhTUlRfbW5TSzZ1Ul9lX1YtX3kyWmJuV0RLRkx3WExpV1lYTlNVS0w1aDdmM1ZmVnVMLVZjVHJ6b3YwTDlST3RBYTdWWWs1ZnA3dzFaU0xGeWg5TnhhcGJ2RnNoRDJVd3BHZzJyaVZueEZrUjJFRGZHX3d6dFJkRmI5SlRydnBReXRJVkprb0Z5U0dyQ1dtV1BfQk1OQUJ2Y3BqWGxqZENn?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": []
