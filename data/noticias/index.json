@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-14",
- "gerado_em": "2026-12-14T20:17:14Z",
+ "gerado_em": "2026-12-14T21:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,23 +18,23 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 46,
-   "aceitos": 25,
-   "possiveis": 5
+   "lidos": 47,
+   "aceitos": 27,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 3,
+   "lidos": 8,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 28,
+   "lidos": 26,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -57,8 +57,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 0,
+   "lidos": 3,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 61,
+   "lidos": 64,
    "aceitos": 2,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 8,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 50,
+   "lidos": 52,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -146,7 +146,7 @@
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 24,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 60,
    "aceitos": 4,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -169,9 +169,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 2,
+   "lidos": 5,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 4,
+   "lidos": 7,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -278,22 +278,61 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 6,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "possivel": 12,
+  "possivel": 11,
   "sem_contexto": 292,
-  "oficial_sem_tema": 4,
-  "sem_contexto_com_tema": 14,
-  "outro_estado": 36,
-  "excluir": 25,
-  "generico_sem_ancora": 7,
-  "veiculo_excluido": 44,
+  "oficial_sem_tema": 3,
+  "sem_contexto_com_tema": 15,
+  "outro_estado": 40,
+  "excluir": 26,
+  "generico_sem_ancora": 8,
+  "veiculo_excluido": 41,
   "exterior_sem_ancora": 5,
   "caixa_alta": 1,
-  "veiculo_outra_praca": 16,
-  "sigla_sem_ancora": 4
+  "veiculo_outra_praca": 14,
+  "sigla_sem_ancora": 5
  },
  "itens": [
+  {
+   "id": "358e3f44963a",
+   "titulo": "Banestes lidera ranking nacional e lucra R$ 310 milhões",
+   "veiculo": "ES Brasil",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lN1NQSnppejVCTVNCSDd5RWhrelV1YXlFNzRNMjJ4bnVhTU1QNUFoMnNueGxFRHgtZXBPZ0szbzlyZFZucVFqTFRtQ2hBN3ZMM1BXS01PMkdDaUxGX2tZMWxwTUREYm9ZQm5HS09kbjY3TTBweU9HMkFNbHJENUk?oc=5",
+   "data": "2026-12-14T21:06:14Z",
+   "coletado_em": "2026-12-14T21:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "617c01fd6b46",
+   "titulo": "Governo do ES vai prorrogar contrato de gestão do Cais das Artes por seis meses",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cultura/governo-do-es-vai-prorrogar-contrato-de-gestao-do-cais-das-artes-por-seis-meses/",
+   "data": "2026-12-14T20:45:23Z",
+   "coletado_em": "2026-12-14T21:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "contratos"
+   ]
+  },
+  {
+   "id": "38c0ca3acf96",
+   "titulo": "Banestes leiloa 30 imóveis no ES, Rio e Minas a partir de R$ 100 mil",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/banestes-leiloa-30-imoveis-no-es-rio-e-minas-a-partir-de-r-100-mil/",
+   "data": "2026-12-14T20:30:53Z",
+   "coletado_em": "2026-12-14T21:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "ac057672eb74",
    "titulo": "Suspeita de ameaçar governador do ES é detida pela Polícia Civil",
@@ -974,6 +1013,18 @@
    ]
   },
   {
+   "id": "9e8132ba752c",
+   "titulo": "Sedu orienta famílias sobre resultados e confirmação de matrículas",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV19sWXNJR0Q0MEtiVlozNUFRaktKYURUbk5YdF9aU2lUZXo5ekUyTy1oM1hEa0FmYldKdGhRcm5oSUw2VFJpYUxpbnJXSGVyVVdRM09xU2Jud2ttZ0FNOGZwRkhxakY2SkhmMi0zS0s2NWRHT083SlhfNW9Ia1lKck5tNjYtd1pETXNGZVVHa2VHTUI3cXRvX29TYlp2LUJJM1BzRTAzQ2ltWXdWQlE?oc=5",
+   "data": "2026-12-14T14:41:25Z",
+   "coletado_em": "2026-12-14T21:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "ec06b4090f7b",
    "titulo": "Na reta final do governo Cidade, Detran reverte redução de 25% em contrato de vigilância e prevê gastos de R$ 33,7 milhões",
    "veiculo": "portalofato.com.br",
@@ -1012,6 +1063,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "be6de9113b2b",
+   "titulo": "Isenção de IPVA para motos entra no orçamento de 2027 na Alerj",
+   "veiculo": "Povo na Rua",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XUWI3dDJORFVvOGxhQkM4ZkVhVWQ5SHNRcWtLR0d2RFpUVGhaUkMzV2UtVEM2T082dzRMS2Z0NnJTazRZR1NpTklWSWc3OHhORng4blBSUVVDR3lGOVBGWVc2c0g0Q3gtVnluOURQSXlHZ2c?oc=5",
+   "data": "2026-12-14T14:33:28Z",
+   "coletado_em": "2026-12-14T21:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "5a585958d3cf",
