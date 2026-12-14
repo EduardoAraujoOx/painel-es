@@ -1,6 +1,6 @@
 {
- "ref": "2026-12-13",
- "gerado_em": "2026-12-13T22:17:14Z",
+ "ref": "2026-12-14",
+ "gerado_em": "2026-12-14T00:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 6,
-   "possiveis": 0
+   "lidos": 10,
+   "aceitos": 5,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 37,
+   "lidos": 34,
    "aceitos": 7,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -49,16 +49,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 24,
+   "lidos": 21,
    "aceitos": 3,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 2,
+   "lidos": 6,
+   "aceitos": 1,
    "possiveis": 2
   },
   {
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 47,
+   "lidos": 39,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 7,
+   "lidos": 3,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 40,
+   "lidos": 42,
    "aceitos": 2,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 47,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -227,7 +227,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "ES Hoje",
@@ -242,7 +242,7 @@
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -280,18 +280,31 @@
  ],
  "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 260,
-  "excluir": 30,
+  "sem_contexto": 250,
+  "excluir": 26,
   "possivel": 18,
-  "outro_estado": 31,
-  "generico_sem_ancora": 1,
-  "veiculo_outra_praca": 11,
-  "sem_contexto_com_tema": 25,
+  "veiculo_outra_praca": 12,
+  "outro_estado": 29,
+  "sem_contexto_com_tema": 20,
   "exterior_sem_ancora": 3,
-  "veiculo_excluido": 42,
+  "veiculo_excluido": 41,
   "sigla_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "43f3b41fde0c",
+   "titulo": "Concurso do IFFar abre 30 vagas com inscrições até 21/12",
+   "veiculo": "Imprensa 24h",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeENEX1JXMVhLOEFlVENscVQ0aXRkeWIteFllenJJamtNTUN5N0djdEo2S09ReWR4ZTFBSmxpWVRQbEdRR3hNOExuQXVubGFMY3dCMlNCX2RGY1ViVjJGQU50dTdCa3h6WE9DNkZxWWVKSmhhZ2ZRTW14U2x3LUhLWmF1Q3JnZzhxMV9hQ3J3WXRPWW1aV0Y5Ulh5MA?oc=5",
+   "data": "2026-12-13T21:44:06Z",
+   "coletado_em": "2026-12-14T00:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "31886b885d00",
    "titulo": "Concurso da ALEPA: gabarito preliminar sai em 14/12",
