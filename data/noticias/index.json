@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-14",
- "gerado_em": "2026-12-14T18:17:14Z",
+ "gerado_em": "2026-12-14T19:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -26,15 +26,15 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 41,
-   "aceitos": 17,
-   "possiveis": 4
+   "aceitos": 20,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 2,
+   "lidos": 7,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 18,
+   "lidos": 13,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 21,
+   "lidos": 19,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 46,
+   "lidos": 49,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 49,
+   "lidos": 50,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 21,
+   "lidos": 24,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 57,
    "aceitos": 3,
    "possiveis": 3
   },
@@ -169,9 +169,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 2,
+   "lidos": 1,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -193,16 +193,16 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 2,
+   "lidos": 4,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 0,
-   "aceitos": 0,
+   "lidos": 1,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 4
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -278,22 +278,73 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 7,
+ "novos_na_coleta": 5,
  "descartes_na_coleta": {
-  "possivel": 15,
-  "sem_contexto": 266,
+  "possivel": 12,
+  "sem_contexto": 268,
   "excluir": 23,
   "oficial_sem_tema": 2,
-  "veiculo_excluido": 45,
-  "sem_contexto_com_tema": 21,
+  "sem_contexto_com_tema": 19,
   "outro_estado": 33,
-  "generico_sem_ancora": 5,
-  "exterior_sem_ancora": 3,
+  "veiculo_excluido": 45,
+  "exterior_sem_ancora": 5,
   "caixa_alta": 1,
-  "veiculo_outra_praca": 14,
+  "veiculo_outra_praca": 17,
   "sigla_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "b1701f922e87",
+   "titulo": "Polícia cumpre mandado contra suspeita de ameaçar governador eleito do ES",
+   "veiculo": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNnhLME84TjBsX0FicDhhd2tHOXlKZlNlOVo5MGxURTliS0hIWU8tSXhNQllSV2lNcUpOUFdDMlBFTXFuV0NuUmtjN25oWmJvdUtTWGR1X2JhcHFQRE8wcmZsZGExUXQ0c3V4TkFZNmx1QW5udGRlQ0pla3U0Zmx3WnEya3p2LVdvdEJrR1hZano4RHBOaDJSWGNYNDBDcEYwXzdTQm1XQ2gxWHNZcjRXT3VR?oc=5",
+   "data": "2026-12-14T19:00:17Z",
+   "coletado_em": "2026-12-14T19:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "614f6d7bf07a",
+   "titulo": "Melhor banco público estadual do país, Banestes bate recorde de lucro e triplica oferta de crédito",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/melhor-banco-publico-estadual-do-pais-banestes-bate-recorde-de-lucro-e-triplica-oferta-de-credito/",
+   "data": "2026-12-14T18:58:25Z",
+   "coletado_em": "2026-12-14T19:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "de9eddedc75c",
+   "titulo": "“Vou matar ele a tiros”, diz bandida de 18 anos que ameaçou assassinar o governador eleito do Espírito Santo",
+   "veiculo": "Blog do Elimar Cortes",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRGdiS1VDQ0pHY09ZRzhybWZRMVNQRnQ2ZmRMaDlrZk5ubEhibnJObGVITXZ0R3JMU1puVEVqRVdIQnVuYmRRTkRxcC1FTzJCZ3g5cFZyWXRIVFNzQjk3R1owX0t2V0I2WFBxOFdQWXEwS0lFMWNkaTJ2a3lfNmVQa2tyVVAxWXg0RUEtYzlrSkRSX0cyTlhjLUYzd3pZaW5rQ2drdkc3VG1kUENQYkE0Rkg2UHVGczg3OFl4blNjY2JCcC1PTHRRTm40RWY5cldQdk5EckxLY0FQZjktdmc?oc=5",
+   "data": "2026-12-14T18:43:32Z",
+   "coletado_em": "2026-12-14T19:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "48bb00b5a859",
+   "titulo": "Leilão do Banestes tem imóveis no ES, RJ e MG a partir de R$ 100 mil",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/imoveis/inovacao/leilao-do-banestes-tem-imoveis-no-es-rj-e-mg-a-partir-de-r-100-mil-1226",
+   "data": "2026-12-14T18:17:10Z",
+   "coletado_em": "2026-12-14T19:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "ffde5d0f48b5",
    "titulo": "Ricardo Ferraço candidato a prefeito de Vitória em 2028: será?",
@@ -331,6 +382,18 @@
    "coletado_em": "2026-12-14T18:17:14Z",
    "outras": [],
    "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "38c4cc435d55",
+   "titulo": "Banestes leiloa imóveis avaliados entre R$ 100 mil até R$ 8,9 milhões; veja opções",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/banestes-leiloa-imoveis/",
+   "data": "2026-12-14T17:48:22Z",
+   "coletado_em": "2026-12-14T19:17:13Z",
+   "outras": [],
+   "possivel": false,
    "triagem": 9,
    "temas": []
   },
