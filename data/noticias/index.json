@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-15",
- "gerado_em": "2026-12-15T12:17:22Z",
+ "gerado_em": "2026-12-15T13:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 12,
+   "lidos": 13,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -25,32 +25,32 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 45,
-   "aceitos": 33,
-   "possiveis": 2
+   "lidos": 50,
+   "aceitos": 34,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 4,
+   "lidos": 8,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 9,
+   "lidos": 9,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 1,
+   "lidos": 14,
+   "aceitos": 0,
    "possiveis": 2
   },
   {
@@ -73,15 +73,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 3,
+   "lidos": 8,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 26,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 47,
+   "lidos": 49,
    "aceitos": 4,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -129,8 +129,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 0,
+   "lidos": 11,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 5,
+   "lidos": 6,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 12,
+   "lidos": 13,
    "aceitos": 6,
    "possiveis": 0
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 6,
-   "possiveis": 5
+   "possiveis": 7
   },
   {
    "fonte": "Folha Vitória",
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 3
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -265,38 +264,121 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 251,
-  "possivel": 15,
-  "oficial_sem_tema": 1,
+  "sem_contexto": 282,
+  "possivel": 21,
+  "oficial_sem_tema": 4,
   "veiculo_excluido": 48,
-  "sem_contexto_com_tema": 17,
-  "excluir": 21,
+  "sem_contexto_com_tema": 16,
+  "excluir": 19,
   "generico_sem_ancora": 3,
-  "outro_estado": 39,
+  "outro_estado": 40,
   "caixa_alta": 1,
   "veiculo_outra_praca": 16,
   "sigla_sem_ancora": 4,
   "exterior_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "21046659ff3a",
+   "titulo": "Receita Federal e MPF investigam grupo de apostas on-line em Pernambuco e bloqueiam R$ 228 milhões",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYU10bEZDRE1pQkVsQXIyUWxhc1NZRnNmSmFhUzNzajJIT2tlNnViV204NTRsN2ZDZmJ5ZVJ1Nl84MW1jWXBGeGFQZTM5eGpKaXZxOFZaTXYwekRPR2JCMDM4RGkxX3FmRXZhdWxCQU5iNXN3UTRvSzBsdWRhQVktSWtCT2Z2XzJMR1FheFpFZEY3cjJ5LTMwWlRhZGphbGtvQnRvVGJUaWJ0M1Jid0tmblVISTQ4S0pTeDVhTXhrOC04MThad21ubUJsR29YRlFZVXVJeDJ0NjVXbzdyUkFaelFjNUVNYlZkRl90UURJbG9LMUZsRlJESEdySQ?oc=5",
+   "data": "2026-12-15T13:08:57Z",
+   "coletado_em": "2026-12-15T13:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "25f5c7a4157e",
+   "titulo": "Paulo Vieira diz que perdeu quatro contratos após apoiar Lula",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/hz/tv-e-famosos/paulo-vieira-diz-que-perdeu-quatro-contratos-apos-apoiar-lula-1226",
+   "data": "2026-12-15T13:06:05Z",
+   "coletado_em": "2026-12-15T13:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "316d0d0cb554",
+   "titulo": "Três prazos de dezembro que definem o imposto da sua empresa em 2027",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/artigos/tres-prazos-de-dezembro-que-definem-o-imposto-da-sua-empresa-em-1226",
+   "data": "2026-12-15T13:00:00Z",
+   "coletado_em": "2026-12-15T13:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "48f2f99a2c7e",
+   "titulo": "Concessionárias do ES fazem campanhas para zerar estoques antes de mudança nos impostos",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/folha-motor/impostos-sobre-carros-2027-descontos-concessionarias/",
+   "data": "2026-12-15T12:47:54Z",
+   "coletado_em": "2026-12-15T13:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "34ae63e79dc8",
+   "titulo": "MEIs da Serra terão perdão de 100% das dívidas com INSS",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/meis-da-serra-dividas/",
+   "data": "2026-12-15T12:35:28Z",
+   "coletado_em": "2026-12-15T13:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "f5bc8202ab53",
+   "titulo": "MPF, Incra, Governo do ES e Suzano firmam acordo para titular terras de 29 comunidades quilombolas",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZFRhSXk0LW1kcGF3WTRIQTZzTDY1eldjMkRWZnR5LXpBLVVTRjl1X0V0M3RlTkF5OFdZWDBzVEpoZndVcEpQZFBPWU9hMXVLVGpUeXpDUlRaRUhyNmRxS1QwV0NtcENvcTg1RTd4eGlFUS16MlNqOEE0dU9pVTZzQV9fdFFReWVUdWJTeWtPU0JSMXVrSFpxSU93eTkxMG5nSjhqNDh1bDVhVU45ZDE5bDVHNmh5SkxxRmM3MV9vTVJGQUo4WGlpOXNEOUFjOE5V?oc=5",
+   "data": "2026-12-15T12:29:07Z",
+   "coletado_em": "2026-12-15T13:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "controle"
+   ]
+  },
   {
    "id": "63d717fe4079",
    "titulo": "Congresso vota nesta semana Orçamento de 2027 com medidas de ajuste fiscal",
@@ -574,7 +656,12 @@
    "url": "https://www.agazeta.com.br/brasil/policia-federal-passa-a-exigir-conta-gov-para-emissao-de-passaporte-1226",
    "data": "2026-12-14T22:22:55Z",
    "coletado_em": "2026-12-14T23:17:20Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "ES Hoje",
+     "url": "https://eshoje.com.br/brasil/2026/12/pf-emissao-de-passaporte/"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": [
