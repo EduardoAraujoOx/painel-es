@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-15",
- "gerado_em": "2026-12-15T13:17:15Z",
+ "gerado_em": "2026-12-15T14:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 50,
+   "lidos": 53,
    "aceitos": 34,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 27,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -98,7 +98,7 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 49,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 11,
+   "lidos": 10,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 24,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 56,
    "aceitos": 2,
    "possiveis": 3
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 6,
+   "lidos": 5,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 6,
    "possiveis": 0
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 3
   },
   {
@@ -280,20 +280,48 @@
  ],
  "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 282,
-  "possivel": 21,
-  "oficial_sem_tema": 4,
-  "veiculo_excluido": 48,
+  "sem_contexto": 283,
+  "possivel": 19,
+  "oficial_sem_tema": 5,
+  "veiculo_excluido": 53,
   "sem_contexto_com_tema": 16,
-  "excluir": 19,
+  "excluir": 20,
   "generico_sem_ancora": 3,
-  "outro_estado": 40,
+  "outro_estado": 38,
   "caixa_alta": 1,
-  "veiculo_outra_praca": 16,
+  "veiculo_outra_praca": 15,
   "sigla_sem_ancora": 4,
   "exterior_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "e6e7e6ba776f",
+   "titulo": "Servidores da Saúde de Vitória vão receber R$ 2,5 mil de bônus neste mês",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/agora/servidores-da-saude-de-vitoria-vao-receber-r-2-5-mil-de-bonus-neste-mes-1226",
+   "data": "2026-12-15T14:14:29Z",
+   "coletado_em": "2026-12-15T14:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "3fc0111a1c8e",
+   "titulo": "Superlotação de presídios: MPES aciona Justiça no ES",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwV2VGNXlmWWFldVcxcm5ZOXdUMFRkQVl0WURhdy05U1dHTy11Sm15N2ktUlhKS2I4ZmVFUFE3YjZPb0VBa0ZyUGd0ZUY0SWQtdmNMam5RdzJUVFpod282US1ReUZPMjFOdzJEMzZHYzlROHRjdEZr?oc=5",
+   "data": "2026-12-15T13:16:00Z",
+   "coletado_em": "2026-12-15T14:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
   {
    "id": "21046659ff3a",
    "titulo": "Receita Federal e MPF investigam grupo de apostas on-line em Pernambuco e bloqueiam R$ 228 milhões",
@@ -1453,6 +1481,10 @@
     {
      "veiculo": "Agora ES",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTFBQeTdHMTBRZzFreGwwTU9MUE4xVnR2VlYxblVDNnBJOFU1emZ6QXctN0VXamZ6aEZPbFRPTFZRbjZzMTVIU0xzNGNUTmV0WjExbGtja0E2eG1nYUFaSG1OY09EVHUzWkJTNkg3SkMzUnB2YXRWVmtoMGozOVpvczJ3cWhrVHpPdDh1eHZn?oc=5"
+    },
+    {
+     "veiculo": "Governo ES",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrbzJnYzZjaHI2X2QwVkUtTGdiYjY1Zk1ncGd0bXNjODhBQUsyU3lVUFpJc2ZGNVZBUlR4TFRkd0J2WkV3Rm01WWNDc1VCbmYzcjJGd0VmUmlTRjlQRWUtbVdIQThXVEdmc3B0QUZsem8ybG1MZWw0ckFB?oc=5"
     }
    ],
    "possivel": false,
