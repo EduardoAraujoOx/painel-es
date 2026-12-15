@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-15",
- "gerado_em": "2026-12-15T10:17:15Z",
+ "gerado_em": "2026-12-15T11:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 42,
+   "lidos": 43,
    "aceitos": 33,
    "possiveis": 2
   },
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 9,
+   "lidos": 9,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 14,
+   "lidos": 15,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 8,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 6,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 24,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 47,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 8,
+   "lidos": 10,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 51,
-   "aceitos": 1,
-   "possiveis": 2
+   "lidos": 53,
+   "aceitos": 0,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 7,
+   "lidos": 6,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -218,8 +218,8 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
-   "possiveis": 1
+   "aceitos": 1,
+   "possiveis": 2
   },
   {
    "fonte": "Folha Vitória",
@@ -234,8 +234,8 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 0
+   "aceitos": 1,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,22 +278,78 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 271,
-  "possivel": 15,
+  "sem_contexto": 272,
+  "possivel": 17,
   "oficial_sem_tema": 1,
-  "veiculo_excluido": 49,
+  "veiculo_excluido": 48,
   "excluir": 23,
-  "outro_estado": 38,
+  "sem_contexto_com_tema": 15,
+  "outro_estado": 39,
   "generico_sem_ancora": 2,
-  "sem_contexto_com_tema": 14,
   "exterior_sem_ancora": 5,
   "caixa_alta": 1,
-  "veiculo_outra_praca": 14,
-  "sigla_sem_ancora": 3
+  "veiculo_outra_praca": 15,
+  "sigla_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "854d28911e70",
+   "titulo": "A Secretaria da Fazenda (Sefaz) anunciou, na segunda-feira (14), o calendário e as regras do Imposto sobre a Propriedade de Veículos Automotores (IPVA) 2027. A principal novidade é a disponibilidade do Pix Automático para quem optar pelo parcelament",
+   "veiculo": "Instagram",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vU3J6QllvTnNCSVp3Y2YwVjZqWEIxQjRNemtDY3J1VjJtQmhxd1hOWlk3UVJnUGJYVVU1RnB5RW1GTXgwUU5FaVNjQ0NoODV3Mmc?oc=5",
+   "data": "2026-12-15T11:04:07Z",
+   "coletado_em": "2026-12-15T11:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "d151c7beb476",
+   "titulo": "Ajuste fiscal transfere a conta a quem produz",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/ajuste-fiscal-transfere-a-conta-a-quem-produz/",
+   "data": "2026-12-15T11:00:00Z",
+   "coletado_em": "2026-12-15T11:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "f0e8fec6ffa0",
+   "titulo": "Conceição do Castelo terá orçamento de R$ 78 milhões em 2027",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/conceicao-do-castelo-orcamento/",
+   "data": "2026-12-15T10:59:57Z",
+   "coletado_em": "2026-12-15T11:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "983a11f79f04",
+   "titulo": "Custo para registrar imóvel pode subir quase 50% no ES; projeto está parado na Ales",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/custo-para-registrar-imovel-pode-subir-quase-50-no-es-projeto-esta-parado-na-ales/",
+   "data": "2026-12-15T10:30:00Z",
+   "coletado_em": "2026-12-15T11:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
   {
    "id": "2f62b7645b5c",
    "titulo": "Partidos já começam a reivindicar espaços junto a Pazolini",
