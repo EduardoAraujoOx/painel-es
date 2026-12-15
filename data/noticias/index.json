@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-15",
- "gerado_em": "2026-12-15T20:17:15Z",
+ "gerado_em": "2026-12-15T21:17:21Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 18,
-   "aceitos": 11,
+   "lidos": 20,
+   "aceitos": 12,
    "possiveis": 1
   },
   {
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 21,
-   "aceitos": 0,
+   "lidos": 23,
+   "aceitos": 2,
    "possiveis": 2
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 8,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 35,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 74,
    "aceitos": 8,
    "possiveis": 1
   },
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 1,
-   "possiveis": 1
+   "lidos": 12,
+   "aceitos": 2,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 58,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 32,
+   "lidos": 28,
    "aceitos": 1,
    "possiveis": 4
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 57,
    "aceitos": 2,
    "possiveis": 6
   },
@@ -169,8 +169,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 2,
+   "lidos": 8,
+   "aceitos": 1,
    "possiveis": 5
   },
   {
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 12,
+   "lidos": 13,
    "aceitos": 6,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 6
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -227,15 +227,16 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 3,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 1
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -251,49 +252,108 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "A Gazeta",
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 1,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
- "novos_na_coleta": 7,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 296,
-  "excluir": 31,
-  "possivel": 20,
+  "sem_contexto": 290,
+  "excluir": 29,
+  "possivel": 23,
   "oficial_sem_tema": 1,
-  "veiculo_outra_praca": 14,
-  "sem_contexto_com_tema": 13,
-  "veiculo_excluido": 69,
+  "veiculo_outra_praca": 15,
+  "veiculo_excluido": 71,
   "generico_sem_ancora": 9,
-  "outro_estado": 38,
+  "outro_estado": 33,
+  "sem_contexto_com_tema": 12,
   "caixa_alta": 1,
-  "sigla_sem_ancora": 8,
-  "exterior_sem_ancora": 6
+  "exterior_sem_ancora": 7,
+  "sigla_sem_ancora": 9
  },
  "itens": [
+  {
+   "id": "f1a3f922e8eb",
+   "titulo": "Cariacica anuncia vale-alimentação extra de R$ 800 para servidores; veja quem recebe",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/cariacica-anuncia-vale-alimentacao-extra-de-r-800-para-servidores-veja-quem-recebe/",
+   "data": "2026-12-15T21:01:55Z",
+   "coletado_em": "2026-12-15T21:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "84cab5dc28bc",
+   "titulo": "Aprovado novo teto salarial para servidores do Estado",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/vitor-vogas/aprovado-novo-teto-salarial-para-servidores-do-estado-1226",
+   "data": "2026-12-15T21:01:47Z",
+   "coletado_em": "2026-12-15T21:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "cce67232b4c7",
+   "titulo": "Presídios do ES têm déficit de 11 mil vagas, aponta MPES",
+   "veiculo": "Sim Notícias",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTYyVTh0c1VXQmlZSEx0YlhxNXhFYXNoZ0dLY1h5QVg1b2NlZFFBWU5JYzVJUDZ3djQyaGF2U0Vra0NpR3JTNWNKRmcxTTI0RlRJQ2poRVJfemtaenlXZGpMTldoeEFYWGh5ZjRDYkRCTk1TX0s4azNHLVVndDA2MEZvY18tekh5X1BVRG02bGFHZEpkSWc?oc=5",
+   "data": "2026-12-15T20:52:00Z",
+   "coletado_em": "2026-12-15T21:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "controle"
+   ]
+  },
+  {
+   "id": "c458af5787b4",
+   "titulo": "Reforma tributária muda custos e exige planejamento",
+   "veiculo": "ES Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaDQ4dWg1TEFzX3BiS0RyR3VjcTQxRTlydmR0T1l2a3FtZ2hpQUtWRlR6Q1hqUUxPcnZSeFVyZGQtaWVnUnluUldXQmdrWFpCMXhUTWlVbHhWbFdtNUpjSy05M3VldW5YR2VMOEVpYXN4cmliMmJabVd6QlBtOFJMZWF3?oc=5",
+   "data": "2026-12-15T20:24:42Z",
+   "coletado_em": "2026-12-15T21:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "f7d07042f70a",
    "titulo": "Assembleia aprova teto salarial único para o serviço público no ES",
@@ -355,7 +415,16 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNelp6Z0dUSjF6d3BMNVdtdnhVR1FiY1o3TU5EaGxlMFZ5Q21QS1pGNmcxMko4clBRcTg2TC1hd3g0Zl9hNE9HdDdpUU5XUEEtdDJMQ3hEV3Qxc0w4VzhBb1NENDRhMjdvWjZQTUQwcVpiRTVhRExIclJXNmtCQ1kwUFAwVWl1RVpiMmZyMWZNNjhxeXRfNHNNU3k3MTI5NFQ2MFFDYUhRYTVkbEU?oc=5",
    "data": "2026-12-15T19:41:07Z",
    "coletado_em": "2026-12-15T20:17:15Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "ES1",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa2NoRUdpMExsRkh3Y2xXd3M4aTNXWHhBb0M5Vi1HeW1icDA2ZWpOSjNUNTF1TFFKZ2k4ZlRPdUZRSUFfbkdsUDdzS1B6VnZvMnlENTRFZUdSQ0l1cjRHUnhYYWNsSjBmdEVCOW83ZWtJbzg1TTdzXzZvNktPSlR2V3VEbnBMYVdvT3cxNXUzWW5aU2dP?oc=5"
+    },
+    {
+     "veiculo": "HOJE ES",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzdOYnVBXzdtUlhHamlNb3h3d3ZOa0IyVXVIdktHX1BkWURiY0NRNEpzX2drYUlTM2NvbTdwVnhfX3Q2cmlWdFdpY2JHZGhGcXlJNGtOTTNtT3gyWVpPazN6bGlpM0dKeVJKaUdXZjhvNlVaZFgxRU5GQ084ck9DSzFZSElqcXFPN3B5eVNCTHJlMGNxaGdVcw?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -428,6 +497,20 @@
    "triagem": 9,
    "temas": [
     "pessoal"
+   ]
+  },
+  {
+   "id": "ff59f0c1e5e8",
+   "titulo": "Pazolini anuncia a jornalista Valéria Morgado como nova secretária de Comunicação do Governo do Espírito Santo",
+   "veiculo": "ES 24 Horas",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPb2x3NTZ2YTUtckNQRHlYVzFOVklycDZHbkRUYUVIYk1Dc196U0p5VzRfZ0thdHZaZ2FZU1JEN19HYkFNYjdJS2xoRUFJdWZuejJ5c0xhZnBTZm5EVmNmR1VVY3lpTnA0bzd2UmdrVjFNRE5YUmlQdE1hVGItUWEtN01nUFFfLVpodE05MXcxajNtTjFsM19WSVhKQ0J5SFFlZmpBRUNfYnZzNVZBV0k0dklqcWVocXA5Zkpvc2xYbjJ0b0tFWTRVenJlZkdKQnozcWJGb0o2WjVFLTZTX2NXY0I1YVRyVDZs?oc=5",
+   "data": "2026-12-15T19:00:10Z",
+   "coletado_em": "2026-12-15T21:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
    ]
   },
   {
@@ -663,6 +746,20 @@
    ]
   },
   {
+   "id": "45d0acbedc4b",
+   "titulo": "Governo do Estado negocia ampliação da capacidade de voos regionais da Azul na Bahia",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSktKRU9DN0tCSjV1OGFtZ0hwLUhsT3ZqYU0wY2E2Y29XWG4xNDBsZ0JhZUNEMTE4ZHYtUXRJbWtJUE1qbFVJd3Btd3Exa29IOVU3d2pSR1J1aE43bERvRGVkZE1rRzNtQjA0X3VLZWJxc2Z4Z1JYcHZtbHFHRGswMk5KLXd1S2ppb1hWS2dxcnNKRi1MVzR3UloweHVhR1AyZHZCVzRsQ2NKMDhOV2l5c0lrYVVSUEloXzlmUzdRYk04ZWh5bUE?oc=5",
+   "data": "2026-12-15T15:15:16Z",
+   "coletado_em": "2026-12-15T21:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
    "id": "3533760cb076",
    "titulo": "TV Ales transmite diplomação de deputados eleitos",
    "veiculo": "ES1",
@@ -676,6 +773,18 @@
     "transicao",
     "controle"
    ]
+  },
+  {
+   "id": "2e0dcd379623",
+   "titulo": "FIM DO IMPASSE NA CULTURA: Cadu vai anunciar Mary Land na Secult e Tanda Macêdo na Fundação José Augusto",
+   "veiculo": "Blog do BG",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMC0xTDRaVXRkMEZSYVNHNGpBZm05WUtrV1BMbHpteUVpd3dxZEFsVnRPaWhlbi02SnctdjdxTHhHN0owVDFWSk5LRzM4RFEycHNWSXUtVWpyRlZYM0ZnN3ZhVnk3UVVmNzF3OGk1dlhNNDBjQ1hoZGhRQkNwWFFCcVFiTGdMeF9YR3JuRzJwcjVybkFvN2tGWksxYW9rdWNSckUwb0FNZGZSNE5MUjgzcUR4ZFd1WlJoSUNsZGtBMGJ0eFJyNDhXWVhSM0E?oc=5",
+   "data": "2026-12-15T14:52:51Z",
+   "coletado_em": "2026-12-15T21:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "7d289cd361e6",
@@ -1904,6 +2013,10 @@
     {
      "veiculo": "portal jornal do norte",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFJ1R1RhenRqTmxwS3N0RE9SelZiQjkxZzhJTlBqT2M0WUpJWTRYcUlhaEpFa3dmekp2Q2tIY1dRN2g5UkFIMEJPbTc0Ukp5T2UyaGhuRGN6ekRiTUFVeF9XODNSTHp0ZHQwbC1tTVRZY2tJbnV2Y0YtSWRtSXJraC1rbzRRZ2dhSWZYdHExSlRFamV3N1E4dUZEZ3AxY0dnNnZWNFBtX1FqaVZtMVVwNE4wZTF2ZXB5MVJhRkJkOA?oc=5"
+    },
+    {
+     "veiculo": "rede noticia es",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYjg1UjZhTC1kZ2FCRjBnZkxudjF3djc3c092R2xINGxWMXdYLUQ5QXpVelhEbTdqbVhGNXdJaGxtTVp3X05rVWd1M1JTN0tPcmFCT0MtTGpJQkctYVFsajI4ckh0NWNXYzlUZjJoakVZQTRhWWNNZjVHWFVQU0Z4eEJ2aWNwVEMzMUl5dkRSZVR2cld4WEppeGZxb0Z4Z1A0VDMweHV1UE1mUzVhRHBr?oc=5"
     }
    ],
    "possivel": false,
