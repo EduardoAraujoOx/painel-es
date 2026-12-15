@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-15",
- "gerado_em": "2026-12-15T06:40:23Z",
+ "gerado_em": "2026-12-15T09:17:21Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,23 +17,23 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 5,
+   "lidos": 11,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 42,
-   "aceitos": 30,
+   "lidos": 41,
+   "aceitos": 31,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 7,
+   "lidos": 9,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -57,7 +57,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 4,
+   "lidos": 5,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 57,
-   "aceitos": 3,
+   "lidos": 52,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 51,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 24,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -153,8 +153,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
-   "aceitos": 3,
+   "lidos": 55,
+   "aceitos": 2,
    "possiveis": 3
   },
   {
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 5,
+   "lidos": 7,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 6,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Folha Vitória",
@@ -278,22 +278,36 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 272,
-  "possivel": 16,
+  "sem_contexto": 267,
+  "possivel": 15,
   "oficial_sem_tema": 1,
-  "veiculo_excluido": 52,
-  "sem_contexto_com_tema": 15,
-  "excluir": 27,
-  "outro_estado": 36,
+  "sem_contexto_com_tema": 14,
+  "veiculo_excluido": 51,
+  "excluir": 26,
+  "outro_estado": 38,
   "generico_sem_ancora": 2,
-  "exterior_sem_ancora": 5,
+  "exterior_sem_ancora": 6,
   "caixa_alta": 1,
-  "veiculo_outra_praca": 14,
+  "veiculo_outra_praca": 15,
   "sigla_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "2f62b7645b5c",
+   "titulo": "Partidos já começam a reivindicar espaços junto a Pazolini",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUEFSdzJuSGVteWVpektmY2Vxbi1ZSmFucmtOUno4TDBFc21IeE9hWlhad3F3SHMwdVpYWG5JZUJvMGVhOUR5dWZvMGxOeEhyUEdma2ljVnViMDItY1FCcGdzd0FPUjRyN0tubk02d0kyVldsSGN4ejhvS0pGUFdzcWdaRTRGQVdEQXhxbFZPNWlaMlcyYXBqWHZEUF92YUpTbjFSeWZsempSMnM3cnJiNA?oc=5",
+   "data": "2026-12-15T09:00:00Z",
+   "coletado_em": "2026-12-15T09:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "b67c027fc42d",
    "titulo": "Carteira de crédito do Banestes mais do que dobra",
@@ -445,6 +459,20 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcTEtUWVhYTVabWJrQ3V2TFBycmJnWXZOSkpPOVVWamNpaWZvR0c3cDh5X0RWT2tld3JjbFBwOERINzh0SWpua3RRX1g2Yi1pbG9jQ3BjM21YSV9HY0twWUlCVFE1WlZnWGZ5NDJGMzZ0bXl2YzFNTnJUYlQ2OXZvbWhMWFVTOW10UldhRmhodHlxaEZ2UWU0TkpuUU96ZzJBMWNtS2w5aTY0THUtd0tyTzlEM0RhaDV2YjI1azJfbVNMRFBLRWFtcU1aM1BTSFE?oc=5",
    "data": "2026-12-14T22:34:30Z",
    "coletado_em": "2026-12-14T23:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "c053a08e5720",
+   "titulo": "Polícia cumpre mandado contra jovem que ameaçou Pazolini",
+   "veiculo": "Mix Vale",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMVlTb2ttWkc5eWRBSG9KbVB4YXg1aXQ3TlNTY2VUbHVGWVVKc3J3VkVjZWlnQVhid281NllrZmtfbXNublBvZm5WUTJJeFNibHBHWTF0ZGJlQ3o5MHFEYXVaMkVZdDdBN2FJZW96MndST3JKLTZXMS0zdWF4T1lPOW1Odkw4MnhwaXIyU0FwWGwtVDJ1NUJFY1BUVdIBoAFBVV95cUxNQmpaNEhBblhhRTVLekhwMEZnNVV2b0p2ZnFsT28zT3g0R1lXS1dfZ1FyaGNHcV9ITjVhRm1GdGI4TXcxUnNCeXFfM0pSMUdRT0dwOExzcE01NEJLMGJ0QldTTjlEX1dxQ0VlR3Jkdnh2Nlc0bW02TFE5VE4yaWt5dnhUUjdrSjRwSXBhT2JZcEhURXBiTE1RaTU1eUtBMmQ1?oc=5",
+   "data": "2026-12-14T22:29:54Z",
+   "coletado_em": "2026-12-15T09:17:21Z",
    "outras": [],
    "possivel": false,
    "triagem": 9,
