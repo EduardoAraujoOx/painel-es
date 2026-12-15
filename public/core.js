@@ -186,7 +186,8 @@
       { mod: 'cargos', rotulo: 'Servidores e cargos' },
       { mod: 'organograma', rotulo: 'Organograma' },
       { mod: 'politico', rotulo: 'Vínculos políticos' },
-      { mod: 'pessoalfundos', rotulo: 'Pagamentos por fundos' }] },
+      { mod: 'pessoalfundos', rotulo: 'Pagamentos por fundos' },
+      { mod: 'teto', rotulo: 'Simulação do teto' }] },
     { id: 'contratos', rotulo: 'Contratos', itens: [
       { mod: 'contratacoes', rotulo: 'Visão do governo', casa: (r) => !/^(diagnostico|revisao|relatorio)/.test(r) },
       { mod: 'contratacoes', sub: 'diagnostico', rotulo: 'Contratos principais', casa: (r) => /^diagnostico/.test(r) },
