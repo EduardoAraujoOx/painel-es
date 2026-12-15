@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-15",
- "gerado_em": "2026-12-15T21:17:21Z",
+ "gerado_em": "2026-12-15T22:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 20,
+   "lidos": 21,
    "aceitos": 12,
    "possiveis": 1
   },
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 56,
-   "aceitos": 40,
-   "possiveis": 2
+   "lidos": 55,
+   "aceitos": 39,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 23,
+   "lidos": 24,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -57,8 +57,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 1,
+   "lidos": 7,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -66,8 +66,8 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
-   "possiveis": 1
+   "aceitos": 4,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 74,
+   "lidos": 80,
    "aceitos": 8,
    "possiveis": 1
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 12,
+   "lidos": 13,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 59,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -145,9 +145,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 28,
+   "lidos": 29,
    "aceitos": 1,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -169,17 +169,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 1,
-   "possiveis": 5
+   "lidos": 9,
+   "aceitos": 2,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 9,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 13,
+   "lidos": 16,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -201,7 +201,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -210,33 +210,32 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
-   "possiveis": 6
+   "aceitos": 3,
+   "possiveis": 5
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
-   "possiveis": 1
+   "aceitos": 1,
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 3,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -265,38 +264,121 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 5,
  "descartes_na_coleta": {
-  "sem_contexto": 290,
-  "excluir": 29,
+  "sem_contexto": 323,
+  "excluir": 35,
   "possivel": 23,
   "oficial_sem_tema": 1,
   "veiculo_outra_praca": 15,
-  "veiculo_excluido": 71,
-  "generico_sem_ancora": 9,
-  "outro_estado": 33,
-  "sem_contexto_com_tema": 12,
+  "sem_contexto_com_tema": 16,
+  "veiculo_excluido": 70,
+  "generico_sem_ancora": 7,
+  "outro_estado": 35,
   "caixa_alta": 1,
-  "exterior_sem_ancora": 7,
-  "sigla_sem_ancora": 9
+  "exterior_sem_ancora": 6,
+  "sigla_sem_ancora": 10
  },
  "itens": [
+  {
+   "id": "b9215ecbc291",
+   "titulo": "Servidores do Executivo do ES terão novo teto salarial; veja valor",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/?p=915910",
+   "data": "2026-12-15T22:17:26Z",
+   "coletado_em": "2026-12-15T22:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "6ce114c88af3",
+   "titulo": "PEC eleva teto salarial de servidores do ES para R$ 41,8 mil",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/vinicius-baptista/pec-eleva-teto-salarial-de-servidores-do-es-para-r-418-mil/",
+   "data": "2026-12-15T21:54:15Z",
+   "coletado_em": "2026-12-15T22:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "e9c609a72f94",
+   "titulo": "Assembleia aprova teto salarial unificado para servidores do ES; veja o valor",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/assembleia-aprova-teto-salarial-unificado-para-servidores-do-es-veja-o-valor/",
+   "data": "2026-12-15T21:47:12Z",
+   "coletado_em": "2026-12-15T22:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "d1902797e80e",
+   "titulo": "Ales aprova teto unificado de R$ 41,8 mil para servidores",
+   "veiculo": "Folha Vitória",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdnpvMERhNjRTTHJGTTlVYXlIODNSU0FaeUstQ0gwMkF2QW1CVGVBS0tiSmsxRko4Q3lsYklmRm1mSC1xd3hPbW04VG1qdUtzMGJxU3pzODM5ZExxTHdweXJYNHpZREFuTk5fMmMzTFdBOWRDMXJWQWtKeVJQOUI2VUlXR093X3dHVDFPQlJJTXdwamFucmZBVVlXMnNSUW9Uc18tRDg5Qy04cHJfY3QwMlc1SmtMOE5uZlE?oc=5",
+   "data": "2026-12-15T21:47:12Z",
+   "coletado_em": "2026-12-15T22:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal",
+    "controle"
+   ]
+  },
+  {
+   "id": "8f4c1438b28a",
+   "titulo": "Governo do Estado anuncia 30 novos leitos para hospital de Venda Nova do Imigrante",
+   "veiculo": "portalsbn.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUm8xQlk2LUFlUlo2N3c1ZFlSSkt0UkVUZVA4SVVUSWdMUk9KWWlMQmVVY1RFUFVjTnpxdjNBczZBRnl5MUt0aXJ5b2ZSaS03enhwQXNKNVIyNjlETXQ0M2NuQkloajBJdEd2UklEZG9wLUpqaHZ3VVdaR2NmaHREaXpZMWJrblphMFRDcW9pRnRmODVibFRDckVLblVtbXFHczNma1NjU2lMaVk?oc=5",
+   "data": "2026-12-15T21:36:52Z",
+   "coletado_em": "2026-12-15T22:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "7028596e4daf",
+   "titulo": "Ex-assessora de Arthur Lira investigada por desvio de emendas pede exoneração",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0lqcEhrd0VHWHdaTlNsMzZTLXFTRXJfY3Q2bFNLbk1XcTEzQ2Q4WnNUc3JDNTZRZVpOcEJ0dEU4RE9TNnBOSHViNEduOXpBYkJpNDkyWV90Q3ZvODd3VFJUb0Rzb01TdDBZN3BabFM1LVRxX2pja1k3WTBqaDBlSGZkVEh4QlBYVmxkM0Zsb2NmWXF1WndBU09SRXFBYTVtVnpqRjNRTQ?oc=5",
+   "data": "2026-12-15T21:23:00Z",
+   "coletado_em": "2026-12-15T22:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "f1a3f922e8eb",
    "titulo": "Cariacica anuncia vale-alimentação extra de R$ 800 para servidores; veja quem recebe",
@@ -698,6 +780,18 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZktTcUM3c3h4ZndhMDJDd1NlaWliZG5rd3kxSkg4T3MwdzMtU0h0eHhmdFNISC1ZVkhqd1pRWENLYnBWbEc0dWZZb0otLWdqeVM0TzBONWVvdjl2VEhYMTR6UEZKOXdQZ2t4OWYwaC1lSkJsbkpFLWVQYWhFb2hKOHZTRHZmbzF4NFkwQQ?oc=5",
    "data": "2026-12-15T17:17:00Z",
    "coletado_em": "2026-12-15T18:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "e5082ce4e322",
+   "titulo": "Com apoio da Secult, Festival DEVIR reúne arte, diversidade e economia criativa nesta terça-feira (15)",
+   "veiculo": "NOVO CANTU NOTÍCIAS",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQalp5THBOT3J2VE54YUpnb0ozZ0NHdDBoUkk1dDBaZWw0bERRMjczMklPWFJvR2haejBSVGVMc09vQ3FCanhzUDBFUV9oLV9Ucl9NSnhsdEs4QXpwbm1STG52Y3AtTE14WnJJbFowRmFxWTB4QVVFMG04MlVYTm1KLXVpQ0tyOWVxV3dldEx2WFZTQ1p2bVJSWDBNelN2Y0NKSjdBdVlQZ3AzRkVSakZ6OGNFTEJxYVExS2RSOVRIWkNwRUJIWGFXWXpUbWQyVjZGLW43VkV3?oc=5",
+   "data": "2026-12-15T17:05:04Z",
+   "coletado_em": "2026-12-15T22:17:18Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
