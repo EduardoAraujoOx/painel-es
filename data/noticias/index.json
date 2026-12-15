@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-15",
- "gerado_em": "2026-12-15T18:17:17Z",
+ "gerado_em": "2026-12-15T19:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 8,
+   "lidos": 16,
+   "aceitos": 9,
    "possiveis": 1
   },
   {
@@ -27,14 +27,14 @@
    "ok": true,
    "lidos": 54,
    "aceitos": 36,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 6,
+   "lidos": 8,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 19,
+   "lidos": 21,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -67,7 +67,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 3,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 49,
-   "aceitos": 6,
+   "lidos": 52,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 10,
+   "lidos": 11,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 8,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 57,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -145,15 +145,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 31,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 56,
    "aceitos": 2,
    "possiveis": 5
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 5,
+   "lidos": 6,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 10,
+   "lidos": 11,
    "aceitos": 6,
    "possiveis": 0
   },
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 3,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -265,38 +264,144 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 6,
  "descartes_na_coleta": {
-  "sem_contexto": 266,
-  "excluir": 25,
-  "possivel": 14,
-  "oficial_sem_tema": 2,
-  "sem_contexto_com_tema": 13,
+  "sem_contexto": 295,
+  "excluir": 24,
+  "possivel": 18,
+  "oficial_sem_tema": 1,
+  "veiculo_outra_praca": 14,
+  "sem_contexto_com_tema": 14,
   "veiculo_excluido": 66,
   "generico_sem_ancora": 9,
   "outro_estado": 37,
   "caixa_alta": 1,
-  "veiculo_outra_praca": 13,
-  "sigla_sem_ancora": 6,
+  "sigla_sem_ancora": 7,
   "exterior_sem_ancora": 6
  },
  "itens": [
+  {
+   "id": "3743f528a79b",
+   "titulo": "Pazolini anuncia Valéria Morgado para comandar a comunicação do governo",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWElGcWF3UlVaa3NXMTZRTU4wOTBySElPU1JfbERZUEFieUtpcEhxX1ppei0zc2trbzc5X0ZzNWQtbXhfZG12blFubFhldllxa2VKNUlJV0RyWHJCNTFMTi1vM1lzQXQ0dTdOMFVGcFpaZ29TWHViOHdnQXdPV0hiOGl1eTEyc2xoQ0pfWFBtYzZNWW4yVFlGZzhycGJrOW8?oc=5",
+   "data": "2026-12-15T19:10:20Z",
+   "coletado_em": "2026-12-15T19:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "40cd2a61ff19",
+   "titulo": "Banestes lucra R$ 2,87 bilhões em dez anos",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kX0s2emdYNHhEbW5jSjBGTDV1ZWRsUnFwZ01MeXc2OHFpNXZnNWNBUTFES0FzWnVwSGkzR2NPUnphN3d6TXV5blJoWGRramdWMG9HcF9GMmJUcWREVkNXWjZuQ0tybXI1ZV9oOGRlSWp5QU50U29J?oc=5",
+   "data": "2026-12-15T19:01:37Z",
+   "coletado_em": "2026-12-15T19:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "a2dbf89b5c1a",
+   "titulo": "2,4 mil servidores de Vitória receberão novo abono de R$2.500,00; Entenda",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/24-mil-servidores-de-vitoria-receberao-novo-abono-de-r2-50000-entenda/",
+   "data": "2026-12-15T19:00:32Z",
+   "coletado_em": "2026-12-15T19:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "944ba4eb8f72",
+   "titulo": "Servidores da saúde de Vitória vão receber bônus de R$ 2,5 mil",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/servidores-da-saude-de-vitoria-vao-receber-bonus-de-r-25-mil/",
+   "data": "2026-12-15T18:56:08Z",
+   "coletado_em": "2026-12-15T19:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "94ffb878f63a",
+   "titulo": "Fim do mistério: Cadu anuncia Mary Land (Secult) e Tanda Macêdo (FJA)",
+   "veiculo": "Saiba Mais",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMFFBaDhYb3IyV0pGS2Q0YVRNNnNod3IydDVHZ3lWeTR4NUZYRVNtUWZlczloSzl6T1Zia2tfN1JHTU9pc2YzaW1DZE8zWkZYV3hhOFJRdmVqREZ5TnNWZFZDZXZxUHB3ekdETk96S1FxYS1pYTVJWDktQVJPNmNWRzhWdjU4MTVVZGItQllBa2RWdzVJWWZDZTQ4T2VRR2M?oc=5",
+   "data": "2026-12-15T18:56:04Z",
+   "coletado_em": "2026-12-15T19:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "cd4f49ecf1e5",
+   "titulo": "PF diz que presidente do União Brasil aproximou Vorcaro do BRB e apura repasse de R$ 15 milhões",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/pf-diz-que-presidente-do-uniao-brasil-aproximou-vorcaro-do-brb-e-apura-repasse-de-r-15-milhoes-1226",
+   "data": "2026-12-15T18:48:08Z",
+   "coletado_em": "2026-12-15T19:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "ece92ccbdd21",
+   "titulo": "Nunes Marques pediu a Motta projeto para retirar fundo partidário do orçamento do Judiciário",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUlF3Z1A4RWRmT0JvbXBhRW8wSkhMODFaUU1rQ3JkVnZOU18tdXFmSG9NazZMdDkxcHoxSEV3Rkl4bVVHa1NQeURneE5vV1lLSnBmVVFFc0Nac2dmSWdKdVBMTzhyWEhuZ0RxRm82dm92SUl2WlZmSmhlUUZvSEJ1MUxGZ19pZkVORVI1UTVuX0FGV0twZXRST25weTlWMElRLWNReDVILXNkRlJyMUlBWm54MlNlWGs1dDRR?oc=5",
+   "data": "2026-12-15T18:27:00Z",
+   "coletado_em": "2026-12-15T19:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "96eb3f73e10f",
+   "titulo": "Paulo Baraona é cotado para assumir Conselho do Sebrae-ES",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/paulo-baraona-cotado-presidencia-conselho-sebrae-es/",
+   "data": "2026-12-15T18:08:14Z",
+   "coletado_em": "2026-12-15T19:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
   {
    "id": "221de9c618ea",
    "titulo": "Quem é Valéria Morgado, escolhida por Pazolini para comandar a comunicação do ES",
@@ -360,6 +465,32 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMFVCZHVWN1kzUGE2dm1BQXgzWkhyQVdSYnRaUWdNNUV5NXBWQktmVTVlQUZ3THNyc3lxOFVQZEFwWHFBR1ZnU1NhSWpvd2JLVUllclo3WWpjSzlTV3ZxZW5UemxzZDFfa0E2WGIyZG50NWZmLXRjdTlKdW5fZEV2djVJTVpWSHVoUVp0YnY4YUVzYUxPdXJibWFReThEb2g1VFIzUzVOLTRuMUdBUU1wRy1Vb1NtWG1uclBzZlBR?oc=5",
    "data": "2026-12-15T17:32:48Z",
    "coletado_em": "2026-12-15T18:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "5bf55834f002",
+   "titulo": "Valéria Morgado assumirá comando da Superintendência de Comunicação do Estado",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/valeria-morgado-assumira-comando-a-superintendente-de-comunicacao-do-estado/",
+   "data": "2026-12-15T17:24:37Z",
+   "coletado_em": "2026-12-15T19:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "24fc830327d9",
+   "titulo": "Pazolini escolhe jornalista Valéria Morgado para Comunicação",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/vinicius-baptista/pazolini-escolhe-jornalista-valeria-morgado-para-comunicacao/",
+   "data": "2026-12-15T17:22:41Z",
+   "coletado_em": "2026-12-15T19:17:13Z",
    "outras": [],
    "possivel": false,
    "triagem": 9,
