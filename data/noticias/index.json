@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-15",
- "gerado_em": "2026-12-15T00:19:52Z",
+ "gerado_em": "2026-12-15T06:40:23Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,16 +18,16 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 46,
+   "lidos": 42,
    "aceitos": 30,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -41,23 +41,23 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 10,
+   "lidos": 9,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 15,
+   "lidos": 14,
    "aceitos": 1,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 7,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 19,
+   "lidos": 23,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 64,
+   "lidos": 57,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -115,7 +115,7 @@
    "ok": true,
    "lidos": 7,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 8,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 52,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
-   "aceitos": 4,
-   "possiveis": 5
+   "lidos": 56,
+   "aceitos": 3,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -169,8 +169,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 1,
+   "lidos": 4,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 6
   },
   {
@@ -218,15 +218,15 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
-   "possiveis": 0
+   "aceitos": 1,
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -278,22 +278,62 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 6,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
+  "sem_contexto": 272,
   "possivel": 16,
-  "sem_contexto": 278,
-  "oficial_sem_tema": 2,
-  "veiculo_excluido": 47,
-  "sem_contexto_com_tema": 14,
-  "excluir": 26,
-  "outro_estado": 37,
+  "oficial_sem_tema": 1,
+  "veiculo_excluido": 52,
+  "sem_contexto_com_tema": 15,
+  "excluir": 27,
+  "outro_estado": 36,
+  "generico_sem_ancora": 2,
   "exterior_sem_ancora": 5,
   "caixa_alta": 1,
-  "sigla_sem_ancora": 4,
-  "veiculo_outra_praca": 17,
-  "generico_sem_ancora": 3
+  "veiculo_outra_praca": 14,
+  "sigla_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "b67c027fc42d",
+   "titulo": "Carteira de crédito do Banestes mais do que dobra",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/abdo-filho/carteira-de-credito-do-banestes-mais-do-que-dobra-1226",
+   "data": "2026-12-15T06:00:00Z",
+   "coletado_em": "2026-12-15T06:40:23Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "56ae1854c003",
+   "titulo": "Noite de gala e confraternização no Ministério Público",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/social/noite-de-gala-e-confraternizacao-no-ministerio-publico/",
+   "data": "2026-12-15T03:01:00Z",
+   "coletado_em": "2026-12-15T06:40:23Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "f7e1b84e0f2c",
+   "titulo": "PEC quer estender teto salarial do Judiciário a outros servidores do ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/pec-quer-estender-teto-salarial-do-judiciario-a-outros-servidores-do-es/",
+   "data": "2026-12-15T01:28:27Z",
+   "coletado_em": "2026-12-15T06:40:23Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "b0c1fd71c2eb",
    "titulo": "Governador eleito visita fábrica da GWM em São Paulo e discute implantação da unidade industrial no Espírito Santo",
@@ -301,7 +341,12 @@
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUjdFTktSVFdTZFh2aFhKUGNlR2VtdHpMcTVid2xvSDFqaVFZdnQ0NEpnMEhQRzVIM0hYYjA4OTZubmJKd29TdURsVXdGTjNYVkx4TzNBdXhXaFVJN09IcGMzZFpqc3VJSEtsbnlJektvcjEtUG11UU9JQjlvVWt4Ml9pX3FGWWt5YWNFTlRTaElyZlFUekZQM0lndDd1YVhDVDd2NTVhZFRkMkhOd3hVSk5MSFp5akRsbUlkeEpHWk5HTkI2WkRLVXFuN1JXRGlERXVqUUtn?oc=5",
    "data": "2026-12-15T00:08:37Z",
    "coletado_em": "2026-12-15T00:19:52Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa3NubHBGUTJXYUl6blQ0akVjQUpwZkZyMUlOcm1fck9qOW1mRlJCMEVHMmhxb2lLWjBITWRLUGJBRi0zWUtPcDNyamo4Y3hpVm54MDBqSmdUc2ZNUTdYT2V5dy1RblNrczNxWkgyVjNhUVAyOGR3b18ydjE2cG1wSFhDVVZXWXEzZVR3bGJQd1p2bFJwMkZsb0trRVZMY21DOHJsTjRwTXZBVUY4NGRZaUZySlNmS0Q4cllMZXd1dW1HZF81M1dseHBNTnhSY3JyTGtuZUpXeDc5MTlyd0VIWWpIaDc?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -348,6 +393,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "3b3543f71df6",
+   "titulo": "Acordo com atuação do MPF garante mais de 6 mil hectares para comunidades quilombolas no ES",
+   "veiculo": "Ministério Público Federal",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUlNUM2tZVlMxTEZCMUNaYkt1TktiYzlJeGotbGJRMDhhVmM4LTJmeURlWEhCa2dGaEQ2RE5qQjg0MFZXSVZKdk1VdUQ5cEhfNEpCSWZ0NzdLTHpHRm1qZ09nVzlLeFpKNmlJSm5YUWhXejFtU3dyVjQ4WDU4ZUFmTGxzSHlEbGVhR0g2TUdYalEwTEttejZwYmJFdlQ0c29DTEVUMUhmSi00T21UQXlvVFpjQWF5bldabEdNMHQ0S3RhX1B2V0hlUDZsVkVkbUFpY3Qwd2hTU0VaLUkwVUE?oc=5",
+   "data": "2026-12-14T23:09:00Z",
+   "coletado_em": "2026-12-15T06:40:23Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
    ]
   },
   {
@@ -702,6 +761,20 @@
    "triagem": 9,
    "temas": [
     "financas"
+   ]
+  },
+  {
+   "id": "88423d41a205",
+   "titulo": "Polícia apura participação de outros perfis em ameaça contra governador eleito do ES",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWENraHU0SWhoT0lBcFBGM1hxQXBXRjZ3bTFwMzRJRHlVXzdMWDZBQXRtSW5NUXdwSjJiRTZTckpyUGkxRXNHOXlFX2VVdUNuTjVKanRYME9NOXlkakRSZ3pCUHg5eG9PRFZua2xHZmtsT3JIWi1LM3dXRV81c3NwZWMtaER2UGJ2NkRvNGt4ei1FMTJSdk8zSlhuWjZwZlpPTGhWRW40TlBwaEJYRXAw?oc=5",
+   "data": "2026-12-14T18:05:39Z",
+   "coletado_em": "2026-12-15T06:40:23Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
    ]
   },
   {

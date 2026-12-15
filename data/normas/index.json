@@ -1,16 +1,21 @@
 {
- "ref": "2026-12-14",
- "gerado_em": "2026-12-14T09:17:48Z",
+ "ref": "2026-12-15",
+ "gerado_em": "2026-12-15T06:40:47Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-11-05",
  "baseline": false,
  "contagem": {
-  "decreto": 26,
+  "decreto": 30,
   "transicao": 1,
   "fiscal": 19,
   "lei": 28
  },
- "novos": [],
+ "novos": [
+  "2082928",
+  "2082974",
+  "2083067",
+  "2083224"
+ ],
  "edicoes_lidas": [
   11522,
   11524,
@@ -93,7 +98,8 @@
   11714,
   11719,
   11723,
-  11727
+  11727,
+  11729
  ],
  "ignoradas": [
   "2040862",
@@ -117,6 +123,62 @@
   "2079937"
  ],
  "itens": [
+  {
+   "id": "2083224",
+   "edicao": 11729,
+   "data": "2026-12-15",
+   "tipo": "decreto",
+   "temas": [
+    "outro"
+   ],
+   "titulo": "DECRETO Nº 6540-R - Transferência de cargo comissionado SCV-SESA - Elânia Ferraz Sant'Anna Ramos - DIO",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Dispõe sobre a transferência de cargo de provimento em comissão, sem elevação da despesa fixada.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2083224/11729",
+   "visto_em": "2026-12-15T06:40:47Z"
+  },
+  {
+   "id": "2083067",
+   "edicao": 11729,
+   "data": "2026-12-15",
+   "tipo": "decreto",
+   "temas": [
+    "outro"
+   ],
+   "titulo": "DECRETO Nº 6543-R - Regulamenta a Lei que cria a Política de Proteção",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Regulamenta a Lei nº 12.781, de 31 de março de 2026, que cria a Política de Proteção e Valorização dos Servidores de Segurança Pública do Estado do Espírito Santo transferidos para a inatividade.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2083067/11729",
+   "visto_em": "2026-12-15T06:40:47Z"
+  },
+  {
+   "id": "2082974",
+   "edicao": 11729,
+   "data": "2026-12-15",
+   "tipo": "decreto",
+   "temas": [
+    "outro"
+   ],
+   "titulo": "DECRETO Nº 6542-R - alterar o Decreto nº 2.737-R, de 19 de abril de 2011.VF (normas sobre convênios)",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Altera o Decreto nº 2.737-R, de 19 de dezembro de 2011, que dispõe sobre as normas relativas às transferências voluntárias de recursos financeiros do Estado mediante convênios.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2082974/11729",
+   "visto_em": "2026-12-15T06:40:47Z"
+  },
+  {
+   "id": "2082928",
+   "edicao": 11729,
+   "data": "2026-12-15",
+   "tipo": "decreto",
+   "temas": [
+    "outro"
+   ],
+   "titulo": "DECRETO Nº 6541-R - DISPÕE SOBRE ACÚMULO DE CARGO E REVOGA DEC. 2724-R.06.04.2011",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Dispõe sobre acumulação remunerada de cargos, funções ou empregos públicos, no âmbito da administração pública direta e indireta do Poder Executivo, e dá outras providências.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2082928/11729",
+   "visto_em": "2026-12-15T06:40:47Z"
+  },
   {
    "id": "2082053",
    "edicao": 11727,
