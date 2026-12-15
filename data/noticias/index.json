@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-15",
- "gerado_em": "2026-12-15T09:17:21Z",
+ "gerado_em": "2026-12-15T10:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,15 +25,15 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 41,
-   "aceitos": 31,
+   "lidos": 42,
+   "aceitos": 33,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 7,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 8,
+   "lidos": 10,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -114,7 +114,7 @@
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
    "lidos": 7,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 23,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 4,
+   "lidos": 11,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 1
   },
   {
@@ -280,17 +280,17 @@
  ],
  "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 267,
+  "sem_contexto": 271,
   "possivel": 15,
   "oficial_sem_tema": 1,
-  "sem_contexto_com_tema": 14,
-  "veiculo_excluido": 51,
-  "excluir": 26,
+  "veiculo_excluido": 49,
+  "excluir": 23,
   "outro_estado": 38,
   "generico_sem_ancora": 2,
-  "exterior_sem_ancora": 6,
+  "sem_contexto_com_tema": 14,
+  "exterior_sem_ancora": 5,
   "caixa_alta": 1,
-  "veiculo_outra_praca": 15,
+  "veiculo_outra_praca": 14,
   "sigla_sem_ancora": 3
  },
  "itens": [
@@ -319,6 +319,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "43dcee83a439",
+   "titulo": "Decreto do governador do ES regulamenta acúmulo de cargos no Executivo e revoga norma de 2011",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUndka1ZrU290RTB0WGZNZXN2djU5QWhQYkdwSThiVW8tcl9YVGFXOGlyY0RvQndqOEluMHRVOXMtSW1pdFZxSEFEOVlza0U5MGR4YS1waWt6Z2o5Q2xPeVotTTBPQWpFQVRTTGc2N2VESEp5S1RzeVBudGxQMXhJdDhpX3JRcC1obXlDb182eF9uM01Ca0htR0lzSEdSWU9zc053MWdpeGpoSWJqUTZwVFR3?oc=5",
+   "data": "2026-12-15T05:01:33Z",
+   "coletado_em": "2026-12-15T10:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
   },
   {
    "id": "56ae1854c003",
@@ -895,6 +909,20 @@
    "triagem": 9,
    "temas": [
     "transicao",
+    "governador"
+   ]
+  },
+  {
+   "id": "477a17f2b3bd",
+   "titulo": "Governador do ES permite adiar até 1º de janeiro de 2027 a obrigatoriedade da NFCom, via regime especial",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQczYzeHVNaUQzcjRORk1PY3lCQUNFdzV3NTJXWEx6b1BJMURQNWZTdmc4U2NYMFU0eGh5TEpDMlJyODlFSEFTQ01aS3lORlBBU0l0RWszVEpnVmdyUzdxYmtFWWlmZ2tPUXNYNEZ3eHBPRF8zMjR3dkp3SWZxMVVZU0tlSF9mZVEybUZuS05HVHhuSlk5Z0JGOFFPU3BiS0RCTkZITjc0OEZIN0tka3F6QU5R?oc=5",
+   "data": "2026-12-14T17:12:18Z",
+   "coletado_em": "2026-12-15T10:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
     "governador"
    ]
   },
