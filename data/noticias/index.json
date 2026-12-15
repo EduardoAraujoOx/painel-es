@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-15",
- "gerado_em": "2026-12-15T22:17:18Z",
+ "gerado_em": "2026-12-15T23:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 21,
-   "aceitos": 12,
+   "lidos": 22,
+   "aceitos": 13,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 55,
-   "aceitos": 39,
-   "possiveis": 3
+   "lidos": 54,
+   "aceitos": 40,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -51,13 +51,13 @@
    "ok": true,
    "lidos": 24,
    "aceitos": 2,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 7,
+   "lidos": 8,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 80,
+   "lidos": 86,
    "aceitos": 8,
    "possiveis": 1
   },
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 13,
+   "lidos": 10,
    "aceitos": 2,
-   "possiveis": 2
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 60,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -147,15 +147,15 @@
    "ok": true,
    "lidos": 29,
    "aceitos": 1,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 56,
    "aceitos": 2,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 16,
+   "lidos": 15,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 1
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -250,7 +251,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 4
   },
   {
@@ -264,36 +265,53 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 323,
-  "excluir": 35,
-  "possivel": 23,
+  "sem_contexto": 304,
+  "excluir": 31,
+  "possivel": 21,
   "oficial_sem_tema": 1,
-  "veiculo_outra_praca": 15,
+  "veiculo_outra_praca": 14,
   "sem_contexto_com_tema": 16,
-  "veiculo_excluido": 70,
-  "generico_sem_ancora": 7,
-  "outro_estado": 35,
+  "veiculo_excluido": 74,
+  "generico_sem_ancora": 5,
+  "outro_estado": 33,
   "caixa_alta": 1,
   "exterior_sem_ancora": 6,
-  "sigla_sem_ancora": 10
+  "sigla_sem_ancora": 9
  },
  "itens": [
+  {
+   "id": "cd5853672d87",
+   "titulo": "MPES apura omissão após Câmara de Linhares rejeitar reforma da previdência dos servidores",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/mpes-apura-omissao-apos-camara-de-linhares-rejeitar-reforma-da-previdencia-dos-servidores-1226",
+   "data": "2026-12-15T23:02:05Z",
+   "coletado_em": "2026-12-15T23:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal",
+    "controle"
+   ]
+  },
   {
    "id": "b9215ecbc291",
    "titulo": "Servidores do Executivo do ES terão novo teto salarial; veja valor",
@@ -505,6 +523,10 @@
     {
      "veiculo": "HOJE ES",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzdOYnVBXzdtUlhHamlNb3h3d3ZOa0IyVXVIdktHX1BkWURiY0NRNEpzX2drYUlTM2NvbTdwVnhfX3Q2cmlWdFdpY2JHZGhGcXlJNGtOTTNtT3gyWVpPazN6bGlpM0dKeVJKaUdXZjhvNlVaZFgxRU5GQ084ck9DSzFZSElqcXFPN3B5eVNCTHJlMGNxaGdVcw?oc=5"
+    },
+    {
+     "veiculo": "ES 24 Horas",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSUhjSThXYmxIQ2dPYmc1dWlwZnZTai1vWmpVZm13eldoX2tCa3RuaDVwTk1VZW85bjd1aEYwQlJ3NlFWVXRuWHlwc3hrYUZ4ZEJzNHp1aXhEUXYzUWVJaFdZWGlrV05LcjkyeVJ2SWg1ZlNBa3VNZ05vaVQ5a1ZJcnVrZlg3X2lrSGkxdktZR3NPRE1Uc0toby1GUmctdUVJVEMxdElSbVpsbXdwRHdkR2dJVQ?oc=5"
     }
    ],
    "possivel": false,
