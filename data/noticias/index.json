@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-15",
- "gerado_em": "2026-12-15T14:17:18Z",
+ "gerado_em": "2026-12-15T15:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 13,
-   "aceitos": 6,
+   "lidos": 12,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 53,
-   "aceitos": 34,
-   "possiveis": 6
+   "lidos": 54,
+   "aceitos": 33,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 14,
+   "lidos": 16,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 28,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 7,
+   "lidos": 8,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -129,15 +129,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 1,
+   "lidos": 8,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 55,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -145,17 +145,17 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 25,
    "aceitos": 1,
-   "possiveis": 0
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 55,
    "aceitos": 2,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
-   "possiveis": 7
+   "aceitos": 5,
+   "possiveis": 6
   },
   {
    "fonte": "Folha Vitória",
@@ -278,22 +278,51 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 283,
-  "possivel": 19,
-  "oficial_sem_tema": 5,
-  "veiculo_excluido": 53,
-  "sem_contexto_com_tema": 16,
+  "sem_contexto": 287,
+  "possivel": 18,
+  "oficial_sem_tema": 4,
+  "outro_estado": 39,
+  "veiculo_excluido": 59,
+  "sem_contexto_com_tema": 14,
   "excluir": 20,
-  "generico_sem_ancora": 3,
-  "outro_estado": 38,
+  "generico_sem_ancora": 5,
   "caixa_alta": 1,
-  "veiculo_outra_praca": 15,
-  "sigla_sem_ancora": 4,
+  "veiculo_outra_praca": 14,
+  "sigla_sem_ancora": 5,
   "exterior_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "7d289cd361e6",
+   "titulo": "Servidores de Cariacica vão receber tíquete-alimentação extra de R$ 800",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/agora/servidores-de-cariacica-vao-receber-tiquete-alimentacao-extra-de-r-800-1226",
+   "data": "2026-12-15T14:45:32Z",
+   "coletado_em": "2026-12-15T15:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "166fbcede9e8",
+   "titulo": "Assembleia Legislativa anuncia até sexta-feira a convocação de 100 aprovados em concurso público",
+   "veiculo": "Ariquemes Online",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNU1lrV1Y4RURBdXpiV2p6YzhfR3NWVWExclpBNkYyNWdqcTMtSVFGc3NoMW4tdjRrTG9ILVBYamFtRUZGUkwwempPVXlOTjFFNUN2aV9JbFd2eGROQlUtS2F6bUN6cVQwN1g5UWV3OTNzLXFyX1RvM1V5R2xMWnhFUTdGWE9MN0E0dzlKUWtnMVlHOWlyTFItemtzTXZOaTEwQmZfQUVhbGxUWW84ekQ5LXBZbEJtdGZnaDhSUi1tcVNGX2lNV0Jpb3BvNUVtZUM2cWdxVUxDZ1V2Zw?oc=5",
+   "data": "2026-12-15T14:16:45Z",
+   "coletado_em": "2026-12-15T15:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal",
+    "controle"
+   ]
+  },
   {
    "id": "e6e7e6ba776f",
    "titulo": "Servidores da Saúde de Vitória vão receber R$ 2,5 mil de bônus neste mês",
@@ -393,6 +422,18 @@
    ]
   },
   {
+   "id": "4726ffef8fff",
+   "titulo": "Após repercussão de projeto, Sedurb afirma que não há planos para transferir gestão da orla à iniciativa privada",
+   "veiculo": "pb agora",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSEZXdTkyR0hyRVhMbEdHWERnNVR1NVZOUWpTRTFiWmswQTdRS3RIM2FXdFFTQ0RaeWZaWEM2RU16anItTmpId1Z0dWJpcm9FNFBObkN2cDVaejB1eVNZdXZ0YzZVSE5VVzlTRk9ySklfcEkyQ2s3c2o3WV9MX2RHWTYzUG1DbVV3SUZuVkdmR1ZNMm82eGV3TkJKUHVYYVUwODljVXNueFRabVhjX3JNUmdmZndpQnhNT2FFOGp5NS15MkF4QlR0dlNlRjBsUV9yLWVnSnRfd2FRVmxGRVFldldXcDZkZmhTeVE?oc=5",
+   "data": "2026-12-15T12:31:34Z",
+   "coletado_em": "2026-12-15T15:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "f5bc8202ab53",
    "titulo": "MPF, Incra, Governo do ES e Suzano firmam acordo para titular terras de 29 comunidades quilombolas",
    "veiculo": "Montanhas Capixabas",
@@ -405,6 +446,20 @@
    "temas": [
     "governador",
     "controle"
+   ]
+  },
+  {
+   "id": "b94cefe6194c",
+   "titulo": "Governo Lula corta R$ 17,9 bi no Orçamento de 2027 e atinge Pé-de-Meia Universitário para abrir espaço a emendas",
+   "veiculo": "Blog do BG",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdDFGbWFPUlJVZndPaWFlT1dsYnpYRjJUUjViMFREdjJZX29qN242aEFRamFOTjFrOFJQM19waEpjMUpZU3ktNjYxbWw0R3VzenctY1FFT1BINVNEb1ZKb2plN0FhT0FrN0ctUGU0WkJqellyeXZwZGVIVm5nbEgyaTd0TVc4Q0hRTDdKRXMwWHVwb0h1UTF0VUpLOVM0QnhwSVZWellvUVpGRDB1Mjh6TEVZdEliaU1nNjl5R1VuWFNBeU1WMmE4RXZhWkJ6S2FyNDZJaWFR?oc=5",
+   "data": "2026-12-15T12:02:07Z",
+   "coletado_em": "2026-12-15T15:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
    ]
   },
   {
