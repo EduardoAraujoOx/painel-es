@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-16",
- "gerado_em": "2026-12-16T15:17:15Z",
+ "gerado_em": "2026-12-16T16:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 24,
-   "aceitos": 16,
+   "lidos": 26,
+   "aceitos": 18,
    "possiveis": 2
   },
   {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 51,
-   "aceitos": 37,
+   "aceitos": 36,
    "possiveis": 6
   },
   {
@@ -34,7 +34,7 @@
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 9,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 29,
+   "lidos": 30,
    "aceitos": 5,
    "possiveis": 2
   },
@@ -73,15 +73,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 7,
+   "lidos": 10,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 40,
+   "lidos": 41,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 13,
+   "lidos": 14,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 63,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 66,
+   "lidos": 65,
    "aceitos": 1,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 14,
+   "lidos": 15,
    "aceitos": 4,
    "possiveis": 2
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 2,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Folha Vitória",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 3
   },
   {
@@ -242,7 +242,7 @@
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -251,14 +251,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 6,
-   "possiveis": 6
+   "possiveis": 4
   },
   {
    "fonte": "A Gazeta",
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -278,21 +278,114 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
   "oficial_sem_tema": 3,
-  "sem_contexto": 416,
-  "excluir": 43,
-  "possivel": 40,
+  "sem_contexto": 409,
+  "excluir": 46,
+  "possivel": 41,
+  "sem_contexto_com_tema": 13,
   "outro_estado": 37,
   "generico_sem_ancora": 4,
-  "sem_contexto_com_tema": 16,
   "exterior_sem_ancora": 4,
-  "veiculo_excluido": 55,
-  "veiculo_outra_praca": 16,
-  "sigla_sem_ancora": 13
+  "veiculo_excluido": 62,
+  "sigla_sem_ancora": 14,
+  "veiculo_outra_praca": 16
  },
  "itens": [
+  {
+   "id": "9c7efe60157a",
+   "titulo": "Frederico Amaral e Silva será o secretário de Desenvolvimento do governo Pazolini",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWHJHLVJLdV9aX1FQMzNrbVZNcnBaMzJpbE85VXJ0ZUpreVZKeVZGaTFoWVJaUTBLY1NIenM1bll6VHlrOWFqamp1b05XeHI3T29OeEJERmRtQzNNTy0yYmlFNUhjSW1CbFJKLVlkamItYzNpalRuUkwwTkZCdnpUOGd3N3hKUUNqWDQtYlZ3ZkEtVWVlWkliRXd4ZGxtb1lsSkpUTFBzLTlkVTQ?oc=5",
+   "data": "2026-12-16T16:08:40Z",
+   "coletado_em": "2026-12-16T16:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "7d5a694d4457",
+   "titulo": "Secretário adjunto de MG vai comandar pasta de Desenvolvimento no governo do Espírito Santo",
+   "veiculo": "O Fator",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMmNhVktVUUR3bWI1cXVwSlR1dERZR1JBMTY0OEp4cHcwZ2RrSmQwd1dXZkdOS0NWTmtTaFR0NGgxU3VwMUZmU3U5Q0RyNWNiZWp1Zl9PSmVJaUJqaE9jSlQ3a3RPdllqOVNMT2NZbnBfVWRSaE95Rk1LOXl0NnBaRmM3SjhPSmtDTktwNVh3UjdtYWhQdmR5R0hoaHY4ZmNZRUZET2UwUVB2c1oyeUlSWVpTUXVnR2RJTDBiYkZuMEZYQXM?oc=5",
+   "data": "2026-12-16T16:00:00Z",
+   "coletado_em": "2026-12-16T16:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "c70035c2fbac",
+   "titulo": "Toffoli mantém cronograma da reforma tributária, que entra em vigor em 1º de janeiro",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/toffoli-mantem-cronograma-da-reforma-tributaria-que-entra-em-vigor-em-1o-de-janeiro/",
+   "data": "2026-12-16T15:55:42Z",
+   "coletado_em": "2026-12-16T16:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "1e53bb222c70",
+   "titulo": "Show da Shakira em Cariacica será cancelado? Produtoras rompem contrato e não são mais responsáveis pelo evento no ES",
+   "veiculo": "G1 Espírito Santo",
+   "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/16/show-da-shakira-em-cariacica-sera-cancelado-produtoras-locais-contrato-e-nao-sao-mais-responsaveis-pelo-evento-no-es.ghtml",
+   "data": "2026-12-16T15:41:41Z",
+   "coletado_em": "2026-12-16T16:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "restricao",
+    "contratos"
+   ]
+  },
+  {
+   "id": "e64d2c1eb4f9",
+   "titulo": "Alckmin sanciona lei que institui imposto para big techs",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/alckmin-sanciona-lei-que-institui-imposto-para-big-techs/",
+   "data": "2026-12-16T15:41:38Z",
+   "coletado_em": "2026-12-16T16:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "123d706f06ab",
+   "titulo": "Federação Espírito-Santense de Tênis premia destaques do ranking estadual 2025/26; veja fotos",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/fotos/federacao-espirito-santense-de-tenis-premia-destaques-do-ranking-estadual-2025-26-veja-fotos/",
+   "data": "2026-12-16T15:33:41Z",
+   "coletado_em": "2026-12-16T16:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "f4e8447c7f4c",
+   "titulo": "Detran estabelece prazo para transferência de veículos registrados em outros estados",
+   "veiculo": "Bacana News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRDhqdFBaUzB6X0YzNUdYaW1pSEF0MkxkVXE5clZXUGJCM29hZDNBbFhPVmJrX2JMaEhFYi16d1VMY3E5b0E3QTB3U0tUUDRCN21LOE5UaWJNeTJ1NXBBVU9ndUp5amt6TUllNW1pbElwdVN3LUFxS2ROTTc0UjZSOFJDWGV3ZmNPU0x3NVR6dnlQdFFWa09DOXZrUm4wY2RUbzdGcDByY0hxZ19ybWc5Sg?oc=5",
+   "data": "2026-12-16T15:23:17Z",
+   "coletado_em": "2026-12-16T16:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "13095855f23c",
    "titulo": "Papel higiênico pode ficar mais caro em 2027? Entenda a mudança no imposto",
@@ -374,11 +467,16 @@
   {
    "id": "8999a1b08b1c",
    "titulo": "Dino suspende diplomação de Deltan Dallagnol como senador",
-   "veiculo": "Folha do ES",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTnRiby1USG5hSUFOLWVVaTBJU0NhNkRUaHJ3S2RyVDNWM2ZKNlFKTmZ0dGZ0c284ZklsZnQ1a3RHLXM0SVBxVTMxcFpUaVZiRXhVNk12S2IwY1VRUFRuWmJWcGtSbjBZTzRKUFRibWU1a1doM2JpMURLYzNQLVp6Q1luR0xDd2s?oc=5",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-1226",
    "data": "2026-12-16T14:06:19Z",
    "coletado_em": "2026-12-16T14:17:16Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Folha do ES",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTnRiby1USG5hSUFOLWVVaTBJU0NhNkRUaHJ3S2RyVDNWM2ZKNlFKTmZ0dGZ0c284ZklsZnQ1a3RHLXM0SVBxVTMxcFpUaVZiRXhVNk12S2IwY1VRUFRuWmJWcGtSbjBZTzRKUFRibWU1a1doM2JpMURLYzNQLVp6Q1luR0xDd2s?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": [
