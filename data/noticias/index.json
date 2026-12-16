@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-16",
- "gerado_em": "2026-12-16T13:17:15Z",
+ "gerado_em": "2026-12-16T14:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 23,
-   "aceitos": 15,
-   "possiveis": 1
+   "lidos": 24,
+   "aceitos": 16,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 51,
-   "aceitos": 39,
+   "lidos": 50,
+   "aceitos": 38,
    "possiveis": 4
   },
   {
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 9,
+   "lidos": 9,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -73,33 +73,33 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 7,
+   "lidos": 10,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 8,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 41,
-   "aceitos": 3,
-   "possiveis": 0
+   "lidos": 40,
+   "aceitos": 2,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 76,
+   "lidos": 81,
    "aceitos": 9,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -145,16 +145,16 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 23,
    "aceitos": 1,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
-   "aceitos": 1,
+   "lidos": 64,
+   "aceitos": 2,
    "possiveis": 7
   },
   {
@@ -194,8 +194,8 @@
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
    "lidos": 16,
-   "aceitos": 5,
-   "possiveis": 1
+   "aceitos": 4,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 3,
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -265,37 +264,117 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 372,
-  "possivel": 33,
-  "excluir": 41,
-  "oficial_sem_tema": 2,
-  "sem_contexto_com_tema": 17,
-  "generico_sem_ancora": 6,
-  "outro_estado": 35,
+  "oficial_sem_tema": 3,
+  "sem_contexto": 398,
+  "excluir": 44,
+  "possivel": 38,
+  "outro_estado": 40,
+  "generico_sem_ancora": 5,
+  "sem_contexto_com_tema": 15,
   "exterior_sem_ancora": 5,
-  "veiculo_excluido": 56,
-  "veiculo_outra_praca": 13,
-  "sigla_sem_ancora": 12
+  "veiculo_excluido": 53,
+  "veiculo_outra_praca": 14,
+  "sigla_sem_ancora": 13
  },
  "itens": [
+  {
+   "id": "8999a1b08b1c",
+   "titulo": "Dino suspende diplomação de Deltan Dallagnol como senador",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTnRiby1USG5hSUFOLWVVaTBJU0NhNkRUaHJ3S2RyVDNWM2ZKNlFKTmZ0dGZ0c284ZklsZnQ1a3RHLXM0SVBxVTMxcFpUaVZiRXhVNk12S2IwY1VRUFRuWmJWcGtSbjBZTzRKUFRibWU1a1doM2JpMURLYzNQLVp6Q1luR0xDd2s?oc=5",
+   "data": "2026-12-16T14:06:19Z",
+   "coletado_em": "2026-12-16T14:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "5c61a36c76ed",
+   "titulo": "‘Teto único atende a um grupo pequeno de servidores do topo da remuneração do Estado’",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOajFvYmhVUGhIVlpqeWI0LUZsUWVCajlBQjBmMFRlTFhTbFNwWFVJajVrQlhMLThlZVdlRl9SdHVCUDJKamZiYVMta1pFXy1HMEFlcjN4WXBlSHNXUUFWSGUyQzRmY0xDakF2akoxckZGV0IwdjN5MkNjXzdYVVprUmE3MEI4Q2RDSW5VMzRZUU83NXlnYWlEak9yblZqU2lhWXJ6bzVSVFVLR2xpYTl2elBlUU1nX2pQQ3pXbjhB?oc=5",
+   "data": "2026-12-16T14:03:06Z",
+   "coletado_em": "2026-12-16T14:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "0afeeef1ccf9",
+   "titulo": "Sefaz alerta emissores de NF-e e NFC-e para o preenchimento dos campos de IBS e CBS",
+   "veiculo": "Sefaz ES",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb2I4Ym03N2QwZDFrY2pRSnhhRjZzN1Y0N3NVaDNjTEN3clBOTnVEVFRBdms0YWdiOGFuSWJSbUUxbUVVczRYT280U0RQSnVoZFZLT3l6U0g2SWhOZ2x6am5zLU1VUlVDeWp5YzlVV19SRUNRMk5wYkROZGtxOGdXOFkxd2EzVVhsdGhmWW9BYzJSZ3RJTjNqX2E2aGxJaU5zNlZPbzd5V0JkVzQ?oc=5",
+   "data": "2026-12-16T14:01:00Z",
+   "coletado_em": "2026-12-16T14:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "cd8e04312ebd",
+   "titulo": "Cide-Digital: novo imposto para big techs é sancionado",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vODJiSG5oRWxHUENwWkdDQVNuRFVfTlB0VDdwRXlxV3Vld01GZ0tWWFNHY1ozM0ttZU5HQ28zR3ZJcjM5eGhSOXNwelVFQ1V1R1pUZ0UzbmNRanBkMll0RC1pamphNTBZQ1VmOU5nc09DV0M4V3c?oc=5",
+   "data": "2026-12-16T13:52:55Z",
+   "coletado_em": "2026-12-16T14:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "da62fd8c0467",
+   "titulo": "Ataques ao Transcol: polícia pede ajuda para achar suspeitos",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/seguranca/policia/2026/12/ataques-transcol-suspeitos/",
+   "data": "2026-12-16T13:43:37Z",
+   "coletado_em": "2026-12-16T14:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "25c16bde65b6",
+   "titulo": "Reforma tributária pode provocar um ‘bug do milênio’?",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/tecnologia/2026/12/reforma-tributaria-bug/",
+   "data": "2026-12-16T13:25:36Z",
+   "coletado_em": "2026-12-16T14:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "a1b20a30ffdb",
    "titulo": "Pazolini escolhe Valéria Morgado para comandar a comunicação do ES",
@@ -329,6 +408,18 @@
    "url": "https://www.folhavitoria.com.br/economia/ibef-problemas-de-agencia-o-impacto-na-eficiencia-do-estado-e-na-produtividade-das-empresas/",
    "data": "2026-12-16T13:00:00Z",
    "coletado_em": "2026-12-16T13:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "173978c9edab",
+   "titulo": "Qualificar ES forma 1.642 alunos da Grande Vitória e entrega 764 kits para novos empreendedores",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMHo4TzNBTG92TnZLbk1WcldRUmRwUEM1aU03OXBCYzh6RDNuVmxKY1RkYmRxZnFlRDFaS2xGTHp0RW1LS3Z3WlhoNktkM2ZYaU1pbzAtc1pZTkZoUkpxdVZaWjlORFBDV0NQWjNMTWc3cmx6U2JWYTZlbFpVS3VwbXpxNzBqeC1saXZnSDRYQmJqUlRCQnJwTkt1LWZxRzZ3ZHQ4cTJldk5Xd1Q1djNmenh2dmlCMG5k?oc=5",
+   "data": "2026-12-16T12:58:00Z",
+   "coletado_em": "2026-12-16T14:17:16Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
@@ -884,6 +975,10 @@
     {
      "veiculo": "ES 24 Horas",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSUhjSThXYmxIQ2dPYmc1dWlwZnZTai1vWmpVZm13eldoX2tCa3RuaDVwTk1VZW85bjd1aEYwQlJ3NlFWVXRuWHlwc3hrYUZ4ZEJzNHp1aXhEUXYzUWVJaFdZWGlrV05LcjkyeVJ2SWg1ZlNBa3VNZ05vaVQ5a1ZJcnVrZlg3X2lrSGkxdktZR3NPRE1Uc0toby1GUmctdUVJVEMxdElSbVpsbXdwRHdkR2dJVQ?oc=5"
+    },
+    {
+     "veiculo": "Jornal Espírito Santo Notícias",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORnBwQ2g2Zk91aWEwbGJNeVp0cU80ZkVsVU1SZnd3bHI0U0JuLUt5UXFTMWJtQkFfTnVQZzBYdExqSVNTd2pfWWlTd2hXeUJvRXFmZy1RVzZBakZncENKdzBoaVRsSjVZVHk4aW5nLUNWMkxHRjhFRmJTQmZ1OFNOcElxYUYzeUVMTEZBSVVQWWpGNGEwaVRCcDVRMjRvdlZjcTFMTnp6Y1RlUHpF?oc=5"
     }
    ],
    "possivel": false,
@@ -973,6 +1068,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "605a11376bd1",
+   "titulo": "Confira a lista de classificados para Curso de Mecânica do Detran|ES",
+   "veiculo": "Detran-ES",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUFZJMjN2N2I4S0J0cnhUYVBCcjdrOGdnR2Q2dVBORXVNSHd2ZnBTYy03Y0Z0SUdJVmcxM3I0eWNGRXFQVnZrUzBtQk5ZQ1Z4enpscjFOc09wdTJhZVE5eDdwMk5YbjJNQXdXMFFDU3IzRzBsODEtbURTN1l3NTc3c2U4U2dpNkk3Z3ZTQ3NMbjFPTzE0S3NFSzlvMjhiZ09hM1E?oc=5",
+   "data": "2026-12-15T19:00:00Z",
+   "coletado_em": "2026-12-16T14:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "944ba4eb8f72",
