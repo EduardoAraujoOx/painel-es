@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-16",
- "gerado_em": "2026-12-16T18:17:17Z",
+ "gerado_em": "2026-12-16T19:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 28,
-   "aceitos": 19,
-   "possiveis": 2
+   "lidos": 30,
+   "aceitos": 20,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 49,
-   "aceitos": 33,
+   "lidos": 47,
+   "aceitos": 29,
    "possiveis": 6
   },
   {
@@ -49,15 +49,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 29,
+   "lidos": 26,
    "aceitos": 5,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 41,
+   "lidos": 40,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 92,
-   "aceitos": 8,
-   "possiveis": 4
+   "aceitos": 9,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -114,8 +114,8 @@
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
    "lidos": 15,
-   "aceitos": 5,
-   "possiveis": 2
+   "aceitos": 6,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 10,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 64,
+   "lidos": 63,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 31,
    "aceitos": 1,
    "possiveis": 6
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 68,
+   "lidos": 69,
    "aceitos": 1,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -194,15 +194,15 @@
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
    "lidos": 15,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 2,
+   "lidos": 4,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -210,15 +210,15 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 2,
-   "possiveis": 8
+   "aceitos": 3,
+   "possiveis": 7
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -226,16 +226,16 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
-   "possiveis": 3
+   "aceitos": 3,
+   "possiveis": 4
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 1,
-   "possiveis": 3
+   "aceitos": 0,
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -267,7 +267,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Sim Notícias",
@@ -278,21 +278,102 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
   "oficial_sem_tema": 3,
-  "sem_contexto": 410,
-  "excluir": 48,
-  "possivel": 39,
-  "veiculo_outra_praca": 16,
-  "sem_contexto_com_tema": 14,
-  "generico_sem_ancora": 7,
+  "sem_contexto": 416,
+  "excluir": 52,
+  "possivel": 41,
+  "veiculo_outra_praca": 17,
+  "sem_contexto_com_tema": 16,
+  "veiculo_excluido": 66,
   "outro_estado": 32,
-  "exterior_sem_ancora": 4,
-  "sigla_sem_ancora": 13,
-  "veiculo_excluido": 71
+  "generico_sem_ancora": 5,
+  "exterior_sem_ancora": 5,
+  "sigla_sem_ancora": 14
  },
  "itens": [
+  {
+   "id": "d87925519af6",
+   "titulo": "Ex-prefeito de Linhares vai assumir secretaria de Estado de Recuperação do Rio Doce",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcUJYcUVPNFJyaFVZRTdlRW9jZnBpaXFQY2FXTXVHLXB1cWthd1FhU0VqREJYbmt4UjFFTTRLcEUwemg3T2t0NXpDRllqWW9Gem5GTGZzdms3YVBWYXNWekZPaWo4Z3l4Vlk2S2pfMTVsZjdhZnhMMVJRTEFhNlNkQXhWeGhDcHUtOHBiUVU4azlwWWxaOHZ6ZVR1R1BGTlZpQXF6QVExZ3dNbkgzNjZEWkFCVld1UzFvYVhOTHdXSjJwd0RJSENCMFNZdDRtUmJhNlE?oc=5",
+   "data": "2026-12-16T19:10:46Z",
+   "coletado_em": "2026-12-16T19:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "184e004255c9",
+   "titulo": "Polícia divulga imagens de suspeitos de ataques a ônibus do Transcol em Vila Velha",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/policia/policia-divulga-imagens-de-suspeitos-de-ataques-a-onibus-do-transcol-em-vila-velha-1226",
+   "data": "2026-12-16T18:40:13Z",
+   "coletado_em": "2026-12-16T19:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "b7fc444e0a45",
+   "titulo": "Governo emite alerta urgente para brasileiros que começaram a contribuir com o INSS antes de 13 de novembro de 2019",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPX0JtR3VGRmNNVmdBU3ZDaW5ZSGx6X09XVUpYaGU1R2RvcXprc2FUbVdacXNITnoyTEk2NExYaHo4NHlHUkk3d0Y2dExmemFiaGhJLVk3ckRTSnJJUk9zZUFvX1VaQVdKWW13T0hFeVkyc0xvdkdDOFdMaGI5SklfRDFYejFFNW9JSkRPWjU0dTZjbDkxTG1OWXdhbW1OeDlpbkhRV3pHR283UC03cE9fWDJMV3VLTjM1QzhrY2lGS2hDVGJMbWNJNFVzcmdodXgzWjlQTmZ3Y3EzM1pIVmhGNW1waEhsSmhvSFlqbA?oc=5",
+   "data": "2026-12-16T18:29:00Z",
+   "coletado_em": "2026-12-16T19:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "92f58d4ed370",
+   "titulo": "Agerh completa 13 anos com avanços na gestão das águas e modernização dos serviços no Espírito Santo",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbWJRNHpGNC1Fa3NmVG84ZWNPa29wOHEtZWRETkpTTU1vdXlYUlFUWG5VM252YUhvTmNSS3dRN21zMWk2LUQxRXlVeGZPUEpoQzNvUno2Ry1BTFczaFNRMWt2bEpCU3UyWEhKSF8xRHNfOGRDVlNzME44U050WWdmUHRoczJ0WGRsekMyb3k5REtpeFZCSzVvd2NsSDh6UmNIMU1qQjEyOFJ4UEEzUWYzR3hQRzFicE9mcU1sc1lFOHNyUWYyRDhzZmdXSUpuUWlsZG50akd5T2dRLUk?oc=5",
+   "data": "2026-12-16T18:23:19Z",
+   "coletado_em": "2026-12-16T19:17:15Z",
+   "outras": [
+    {
+     "veiculo": "ES1",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOUJlWktXUnBMRzBVZ1ZKZ2M1ak02TkxEM1cyOU13QVRyS2wtZFpwZGdVbGlaa2tROHpnLWZnYzFablFtSUJzVTZER0pVd3BaOEhOdFdlRHpPaXpWMFRWT0ZnRE5Mbm0tUklzRHZ2SWYxVUx6QThMeFdXNERIM2dsa1dfdkxsNTZ0TWxEeFA4eXd6a0IzNDZ3bGZCeWZaQlhFenhZQ1lRMlVyT2lpajF3ZGVMaG16T3ZkazhTWA?oc=5"
+    }
+   ],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "f7492e4ac656",
+   "titulo": "Vitória anuncia novos secretários de Meio Ambiente e Comunicação",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/politica/vitoria-anuncia-novos-secretarios-de-meio-ambiente-e-comunicacao/",
+   "data": "2026-12-16T18:23:14Z",
+   "coletado_em": "2026-12-16T19:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "4f526161f067",
+   "titulo": "Justiça Eleitoral condena Ricardo Ferraço, Camillo Neves e ex-assessor da Casa Civil por uso da estrutura pública em benefício de candidatura",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNalI1Q1lNNU9VZjVPeDVJcVJ5NVZ3M2l2WklTdWlRVEJrbnlLN2h3OVRtazVqYVFVSTh3eUhPRHlhRVhYZjZ0MnBGTVhTSzVlREt0dDFfNVZVblJkMTJBQ3RfenFQYVRxMUpBcUFrbEI4UkJnZmxmOFhpWTRoOHJXWkRLb25aSmNZdE5oc1ptRW5sQmZVTWlyZEpfR0ZRdGNHVVhQc3BwdlJhWkFfTWxWWkFNSGRKN1RzYnlIYTFFLW9sdF96Mkl3V0FNUzBSX0dUbVRhNTE4dkxWVlpVV2lXMk83Q0twQ0xtQXpIZDJoUnlDYUJ2MUVXVA?oc=5",
+   "data": "2026-12-16T18:23:14Z",
+   "coletado_em": "2026-12-16T19:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "5e84e7f84109",
    "titulo": "Fux suspende decisão de Dino e mantém diplomação de Deltan Dallagnol no Senado",
@@ -318,6 +399,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "b46df00fc626",
+   "titulo": "STF: Fux restabelece diplomação de Dallagnol e Mendonça pede vista",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/stf-fux-restabelece-diplomacao-de-dallagnol-e-mendonca-pede-vista/",
+   "data": "2026-12-16T17:55:00Z",
+   "coletado_em": "2026-12-16T19:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
   },
   {
    "id": "0e6c61050c42",
@@ -2071,6 +2166,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "3073fd40db02",
+   "titulo": "SESA de Araraquara passa a integrar a FMBRU-USP: um novo capítulo para um patrimônio da saúde pública",
+   "veiculo": "Bauru USP",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaTA2Q3RSNTYzbjBLRHVlYjBQbWlUdVQySWVITDFHUDM0eUkxMFp6RC1Xckl2YWR4UDVmVFNGNlJlQzFjZ1o0M3pqMkdHMlBBX016QmlXUUkyOHR6YzZsalZUVzg4Y1pzUjV5cS1mOTVsTFdwMXRjWWZXZVBnVTdYNkk2ZFNIUF8xcXhSUVMxT1JzWmUtRk0yTnJkS2xjQkJSWk9jYUg3MXNwQldRMm5OQngySWdmRkIyRlJvZVpoeHI5X0U4bFdTYnlXMEZwemJx?oc=5",
+   "data": "2026-12-15T08:00:00Z",
+   "coletado_em": "2026-12-16T19:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "b67c027fc42d",
