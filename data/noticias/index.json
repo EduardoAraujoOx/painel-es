@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-16",
- "gerado_em": "2026-12-16T19:17:15Z",
+ "gerado_em": "2026-12-16T19:27:55Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,16 +25,16 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 47,
-   "aceitos": 29,
-   "possiveis": 6
+   "lidos": 49,
+   "aceitos": 30,
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 6,
+   "lidos": 8,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 40,
+   "lidos": 39,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 92,
+   "lidos": 95,
    "aceitos": 9,
    "possiveis": 5
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 15,
+   "lidos": 17,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 12,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,8 +153,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 69,
-   "aceitos": 1,
+   "lidos": 68,
+   "aceitos": 2,
    "possiveis": 6
   },
   {
@@ -278,18 +278,18 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "oficial_sem_tema": 3,
-  "sem_contexto": 416,
-  "excluir": 52,
+  "oficial_sem_tema": 4,
+  "sem_contexto": 422,
+  "excluir": 53,
   "possivel": 41,
   "veiculo_outra_praca": 17,
   "sem_contexto_com_tema": 16,
-  "veiculo_excluido": 66,
-  "outro_estado": 32,
-  "generico_sem_ancora": 5,
+  "generico_sem_ancora": 6,
+  "outro_estado": 31,
   "exterior_sem_ancora": 5,
+  "veiculo_excluido": 63,
   "sigla_sem_ancora": 14
  },
  "itens": [
@@ -342,6 +342,10 @@
     {
      "veiculo": "ES1",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOUJlWktXUnBMRzBVZ1ZKZ2M1ak02TkxEM1cyOU13QVRyS2wtZFpwZGdVbGlaa2tROHpnLWZnYzFablFtSUJzVTZER0pVd3BaOEhOdFdlRHpPaXpWMFRWT0ZnRE5Mbm0tUklzRHZ2SWYxVUx6QThMeFdXNERIM2dsa1dfdkxsNTZ0TWxEeFA4eXd6a0IzNDZ3bGZCeWZaQlhFenhZQ1lRMlVyT2lpajF3ZGVMaG16T3ZkazhTWA?oc=5"
+    },
+    {
+     "veiculo": "Governo ES",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeTR3dWs2enprMjhyS2FqMXRpLTN5Ulk0d3d1ZW1jT01MQlJaVy0zQTF1Ul9QS1d4ZlIyUEt3TU5Oa1lzTGFEaWc4bnY3TlNSeVFVZUpvc1FXbDVnRFl6NHg5aFJ0QWhxQnJKd2F1ZlE3YUtUV2lUcktvaWVGY0p6dUxaLURUSUd6TjVMclRNX3lUTm0zcHI5a2Y0bzJFWmV2WDJiQWlHUXVjTjc3TDRfTVdFemFIVnFTTFF1c3dKVQ?oc=5"
     }
    ],
    "possivel": false,
@@ -506,6 +510,20 @@
    "triagem": 9,
    "temas": [
     "pessoal"
+   ]
+  },
+  {
+   "id": "b7e39b8720ed",
+   "titulo": "Governador eleito anuncia Frederico Amaral e Silva para a Secretaria de Estado de Desenvolvimento",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSHdPRTZNZkVDak9LV1JqVnVFWUZTQnhaalp6VU1qSEs2RXFra1VYaDgwT2JKZkxHa0hCZG82WEJSYUVrZWJKbDBxVzJwSmxiRnVkZnNhRmJBaFRfeXJuRGlwbnE1dHhsa1c5b210WEFRd0dRaXZ3RTRIemV4TGJJV0xFQWlkY3FmTGs1b0tFZlRPS3ZickJSVkVqX1BUNENJWlhTM2hhWmpsYkRqWXViNnRUZ2FOSWFvNlZ6WUVIWDVHQ05KUmR4Z2RUY2RFUQ?oc=5",
+   "data": "2026-12-16T16:16:00Z",
+   "coletado_em": "2026-12-16T19:27:55Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
    ]
   },
   {
