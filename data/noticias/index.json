@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-16",
- "gerado_em": "2026-12-16T12:17:14Z",
+ "gerado_em": "2026-12-16T13:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 20,
-   "aceitos": 13,
+   "lidos": 23,
+   "aceitos": 15,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 53,
+   "lidos": 51,
    "aceitos": 39,
    "possiveis": 4
   },
@@ -49,16 +49,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 27,
-   "aceitos": 4,
+   "lidos": 28,
+   "aceitos": 5,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 2,
+   "lidos": 10,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
@@ -73,8 +73,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 8,
+   "lidos": 9,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 38,
-   "aceitos": 2,
+   "lidos": 41,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 4,
+   "lidos": 13,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 24,
    "aceitos": 1,
    "possiveis": 5
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 61,
    "aceitos": 1,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 7,
+   "lidos": 9,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 18,
+   "lidos": 16,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 2,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Folha Vitória",
@@ -219,23 +219,24 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 2
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
-   "possiveis": 1
+   "aceitos": 4,
+   "possiveis": 2
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 1
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -264,35 +265,115 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
  "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "possivel": 31,
-  "sem_contexto": 395,
+  "sem_contexto": 372,
+  "possivel": 33,
   "excluir": 41,
-  "oficial_sem_tema": 3,
+  "oficial_sem_tema": 2,
   "sem_contexto_com_tema": 17,
-  "outro_estado": 38,
   "generico_sem_ancora": 6,
-  "exterior_sem_ancora": 6,
+  "outro_estado": 35,
+  "exterior_sem_ancora": 5,
+  "veiculo_excluido": 56,
   "veiculo_outra_praca": 13,
-  "veiculo_excluido": 60,
-  "sigla_sem_ancora": 11
+  "sigla_sem_ancora": 12
  },
  "itens": [
+  {
+   "id": "a1b20a30ffdb",
+   "titulo": "Pazolini escolhe Valéria Morgado para comandar a comunicação do ES",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tMTZ2NFJDTmxuY1p6NnpjQkNaNENYbmNkblFCNXA0NzJDMVc1Y2c5MVhNaDJYVlhSRHlPWVgzYmg2MDQ3eTJXQzhfc1M0ODhlSTg3T0ZzcjdLbUx4NS0wWFpnalhJVTA?oc=5",
+   "data": "2026-12-16T13:16:24Z",
+   "coletado_em": "2026-12-16T13:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "06c849578f52",
+   "titulo": "Cris Samorini anuncia Claudio Denicoli como novo secretário de Meio Ambiente de Vitória",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/cris-samorini-anuncia-claudio-denicoli-como-novo-secretario-de-meio-ambiente-de-vitoria/",
+   "data": "2026-12-16T13:05:51Z",
+   "coletado_em": "2026-12-16T13:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "9fb4f8b37194",
+   "titulo": "Problemas de agência: o impacto na eficiência do Estado e na produtividade das empresas",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/ibef-problemas-de-agencia-o-impacto-na-eficiencia-do-estado-e-na-produtividade-das-empresas/",
+   "data": "2026-12-16T13:00:00Z",
+   "coletado_em": "2026-12-16T13:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "91ced8bd31c4",
+   "titulo": "Lorenzo Pazolini anuncia jornalista Valéria Morgado como secretária de Comunicação do ES",
+   "veiculo": "ES Fala",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY3NyU2E0eEl0TjR2QmIxR2ZNSU1TQlRVRy1ZdWdweUpWU2lZdU9DNDJoNmNUN2lnLWhHeWstQlp0R0N5ZmNEUzdIUmZnd2ZzY21TUGhHRW9FMEtqVVQzRnpVV2JtdDl1MlBjcWNoUkpFeGhyRHJsVC1MSUUyYnFFc3NMejVzdUlrT05OTW5Hc2RGZFdPdWVEQVE2WE5iOUluNHpUckFVRWFETTVC?oc=5",
+   "data": "2026-12-16T12:41:36Z",
+   "coletado_em": "2026-12-16T13:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "71b6233543d1",
+   "titulo": "Pazolini anuncia jornalista Valéria Morgado como superintendente de Comunicação do ES",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSWotZnpHOFYyN1R4LXVmdUxpaGtNN1g4X05BeFBDRnZUbXJTelluRzhyZ0dMdU1GWlU3em1VekJaa2VyS2FOamdwb2lsaHRveWkwQkFtRWdPYnlwc3g3VEFid1J2SU53bVpRcHdDZlh3YUp6bExhQW5Fc0c1OEFVZndqOGNncG1OQnBVYkRNOFRxMzdhWnF3aEpCOFNUejJEQmU5Ukd2akFXWkw1bXlkYXllbTJHd0o4QlBJOUUtWEdBZw?oc=5",
+   "data": "2026-12-16T12:39:09Z",
+   "coletado_em": "2026-12-16T13:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "afb0a2c40ac4",
+   "titulo": "Motoristas pagam multa de R$ 293,47 e tomam sete pontos na CNH após essa nova exigência do DETRAN",
+   "veiculo": "Serra Noticiário",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbXhBRlhWeGNia3pndkhLbnEtUGJyaEVyZFJUc3FMb3pvOEFITUtJSFI3VWdFUjA3WWoxNE5sem1tYUJsY3Z6WEdXUGVkbTJUSS13a3JDY2FBajRtN01DTy0tNVQtLW90OG5zTTZaQnJ4bTZFeEJPQ2NBY21TOFkwd0wwdElKQ3lab0pKTTdxUVc0OTRaY05IRmVqVVQzdmUyX0tkRUVVNGtfdzZ6RnNLUllBVGkyeHdXdEJVbjhsLUwwOHdhVXc?oc=5",
+   "data": "2026-12-16T12:32:00Z",
+   "coletado_em": "2026-12-16T13:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "dc85a1cb5cce",
    "titulo": "CAOS NOS PRESÍDIOS DO ESPÍRITO SANTO: Ministério Público aciona o Estado do ES na Justiça",
