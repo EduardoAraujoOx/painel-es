@@ -1,16 +1,19 @@
 {
- "ref": "2026-12-15",
- "gerado_em": "2026-12-15T09:18:09Z",
+ "ref": "2026-12-16",
+ "gerado_em": "2026-12-16T04:20:51Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-11-05",
  "baseline": false,
  "contagem": {
   "decreto": 30,
   "transicao": 1,
-  "fiscal": 19,
-  "lei": 28
+  "fiscal": 20,
+  "lei": 29
  },
- "novos": [],
+ "novos": [
+  "2084321",
+  "2084323"
+ ],
  "edicoes_lidas": [
   11522,
   11524,
@@ -94,7 +97,8 @@
   11719,
   11723,
   11727,
-  11729
+  11729,
+  11737
  ],
  "ignoradas": [
   "2040862",
@@ -115,9 +119,42 @@
   "2061154",
   "2066600",
   "2079933",
-  "2079937"
+  "2079937",
+  "2084274",
+  "2084276",
+  "2084278",
+  "2084283",
+  "2084322"
  ],
  "itens": [
+  {
+   "id": "2084323",
+   "edicao": 11737,
+   "data": "2026-12-16",
+   "tipo": "fiscal",
+   "temas": [
+    "orcamento"
+   ],
+   "titulo": "DECRETO Nº 2559-S - Abre o Crédito Especial",
+   "orgao": "Governadoria do Estado",
+   "ementa": null,
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2084323/11737",
+   "visto_em": "2026-12-16T04:20:51Z"
+  },
+  {
+   "id": "2084321",
+   "edicao": 11737,
+   "data": "2026-12-16",
+   "tipo": "lei",
+   "temas": [
+    "orcamento"
+   ],
+   "titulo": "LEI Nº 13.010",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Autoriza a abertura de Crédito Especial no valor de R$ 42.253.000,00 (quarenta e dois milhões, duzentos e cinquenta e três mil reais), em favor da Governadoria do Estado; da Secretaria de Estado de Economia e Planejamento; da Secretaria de Estado de Gestão e Recursos Humanos; da Secretaria de Estado da Agricultura, Abastecimento, Aquicultura e Pesca; da Secr",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2084321/11737",
+   "visto_em": "2026-12-16T04:20:51Z"
+  },
   {
    "id": "2083224",
    "edicao": 11729,

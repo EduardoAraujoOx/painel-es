@@ -1,17 +1,20 @@
 {
- "ref": "2026-12-15",
- "gerado_em": "2026-12-15T06:40:35Z",
+ "ref": "2026-12-16",
+ "gerado_em": "2026-12-16T04:20:35Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-10-31",
  "baseline": false,
  "contagem": {
   "paralisacao": 7,
   "suspensao": 4,
-  "rescisao": 33,
+  "rescisao": 35,
   "cancelamento": 6,
   "anulacao": 1
  },
- "novos": [],
+ "novos": [
+  "2083743",
+  "2083685"
+ ],
  "edicoes_lidas": [
   11522,
   11528,
@@ -69,9 +72,34 @@
   11719,
   11723,
   11727,
-  11729
+  11729,
+  11737
  ],
  "itens": [
+  {
+   "id": "2083743",
+   "edicao": 11737,
+   "data": "2026-12-16",
+   "tipo": "rescisao",
+   "alvo": "contrato",
+   "titulo": "Extrato - Rescisão Amigável - Contrato - 2025.000036.44928.01 - CEC CARE SAÚDE DOMICILIAR LTDA",
+   "orgao": "Secretaria de Estado da Saúde - SESA -",
+   "setor": "Termos",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2083743/11737",
+   "visto_em": "2026-12-16T04:20:35Z"
+  },
+  {
+   "id": "2083685",
+   "edicao": 11737,
+   "data": "2026-12-16",
+   "tipo": "rescisao",
+   "alvo": "contrato",
+   "titulo": "Extrato do Termo de Rescisão. Processo 2024-ZGMZH",
+   "orgao": "Secretaria de Estado de Mobilidade e Infraestrutura - SEMOBI",
+   "setor": "Termos",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2083685/11737",
+   "visto_em": "2026-12-16T04:20:35Z"
+  },
   {
    "id": "2081819",
    "edicao": 11727,
