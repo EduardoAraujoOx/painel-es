@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-16",
- "gerado_em": "2026-12-16T16:17:15Z",
+ "gerado_em": "2026-12-16T17:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 51,
-   "aceitos": 36,
+   "lidos": 49,
+   "aceitos": 33,
    "possiveis": 6
   },
   {
@@ -49,24 +49,24 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 30,
+   "lidos": 29,
    "aceitos": 5,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 4,
+   "lidos": 9,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -81,25 +81,25 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 41,
-   "aceitos": 2,
+   "lidos": 43,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 91,
-   "aceitos": 9,
-   "possiveis": 3
+   "lidos": 93,
+   "aceitos": 8,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -115,7 +115,7 @@
    "ok": true,
    "lidos": 14,
    "aceitos": 4,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 63,
+   "lidos": 65,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 24,
    "aceitos": 1,
    "possiveis": 5
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 65,
+   "lidos": 67,
    "aceitos": 1,
    "possiveis": 5
   },
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 4,
+   "lidos": 14,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 2,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Folha Vitória",
@@ -219,15 +219,15 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
-   "possiveis": 2
+   "aceitos": 5,
+   "possiveis": 3
   },
   {
    "fonte": "ES Hoje",
@@ -278,21 +278,75 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "oficial_sem_tema": 3,
+  "possivel": 40,
   "sem_contexto": 409,
   "excluir": 46,
-  "possivel": 41,
-  "sem_contexto_com_tema": 13,
+  "sem_contexto_com_tema": 10,
   "outro_estado": 37,
-  "generico_sem_ancora": 4,
+  "generico_sem_ancora": 6,
   "exterior_sem_ancora": 4,
-  "veiculo_excluido": 62,
   "sigla_sem_ancora": 14,
-  "veiculo_outra_praca": 16
+  "veiculo_excluido": 69,
+  "veiculo_outra_praca": 15
  },
  "itens": [
+  {
+   "id": "a0eb53fc10e3",
+   "titulo": "Secretário de MG é escolhido por Pazolini para comandar Desenvolvimento no ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/secretario-de-mg-e-escolhido-por-pazolini-para-comandar-desenvolvimento-no-es/",
+   "data": "2026-12-16T17:13:58Z",
+   "coletado_em": "2026-12-16T17:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "4a44032d2fe7",
+   "titulo": "Dino barra diplomação de Deltan Dallagnol ao Senado até TSE decidir se ele é elegível",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/dino-barra-diplomacao-de-deltan-dallagnol-ao-senado-ate-tse-decidir-se-ele-e-elegivel/",
+   "data": "2026-12-16T17:11:14Z",
+   "coletado_em": "2026-12-16T17:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "bd98ac308c76",
+   "titulo": "Mais mudanças em Vitória: Cris Samorini anuncia nova secretária para Comunicação",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTjhxTHNzZEpEOW5raDE1UFE3NFJfWDdWY1F5cGFPQ1pmaEV0Q21ld2c4RTJmZEt1bEpFRVh4cFRyeEh4dkpwXzdmSWFKb1ZVTHAweFpfZVNCZlFxbUJ5azJqRFhQb1ZOOU9mRVlsWnlBanE0Y1ctcjYyMUZYRnYzX1BHRFhlZnZZNHVqdXBETzUwQXQxVXQ4LUtndHNwc2RXN1hIcWpvYVUzSjJsY1NzdVBiR29YZEFpZVdwTEF0anRlMkVvN21oaG1zM18?oc=5",
+   "data": "2026-12-16T16:57:52Z",
+   "coletado_em": "2026-12-16T17:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "a835fbfecbd4",
+   "titulo": "Teto salarial dos servidores do ES sobe para R$ 41.845,49 após aprovação na Assembleia",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZGx5WWd0eTlYU3hWUzYzVUFtMW9GdUhsbHpfd19YVmFqaS1DcC1aTzUzNDMySWcyQXF1NWJRVHFEREFNZk95b2VpQTNWb3FOdFp2ZlppY1g3MVZjOUpSYlE3ZndIaWwxRjJVdFlrUXJwREhRdFlGMUw2dWxuWWNEQ1g3NV9Zam0xX1JkcGMxbUt0Sk1kMjBoY2hiTFRpaWVYRXNsYk9tcHJyTms?oc=5",
+   "data": "2026-12-16T16:17:18Z",
+   "coletado_em": "2026-12-16T17:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "9c7efe60157a",
    "titulo": "Frederico Amaral e Silva será o secretário de Desenvolvimento do governo Pazolini",
@@ -373,6 +427,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "ae1a9e423fa2",
+   "titulo": "Congresso pode votar Orçamento de 2027 e vetos presidenciais nesta quinta-feira",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWlRYYUowbkRCeFlQaTE3eTVYWkp2eVAtX2RLeDFtRHlPYUZuNFZqSm9XeGk3RXJfZ1h3MGJuSWxqa090dlJTekdXbXh4bk03blVsTG5CTS0tTlRMRk5VWlJhdTRxWmlzcVl1S3FDN1BDd0IwWHFncWp4eUtVVUMwUUxRc2MzVXpCUVF4YW5aU2JJSHQ3U1U0dGZRa21Nc0JoZmlQNXVsemR4a3UyZlhVLXZvd1ZYRmhpd25QU1BHbw?oc=5",
+   "data": "2026-12-16T15:27:25Z",
+   "coletado_em": "2026-12-16T17:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "f4e8447c7f4c",
@@ -504,7 +572,12 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb2I4Ym03N2QwZDFrY2pRSnhhRjZzN1Y0N3NVaDNjTEN3clBOTnVEVFRBdms0YWdiOGFuSWJSbUUxbUVVczRYT280U0RQSnVoZFZLT3l6U0g2SWhOZ2x6am5zLU1VUlVDeWp5YzlVV19SRUNRMk5wYkROZGtxOGdXOFkxd2EzVVhsdGhmWW9BYzJSZ3RJTjNqX2E2aGxJaU5zNlZPbzd5V0JkVzQ?oc=5",
    "data": "2026-12-16T14:01:00Z",
    "coletado_em": "2026-12-16T14:17:16Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "vamos adiante",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcEw3Y1VVcHg0eDhUc3E4MnNLOUkxdWVsZDd6UnF3MFhsMVM5TlU5M3l2aFE1bnFjVU1TVGo3TTNTTkpTR1p4WDJkNzlaS21IWFl3REtYcUUwUm1JZFFXY3JJZHRfbVZtYjhpUkt4d3BqNkRISm9IcTJfVVU2Z1RfcUg3eUo4M3RxeERUeDlQcmVKOTFiaS1kbzRyX24xUDRkRFM1REllZS1mRUl0emdadkZlOUxaSkcwUzhXaDhVYXhnLWlV?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": [
