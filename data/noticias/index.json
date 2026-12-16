@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-16",
- "gerado_em": "2026-12-16T17:17:16Z",
+ "gerado_em": "2026-12-16T18:17:17Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 26,
-   "aceitos": 18,
+   "lidos": 28,
+   "aceitos": 19,
    "possiveis": 2
   },
   {
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -89,15 +89,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 43,
-   "aceitos": 3,
+   "lidos": 41,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 93,
+   "lidos": 92,
    "aceitos": 8,
    "possiveis": 4
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 4,
+   "lidos": 15,
+   "aceitos": 5,
    "possiveis": 2
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 7,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 65,
+   "lidos": 64,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -145,15 +145,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 27,
    "aceitos": 1,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 67,
+   "lidos": 68,
    "aceitos": 1,
    "possiveis": 5
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 8,
+   "lidos": 8,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 3,
-   "possiveis": 2
+   "lidos": 15,
+   "aceitos": 4,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -211,22 +211,22 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 2,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
-   "possiveis": 2
+   "aceitos": 2,
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 3
   },
   {
@@ -278,21 +278,87 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
   "oficial_sem_tema": 3,
-  "possivel": 40,
-  "sem_contexto": 409,
-  "excluir": 46,
-  "sem_contexto_com_tema": 10,
-  "outro_estado": 37,
-  "generico_sem_ancora": 6,
+  "sem_contexto": 410,
+  "excluir": 48,
+  "possivel": 39,
+  "veiculo_outra_praca": 16,
+  "sem_contexto_com_tema": 14,
+  "generico_sem_ancora": 7,
+  "outro_estado": 32,
   "exterior_sem_ancora": 4,
-  "sigla_sem_ancora": 14,
-  "veiculo_excluido": 69,
-  "veiculo_outra_praca": 15
+  "sigla_sem_ancora": 13,
+  "veiculo_excluido": 71
  },
  "itens": [
+  {
+   "id": "5e84e7f84109",
+   "titulo": "Fux suspende decisão de Dino e mantém diplomação de Deltan Dallagnol no Senado",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/fux-suspende-decisao-de-dino-e-mantem-diplomacao-de-deltan-dallagnol-no-senado-1226",
+   "data": "2026-12-16T18:05:12Z",
+   "coletado_em": "2026-12-16T18:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "b1349835fd8c",
+   "titulo": "Raquel Lyra quer levar ensino de IA à rede estadual",
+   "veiculo": "Diário do Poder",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdGo4ckxWN0E5UVM2Yjgzdmx1TGJ6ZDJmQU5wcHFrNUYzdHU3b3lBNS1Sd1NoRThJc29ZdUkyR195ek8xQzJuTjZsSEtUNjNZbjdKY3RIS0p5Q190dWFlS09Ea1hBSUJtc2pjaWRvLWJNZTBGNzJvNk5CaURnTHBVelBOTzNZT2Q5TXFjTWIwY2Ewck9FUXc2UHJ4U2F5bER1b2c3OdIBqgFBVV95cUxNWTJmaFc3a1RoQm1nMER2dEFrZUdqb0U5ZUEzZldyS01IYWcyc3BsYTZiSDA3bEswV05Zb3JjakEtUjB3eHJvS0ROMGFJbnlpOE1wdVFuNzVmcnZ1MnlIZkdFUEhlUHdGdXhqSmRVZzd5VThfb2JHdE9uenpPSmoyOW4wSFlWQTB6WGtTajctcUVTOVRzOXJWaWlHRWNEX2FNNGlvazFyeHFxdw?oc=5",
+   "data": "2026-12-16T18:00:00Z",
+   "coletado_em": "2026-12-16T18:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "0e6c61050c42",
+   "titulo": "Mulher é condenada por injúria racial contra servidora pública de Vitória",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/justica/mulher-e-condenada-por-injuria-racial-contra-servidora-publica-de-vitoria/",
+   "data": "2026-12-16T17:53:32Z",
+   "coletado_em": "2026-12-16T18:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "f21d63ed3440",
+   "titulo": "Motorista vai ao Detran no Amapá no último dia de prazo, encontra portas fechadas para troca de sistema e descobre que vencimento passa para o próximo dia útil",
+   "veiculo": "www.brasileirao.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX3p3eFpyQ3FjT2ptUjN0cDhuRk5idXBLUm9tTm84WVlMYW1QbEtLR0dlem81dG01d1JybW5ucWRESE1VSnNEbEo5aWtrTzFCcVpTVDRvSG9IVXFiT2Z4anhfREdGc0hqLU0wbnM3dkZvdFpOOTNqalRSdlNwTnJpUGxB?oc=5",
+   "data": "2026-12-16T17:20:41Z",
+   "coletado_em": "2026-12-16T18:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "f848694a3488",
+   "titulo": "Lorenzo Pazolini anuncia Frederico Amaral e Silva para a Secretaria de Desenvolvimento",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdXAxeTZaZHdpaloxNU1ob1FqQkhmeE9Ta2JpR1pUTlBOODRMclNXNk5mZlhmN19IT3p4bXB2MURLcXVzUEN2enhZbllpOGI5MklhNkFWWDZTSV9sOUNEQ3hUUG1YOVV6RnhUTzJONE1jX3dROGxSeWMtSGN2bjBzVjJKck1yemNCMEoteVducWF6TUxZcWhTbUcwU2hDcTQ3V0hvVVlINTlfQnZmYmJKNw?oc=5",
+   "data": "2026-12-16T17:20:32Z",
+   "coletado_em": "2026-12-16T18:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "a0eb53fc10e3",
    "titulo": "Secretário de MG é escolhido por Pazolini para comandar Desenvolvimento no ES",
@@ -571,14 +637,18 @@
    "veiculo": "Sefaz ES",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb2I4Ym03N2QwZDFrY2pRSnhhRjZzN1Y0N3NVaDNjTEN3clBOTnVEVFRBdms0YWdiOGFuSWJSbUUxbUVVczRYT280U0RQSnVoZFZLT3l6U0g2SWhOZ2x6am5zLU1VUlVDeWp5YzlVV19SRUNRMk5wYkROZGtxOGdXOFkxd2EzVVhsdGhmWW9BYzJSZ3RJTjNqX2E2aGxJaU5zNlZPbzd5V0JkVzQ?oc=5",
    "data": "2026-12-16T14:01:00Z",
-   "coletado_em": "2026-12-16T14:17:16Z",
+   "coletado_em": "2026-12-16T18:17:17Z",
    "outras": [
     {
      "veiculo": "vamos adiante",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcEw3Y1VVcHg0eDhUc3E4MnNLOUkxdWVsZDd6UnF3MFhsMVM5TlU5M3l2aFE1bnFjVU1TVGo3TTNTTkpTR1p4WDJkNzlaS21IWFl3REtYcUUwUm1JZFFXY3JJZHRfbVZtYjhpUkt4d3BqNkRISm9IcTJfVVU2Z1RfcUg3eUo4M3RxeERUeDlQcmVKOTFiaS1kbzRyX24xUDRkRFM1REllZS1mRUl0emdadkZlOUxaSkcwUzhXaDhVYXhnLWlV?oc=5"
+    },
+    {
+     "veiculo": "Governo ES",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZDEwX1AybGdUZk1kLUQwLXgxMlNBT2NvR0JIQVV2ZklfWFR0ZW95dEhucmdpdFREamU4d0RtODhVb2xxbXZkeVJmR1E5VjRQSFBpcXFZWVZrRGhaM3ZQN2JoY29HUUpMQlNYOGgwd191NW51SVFUVkhqZjJJTEZ0VnZMUEpPazgwMEpoMnY4MWVCUTZPcmRQaFhBWUJTOVV2WC1NUl9MdVE?oc=5"
     }
    ],
-   "possivel": true,
+   "possivel": false,
    "triagem": 9,
    "temas": [
     "financas"
