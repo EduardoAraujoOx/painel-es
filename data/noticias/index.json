@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-17",
- "gerado_em": "2026-12-17T15:17:18Z",
+ "gerado_em": "2026-12-17T15:49:10Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 37,
-   "aceitos": 22,
+   "lidos": 39,
+   "aceitos": 24,
    "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 49,
-   "aceitos": 30,
+   "lidos": 51,
+   "aceitos": 33,
    "possiveis": 8
   },
   {
@@ -41,16 +41,16 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 10,
+   "lidos": 12,
+   "aceitos": 11,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 40,
-   "aceitos": 7,
+   "lidos": 39,
+   "aceitos": 9,
    "possiveis": 5
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 47,
+   "lidos": 49,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 81,
+   "lidos": 83,
    "aceitos": 8,
    "possiveis": 8
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 79,
+   "lidos": 82,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -145,8 +145,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 37,
-   "aceitos": 0,
+   "lidos": 40,
+   "aceitos": 2,
    "possiveis": 3
   },
   {
@@ -169,8 +169,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 4,
+   "lidos": 12,
+   "aceitos": 5,
    "possiveis": 4
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 2,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -234,8 +234,8 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 4,
-   "possiveis": 2
+   "aceitos": 6,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,21 +278,90 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 7,
+ "novos_na_coleta": 5,
  "descartes_na_coleta": {
   "oficial_sem_tema": 6,
   "possivel": 37,
-  "sem_contexto": 489,
+  "sem_contexto": 493,
   "outro_estado": 43,
   "generico_sem_ancora": 10,
-  "excluir": 40,
-  "veiculo_excluido": 46,
-  "sem_contexto_com_tema": 26,
+  "excluir": 37,
+  "veiculo_excluido": 45,
+  "sem_contexto_com_tema": 27,
   "sigla_sem_ancora": 14,
   "exterior_sem_ancora": 3,
-  "veiculo_outra_praca": 22
+  "veiculo_outra_praca": 23
  },
  "itens": [
+  {
+   "id": "27818ab78e2e",
+   "titulo": "Um homem do palco na Secult",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/colunistas/giuliano-de-miranda/2026/12/um-homem-do-palco-na-secult/",
+   "data": "2026-12-17T15:39:53Z",
+   "coletado_em": "2026-12-17T15:49:10Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "b43e3bec6f64",
+   "titulo": "Pix vai mudar em 2027? Entenda quando o imposto poderá ser separado na hora do pagamento",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/pix-vai-mudar-em-2027-entenda-quando-o-imposto-podera-ser-separado-na-hora-do-pagamento/",
+   "data": "2026-12-17T15:35:49Z",
+   "coletado_em": "2026-12-17T15:49:10Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "b1fca73bca44",
+   "titulo": "Pazolini anuncia jornalista Valéria Morgado para comandar a comunicação do Governo do Espírito Santo",
+   "veiculo": "Portal 27",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeXduQ280dHhqT0JmRVczVVJsZVFld2hnMHNMU1hBbzhWWTBxMzQzWnRQMmhfLXJ1UmswTjFrNlRaX3k3cFZ5QWFpU2gybEpSOEw3RVAxZFF5dzJ4LUl4bndqcmY3OXo1SDFSWXQyQlZIM3EyZU5FS0g1X2N4eWZrTDJqU1RGSTczMFh2NE15bE1pZUpTbjhZSTV4R1h6LUlDck9QZW00enV2YlhmREgxd3ZEdU1NRzlJLXpobTBOR2pUSml1Y2ZIdw?oc=5",
+   "data": "2026-12-17T15:25:25Z",
+   "coletado_em": "2026-12-17T15:49:10Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "4cddd276a733",
+   "titulo": "Assembleia Legislativa aprova Orçamento do ES para 2027 com 2.363 emendas",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGdybkppdlN0dWw0SVkyZVA1MGd1V1oyLUZMVnBFWVJoaU90clNZTW4tVUpRa2ZhT3FkOGc1aXFyaWpzZDJNbnFQWjVSTi1XZDl3cWRuTGxJbTA2N1hiM0g5NVBaampFc21aNUVyU28zVkdqa0U5SlBEU2U2LXB4Z2kzbnVuT0ZCN25UUEVaRTE0TEJEamRJZ0hLQkZzdC13?oc=5",
+   "data": "2026-12-17T15:24:04Z",
+   "coletado_em": "2026-12-17T15:49:10Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "controle"
+   ]
+  },
+  {
+   "id": "094349ce8113",
+   "titulo": "Pazolini convida ex-presidente da Sanasa para comandar a Cesan em meio a corte de 68% no aporte estadual",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/bastidores-da-politica/2026/12/ex-presidente-da-sanasa-cesan/",
+   "data": "2026-12-17T15:17:28Z",
+   "coletado_em": "2026-12-17T15:49:10Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "a8bc529959dc",
    "titulo": "Delegado federal que dirigiu presídios de segurança máxima vai comandar a Sejus no ES",
@@ -478,6 +547,20 @@
    "url": "https://eshoje.com.br/politica/2026/12/cultura-e-a-decima-pasta-a-ter-secretario-do-governo-pazolini-anunciado/",
    "data": "2026-12-17T13:30:18Z",
    "coletado_em": "2026-12-17T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "7663b8ab100d",
+   "titulo": "Cultura é a 11ª pasta a ter secretário do Governo Pazolini anunciado",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/cultura-e-a-decima-pasta-a-ter-secretario-do-governo-pazolini-anunciado/",
+   "data": "2026-12-17T13:30:18Z",
+   "coletado_em": "2026-12-17T15:49:10Z",
    "outras": [],
    "possivel": false,
    "triagem": 9,
