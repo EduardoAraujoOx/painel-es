@@ -1,11 +1,11 @@
 {
- "ref": "2026-12-12",
- "gerado_em": "2026-12-12T15:20:21Z",
+ "ref": "2026-12-17",
+ "gerado_em": "2026-12-17T15:20:33Z",
  "primeiro_levantamento": "2026-10-30",
  "baseline": false,
  "contagem": {
   "suspenso": 25,
-  "rescindido": 78,
+  "rescindido": 79,
   "anulado": 50
  },
  "serie": [
@@ -74,15 +74,21 @@
    "suspenso": 25,
    "rescindido": 78,
    "anulado": 50
+  },
+  {
+   "data": "2026-12-17",
+   "suspenso": 25,
+   "rescindido": 79,
+   "anulado": 50
   }
  ],
  "por_orgao": [
   {
    "orgao": "SUPERINTENDÊNCIA REGIONAL DE SAÚDE DE COLATINA",
    "suspenso": 0,
-   "rescindido": 19,
+   "rescindido": 20,
    "anulado": 24,
-   "valor": 9846018.19
+   "valor": 10015406.19
   },
   {
    "orgao": "DIRETORIA DE SAUDE DA POLICIA MILITAR",
@@ -288,7 +294,9 @@
    "valor": 21980.0
   }
  ],
- "novos": [],
+ "novos": [
+  "168|Contrato 2025.000021.44928.01/2025|Contrato|43286668000150|2025-03-20"
+ ],
  "saidas": [
   {
    "id": "22|Empenho 2026.000227.28101.02|Empenho|12639832000131|2026-11-12",
@@ -1410,6 +1418,24 @@
    "categoria": "anulado",
    "ano": "2024",
    "visto_em": null
+  },
+  {
+   "id": "168|Contrato 2025.000021.44928.01/2025|Contrato|43286668000150|2025-03-20",
+   "orgao": "SUPERINTENDÊNCIA REGIONAL DE SAÚDE DE COLATINA",
+   "orgao_id": "168",
+   "documento": "Contrato 2025.000021.44928.01/2025",
+   "tipo": "Contrato",
+   "fornecedor": "CRESCER COMPORTAMENTO E DESENVOLVIMENTO HUMANO LTDA",
+   "cnpj": "43286668000150",
+   "objeto": "REGISTRO DE PREÇOS COM CONTRATO PARA AQUISIÇÃO DE TRATAMENTO MULTIDISCIPLINAR NO MÉTODO ABA",
+   "valor_inicial": 103680.0,
+   "valor_final": 169388.0,
+   "celebracao": "2025-03-20",
+   "fim": "2026-03-25",
+   "situacao": "Rescisão Contratual",
+   "categoria": "rescindido",
+   "ano": "2025",
+   "visto_em": "2026-12-17T15:20:33Z"
   },
   {
    "id": "168|Contrato 2025.000029.44928.01/2025|Contrato|27677915000192|2025-04-24",

@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-17",
- "gerado_em": "2026-12-17T14:17:21Z",
+ "gerado_em": "2026-12-17T15:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,40 +17,40 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 34,
-   "aceitos": 20,
+   "lidos": 37,
+   "aceitos": 22,
    "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 51,
-   "aceitos": 31,
-   "possiveis": 9
+   "lidos": 49,
+   "aceitos": 30,
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 7,
+   "lidos": 10,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 8,
+   "lidos": 11,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 42,
-   "aceitos": 6,
+   "lidos": 40,
+   "aceitos": 7,
    "possiveis": 5
   },
   {
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 82,
+   "lidos": 81,
    "aceitos": 8,
    "possiveis": 8
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 84,
+   "lidos": 79,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 63,
+   "lidos": 62,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 34,
+   "lidos": 37,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -153,8 +153,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 67,
-   "aceitos": 3,
+   "lidos": 66,
+   "aceitos": 4,
    "possiveis": 10
   },
   {
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 12,
+   "lidos": 11,
    "aceitos": 4,
    "possiveis": 4
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 17,
+   "lidos": 15,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 4,
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -265,37 +264,103 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 1
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 3,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 7,
  "descartes_na_coleta": {
   "oficial_sem_tema": 6,
-  "possivel": 35,
-  "sem_contexto": 476,
+  "possivel": 37,
+  "sem_contexto": 489,
   "outro_estado": 43,
   "generico_sem_ancora": 10,
-  "excluir": 36,
-  "sem_contexto_com_tema": 28,
-  "veiculo_excluido": 47,
+  "excluir": 40,
+  "veiculo_excluido": 46,
+  "sem_contexto_com_tema": 26,
   "sigla_sem_ancora": 14,
   "exterior_sem_ancora": 3,
   "veiculo_outra_praca": 22
  },
  "itens": [
+  {
+   "id": "a8bc529959dc",
+   "titulo": "Delegado federal que dirigiu presídios de segurança máxima vai comandar a Sejus no ES",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGpHRVdfZDg0RnpTbGVvWlVzS2RVSXBJZGxLdFA3NVVGb3dIT3hidGEtNm1SQVdMNUVxaEZ1NElTaEVpYVlCa2NPcHd3UWo0Yi1mWXVvRXpid0ZrcDNOcjJCWTJaeF9tZXZKVVo5OThkVUZrem9WN2xPTnRoRExGR2NiZ3cyS0Vsd0R1ZXFMWkVUY2VoNmxMeUJMYzQ1LWZLakhmWmMxcHNwMkJabk41Ng?oc=5",
+   "data": "2026-12-17T15:06:39Z",
+   "coletado_em": "2026-12-17T15:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "44376495c73a",
+   "titulo": "Ex-bailarino vai comandar a Cultura no governo Pazolini; veja quem",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/politica/ex-bailarino-vai-comandar-a-cultura-no-governo-pazolini-veja-quem/",
+   "data": "2026-12-17T14:59:38Z",
+   "coletado_em": "2026-12-17T15:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "4c704bacb1a2",
+   "titulo": "Governo do ES define Índice de Participação dos Municípios (IPM) para 2027",
+   "veiculo": "Site Aracruz",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREJaOWhSRFZSck5WUlBuTVh2SXlKMS1Xa09PQzRTWFJxRmo5Q3RTQjROTjljYWdWem1lUks2U0xLZGFiRndmS2VsckRtOW9jb2VOVWdJME0xNW1QV1FEeWdpaXFKV2xiblZCREZBWG9wVEgtNTBrUVkxcU8zYVNVX1p5c0NDbmk3azlTTWFFVkhsdEtNQ1o3c1kydERCTkhUQXR5cFVFZ0p4cDlwRFZIcg?oc=5",
+   "data": "2026-12-17T14:54:26Z",
+   "coletado_em": "2026-12-17T15:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "79e28e97ee24",
+   "titulo": "Concurso público: Vitória convoca 200 professores para atuar na rede municipal em 2027",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/oportunidade/2026/12/vitoria-tera-mais-200-professores/",
+   "data": "2026-12-17T14:53:59Z",
+   "coletado_em": "2026-12-17T15:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "417546aeeec8",
+   "titulo": "Pazolini visita fábrica da GWM em SP e conhece modelo industrial",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/pazolini-visita-fabrica-da-gwm-em-sp-e-conhece-modelo-industrial/",
+   "data": "2026-12-17T14:50:43Z",
+   "coletado_em": "2026-12-17T15:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "984a9c8cd609",
    "titulo": "Pazolini anuncia Marcelo Lages como novo secretário de cultura do ES",
@@ -308,6 +373,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "71ebc47377e3",
+   "titulo": "ES descarta suspensão da captação de água após vazamento de produto cancerígeno em Minas Gerais",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbnk1X2tiTnR0dmZKeWcwT2VWalVncFAyWmtFZ2RmWUs3bVZtZXU1WkJfRWZOQkVSZVJOMEFrWTNtVThUUzZteVk5b2NqWXY1RFBsVnBLeXJJMTN1SmNhWERONmdwOE5PdHdLbGFDNjZYVFJqTklSeUhENHhTX2lRQW4wbFBhYURjVGF4QV85U2tqdnlxWHIzUWpoa0ZHSHE3UnVFWlFWa2ZUNDhfYWlxTzdGcV8wUzFsQjk1YWlXNUVDYlJtWnZFOA?oc=5",
+   "data": "2026-12-17T14:15:30Z",
+   "coletado_em": "2026-12-17T15:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
    ]
   },
   {
@@ -396,7 +475,7 @@
    "id": "a83c1cfd17a6",
    "titulo": "Cultura é a décima pasta a ter secretário do Governo Pazolini anunciado",
    "veiculo": "ES Hoje",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ1ZRdXBWZ01GcTFHbEZ2dlppZ2dERGQwZWlsRFBtTHJHWDFWc19Qelo4ZFloTE1IM2lPUE83eWNhYnZBVkRoLXRNSl9jWnQwQktCVTlQRTg5bTROQjIyRWdGaHhCVS1yaGEyUW8zUjlmYjFMdVpIOWtKcUZINHlVbTFsQzhlWlV2ZnZVTXMyQVVBaWgwVGR3STNOMWU4X2NPbFdzb0hwR053eG54UDBfNw?oc=5",
+   "url": "https://eshoje.com.br/politica/2026/12/cultura-e-a-decima-pasta-a-ter-secretario-do-governo-pazolini-anunciado/",
    "data": "2026-12-17T13:30:18Z",
    "coletado_em": "2026-12-17T14:17:21Z",
    "outras": [],
@@ -407,12 +486,38 @@
    ]
   },
   {
+   "id": "23126f09375a",
+   "titulo": "ICMS 2027: Cariacica passa Vitória e VV despenca no Índice de Participação dos Municípios",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/icms-2027-cariacica/",
+   "data": "2026-12-17T13:24:33Z",
+   "coletado_em": "2026-12-17T15:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
    "id": "7a16e7dbadc5",
    "titulo": "Marina Ruy Barbosa nega romance com deputado André Janones",
    "veiculo": "A Gazeta",
    "url": "https://www.agazeta.com.br/hz/tv-e-famosos/marina-ruy-barbosa-nega-romance-com-deputado-andre-janones-1226",
    "data": "2026-12-17T13:21:54Z",
    "coletado_em": "2026-12-17T14:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "009d072a1526",
+   "titulo": "Câmara aprova R$ 1,7 milhão em emendas para Vila Valério",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/camara-aprova-emendas-vila-valerio/",
+   "data": "2026-12-17T13:21:40Z",
+   "coletado_em": "2026-12-17T15:17:18Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
