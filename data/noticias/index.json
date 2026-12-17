@@ -1,6 +1,6 @@
 {
- "ref": "2026-12-16",
- "gerado_em": "2026-12-16T23:17:20Z",
+ "ref": "2026-12-17",
+ "gerado_em": "2026-12-17T00:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 30,
-   "aceitos": 20,
+   "lidos": 33,
+   "aceitos": 21,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 50,
+   "lidos": 48,
    "aceitos": 30,
    "possiveis": 8
   },
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 100,
-   "aceitos": 8,
+   "lidos": 99,
+   "aceitos": 9,
    "possiveis": 7
   },
   {
@@ -114,7 +114,7 @@
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
    "lidos": 11,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 47,
+   "lidos": 52,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -138,14 +138,14 @@
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 62,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 27,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -153,8 +153,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 69,
-   "aceitos": 3,
+   "lidos": 67,
+   "aceitos": 2,
    "possiveis": 7
   },
   {
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 10,
+   "lidos": 11,
    "aceitos": 5,
    "possiveis": 3
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 8,
+   "lidos": 10,
+   "aceitos": 9,
    "possiveis": 1
   },
   {
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 2
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 3
   },
   {
@@ -278,21 +278,61 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 10,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
   "oficial_sem_tema": 5,
-  "sem_contexto": 466,
-  "excluir": 52,
   "possivel": 35,
-  "outro_estado": 35,
+  "sem_contexto": 470,
+  "excluir": 52,
+  "outro_estado": 34,
   "generico_sem_ancora": 7,
   "sem_contexto_com_tema": 20,
   "exterior_sem_ancora": 6,
-  "veiculo_excluido": 57,
-  "veiculo_outra_praca": 16,
+  "veiculo_excluido": 56,
+  "veiculo_outra_praca": 17,
   "sigla_sem_ancora": 14
  },
  "itens": [
+  {
+   "id": "e0593b388b4d",
+   "titulo": "Câmara de Linhares rejeita reforma da previdência e MPES critica: “Omissão”",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/camara-de-linhares-rejeita-reforma-da-previdencia-e-mpes-critica-omissao/",
+   "data": "2026-12-17T00:01:16Z",
+   "coletado_em": "2026-12-17T00:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "485107ec2d03",
+   "titulo": "Pazolini participa de plenária dos vereadores capixabas e prestigia posse da nova presidência da ASCAMVES",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcTdiWW9IUWZwX2M0RmppMnh3bFh3Z08yR2JHMnRTb2dERHhiWURMRi1STTZha2JQTUxQWm95YjBjdWtOYndFTEtTczRLWXBNS2ZDZ3VCQlR6STJIejY5T1UzQjlUTm04azh2a0h2QzhkdGxVaFVmc3BuNmQwdHJMb0RxNFk1dG1vR0QwQUgyZWRqRFY4VnBLWUFzdlB5d0NfZDdRR1ZNUlRaQ3AwSTh5TFdqSEMtQllrMVBUTjVaY18taVhNNEVrUXNiaGVHcjg?oc=5",
+   "data": "2026-12-16T23:55:31Z",
+   "coletado_em": "2026-12-17T00:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "eb27fcea65b8",
+   "titulo": "Sistema penitenciário: delegado federal vai comandar Sejus",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObm53MkJXeHg2VXZRLU9wc1EydWViZm1TNFlmSjRwWUZ2YUxmR3M4UnlHZU5QZGhGQVFxTlVOX1VZUDdqc0pGcjM5U0xhLVpTanR1SlE2OVdWR0tRekVfdTFPRjhRc21FeXQ0MzYxZ0FPc0Q3R3ZNa0JjOFgwWGFBNk53ZW1yZw?oc=5",
+   "data": "2026-12-16T23:17:48Z",
+   "coletado_em": "2026-12-17T00:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "b13e85d316a0",
    "titulo": "Caminhão pega fogo perto da Ceasa em Cariacica",
@@ -401,6 +441,20 @@
    "url": "https://www.folhavitoria.com.br/cultura/eventos/o-que-se-sabe-sobre-o-show-de-shakira-no-es-apos-saida-de-produtoras-e-venda-de-ingressos-suspensa/",
    "data": "2026-12-16T22:23:37Z",
    "coletado_em": "2026-12-16T23:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "0b0f8193307d",
+   "titulo": "Show da Shakira no ES foi cancelado? Veja o que se sabe",
+   "veiculo": "Folha Vitória",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVXNyTktZSXhjYTk4UGJqZGRTZkZZa1ZLd2Z6WEkxZVgtM09WeHVMZFBVRGlBWFZYYmlRbkdraWUzQXR5QURtOGFySjFQcFNiUExSVjZzbGNUMGsxWDludVF2UnZLVFpiWnF3Q1VNeFRlV21JTkpubVVKTmpnRFpfVGpUc3UwcDNIemVGNHJWYzZ3RThuanlQWTk1TURNSnB4QVQ5M0xiVlVjWHpnQl9jMDZwTFdwRWpYUDhpbXRBLUJLaDdqc1hYN1FwalJYMnV5cmlBTTNNeGxUVXEySGdtag?oc=5",
+   "data": "2026-12-16T22:23:37Z",
+   "coletado_em": "2026-12-17T00:17:16Z",
    "outras": [],
    "possivel": false,
    "triagem": 9,
