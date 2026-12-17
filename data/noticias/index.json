@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-17",
- "gerado_em": "2026-12-17T00:17:16Z",
+ "gerado_em": "2026-12-17T01:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
+   "lidos": 50,
    "aceitos": 30,
-   "possiveis": 8
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -49,16 +49,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 40,
+   "lidos": 38,
    "aceitos": 5,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
    "lidos": 9,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 1
   },
   {
@@ -75,7 +75,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 8,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -89,17 +89,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 43,
-   "aceitos": 2,
+   "lidos": 45,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 99,
+   "lidos": 92,
    "aceitos": 9,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 5,
-   "possiveis": 0
+   "lidos": 12,
+   "aceitos": 6,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -129,8 +129,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 52,
-   "aceitos": 3,
+   "lidos": 60,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -139,22 +139,22 @@
    "ok": true,
    "lidos": 62,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 26,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 67,
-   "aceitos": 2,
+   "lidos": 68,
+   "aceitos": 3,
    "possiveis": 7
   },
   {
@@ -169,8 +169,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 5,
+   "lidos": 12,
+   "aceitos": 6,
    "possiveis": 3
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 3,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -278,19 +278,19 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "oficial_sem_tema": 5,
-  "possivel": 35,
-  "sem_contexto": 470,
+  "oficial_sem_tema": 6,
   "excluir": 52,
-  "outro_estado": 34,
-  "generico_sem_ancora": 7,
-  "sem_contexto_com_tema": 20,
-  "exterior_sem_ancora": 6,
+  "sem_contexto": 473,
+  "possivel": 34,
+  "outro_estado": 33,
+  "generico_sem_ancora": 6,
+  "sem_contexto_com_tema": 21,
+  "exterior_sem_ancora": 5,
+  "sigla_sem_ancora": 13,
   "veiculo_excluido": 56,
-  "veiculo_outra_praca": 17,
-  "sigla_sem_ancora": 14
+  "veiculo_outra_praca": 18
  },
  "itens": [
   {
@@ -300,7 +300,12 @@
    "url": "https://www.folhavitoria.com.br/politica/camara-de-linhares-rejeita-reforma-da-previdencia-e-mpes-critica-omissao/",
    "data": "2026-12-17T00:01:16Z",
    "coletado_em": "2026-12-17T00:17:16Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Folha do ES",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLVBoVlJzb0VIYWJIWVA0MVpsUF80aF9idmVrbnhXeTk5SzZCaEN0VFdMTXVLY1dBUTFBZTkzblA4YWkyUGF5NTBpWjBXeFNDbTdWOGNtRy1HMVFjZ0c0c1F2aXIxMnFUUDA1QmNkaWk3bjBOckNGemlLWXBUbE5kV29wZUNsaDRscDdFdzdEWXZpRHhCNUtQNlNjNA?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -332,6 +337,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "ae56185484cb",
+   "titulo": "Pazolini escolhe novo secretário da Justiça no ES",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR3Jaak1wbW10R3pZRngwQUo3dnhZNG12VDZjSWV0NDBBQUtHaS05X0U1bkJLZmswemZQdEl2TGk0YldZRlVJRUdFSXNqQVppdnJ4Z2hfT2I1OWx4cG9TV3RtNDJVZkNFWWxOdG5BN2x6RkRUZllwclVsbXMwVGNkTVJwekJoZ0VGXzJFSXFYT2ctTUVEbUVheUxvWnY2a0lOdjRBWjZvV2VKcTFqRHBQMzMzQXUtTFd6bF9WWHhDUFFiUmpTV1NYcEVR0gHYAUFVX3lxTFBzTElmUVZUTGtvRnpIOXNyZXNJcnNjbUtUWDlpcUNqZ05xTHRwWkZIQS1VSUZ0LWtPRGdObWhRbmJjRXFfQTFBek91NUkxc2J4SFlONm9hc3Fubm1ucURPaEJkUFJnYnlrclRnOWg0OHNKSjR0VGw3SjZPV2ZaUk5icXhmV0RiWU55cGpPMlFPX1hqcl8zMFh4dlBQbE8yUTNhOUFLR0VlZ1V2eERRTFJyVEd2LXRqX3BCMjg2dTZoUnEwc2RsN3F3LWIyRUdLb3dRU3NOc3dKbQ?oc=5",
+   "data": "2026-12-16T23:02:23Z",
+   "coletado_em": "2026-12-17T01:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
   },
   {
    "id": "b13e85d316a0",
@@ -432,6 +451,20 @@
    "triagem": 9,
    "temas": [
     "transicao"
+   ]
+  },
+  {
+   "id": "7ccf81c73a98",
+   "titulo": "Jorginho é suspenso por doping e desfalca Flamengo na Supercopa Rei contra o Palmeiras",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/esportes/jorginho-e-suspenso-por-doping-e-desfalca-flamengo-na-supercopa-rei-contra-o-palmeiras/",
+   "data": "2026-12-16T22:25:00Z",
+   "coletado_em": "2026-12-17T01:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
    ]
   },
   {
