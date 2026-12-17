@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-17",
- "gerado_em": "2026-12-17T20:17:15Z",
+ "gerado_em": "2026-12-17T20:34:29Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,9 +17,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 38,
+   "lidos": 39,
    "aceitos": 20,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 13,
+   "lidos": 32,
+   "aceitos": 14,
    "possiveis": 4
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 8,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 38,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 84,
+   "lidos": 82,
    "aceitos": 6,
    "possiveis": 9
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 6,
+   "lidos": 16,
+   "aceitos": 7,
    "possiveis": 2
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 92,
+   "lidos": 97,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -145,15 +145,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 39,
-   "aceitos": 2,
-   "possiveis": 1
+   "lidos": 38,
+   "aceitos": 3,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 61,
    "aceitos": 4,
    "possiveis": 10
   },
@@ -195,7 +195,7 @@
    "ok": true,
    "lidos": 19,
    "aceitos": 5,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 9,
    "possiveis": 3
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -278,21 +278,92 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 5,
  "descartes_na_coleta": {
   "oficial_sem_tema": 5,
   "excluir": 30,
   "possivel": 40,
-  "sem_contexto": 495,
+  "sem_contexto": 497,
   "sem_contexto_com_tema": 27,
   "generico_sem_ancora": 9,
-  "outro_estado": 41,
+  "outro_estado": 42,
   "veiculo_excluido": 40,
   "exterior_sem_ancora": 3,
   "veiculo_outra_praca": 24,
-  "sigla_sem_ancora": 11
+  "sigla_sem_ancora": 10
  },
  "itens": [
+  {
+   "id": "506d57b09542",
+   "titulo": "O que Cris Samorini diz sobre perda de secretários para Pazolini",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/leticia-goncalves/o-que-cris-samorini-diz-sobre-perda-de-secretarios-para-pazolini-1226",
+   "data": "2026-12-17T20:30:43Z",
+   "coletado_em": "2026-12-17T20:34:29Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "538c8ade0c02",
+   "titulo": "Pazolini anuncia economista de SP para comandar a Cesan",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/pazolini-anuncia-economista-de-sp-para-comandar-a-cesan-1226",
+   "data": "2026-12-17T20:30:42Z",
+   "coletado_em": "2026-12-17T20:34:29Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "00a544df0019",
+   "titulo": "São Mateus consolida avanço no rateio do ICMS e mantém posição à frente de Cachoeiro",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNGpQdW5IZlNxaTZ3VUo0Zkg1VFBIamljM0tYbG13T24zUklXWmlyc2tuNE5aRV9LLU0yakdIUDRqaGpUZFdQMktvcFBXYjNsWHBiVEVxYUdfOEhlTk1yR2VYRzBSc3oxZTVCQ3VyYUJnSXdzclUydnh0emtNZjk4RDdVdGVlaGxSZlotdVBxNmFNY01zRGdhczM4aFd3UUlHMGcyV1o4eGZCbHZDb2c?oc=5",
+   "data": "2026-12-17T20:29:28Z",
+   "coletado_em": "2026-12-17T20:34:29Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "0cfd980b90d3",
+   "titulo": "TC-ES suspende licitação já homologada pelo Estado de R$ 122,6 milhões",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/tc-es-suspende-licitacao-ja-homologada-pelo-estado-de-r-1226-milhoes/",
+   "data": "2026-12-17T20:28:58Z",
+   "coletado_em": "2026-12-17T20:34:29Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "restricao",
+    "contratos"
+   ]
+  },
+  {
+   "id": "7e03dad4475d",
+   "titulo": "Pazolini anuncia nome para a presidência da Cesan",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ycmpHRzVuZGtMY2tzWjA0c01BRFdlTkstcUpDTHpZYlRyRzdNZENNcFBfVWZBXzFWcXR3MTRybGdsSG85NGZDZnVUQUtuUTA0UzN6NjdzNEZpX25TRTdDRFBQNTlaWUNWWFhBMGtrekpiZ0Q3MXRhZkJvbXRxT1U?oc=5",
+   "data": "2026-12-17T20:15:40Z",
+   "coletado_em": "2026-12-17T20:34:29Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "45589ebd89b8",
    "titulo": "Regras da aposentadoria mudam em 2027: vale a pena antecipar o pedido?",
