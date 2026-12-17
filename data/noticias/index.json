@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-17",
- "gerado_em": "2026-12-17T13:17:14Z",
+ "gerado_em": "2026-12-17T14:17:21Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,24 +17,24 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 33,
+   "lidos": 34,
    "aceitos": 20,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 50,
-   "aceitos": 28,
+   "lidos": 51,
+   "aceitos": 31,
    "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 8,
+   "lidos": 9,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 48,
+   "lidos": 47,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 82,
    "aceitos": 8,
-   "possiveis": 6
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 15,
+   "lidos": 17,
    "aceitos": 7,
-   "possiveis": 1
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 92,
+   "lidos": 84,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -139,22 +139,22 @@
    "ok": true,
    "lidos": 63,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 34,
    "aceitos": 0,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 66,
-   "aceitos": 2,
+   "lidos": 67,
+   "aceitos": 3,
    "possiveis": 10
   },
   {
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 4,
    "possiveis": 4
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 7,
+   "lidos": 9,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 14,
+   "lidos": 17,
    "aceitos": 3,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 8,
-   "possiveis": 2
+   "aceitos": 9,
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 4,
-   "possiveis": 1
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -264,35 +265,159 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
  "novos_na_coleta": 4,
  "descartes_na_coleta": {
   "oficial_sem_tema": 6,
-  "possivel": 32,
-  "sem_contexto": 510,
-  "outro_estado": 44,
-  "generico_sem_ancora": 9,
-  "excluir": 39,
-  "sem_contexto_com_tema": 27,
-  "veiculo_excluido": 45,
-  "sigla_sem_ancora": 15,
-  "exterior_sem_ancora": 4,
+  "possivel": 35,
+  "sem_contexto": 476,
+  "outro_estado": 43,
+  "generico_sem_ancora": 10,
+  "excluir": 36,
+  "sem_contexto_com_tema": 28,
+  "veiculo_excluido": 47,
+  "sigla_sem_ancora": 14,
+  "exterior_sem_ancora": 3,
   "veiculo_outra_praca": 22
  },
  "itens": [
+  {
+   "id": "984a9c8cd609",
+   "titulo": "Pazolini anuncia Marcelo Lages como novo secretário de cultura do ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/pazolini-anuncia-marcelo-lages-como-novo-secretario-de-cultura-do-es/",
+   "data": "2026-12-17T14:15:39Z",
+   "coletado_em": "2026-12-17T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "d341c7571c54",
+   "titulo": "Governo do Estado define Índice de Participação dos Municípios (IPM) para 2027",
+   "veiculo": "Sefaz ES",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTU9XNnV5Y2F5U0pJX2FYUndHTUlaVjRlNjlQcUs4VjNoZzR3VklZTzNYak91QUlqTlVxSkJGTGNTUllHaGt6akZXdE9uTGdVdkVKNnJwblF5eEFkeE1CazF3dnlfZWgyZmI1aWUyRlBFOVRJQlVRTU5nTExhbTVsR2FJSV81UTRpWTFRdnJEOXFuZjdHQ2hpUjFFVG9WcEtvUHc?oc=5",
+   "data": "2026-12-17T14:08:00Z",
+   "coletado_em": "2026-12-17T14:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "7660f654a9bb",
+   "titulo": "Lorenzo Pazolini anuncia próximo secretário da Cultura do ES",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/lorenzo-pazolini-anuncia-proximo-secretario-da-cultura-do-es-1226",
+   "data": "2026-12-17T14:06:00Z",
+   "coletado_em": "2026-12-17T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "387b3fe493ca",
+   "titulo": "Governador eleito anuncia Marcelo Lages para a Secretaria de Estado da Cultura",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWlgxR3VoeEdLVnNTc09KaWNuV3huUDhCQVhxLWw2MGpuM1FnNk9iS1pxZUpSRzVseXg4VWRIYmlKamQycGVINllvdkp3Wm1CeTRaT0NBakZINmdqazlicGplR2xwd1pPSXpjYmNCbl9TQUlGeldia1g5SHpySWpoVWl1MTllbjU3SXFldGNCX2VHMGl2TkVDREVYWHRqT3dHVTVGVlNBOVpRQVM2cUdJblpR?oc=5",
+   "data": "2026-12-17T13:53:46Z",
+   "coletado_em": "2026-12-17T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "975e34030b1e",
+   "titulo": "Secretaria de Cultura do ES: Marcelo Lages é o escolhido",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjLW01WGhGMXF6NE9jXy1uUjFlUlBZS3IwaWxlSThoUm9yaE9WN2tBZWlmQ2pHNkdBbWd6U0FBTEhsNEZoXzVZOVp2WkJLdHdKaWdSdl9zbHVEZW9zLTVkTjB3RDA0bTN3QUp4S3RqLVY?oc=5",
+   "data": "2026-12-17T13:49:05Z",
+   "coletado_em": "2026-12-17T14:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "4d6ab2bbca57",
+   "titulo": "Serra realiza primeiro curso de Inteligência para servidores da defesa social",
+   "veiculo": "Agora ES",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZWRoYUxfbU9qQ2RIVGlkcDdDc3Q4a1hSR3ZsRVdOeDNiWlA0U2FmbDFNZWpDRF9ZVFhKTmh5NFkyMGpSSFVaQ2RoOXJqRm1jWlZleUpTcVZRUW1TZHVJTHZtWnhPZjdaOVlFbDNnbTJJd0tQbXhKMjROMHF0akY1UXktRDd6dFJmWDNjN0Q2dWY3dzBRU2pYT1VKR2hiYUxpMkRyQTZMdkJ2cEhIN0hIU2otUHg?oc=5",
+   "data": "2026-12-17T13:34:35Z",
+   "coletado_em": "2026-12-17T14:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "00e1af5e9b72",
+   "titulo": "CBTU abre licitação para comprar mais cinco trens usados para o Metrô do Recife",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN2FrSlRDRkpGVXVjOXpNTEw4TUEwbWtmaDlyVk95TlFfQVk0NTdHQnBienBIb0swLTF0WXZ5T3YxQm9wclFfWmp2a0FqTnA4NTV3ZkRQUHJaYWVseGltaXRDSHBtWXlMdHJ3aVJ2TkxfczNlcFZaZTVkdDA3UVhRMS1DVTRnTFI1V1NhVklBNW5GajMyajBqQXBPNFc5dkstcDE2YVJzMC1jTHlTbjZ3czlwaE9tNWtiTUhzQjJVczM1d0Q4WnNhMmFR?oc=5",
+   "data": "2026-12-17T13:30:25Z",
+   "coletado_em": "2026-12-17T14:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "a83c1cfd17a6",
+   "titulo": "Cultura é a décima pasta a ter secretário do Governo Pazolini anunciado",
+   "veiculo": "ES Hoje",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ1ZRdXBWZ01GcTFHbEZ2dlppZ2dERGQwZWlsRFBtTHJHWDFWc19Qelo4ZFloTE1IM2lPUE83eWNhYnZBVkRoLXRNSl9jWnQwQktCVTlQRTg5bTROQjIyRWdGaHhCVS1yaGEyUW8zUjlmYjFMdVpIOWtKcUZINHlVbTFsQzhlWlV2ZnZVTXMyQVVBaWgwVGR3STNOMWU4X2NPbFdzb0hwR053eG54UDBfNw?oc=5",
+   "data": "2026-12-17T13:30:18Z",
+   "coletado_em": "2026-12-17T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "7a16e7dbadc5",
+   "titulo": "Marina Ruy Barbosa nega romance com deputado André Janones",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/hz/tv-e-famosos/marina-ruy-barbosa-nega-romance-com-deputado-andre-janones-1226",
+   "data": "2026-12-17T13:21:54Z",
+   "coletado_em": "2026-12-17T14:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "6a825323f559",
    "titulo": "Taxas estaduais terão reajuste de 4,63% no ES em 2027",
@@ -426,6 +551,18 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOckR2MnotVF9hTlpkdDNXX010OWFZUzFESTBaekF4LVMzWHZGMjVyV3ZZbTJmSWZJbDZOQzg4LUhKNC1Kb2FSTTMtX09WdDFBOVlZbmJQVnVEY3p3TWNWNzZtTURKcWp6bzRRUG02eUNKZ3AwNDFnVG5iVE9lN1o5QU5jZFo4cHA0U2VJdGRFWkJyWDM0dm9fWTNfN1h6NFV4cGZITA?oc=5",
    "data": "2026-12-17T09:00:00Z",
    "coletado_em": "2026-12-17T09:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "29388cf5dfb0",
+   "titulo": "Governo Federal seleciona R$ 236,5 milhões em financiamentos para 268 ônibus do Sistema Rio e renovação das frotas da Serramar e Praia Sol (ES)",
+   "veiculo": "Diário do Transporte",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQMUtqaVFINU5LdjFpZ3BqTnplek9URlp5TExBN2kxVDBJMEZmODN1ZFNJeWFGOW9felZ0Nm5oVHpBMGtGSU5xRm95TmxqeVpYakNWSUNXRFVEYkRERWM0R0RFaTJNcmhQTjNTZ0tHcHg1VTlicjNjQkRuMzVjdHZlQ2hmamNNT1VjWUhRWFZrVm9qS2Y5UWY5OTVVbkI5bGpPdWxGRUlLeDF2SzEzb1hhOVhmSXRpcG8xeUNDaTVoOWtZLTFIbHplMGxOb0FlOTF0ZEVNX0k4WmJBRURDZmhvUkF5Z3R0UTZaQXJkZWtZM1pYYTJjWUFienNOODhaa0pvVlNXbHJINXY2X1hQTEE2X1YwSdIBmAJBVV95cUxQUDRwUzJRQkl5UGVzN0hkamhFY2d2RF92YmFZYm1HZTBlQjVYRjRXT0wtN0xhdzNPY1dFMC1PdWh4a1NBbkhkRGJ3SnNZNGZILXBZMmJ1MzFjVFBiZWd5cmhaejJUM3Q3STMyUlhsampVR3MzMHBtc1l0WDNzSHdNRUoxLXA2Z1pPMEFXNkhRVU1sc2pXOGZMSU53aDZzbnpMRjI1SWdMZTZ3cVRnMVl6ZXlZYnJGSkExN0RfZ2lXVVVQZGdwbW5BckZJdDVxemJLX2ZoWlV5SnFDemtzZVM0cWV6b0hUOUdIelp3NzVHOEl2QVFBMXF4a3k2bVZJNFhSYmJxRlZnTDM4Y3FQaXo3MFZJTERVdkdT?oc=5",
+   "data": "2026-12-17T08:42:18Z",
+   "coletado_em": "2026-12-17T14:17:21Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
@@ -1627,6 +1764,10 @@
     {
      "veiculo": "Arena de Notícias",
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZWpEb2NXakVlYVc5MHVuYWpiZUt5Unp0ZHdmcmQxTlZYTDN0cTYwZWcyYm5hbHNYbFBMbWRIYTNSTk5vLU04TkpyUER5dmoxM19Kd3FCWm1RZ2toYXphYTN1ZnlNbUY2RXM5alJmZkhkMzJtbnZoRHVpellmeVlBUW1qamkxZ3BETjZueUxMc0tJTUwxejFWQWs4NTMxNjVXOUF0M3o1ckxlTjdiWHdCY2FuQWREamNVQTVpWjZKMUhvV2RoQVpwLVljTlpEd1dFcEdHTW51aDkyZl9zbnhUbW5fSXU4NV9DcFlWdEh2eURWVU41YnlwUVd3?oc=5"
+    },
+    {
+     "veiculo": "Agora ES",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVHp2X1drRktOZGZFLTlXSVhsSXdMT0NkZTc3NVdFeVB3cWlxMUFSMHE1bEF1WFlIaVg1Rkp4NC1tVG9LOEh2aFE4LVBCX2NpZ1JsT29QV2ZKTHRvWFRON3N0MS1pYVBIRnE1UklHWDdIVnpTS0tXcWg3alF5TzBlYkNpTmc3YVR1MWx2UVpUQk9lS0FHXzl4VjJ5MU9LWTM0UFZYOTNoZVVhZVFPRDRlOTlZVWh6N2ljUHR1elV3RXhvUlk1ZlEzeG5Mb1dJOTI0Y01hVjlYYlRsRWJQajFYYzQ1aERUU1FScnVwT0lB?oc=5"
     }
    ],
    "possivel": false,
