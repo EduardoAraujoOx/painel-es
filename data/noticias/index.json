@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-17",
- "gerado_em": "2026-12-17T12:17:13Z",
+ "gerado_em": "2026-12-17T13:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 49,
-   "aceitos": 27,
+   "lidos": 50,
+   "aceitos": 28,
    "possiveis": 9
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 8,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 45,
+   "lidos": 48,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 82,
    "aceitos": 8,
-   "possiveis": 8
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 63,
    "aceitos": 1,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 28,
+   "lidos": 30,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 66,
    "aceitos": 2,
-   "possiveis": 11
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -170,15 +170,15 @@
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
    "lidos": 13,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 8,
+   "lidos": 8,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 8,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Folha Vitória",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -227,14 +227,14 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 4,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 3
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -278,21 +278,77 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
   "oficial_sem_tema": 6,
-  "possivel": 37,
-  "sem_contexto": 499,
+  "possivel": 32,
+  "sem_contexto": 510,
+  "outro_estado": 44,
   "generico_sem_ancora": 9,
-  "outro_estado": 39,
-  "excluir": 42,
-  "sem_contexto_com_tema": 25,
-  "veiculo_excluido": 48,
+  "excluir": 39,
+  "sem_contexto_com_tema": 27,
+  "veiculo_excluido": 45,
   "sigla_sem_ancora": 15,
   "exterior_sem_ancora": 4,
   "veiculo_outra_praca": 22
  },
  "itens": [
+  {
+   "id": "6a825323f559",
+   "titulo": "Taxas estaduais terão reajuste de 4,63% no ES em 2027",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53dFBITms0UkpxU2NtVVpZOU1HOFd5SVdCZ3BTMm9CX2E4eVV5N2dCd3lTNXdydFhiUkROZDVyTExhZU9UVEtTeVFkOXdSUHRWaWdVRG5kYWk4T1JzRzNFclcyejVURExObjlCd1NmRXlHMXJpRGpYZGpZdw?oc=5",
+   "data": "2026-12-17T12:49:48Z",
+   "coletado_em": "2026-12-17T13:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "352e864706d7",
+   "titulo": "Vitória e Vila Velha perdem espaço na partilha do ICMS do Estado em 2027",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/vitor-vogas/vitoria-e-vila-velha-perdem-espaco-na-partilha-do-icms-do-estado-em-1226",
+   "data": "2026-12-17T12:42:30Z",
+   "coletado_em": "2026-12-17T13:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "17e4847c2a40",
+   "titulo": "Novo reconduz Iuri Aguiar e reforça aliança com Pazolini e Erick Musso",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/novo-reconduz-iuri-aguiar-e-reforca-alianca-com-pazolini-e-erick-musso/",
+   "data": "2026-12-17T12:39:27Z",
+   "coletado_em": "2026-12-17T13:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "4c58e889d9d9",
+   "titulo": "Brasil: Estado Presente vira política de Estado e coloca desafio na mesa de Pazolini",
+   "veiculo": "Prensa Mercosur",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbVQ0V1J0TC1tUmlWQzZkTGU5Y2szMmRTQzN6aXZzTUFqbzB1c2ttTzNsQXRja3A3ZnJXMTlEcFBPcVZub2hOMnhoWnJIbU44UzN3SEZMZkt4bS05YkwxNkUzS2ZIaW82TGJkNDFXdnJSRDZMbi1EUlViWE02cF93WVRKc0hBeUtYUDJielhyT1ZEWmFYRUkxb3JsbzBNZXBHRnhCYWpvWU51aXAtbGprS0xwRDB6WHZXa2ZhME5ZRQ?oc=5",
+   "data": "2026-12-17T12:26:28Z",
+   "coletado_em": "2026-12-17T13:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "e44072ddb0fd",
    "titulo": "Ales recorre ao STF por isenção de água para agricultores familiares",
