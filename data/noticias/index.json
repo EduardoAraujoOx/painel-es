@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-17",
- "gerado_em": "2026-12-17T09:17:16Z",
+ "gerado_em": "2026-12-17T11:17:23Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 51,
-   "aceitos": 29,
+   "lidos": 52,
+   "aceitos": 30,
    "possiveis": 9
   },
   {
@@ -34,14 +34,14 @@
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 7,
-   "possiveis": 2
+   "aceitos": 8,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 8,
    "possiveis": 0
   },
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 49,
+   "lidos": 39,
    "aceitos": 7,
-   "possiveis": 8
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 43,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -114,7 +114,7 @@
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
    "lidos": 14,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 95,
+   "lidos": 93,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -139,13 +139,13 @@
    "ok": true,
    "lidos": 64,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 25,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 66,
    "aceitos": 2,
-   "possiveis": 9
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 12,
+   "lidos": 14,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -218,8 +218,8 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
-   "possiveis": 0
+   "aceitos": 0,
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -264,35 +265,51 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
   "oficial_sem_tema": 6,
-  "sem_contexto": 509,
-  "excluir": 45,
+  "sem_contexto": 481,
   "possivel": 35,
-  "generico_sem_ancora": 13,
-  "outro_estado": 33,
-  "veiculo_excluido": 50,
-  "sem_contexto_com_tema": 23,
+  "generico_sem_ancora": 10,
+  "outro_estado": 35,
+  "excluir": 37,
+  "veiculo_excluido": 51,
   "sigla_sem_ancora": 15,
-  "exterior_sem_ancora": 4,
-  "veiculo_outra_praca": 20
+  "sem_contexto_com_tema": 21,
+  "exterior_sem_ancora": 3,
+  "veiculo_outra_praca": 21
  },
  "itens": [
+  {
+   "id": "85cbc9a7aa0f",
+   "titulo": "A reforma tributária foi adiada?",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/a-reforma-tributaria-foi-adiada/",
+   "data": "2026-12-17T10:30:00Z",
+   "coletado_em": "2026-12-17T11:17:23Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "89ff5cbaecd0",
    "titulo": "Cris Samorini já tem time de secretários na manga",
@@ -318,6 +335,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "de0cf40e57ed",
+   "titulo": "Prefeitura e Detran realizam campanha de conscientização no trânsito em São Carlos",
+   "veiculo": "Radio Sanca Web TV",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT2lqWV94Qi1OTmkyZUpJSVI5Q3V3bjVHM3JXT01wUnU5bzVCM3RjWXlnVU1tZjhRbmF0aWRTR0tsZjBBNXFjNW53cjdLT2dEbnJ6MTgxQjJYbzB1WmdseUo3WjFBU21WbjNzTU1XV0lyc1BpN3I1V1FwY3k0cEtMcFhDVUx4YTd1Z2ZiNF9xZl9sU0MzWUtsbE5nbHg5V2hCZ0t0dFFaNERneHpEREZLbFhlM2wxT2h2cFhFTzBEU08ySUZfdnZYdGtnMGE?oc=5",
+   "data": "2026-12-17T07:43:50Z",
+   "coletado_em": "2026-12-17T11:17:23Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "5feba351e802",
