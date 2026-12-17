@@ -1,16 +1,19 @@
 {
- "ref": "2026-12-16",
- "gerado_em": "2026-12-16T22:17:47Z",
+ "ref": "2026-12-17",
+ "gerado_em": "2026-12-17T09:17:43Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-11-05",
  "baseline": false,
  "contagem": {
-  "decreto": 30,
+  "decreto": 32,
   "transicao": 1,
   "fiscal": 20,
   "lei": 29
  },
- "novos": [],
+ "novos": [
+  "2085323",
+  "2085326"
+ ],
  "edicoes_lidas": [
   11522,
   11524,
@@ -96,6 +99,7 @@
   11727,
   11729,
   11737,
+  11738,
   11739
  ],
  "ignoradas": [
@@ -125,6 +129,34 @@
   "2084322"
  ],
  "itens": [
+  {
+   "id": "2085326",
+   "edicao": 11738,
+   "data": "2026-12-17",
+   "tipo": "decreto",
+   "temas": [
+    "outro"
+   ],
+   "titulo": "DECRETO Nº 6546 -R - Estabelece o VRTE para o exercício de 2027 - 2026-95CTR",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Altera o Valor de Referência do Tesouro Estadual - VRTE, para o exercício de 2027.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2085326/11738",
+   "visto_em": "2026-12-17T09:17:43Z"
+  },
+  {
+   "id": "2085323",
+   "edicao": 11738,
+   "data": "2026-12-17",
+   "tipo": "decreto",
+   "temas": [
+    "tributario"
+   ],
+   "titulo": "DECRETO Nº 6545 -R - Estabelece os valores do VAF e do IPM para 2027 - 2026-LGGGR",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Estabelece os valores definitivos do Valor Adicionado Fiscal e do Índice de Participação dos Municípios no produto da receita do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, que vigorarão em 2027.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2085323/11738",
+   "visto_em": "2026-12-17T09:17:43Z"
+  },
   {
    "id": "2084323",
    "edicao": 11737,
