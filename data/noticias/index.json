@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-18",
- "gerado_em": "2026-12-18T19:17:18Z",
+ "gerado_em": "2026-12-18T20:17:17Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 32,
+   "lidos": 31,
    "aceitos": 12,
    "possiveis": 4
   },
@@ -25,15 +25,15 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 52,
-   "aceitos": 32,
+   "lidos": 55,
+   "aceitos": 35,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 44,
+   "lidos": 42,
    "aceitos": 11,
    "possiveis": 12
   },
@@ -57,8 +57,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 4,
-   "aceitos": 1,
+   "lidos": 3,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -66,15 +66,15 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 6,
-   "possiveis": 1
+   "aceitos": 5,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 6,
+   "lidos": 0,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -89,15 +89,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 32,
+   "lidos": 35,
    "aceitos": 4,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 72,
+   "lidos": 69,
    "aceitos": 5,
    "possiveis": 6
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 23,
+   "lidos": 22,
    "aceitos": 6,
    "possiveis": 5
   },
@@ -129,15 +129,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 94,
-   "aceitos": 4,
+   "lidos": 100,
+   "aceitos": 5,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 51,
    "aceitos": 2,
    "possiveis": 6
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 57,
    "aceitos": 6,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -178,7 +178,7 @@
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
    "lidos": 18,
-   "aceitos": 17,
+   "aceitos": 18,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 20,
-   "aceitos": 4,
+   "lidos": 22,
+   "aceitos": 6,
    "possiveis": 5
   },
   {
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
-   "possiveis": 7
+   "aceitos": 4,
+   "possiveis": 9
   },
   {
    "fonte": "Folha Vitória",
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 9,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
@@ -278,21 +278,120 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 5,
  "descartes_na_coleta": {
-  "possivel": 28,
-  "sem_contexto": 516,
+  "possivel": 32,
+  "sem_contexto": 504,
   "generico_sem_ancora": 24,
-  "outro_estado": 46,
-  "excluir": 45,
-  "sem_contexto_com_tema": 27,
+  "outro_estado": 43,
+  "excluir": 48,
+  "sem_contexto_com_tema": 31,
   "oficial_sem_tema": 3,
-  "veiculo_excluido": 36,
-  "sigla_sem_ancora": 10,
-  "veiculo_outra_praca": 16,
+  "veiculo_excluido": 34,
+  "sigla_sem_ancora": 11,
+  "veiculo_outra_praca": 14,
   "exterior_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "643dcea719d5",
+   "titulo": "Cariacica antecipa salário de dezembro dos servidores para segunda-feira (21)",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORXFXZHI3em9ucEg0ZmtidFJiLTlMRkw5MWJRSzlDbEdTSGdNSEtSSE1GM0paVG5LWW14bEZTSDdkSE1qUjRvRndzd05NcmY5cWRBdE1PZkE5Q2dmVUkteXM0bXJoQTVQdEpLT2UwRUN1VXFYUFJHLTluYnJySlFWY3hVUG5xQ2hSUE5pWFBQdnlwZGNXSHcycmhpQnlXOGc?oc=5",
+   "data": "2026-12-18T20:13:37Z",
+   "coletado_em": "2026-12-18T20:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "80d282abfe3e",
+   "titulo": "Ex-prefeito de Linhares assume pasta responsável pela recuperação do Rio Doce no governo Pazolini",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNakNvN19WWWg2OHNWZUwyYjFMSnpyTjdtN184UFRUWE5tMVVSTmRmWnlfNm9BRHpQbEp0RWpSZXVOWVV6RE1aYlotMWJDNDRvV3VDWmFwSnpJenVadkZhTS11WWdVdzRaMWFKRGZsOWdvaWJUb1FsT25KMmdIbS0xUTU5eklTejVfNzZBR2EycURwNzVkODZ3WHVRazA5SjN6U1VybmhSYlNRWmtlOHFGY2hKdl9CTTFlYVBrVUEtT0g?oc=5",
+   "data": "2026-12-18T20:10:09Z",
+   "coletado_em": "2026-12-18T20:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "financas"
+   ]
+  },
+  {
+   "id": "88373e8d0658",
+   "titulo": "Governador eleito discute investimentos, logística e competitividade com a Fetransportes",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM3JWTUdTb1V2VFNUUTRmQkpibTNNZ0lIdmR4c2lXSkhCTHpuTV9nZDdfY2tvWEw5OXpWZm4xeldJdXk1LVl2c1Zzank1YkxlR0dDcXRvRXlWWUJKNWxSbEo1U1RiZzBmWTZVM25tYmN0eV9FbHB5dUxMaFNFamQ3WXJxZTF0aDRlNlhZZWJVZ2RQZTZUd3YyY1hzTGhoZVFFeVY2Q005TDRrZVBBMHd6WXln?oc=5",
+   "data": "2026-12-18T20:08:47Z",
+   "coletado_em": "2026-12-18T20:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "125d60adc41c",
+   "titulo": "Pazolini é diplomado governador do ES pelo TRE",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/pazolini-e-diplomado-governador-do-es-pelo-tre-1226",
+   "data": "2026-12-18T20:00:00Z",
+   "coletado_em": "2026-12-18T20:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "cf7622d7ff2e",
+   "titulo": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/como-divida-recorde-do-mexico-se-compara-a-do-brasil-e-outros-paises-da-america-latina-1226",
+   "data": "2026-12-18T19:59:53Z",
+   "coletado_em": "2026-12-18T20:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "d1e8d6ff078d",
+   "titulo": "Pazolini defende investimentos em logística para ampliar competitividade do ES",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/pazolini-logistica-es/",
+   "data": "2026-12-18T19:47:28Z",
+   "coletado_em": "2026-12-18T20:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "e157f9743a7c",
+   "titulo": "Show de Shakira no Kleber Andrade tem uso cancelado",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaGdIQW0zUktXNk1rMlhEVGxLRjJURHdlS043a1dhR0hzc3pfZnFGd0hFVlBiRmtGSXR0QnJiNFZsbmxrT21NV0tVT0tBMGNyNDRfbWZ4NWZjTFZTTDVzdS1QdTdIZTZaS3JnLWpFMjJadFYxRWE3aEdnbl80N0s5VQ?oc=5",
+   "data": "2026-12-18T19:17:50Z",
+   "coletado_em": "2026-12-18T20:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
   {
    "id": "0277c2fb5a75",
    "titulo": "Sefaz de Maceió suspende emissão de guias e certidões a partir das 18h desta sexta",
@@ -777,6 +876,18 @@
    ]
   },
   {
+   "id": "c1221e55666f",
+   "titulo": "Tabata Amaral defende mais mulheres no governo e no STF: 'Você não corrompe uma mulher com charuto e prostituta'",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/tabata-amaral-defende-mais-mulheres-no-governo-e-no-stf-voce-nao-corrompe-uma-mulher-com-charuto-e-prostituta-1226",
+   "data": "2026-12-18T08:32:09Z",
+   "coletado_em": "2026-12-18T20:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "fa5beb13d5b9",
    "titulo": "Fórum no ES debate como o Estado pode virar hub de logística do Brasil",
    "veiculo": "MT HOJE",
@@ -787,6 +898,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "f5f0df659aac",
+   "titulo": "Divulgado resultado da avaliação biopsicossocial e da verificação da autodeclaração para o concurso do Detran",
+   "veiculo": "Portal AL 7",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONG9rdDFncy1LTGttOTkzd01ydVRfMF90OC1TRVd5d20yR21XeTkyOGVhUElCZFlUU1NYQWMyb1U1R3otT19LVUUySmhLazVMdllBZWgydmVpQy1vNHBLSFJPdnVTWkZwSUE4UkhybThESG1CV0JsWDFJRUw5cmk4YUlEcXlVUTA0VU1zUHF3aFQ3R2o1NENDU1h3ZHMxak02by10alpOdXNpM2U1SkhLSGRqbEdyc1JORFlMcUhlLXFTbHphdWxmWTE1VWk4djY4?oc=5",
+   "data": "2026-12-18T06:48:04Z",
+   "coletado_em": "2026-12-18T20:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
   },
   {
    "id": "f160dc818561",
@@ -2428,6 +2553,10 @@
     {
      "veiculo": "G1 Espírito Santo",
      "url": "https://g1.globo.com/es/espirito-santo/especial-publicitario/detran-es/noticia/2026/12/18/detran-reforca-conscientizacao-sobre-seguranca-no-transito-no-final-do-ano.ghtml"
+    },
+    {
+     "veiculo": "G1",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaFpBRW91cXhrQ0RVVTBzTklScTE4MTFuZ1JRV3U5QWlId1E0Yk9PUkNReldsT2laWEhEREdMZUxidGZtNHZzVzVWSGJ5bEFXM0o5VWZadmlNNldxVmh4M1NLYnI5ckh5NVg3VlhMNEplR2xvMEZJMDRESk5qWlViQnlDcXdxa25NZVVFWG42YW1RY1I3SXhFd0xiMHRGeGhlQ0xVTzZQaEIzN045UWYxSDRHUFhjOHoyNVBXdjFSRXlXbmUzdjFudFFybjdVXzd1OW9TNGpsRXN5UDVJcHFOMDlka0g5Q0RkVTlSMDdIeG16TXFCSW9zaXdFSWtQWUHSAY4CQVVfeXFMT0JzQ3B0UE1YUTZMYUM0cFVJUzdTaWZQZ2ZOZkk2OFVOc2oxMTF0ZGRlRG9tZFVOc1c5U25lVG0tbks5UThlQWVtR3JpVWZqb3F3Ym1GT25JMFYxaWlTT2toNEUyQkkydDZQQ25aN1c5YlZnQXhJXzE1ZmhvNFBhSmdtWXhvQ29wMHI5Yjl1dG9wMzB2RGN4RUZNVVh0NVJMTS1mZFZUYmh2TDRwTXRnVVQ5NUhYaWY2d3hDTGJCR2hDeHJ5akhDR0ZlVE1aMm5xem1ndkx0QWczTC1TN3lYODFibnhpdWV6T3dUNTBlbGtpMVdYNDhwS3ZSMEFaY1NrTTNBVUNrZlZiUWh5WldR?oc=5"
     }
    ],
    "possivel": false,
