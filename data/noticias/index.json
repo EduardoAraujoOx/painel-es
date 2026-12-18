@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-18",
- "gerado_em": "2026-12-18T21:17:19Z",
+ "gerado_em": "2026-12-18T22:17:17Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,16 +18,16 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 32,
-   "aceitos": 14,
-   "possiveis": 4
+   "aceitos": 15,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 55,
-   "aceitos": 35,
-   "possiveis": 4
+   "aceitos": 37,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -41,7 +41,7 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -50,14 +50,14 @@
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
    "lidos": 42,
-   "aceitos": 12,
-   "possiveis": 11
+   "aceitos": 11,
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 64,
+   "lidos": 66,
    "aceitos": 4,
    "possiveis": 6
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 6,
    "possiveis": 5
   },
@@ -130,22 +130,22 @@
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
-   "possiveis": 2
+   "aceitos": 5,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 52,
    "aceitos": 2,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 55,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 57,
    "aceitos": 6,
    "possiveis": 4
   },
@@ -195,7 +195,7 @@
    "ok": true,
    "lidos": 24,
    "aceitos": 7,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 6,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 4
   },
   {
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -242,7 +242,7 @@
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 10,
+   "aceitos": 11,
    "possiveis": 0
   },
   {
@@ -278,22 +278,169 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 6,
+ "novos_na_coleta": 9,
  "descartes_na_coleta": {
-  "possivel": 28,
+  "possivel": 24,
   "generico_sem_ancora": 23,
-  "outro_estado": 41,
-  "sem_contexto": 504,
-  "excluir": 49,
-  "sem_contexto_com_tema": 31,
+  "outro_estado": 43,
+  "sem_contexto": 506,
+  "excluir": 45,
+  "sem_contexto_com_tema": 30,
   "oficial_divulgacao": 1,
   "oficial_sem_tema": 3,
   "veiculo_excluido": 34,
   "sigla_sem_ancora": 10,
   "veiculo_outra_praca": 11,
-  "exterior_sem_ancora": 2
+  "exterior_sem_ancora": 1
  },
  "itens": [
+  {
+   "id": "1ed323eb6970",
+   "titulo": "Governo defende criação de 561 cargos comissionados no MPES em ação no STF",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/governo-defende-criacao-de-561-cargos-comissionados-no-mpes-em-acao-no-stf-1226",
+   "data": "2026-12-18T22:11:00Z",
+   "coletado_em": "2026-12-18T22:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal",
+    "controle"
+   ]
+  },
+  {
+   "id": "9d769a4f191d",
+   "titulo": "Show de Shakira no ES: MPES dá 48h para empresas prestarem esclarecimentos",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cultura/eventos/show-de-shakira-no-es-mpes-da-48h-para-empresas-prestarem-esclarecimentos/",
+   "data": "2026-12-18T22:08:41Z",
+   "coletado_em": "2026-12-18T22:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "4bfa4713f4f5",
+   "titulo": "Reserva de estádio é cancelada e Ministério Público do ES aciona organizadores de show da Shakira em Cariacica",
+   "veiculo": "G1 Espírito Santo",
+   "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/18/reserva-de-estadio-e-cancelada-e-ministerio-publico-do-es-aciona-organizadores-de-show-da-shakira-em-cariacica.ghtml",
+   "data": "2026-12-18T21:57:56Z",
+   "coletado_em": "2026-12-18T22:17:17Z",
+   "outras": [
+    {
+     "veiculo": "G1",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOeTVGOTA4M1FBM3F2Um0yMEJWSE51OHVsREY3R3A0VWY1ZmdrcHpPMWk5dGg4dUlBcE9BcHFuRldaQlppRFhGOVIyUFJUMUJjSTRvVVhSNEkyQkRFcVhtcDBXX2M2NDZZVTVJUUxpTjl3VkFQZG9JRnVwcGNCNllQbF9sNkVQVVhFa2hnZlg5T2FJR29oZnIwdEI0SmNNMmFIYlF6WTJ4ajgyNkJKRFRNaXVyQXJXNFkxLVdGempOM3lOc3AwUUEyNkFJM284M191UmV5SFMxQVB2YTRwNldnNmtweWZXQjJDNmctdnJOR2FNWTFNb0ZlR21rV0RsRVNnNGdtWNIBkwJBVV95cUxPcTRmdGMtWmdaUG9nb1paVmM5WGRfd2xnSlJBQ09zRFZibnVIdGk5M29Nck4xcTJCUjQ0My1vRGlOWFI2WjI0eWcwaElCOTBYY1VYQzdBTmxNa3U4bW1UdExBZzNQRm9EM0tCbE14T3k0aUEyZTNCeWZPUER0aVBmQl9rQWZWQ3lIZkVnZkYxLUJtY2pkbGRxbUEzRTRaLXE4OHJDUUhHbHpUX2xPdURlMXd6QktWV2l6dXZpemdoTDRReVJFaWtnNDRrdUtZYWl0WmJTNEViRTRUMmwySnR3MndYRVM2YzlLTzQ1ZWpPWWZEZ0V1dzZGRmlPb0p2cDUxdkthaFZKNHNFa2VHQzBiVFRBcw?oc=5"
+    }
+   ],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos",
+    "controle"
+   ]
+  },
+  {
+   "id": "6108468bc60c",
+   "titulo": "Diplomado governador, Pazolini propõe pacto contra violência e união entre forças políticas",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU1Bvbml0YU9nVkdJTVI1SWxaV3VoSWpNZnpNV0o5NldVV0psQXkwa0NRWlBCNjRFQThQOWRVVHNJOFpLZ0hJbTVONWViVFltSkJlUzVqeDR0TkRKU2NNcnpCSDdzMnBybEt1UW9QQU5XVko0QWhDeWVfQk1jb1hQNmlBZHBkNGpaVVE1UmNwR1VsSC1JTUtBNFBJaVVpT19HZU9kb2c4ZmYzaTE2LVJYM3VMYjctT2s?oc=5",
+   "data": "2026-12-18T21:46:53Z",
+   "coletado_em": "2026-12-18T22:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "e0bdca17f74b",
+   "titulo": "Sejus acrescenta R$ 632,6 mil ao contrato de refeições da cadeia feminina de Nova Xavantina",
+   "veiculo": "JBNEWS",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYzBuelpOOVNqVnBnMkRORl92bE5SclVPX1dLWXBTbUd6S1FxdFFuNlN0ckJuazg5dEljLTZUU1FPMUF5MFc0c19uR05LMkc0N1RQUEhfZkxuRDdFSFptWjBOM2I0RV9abDY1WnNMS1d4eENud2M0cmM4eHBmYjJFbDRCTVU2OU5VSkhXTDUtU2dkaG1Eb25ZMFhfQWtWV055VE15RkE0QjdIT2J5ZTBDRHltZw?oc=5",
+   "data": "2026-12-18T21:45:31Z",
+   "coletado_em": "2026-12-18T22:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "493789ba7ca8",
+   "titulo": "Marcelo Santos deixa a presidência da Ales e é diplomado deputado federal",
+   "veiculo": "Jornal do ES",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb253cy1hajh1Z2kzZVhKLXk5NDBhekM3a2FPc1l1cnJPcHZrQmlyMWFpRmNxMmFYRHQ3cTM3RVV2NG9VTmQ3LVNaRTBMWmJMLVd3ck5uYnJKcXlzd3dYLURlSE50V1dSYmI5OWpCcUU5RWpLWEM3OXh6eDFOX0FqMWRseG0xOEdMU05McTRoM0Q5ZzczTlZuZTRaRDJFUXRDN3c?oc=5",
+   "data": "2026-12-18T21:29:24Z",
+   "coletado_em": "2026-12-18T22:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "1e2b07328d0f",
+   "titulo": "Pazolini discute logística e investimentos com setor de transportes",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMUlrTnV6RVg5bTZWVzdMV2s2bUFXR29HajNQV1dzMld3VDFFVllhbUQ2UmR3Znpqb2NzS09MNkJ2MWlWcVllZlpybENlbkNLV1F1M2NUTWdFUXBvMVQ2Y1ZlYkRVczJYWl9lT3hqYjF4MzZhOVNCeDZ6NzFPSndIQnV6ckxLZnZrdE1SU05Ea1J1MXZQSmdZMw?oc=5",
+   "data": "2026-12-18T21:28:59Z",
+   "coletado_em": "2026-12-18T22:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "ee81ccf88e0f",
+   "titulo": "Lorenzo Pazolini é diplomado governador do ES e se emociona",
+   "veiculo": "Folha Vitória",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU1N6TVJtWkt1WU5zeENFWTBjMWF3SnV6LWI5OTZMWEtpdzlRT3QyaDRRaXJjR2dtWThmLVc1RVk4aF9odk1NeUxfZ2NzT2daWVA1blhWdnBxTnc2QnluazdBUE4xYmtmcU1GU01IUnphTjJUTTk5U0Z4ZkRydmpUc3AyTER5bExuUmM2dnFfa21xalB5T2pMWDEtUkdVYU4wTm1odWp4aE4ySEI0VWc?oc=5",
+   "data": "2026-12-18T21:22:51Z",
+   "coletado_em": "2026-12-18T22:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "df269a1492ee",
+   "titulo": "Lorenzo Pazolini se emociona ao ser diplomado governador do ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/lorenzo-pazolini-se-emociona-ao-ser-diplomado-como-governador-do-es/",
+   "data": "2026-12-18T21:22:51Z",
+   "coletado_em": "2026-12-18T22:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "606779c06bfb",
+   "titulo": "Pazolini é diplomado governador do Espírito Santo e tomará posse no dia 6 de janeiro",
+   "veiculo": "ES Fala",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGFhNi0xVklsV25PNTFwMHdPZXN0cTBCQnZXVkNmMFlFaU1YX290WE5lWXNMTlJIQjNYMFBUQnlod0Y0QVBXdXZwMFZxYnBKQjF2cFcwc0tfaTFFZXluYXYwMTh2X3NkcHBKUXl2S2VoZER4U19meTNkenlmTHJhZ1F2MEFhdUxtVlE5d3drTXhMdUUwUDVGTXdpOTlvQ2N3MXhFd1RXOUtnTmVwRXdPcg?oc=5",
+   "data": "2026-12-18T21:13:56Z",
+   "coletado_em": "2026-12-18T22:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "4e68db817d0d",
    "titulo": "Transcol cria nova linha para atender região de Civit II",
