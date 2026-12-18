@@ -1,6 +1,6 @@
 {
- "ref": "2026-12-17",
- "gerado_em": "2026-12-17T23:17:15Z",
+ "ref": "2026-12-18",
+ "gerado_em": "2026-12-18T00:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 73,
-   "aceitos": 19,
-   "possiveis": 7
+   "lidos": 48,
+   "aceitos": 20,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 53,
-   "aceitos": 31,
+   "lidos": 54,
+   "aceitos": 34,
    "possiveis": 7
   },
   {
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 36,
-   "aceitos": 14,
+   "lidos": 37,
+   "aceitos": 15,
    "possiveis": 4
   },
   {
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 95,
+   "lidos": 100,
    "aceitos": 7,
    "possiveis": 9
   },
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 23,
+   "lidos": 21,
    "aceitos": 6,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 50,
+   "lidos": 54,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -154,7 +154,7 @@
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 58,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 9
   },
   {
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 12,
+   "lidos": 11,
    "aceitos": 8,
    "possiveis": 2
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 8
+   "possiveis": 9
   },
   {
    "fonte": "Folha Vitória",
@@ -280,19 +280,74 @@
  ],
  "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "generico_sem_ancora": 14,
-  "outro_estado": 46,
-  "sem_contexto": 556,
+  "outro_estado": 43,
+  "sem_contexto": 535,
   "oficial_sem_tema": 5,
-  "excluir": 29,
-  "possivel": 42,
-  "sem_contexto_com_tema": 31,
-  "veiculo_excluido": 36,
-  "exterior_sem_ancora": 3,
-  "veiculo_outra_praca": 28,
-  "sigla_sem_ancora": 11
+  "excluir": 36,
+  "possivel": 43,
+  "sem_contexto_com_tema": 30,
+  "generico_sem_ancora": 12,
+  "veiculo_excluido": 37,
+  "exterior_sem_ancora": 2,
+  "veiculo_outra_praca": 26,
+  "sigla_sem_ancora": 11,
+  "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "7a0c70f3ce5c",
+   "titulo": "STF forma maioria para manter início da reforma tributária em 1º de janeiro",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/economia/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1-de-janeiro-1226",
+   "data": "2026-12-17T23:49:28Z",
+   "coletado_em": "2026-12-18T00:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "9c4fd8d83cfb",
+   "titulo": "Congresso derruba vetos de Lula e confirma aumento salarial a servidores do Judiciário, Senado, MP e TCU",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/congresso-derruba-vetos-de-lula-e-confirma-aumento-salarial-a-servidores-do-judiciario-senado-mp-e-tcu-1226",
+   "data": "2026-12-17T23:24:29Z",
+   "coletado_em": "2026-12-18T00:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "fad99ea10269",
+   "titulo": "Governo do Estado anuncia esquema de segurança para o verão no Espírito Santo",
+   "veiculo": "portalsbn.com.br",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjE2bWx3Qm0wTk9WOWVmbG9zWTZUeThlcmtuZmVqbWVoSDgzUWZvZjQ5R1FPODNSRHVMSGFwbEd6ZkUtNWFzTEFjSmU4UXpRS3M0UHhSZVJBVGFmV2NicURlRFJ1Sk5Ea0diT2RFVjRJVHRHZVFoUGo5ZVkxMmNQWVFnVXo2WEU2YVZmeXpUc2NZeVloRTVSb0QzaS1fVHpXMGZTcg?oc=5",
+   "data": "2026-12-17T23:15:04Z",
+   "coletado_em": "2026-12-18T00:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "75fe1ea6b589",
+   "titulo": "Detran-ES entrega certificados a 20 alunos em Pinheiros e a formação mostra o que as famílias podem conferir antes de contratar uma van escolar",
+   "veiculo": "www.brasileirao.com.br",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9palF4eGtjbkswQ3dOMTFuSnRHZnY1eXRCNVZjTkhoU2xEVTJCWFRITlpEbDdzTnFWR1cwVldTVjdpUnJ4TEN3VWlGTG14bnBhaURUaE5kVDdKaFhHT0RSZ2ZJM0VFR09Qa2ZveFFYbzh4THhw?oc=5",
+   "data": "2026-12-17T23:10:52Z",
+   "coletado_em": "2026-12-18T00:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "39b44ea78626",
    "titulo": "Ministro do TSE suspende diplomação de Deltan Dallagnol como senador",
@@ -414,6 +469,10 @@
     {
      "veiculo": "Governo ES",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPek9xRUwyckhUampkMFRid0Y0bVNRUjV6MDBUbmpDRlAwdUV3b01jYzREZ1YzSDlwcWo3NmZMQkN5TmlqX0RNMmE5V21YeFQtRzhJam1PeW9SLWM2MEk1LUh2M2hSRy1qc2ZCejV0ZUlVYWVfeERuM25oNUFZZEdTYWF2U3RlelFNcnF0dXdyb0VyQ3JhYVdHdEdKX0dTRGM?oc=5"
+    },
+    {
+     "veiculo": "SiteBarra",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1hyMXJoYlVsOE9ISVd1RXA4eGpadk00MGdtRlkzWC02czBHRVpfNTZyYmIzUGNqdHBTOXZFV1lXM19lTHdSQXNSQU4ycV9QV3pnV0REZEx6OVZ6a0JGMWQzcnh6elhOOUJaSF9SY0pxbDhFT01qTy1rOW1kRG1TZDFLdTh2SjI1aE5vdkJMUVEzeVB0OFJOWm9WbDFjSXgySDhOeVNoX2M?oc=5"
     }
    ],
    "possivel": false,
