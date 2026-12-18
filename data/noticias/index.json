@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-18",
- "gerado_em": "2026-12-18T18:17:16Z",
+ "gerado_em": "2026-12-18T19:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,24 +17,24 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 33,
-   "aceitos": 13,
+   "lidos": 32,
+   "aceitos": 12,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 55,
-   "aceitos": 33,
+   "lidos": 52,
+   "aceitos": 32,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 6,
+   "lidos": 9,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 47,
-   "aceitos": 13,
-   "possiveis": 11
+   "lidos": 44,
+   "aceitos": 11,
+   "possiveis": 12
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 32,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 70,
-   "aceitos": 6,
-   "possiveis": 7
+   "lidos": 72,
+   "aceitos": 5,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 24,
+   "lidos": 23,
    "aceitos": 6,
    "possiveis": 5
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 97,
+   "lidos": 94,
    "aceitos": 4,
    "possiveis": 2
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 50,
+   "lidos": 52,
    "aceitos": 2,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 58,
    "aceitos": 6,
    "possiveis": 4
   },
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
-   "possiveis": 9
+   "aceitos": 3,
+   "possiveis": 7
   },
   {
    "fonte": "Folha Vitória",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -242,7 +242,7 @@
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -267,7 +267,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 2,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
@@ -280,19 +280,33 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "possivel": 34,
-  "generico_sem_ancora": 23,
-  "sem_contexto": 510,
-  "outro_estado": 45,
-  "excluir": 44,
-  "sem_contexto_com_tema": 31,
+  "possivel": 28,
+  "sem_contexto": 516,
+  "generico_sem_ancora": 24,
+  "outro_estado": 46,
+  "excluir": 45,
+  "sem_contexto_com_tema": 27,
   "oficial_sem_tema": 3,
-  "veiculo_excluido": 31,
-  "sigla_sem_ancora": 9,
+  "veiculo_excluido": 36,
+  "sigla_sem_ancora": 10,
   "veiculo_outra_praca": 16,
   "exterior_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "0277c2fb5a75",
+   "titulo": "Sefaz de Maceió suspende emissão de guias e certidões a partir das 18h desta sexta",
+   "veiculo": "Tribuna do Sertão",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUlhuVzhZRlBuNHRaLWF4SDM4cnpxdnJfaFl6VEp1TWIyVmJla2VuUFVfUnJoM3NqMjZMdi1qRFRkLTNNcHpWRFNWb0hfV3lVZWlmaFNxSEpuTVU4dUg0U3dFTnVFWmdZLWR4R0YwZzducC1mNkpMSWpjR1Q2MUdXSmR6R0x3T3FSVnFzTmo2U3B4SU13dVJQTzFxZ2lFN1RBRTFKRHVRTjlWZHJ0NlI1NUFDR25mMUt1Ry1BRW9EcmZEcUU4Z3huM3ctZWpTYnJfQ1RIT1VFTE9tc3gt?oc=5",
+   "data": "2026-12-18T19:01:00Z",
+   "coletado_em": "2026-12-18T19:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "dfe239f0660a",
    "titulo": "Brasil tem déficit de US$ 4,4 bi em conta corrente em novembro, aponta BC",
@@ -2410,7 +2424,12 @@
    "url": "https://www.agazeta.com.br/conteudo-de-marca/detran-reforca-conscientizacao-sobre-seguranca-no-transito-no-final-do-ano-1226",
    "data": "2026-12-17T03:00:00Z",
    "coletado_em": "2026-12-17T09:17:16Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "G1 Espírito Santo",
+     "url": "https://g1.globo.com/es/espirito-santo/especial-publicitario/detran-es/noticia/2026/12/18/detran-reforca-conscientizacao-sobre-seguranca-no-transito-no-final-do-ano.ghtml"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": []
