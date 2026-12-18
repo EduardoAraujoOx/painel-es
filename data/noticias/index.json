@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-18",
- "gerado_em": "2026-12-18T12:17:18Z",
+ "gerado_em": "2026-12-18T13:17:36Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 41,
-   "aceitos": 19,
-   "possiveis": 5
+   "lidos": 35,
+   "aceitos": 15,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 59,
+   "lidos": 61,
    "aceitos": 36,
    "possiveis": 10
   },
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 43,
+   "lidos": 46,
    "aceitos": 13,
-   "possiveis": 9
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 8,
    "possiveis": 1
   },
@@ -89,15 +89,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 32,
-   "aceitos": 6,
+   "lidos": 27,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 76,
+   "lidos": 72,
    "aceitos": 7,
    "possiveis": 8
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 23,
-   "aceitos": 7,
+   "lidos": 21,
+   "aceitos": 6,
    "possiveis": 5
   },
   {
@@ -129,8 +129,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 89,
-   "aceitos": 4,
+   "lidos": 88,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 59,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 56,
    "aceitos": 6,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -170,15 +170,15 @@
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
    "lidos": 10,
-   "aceitos": 7,
-   "possiveis": 2
+   "aceitos": 6,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 14,
+   "lidos": 14,
+   "aceitos": 13,
    "possiveis": 0
   },
   {
@@ -193,15 +193,15 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 22,
-   "aceitos": 4,
-   "possiveis": 4
+   "lidos": 21,
+   "aceitos": 3,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 2,
+   "lidos": 1,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 3
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -264,35 +265,65 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 1
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "oficial_sem_tema": 7,
-  "generico_sem_ancora": 23,
-  "outro_estado": 46,
-  "sem_contexto": 498,
-  "excluir": 39,
-  "possivel": 37,
-  "sem_contexto_com_tema": 33,
+  "generico_sem_ancora": 26,
+  "outro_estado": 49,
+  "sem_contexto": 464,
+  "excluir": 37,
+  "possivel": 34,
+  "sem_contexto_com_tema": 32,
+  "oficial_sem_tema": 5,
   "veiculo_excluido": 25,
-  "veiculo_outra_praca": 24,
-  "sigla_sem_ancora": 11,
+  "veiculo_outra_praca": 21,
+  "sigla_sem_ancora": 10,
   "exterior_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "1fb69f84c41c",
+   "titulo": "Congresso aprova LDO com meta de superávit de R$ 73,2 bilhões para 2027",
+   "veiculo": "www.bra1.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDJ3akllbHc2TVRQQ253TFk5cjItR25sb2pFZzgteURJQkpqaFR5UnlIYnc2OFc1Vy16UVkteUJ4YVhGTVhNQU9Bdng2elZFRi1VWU5qRmtweWN0VmJiSXBUQ2FQc3lUU2ZFRVJNTkxTMmlqTmhhTzNOMFc0azc4cmM3SEF4LTF0b1lockwybkJDRjNPWVM0bU1EN0w2eGdYS3RFWjBKdktxeXJ4WS1CUmEwOA?oc=5",
+   "data": "2026-12-18T13:05:39Z",
+   "coletado_em": "2026-12-18T13:17:36Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "fed530e37038",
+   "titulo": "IPM 2027: Serra tem a maior fatia do ICMS dos municípios",
+   "veiculo": "ES Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80NzhzNkh3Y0FCa3BJN2QtNmIwZC1RbXN5bjd1ZmU1eTVSTkc3RkZLMXQzUi1ybUFSU2JMbU1XYTFQeUJKZGVvN29aMVdDeDY0SHdZSFpJYVdjXzJFdjBTNFNjdWRsZw?oc=5",
+   "data": "2026-12-18T12:19:44Z",
+   "coletado_em": "2026-12-18T13:17:36Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "2d32e59e611a",
    "titulo": "Brasil fecha o ano com recorde de 15,3 mil empresas em recuperação e falência e R$ 250 bi em dívidas",
@@ -1482,6 +1513,18 @@
    ]
   },
   {
+   "id": "0ff95d540fdf",
+   "titulo": "Marcelo Lages é anunciado para comandar a Secretaria de Estado da Cultura em 2027",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQajJLajJEUmFGaHNLVGJFamhrZEZKRnFzNWw2Z2JaLTMxUENiQnRiNS1rZkF3dGJaMlFpd0JVOHBiWVZmVGlkVldVOFRDanFjLWxXeEVkRUFIbnVGSlJIdnJLcXhyWW1MeUJveXZWUmduZFpqWjROZlVqVkNzTXNkYUpwVDdSeTF0MC1NUUxxbDJFb2tCcUdERllVSWg1VGl5N084bGViWkFTY29jVEtQcmFJZ0htSXZzeEVOTg?oc=5",
+   "data": "2026-12-17T14:37:13Z",
+   "coletado_em": "2026-12-18T13:17:36Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "984a9c8cd609",
    "titulo": "Pazolini anuncia Marcelo Lages como novo secretário de cultura do ES",
    "veiculo": "Folha Vitória",
@@ -1831,6 +1874,20 @@
    "coletado_em": "2026-12-17T12:17:13Z",
    "outras": [],
    "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "f98240c0914e",
+   "titulo": "Defensoria Pública avalia impactos do déficit de mais de 11 mil vagas em presídios no ES",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWVhDX3dydlVrd1Q5endJYzBsaGJUSGZqVno4ekZVZDZuTXVwTmlpVVhfMVc0YjBPWTRvSWpqSjRSejZlSUdGUDk0cDFmLURWUzByVVBtUldvdkFGUEhQT2lKVS1McFJfWE5tNXgxQXU5Q2prN1hXS1psamxnclVXOTk0YlBkZFdLTlp4di1iZ0M2RmVCSDRGdTVCMkxqZ3NaNHE2VVRFclNuenExUWhWcnZoeWZEM1lvOHFtRmJwVF9hYlJCb0dEREpndWZ3ZWRxRUZMOVFuOXp2MndoMkNVNzhIMUxZMTM5ZnlvT0V3enA0LWZlVGt6bk5R0gGIAkFVX3lxTFBqTjE2N182enlwN3VrbFd5N3MwU1JnenJjdjFjQXh6Nmh2NmpteUg2ZWFYdWVFRlU0d2pyVUNDTmozcmFzSzlGM3djSk1mSTdWWTZZd2JQaFVFbHJYTXM5OEV6cnloRTMzODB4cnE2alM0Z0dFR0EydTdicVVPLVF6d3J6cm04R1hOTDZKTHI4Z01IZ2p2RDlLbVRTNXprTldnYWRZSVNvcU40SXdGS2Nuck1hSm1EM1JtcngzRGNKd0VQU1htWHA1NlpoMVVxeHd6QXRLQzJDekE3ZDczZjJjT0FKMXFmNkFtaVpLZ2VOOXdxSXJvVng3TTF1d29yY0hNUWNWajBNNg?oc=5",
+   "data": "2026-12-17T11:03:33Z",
+   "coletado_em": "2026-12-18T13:17:36Z",
+   "outras": [],
+   "possivel": false,
    "triagem": 9,
    "temas": [
     "financas"
