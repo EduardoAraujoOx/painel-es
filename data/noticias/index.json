@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-18",
- "gerado_em": "2026-12-18T13:17:36Z",
+ "gerado_em": "2026-12-18T14:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 35,
-   "aceitos": 15,
+   "lidos": 36,
+   "aceitos": 16,
    "possiveis": 4
   },
   {
@@ -26,8 +26,8 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 61,
-   "aceitos": 36,
-   "possiveis": 10
+   "aceitos": 37,
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -49,15 +49,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 46,
+   "lidos": 48,
    "aceitos": 13,
-   "possiveis": 10
+   "possiveis": 11
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 6,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -81,9 +81,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -91,15 +91,15 @@
    "ok": true,
    "lidos": 27,
    "aceitos": 5,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 72,
-   "aceitos": 7,
-   "possiveis": 8
+   "lidos": 67,
+   "aceitos": 6,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 88,
+   "lidos": 85,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 53,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 60,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 56,
    "aceitos": 6,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -169,16 +169,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 6,
-   "possiveis": 3
+   "lidos": 9,
+   "aceitos": 7,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 13,
+   "lidos": 16,
+   "aceitos": 15,
    "possiveis": 0
   },
   {
@@ -194,8 +194,8 @@
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
    "lidos": 21,
-   "aceitos": 3,
-   "possiveis": 5
+   "aceitos": 5,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 9
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 3
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -265,37 +264,121 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 1
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "generico_sem_ancora": 26,
-  "outro_estado": 49,
-  "sem_contexto": 464,
-  "excluir": 37,
+  "generico_sem_ancora": 25,
+  "outro_estado": 51,
+  "sem_contexto": 483,
+  "excluir": 39,
   "possivel": 34,
-  "sem_contexto_com_tema": 32,
+  "sem_contexto_com_tema": 31,
   "oficial_sem_tema": 5,
-  "veiculo_excluido": 25,
-  "veiculo_outra_praca": 21,
-  "sigla_sem_ancora": 10,
+  "veiculo_excluido": 26,
+  "veiculo_outra_praca": 18,
+  "sigla_sem_ancora": 8,
   "exterior_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "7d22fabd0060",
+   "titulo": "Sesport confirma cancelamento da reserva do Kleber Andrade e show de Shakira não deverá ocorrer em 3 de janeiro",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/hz/tv-e-famosos/sesport-confirma-cancelamento-da-reserva-do-kleber-andrade-e-show-de-shakira-nao-devera-ocorrer-em-3-de-janeiro-1226",
+   "data": "2026-12-18T14:14:04Z",
+   "coletado_em": "2026-12-18T14:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "70d0213cf177",
+   "titulo": "Congresso aprova Orçamento de 2027 com despesas de R$ 7,5 trilhões",
+   "veiculo": "www.bra1.com.br",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS2VMa2VLdE9IOElhR1EzTlJ2MFYtazVCS0w0QnJNdDBETXlFZ1czSVQ0RWQtZFI0RmJ6MFNVejhmV2c5TFNZX0RBWjhoZVlSN3FfZjFwVExzRk8xNF9WYVZEdGFKb1p4eEoyMG50emhrVXp1eEdhMXNOUHl5enI5bUFJOHVVWHlrNkRacnVXaXZCdFppNXZVTnVJRVpwMFpLWkhnREotUkNWSHdD?oc=5",
+   "data": "2026-12-18T14:10:50Z",
+   "coletado_em": "2026-12-18T14:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "814737fc5181",
+   "titulo": "Pazolini anuncia Bruno Marianelli para a Secretaria de Recuperação do Rio Doce",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXVIU0RYc1BxTDNXSTFMWE1XY0FteDBROXI1QUZwMUY1WDI1cDhSVThPbU9HYl9ZVWtwa3dhUUQ0eFFNZ0t2U2VUUDMwMnUtQWRIUUtaNmd2YlYxWERkUE5jV3Q1SDBmSF9CVHdWdzRjaDkwV0VabThZS21HUGRsZTRtdEpUdmhPNzJzZ0FkT1RydG15UE5HWGRiVTlPMGswTmRTemhB?oc=5",
+   "data": "2026-12-18T13:58:46Z",
+   "coletado_em": "2026-12-18T14:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "financas"
+   ]
+  },
+  {
+   "id": "687b8db69f11",
+   "titulo": "Pazolini anuncia Bruno Marianelli para a Secretaria de Estado de Recuperação do Rio Doce",
+   "veiculo": "rede noticia es",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTNoZDVpQW1yc2J5SWc0ZVlJMDhhblhaZTBybGlHUXhCdkJfOWRtaXpEOGlUVDVwaHR4RUxmOUtva0hJZDF0b2p1MVNCbnNMOS1uaDNqUVRTLTU1aWxwU2xoVHFYa0dSeTZuSWE2b3RETWVRcWRXdzhOUG9SY0c5M1hCOVRFSklxV2stNWUtWW1BR08tbjFqOVpPaE9zdWpTdW1MNkhJMmtxU2hNaEVMbzh3?oc=5",
+   "data": "2026-12-18T13:31:34Z",
+   "coletado_em": "2026-12-18T14:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "financas"
+   ]
+  },
+  {
+   "id": "bc4eea0d063b",
+   "titulo": "Filho do presidente da Caixa negociou contrato com Vorcaro meses antes de Master tentar operação com banco público",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/filho-do-presidente-da-caixa-negociou-contrato-com-vorcaro-meses-antes-de-master-tentar-operacao-com-banco-publico-1226",
+   "data": "2026-12-18T13:29:25Z",
+   "coletado_em": "2026-12-18T14:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "8fd63e474f43",
+   "titulo": "Bruno Marianelli vai comandar Secretaria de Recuperação do Rio Doce",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/bruno-marianelli-vai-comandar-secretaria-de-recuperacao-do-rio-doce/",
+   "data": "2026-12-18T13:24:11Z",
+   "coletado_em": "2026-12-18T14:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "1fb69f84c41c",
    "titulo": "Congresso aprova LDO com meta de superávit de R$ 73,2 bilhões para 2027",
