@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-18",
- "gerado_em": "2026-12-18T15:46:23Z",
+ "gerado_em": "2026-12-18T16:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 37,
-   "aceitos": 16,
-   "possiveis": 5
+   "lidos": 35,
+   "aceitos": 14,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 59,
-   "aceitos": 36,
-   "possiveis": 8
+   "lidos": 58,
+   "aceitos": 35,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -42,7 +42,7 @@
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
    "lidos": 10,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -50,7 +50,7 @@
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
    "lidos": 50,
-   "aceitos": 14,
+   "aceitos": 13,
    "possiveis": 11
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 32,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 65,
+   "lidos": 67,
    "aceitos": 6,
    "possiveis": 8
   },
@@ -115,7 +115,7 @@
    "ok": true,
    "lidos": 22,
    "aceitos": 6,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 84,
+   "lidos": 87,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 52,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 56,
    "aceitos": 6,
    "possiveis": 5
   },
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 7,
    "possiveis": 1
   },
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -280,19 +280,47 @@
  ],
  "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "generico_sem_ancora": 26,
   "possivel": 31,
-  "sem_contexto": 484,
-  "outro_estado": 46,
+  "generico_sem_ancora": 22,
+  "sem_contexto": 499,
+  "outro_estado": 47,
   "excluir": 45,
   "sem_contexto_com_tema": 31,
   "oficial_sem_tema": 5,
-  "veiculo_excluido": 30,
-  "veiculo_outra_praca": 18,
-  "sigla_sem_ancora": 7,
+  "veiculo_excluido": 28,
+  "sigla_sem_ancora": 8,
+  "veiculo_outra_praca": 16,
   "exterior_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "bc5fe5ba0766",
+   "titulo": "Advogada que atuou no Compliance da Findes assumirá Controladoria-Geral em Vitória",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/advogada-assumira-controladoria-geral/",
+   "data": "2026-12-18T16:10:32Z",
+   "coletado_em": "2026-12-18T16:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "cb6d40269e31",
+   "titulo": "OAB-ES lança cartilha sobre a Reforma Tributária para a advocacia dativa",
+   "veiculo": "OAB-ES",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVHZNYmFiVVo3dkNCb3lkYktiRC1pY3ozQi1heWc1TkJTVmZUam1XSkE2R3JwNVFBS3ZNdTNGU3c3RExuU2h3d0ZObzBfSnhYbGw0OWc3RXF3Y2JIZHBtNnY5bEM0MTJOc3dPVjBQVjNCdGplVmlTU2RHUVhNQlV0VkxxWnZKWTZWSzlFdVhQb2ZHZ2xGN2cyOHdEX0w1TWJmUDRSWVZiUXhHT2M?oc=5",
+   "data": "2026-12-18T15:51:00Z",
+   "coletado_em": "2026-12-18T16:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "fccdd529e30a",
    "titulo": "Ex-prefeito de Linhares vai comandar a Secretaria do Rio Doce",
@@ -304,6 +332,21 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "a6dd4fe41e58",
+   "titulo": "Sampaio designa Luciano Castro para chefia interina da Sefaz após exoneração de secretário alvo da PF",
+   "veiculo": "Folha BV",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVzUtUERSX1RVdl9rU1JQQUV3N1BNUHFHRFlkbGxqYklReUs5Y2Ffa0Q0ZWY5dkdnVmZ6Zkpwek9EM0RkLWdrdUYyY0lidllRV0prd3lnVDJoSWlHY0ZvN1JnbEdsVTRtUW0wNlNzY3lMaFdjTW5ESDRWZHJOeVlqX3hDZzItSXRfTTVCT2pOMVZtWGJ5TzBaOXZxQ0N4WGk4eTJNdDhTX2dmWUc0SUdaSkNycGFtejhZNFdxTVdfek5GSlc4RHZ1QlRpdGYwNXBGLU9mOA?oc=5",
+   "data": "2026-12-18T15:30:00Z",
+   "coletado_em": "2026-12-18T16:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "pessoal"
+   ]
   },
   {
    "id": "58a017367cb2",
