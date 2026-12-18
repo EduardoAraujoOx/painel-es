@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-18",
- "gerado_em": "2026-12-18T06:36:40Z",
+ "gerado_em": "2026-12-18T09:17:22Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 44,
-   "aceitos": 21,
-   "possiveis": 6
+   "lidos": 43,
+   "aceitos": 20,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 62,
+   "lidos": 61,
    "aceitos": 37,
    "possiveis": 10
   },
@@ -33,25 +33,25 @@
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 7,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 8,
-   "possiveis": 0
+   "lidos": 10,
+   "aceitos": 7,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
    "lidos": 38,
-   "aceitos": 13,
-   "possiveis": 9
+   "aceitos": 11,
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -74,8 +74,8 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 8,
-   "possiveis": 1
+   "aceitos": 9,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 80,
    "aceitos": 7,
-   "possiveis": 9
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -129,8 +129,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 84,
-   "aceitos": 4,
+   "lidos": 90,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
@@ -145,16 +145,16 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 58,
    "aceitos": 3,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
-   "aceitos": 6,
+   "lidos": 56,
+   "aceitos": 5,
    "possiveis": 8
   },
   {
@@ -177,7 +177,7 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 14,
+   "lidos": 15,
    "aceitos": 14,
    "possiveis": 0
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 9
+   "possiveis": 8
   },
   {
    "fonte": "Folha Vitória",
@@ -251,14 +251,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 9,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "A Gazeta",
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -278,19 +278,19 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "outro_estado": 47,
   "oficial_sem_tema": 7,
-  "sem_contexto": 486,
+  "outro_estado": 45,
+  "sem_contexto": 508,
   "excluir": 37,
-  "possivel": 44,
-  "sem_contexto_com_tema": 31,
-  "generico_sem_ancora": 21,
-  "veiculo_excluido": 36,
+  "possivel": 39,
+  "sem_contexto_com_tema": 32,
+  "generico_sem_ancora": 22,
+  "veiculo_excluido": 25,
   "exterior_sem_ancora": 2,
-  "veiculo_outra_praca": 22,
-  "sigla_sem_ancora": 10
+  "veiculo_outra_praca": 25,
+  "sigla_sem_ancora": 11
  },
  "itens": [
   {
@@ -569,6 +569,10 @@
     {
      "veiculo": "SiteBarra",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1hyMXJoYlVsOE9ISVd1RXA4eGpadk00MGdtRlkzWC02czBHRVpfNTZyYmIzUGNqdHBTOXZFV1lXM19lTHdSQXNSQU4ycV9QV3pnV0REZEx6OVZ6a0JGMWQzcnh6elhOOUJaSF9SY0pxbDhFT01qTy1rOW1kRG1TZDFLdTh2SjI1aE5vdkJMUVEzeVB0OFJOWm9WbDFjSXgySDhOeVNoX2M?oc=5"
+    },
+    {
+     "veiculo": "Agora ES",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUEhBQ0NIeVBHb1F5WWU1dTZLMTZraGJ0Y01ySWxPbHFqazc4UW0wVzFtc2lnRkd6QkxUVzlPMjZSU0lCUzdMbFVpdFZISW5WSXVndlpMVE1KVU85cmM0Q2NDWlpadzN0bWpINXBhcnpvQWZIMmtLU25FOGlsZUs2TnIyQU9jR0dCVlFiUllYOGJ0VjlmLXlKaC1icjFKalI2WXFFWkpEMENaNzlHSm8yaDVMbw?oc=5"
     }
    ],
    "possivel": false,
@@ -791,6 +795,18 @@
    ]
   },
   {
+   "id": "fbda20b8c5a1",
+   "titulo": "Defesa Agropecuária: Idaf recebe homenagem",
+   "veiculo": "Jornal Opinião",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQ2QtT3dOSlM1RFhoak9pa3B4cmpSdjRicUFfT25nZFZ5dWlyeTluaUxXb2dmUVBSWWkyWGRVWGg2SGVKbm5jOVdaVnJEc0dZcjBud1NXX0VmSlp4NUZVeWpiZGwwR0ZieDloM0V6UldPTHpRWlA2My1mUGhraTZRTjVnQjFwTV9OM1hSTl9JYXFxcnZvSTE4LWxsdG1WRTMySHJKTHNIOU9nTURzSm56M1MtVjlYb2pKQ1cxa0VKVjEydjlONnFOSEIwRVF6d2l4clVnaHZTR19VZWNrZW5aYkx6XzdQS0pxcFYyRXNNTF9ZZw?oc=5",
+   "data": "2026-12-17T20:12:07Z",
+   "coletado_em": "2026-12-18T09:17:22Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "84ad6e646687",
    "titulo": "De Campinas para o ES: quem é o economista escolhido para presidir a Cesan",
    "veiculo": "Folha Vitória",
@@ -814,6 +830,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "7834b60ce824",
+   "titulo": "TCE-ES determina que prefeitura de São Mateus não utilize veículos sem documentação regular no transporte escolar",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOUVYS0FzNnJJMUNGRm5vSWhLRzI3Mk1LV001b0dZVUQySVl6RjJueVA0OHZDcWZBV09YMG5iNG5YRWVtMnRNdEo1T0xSMHZYNS1CcWhGZjM2LV9xSTlyM3dWTWMtdnZhdmNtcHM5SUNFTVZueDdyY3NBc1diUGhZTE0tWldRbVQzRm82YzE4b3BabHNJRVRtVVkxQnNwY21tRnl2MWhqck5RaHBkTFJObURTcl9idkhHQm1WcVZHQ0tDanhlam1QLXlmZFdpRVNtank2d1lQdDhBTFNmOW92eUNEWQ?oc=5",
+   "data": "2026-12-17T19:53:00Z",
+   "coletado_em": "2026-12-18T09:17:22Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
    ]
   },
   {
@@ -1082,6 +1112,20 @@
    "triagem": 9,
    "temas": [
     "contratos"
+   ]
+  },
+  {
+   "id": "651376d6d9b7",
+   "titulo": "SEFAZ e SECULT do Amapá definem regras do crédito de ICMS para projetos culturais e revogam norma de novembro",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaGY1dXV1ZmhjU2c4aTk0NnE4WVpIekdLOVRHMDFVbWVZNWJGWTJjZl9GVDdtTGhhUW9lTlVGNFUxc2ZuX0hBQzl6bHQ2UFNoMlhRdk5vVDVPVGJiRElvYlhhcmhibnlfakNQSHdITlRCQzVqT0E4SlJsVWVETWZOUjR0QUF6NVVabkZHbEtTUXNDenFCQ0NVbEJ1aEtqVG82MWJBeWpRSlRBam15M0dKcTJR?oc=5",
+   "data": "2026-12-17T17:13:10Z",
+   "coletado_em": "2026-12-18T09:17:22Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
    ]
   },
   {
