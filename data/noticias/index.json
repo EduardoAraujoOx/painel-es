@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-18",
- "gerado_em": "2026-12-18T09:17:22Z",
+ "gerado_em": "2026-12-18T11:17:40Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,25 +17,25 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 43,
-   "aceitos": 20,
-   "possiveis": 7
+   "lidos": 41,
+   "aceitos": 19,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 61,
-   "aceitos": 37,
+   "lidos": 60,
+   "aceitos": 36,
    "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 7,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -49,17 +49,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 38,
-   "aceitos": 11,
-   "possiveis": 8
+   "lidos": 42,
+   "aceitos": 13,
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 9,
+   "lidos": 7,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -67,7 +67,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 7,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 80,
+   "lidos": 79,
    "aceitos": 7,
    "possiveis": 8
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 90,
+   "lidos": 89,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 56,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -153,8 +153,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
-   "aceitos": 5,
+   "lidos": 55,
+   "aceitos": 6,
    "possiveis": 8
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 19,
+   "lidos": 20,
    "aceitos": 4,
    "possiveis": 3
   },
@@ -201,17 +201,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 2,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "A Gazeta",
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
-   "possiveis": 8
+   "aceitos": 4,
+   "possiveis": 9
   },
   {
    "fonte": "Folha Vitória",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 4,
-   "possiveis": 3
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -264,35 +265,65 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 1
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
   "oficial_sem_tema": 7,
   "outro_estado": 45,
-  "sem_contexto": 508,
-  "excluir": 37,
-  "possivel": 39,
-  "sem_contexto_com_tema": 32,
-  "generico_sem_ancora": 22,
-  "veiculo_excluido": 25,
-  "exterior_sem_ancora": 2,
-  "veiculo_outra_praca": 25,
-  "sigla_sem_ancora": 11
+  "sem_contexto": 475,
+  "excluir": 42,
+  "possivel": 32,
+  "sem_contexto_com_tema": 31,
+  "generico_sem_ancora": 23,
+  "veiculo_excluido": 23,
+  "sigla_sem_ancora": 11,
+  "veiculo_outra_praca": 27,
+  "exterior_sem_ancora": 1
  },
  "itens": [
+  {
+   "id": "9b3926910d9f",
+   "titulo": "Congresso aprova Orçamento de R$ 7,5 tri para 2027; veja o novo salário mínimo previsto",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/economia/congresso-aprova-orcamento-de-r-7-5-tri-para-2027-veja-o-novo-salario-minimo-previsto-1226",
+   "data": "2026-12-18T10:47:17Z",
+   "coletado_em": "2026-12-18T11:17:40Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "55b2d77b7188",
+   "titulo": "Marcelo Lages vai comandar a Secretaria de Cultura no governo Pazolini",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeV9QREJubFRUUVpldXhEb3B6SGFkTlJ0MG00MklrVXllS092TEs2bURQNzZ6emtuV3R0WGstZzlmV0RDcW93WTBqU2M0bG9KX0dNLWdPb3NNSi01RTR3Q0dvRXNjSW90OGdMYlJ1R2JQY1VUY2FzVmdvSl9vVnR6aXJpcy1qaDNPOWUwTDctMktDRGlld1VoSzRVd1EwUldMeVd3bG81TlZYcjNNWklXUkpKRW5hUnRwMDdlWmxQZGt0Z25ScDloa2MtWHI4WDdVVE9xUHV3N2JRdHdNZTlScVJR0gHwAUFVX3lxTFBYYkZKZlpjMm5Ncm5wLUZOZDk5T0cwRGozbVI2d1hXekE0RGtEbWNXWU5Ud3M3WXpFMy1UVFgteWNINXRMR25sTE05V1J4cEhubU9JeDAwV3pRdnpPYXRRcHZYTnV2alBMdUQxeUJfbnVURDBhLXlBczY0R3lJTzBNNlM0ZUF6bURhdlZwMEdCdkxJUkFCYUU5WTJ3SnE3R2wyaTZzajhsVU9oajJNQmlsNEl0NEVlZ0hTZ2VpZGVWUVdIczVsMUZoODhkWlhCZHpzNEhLLS1JMXlkVkJTeUdoWjFnRGJOUUNFU1lVSmpaTQ?oc=5",
+   "data": "2026-12-18T10:16:12Z",
+   "coletado_em": "2026-12-18T11:17:40Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "f160dc818561",
    "titulo": "O terceiro tempo de Pazolini contra Casagrande na Justiça Eleitoral",
@@ -469,6 +500,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "7ad92987cd61",
+   "titulo": "Congresso aprova Orçamento de 2027 com superávit de R$ 108,5 bilhões",
+   "veiculo": "bra1.com.br",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQWxzZE51RXRLUGZSQS1uMUpiak9nUGR0ODVJQUlGclJOSkQ5N3FvNjZFWjVVcGJSS0dZdkp3blQzX05vLVFOR3lET1NkNGRMMXBwdG4zWktzN09USXh1b3VURG5zblpFV3N1elZCTloyUnFjZzB2U2o0NnZQdDJtRFpXZnZjOGZDR3d2bVVwWlZ0N3JPMkYyTUhJd2pfNlYyaEp3TWlDRVJZSGNrR1Fj?oc=5",
+   "data": "2026-12-17T22:16:58Z",
+   "coletado_em": "2026-12-18T11:17:40Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "1b182fcbcee2",
@@ -1460,6 +1505,10 @@
     {
      "veiculo": "vamos adiante",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORGM2T25RS0hZTVJ4RlNkRWx1ajJmNlZNT1F0NWkteGs1VExoVXc2SmtnVkJ4cUdISkw5Y1JpZkFhaldzYW9NUFBoc3hlU0plY2NxalkxS3U3MHI1cGpsZlJlcGo3ZmxqVEJpVlVpTE90WmpJMGxUdkp4TnJjZUFTZWJlZDBkSGlackFBU1hpbUZzMDEtSWtVYzVoSFFMV09lRUhBeVc0dGNaOGo2TmFEYWxrcGtOZ2FDZndj?oc=5"
+    },
+    {
+     "veiculo": "SiteBarra",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTl9UQlQzSGh4a1BFaW45UWxPSEUzRXQydzFvRHA3QlhwYklqVjJRSnotNVpyczFKUGx0VlR3ZUJ6WDRza2lHbFlBQWo3NDhPWDlOc0pYMWpVeWowVWY4OUVfM3RDWDl1ei16eWN4OUZDTUtMV0lVM2pEd25jYTQzNkZmRnNXRDZkdnlVMV9vRmlpUE5MSC1tcjNQNnJFdW9JbV93eEJDTW0?oc=5"
     }
    ],
    "possivel": false,
