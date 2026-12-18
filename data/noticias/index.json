@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-18",
- "gerado_em": "2026-12-18T00:36:14Z",
+ "gerado_em": "2026-12-18T01:17:17Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
+   "lidos": 46,
    "aceitos": 20,
    "possiveis": 6
   },
@@ -26,8 +26,8 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 56,
-   "aceitos": 35,
-   "possiveis": 8
+   "aceitos": 33,
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -50,8 +50,8 @@
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
    "lidos": 38,
-   "aceitos": 16,
-   "possiveis": 4
+   "aceitos": 15,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 58,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 58,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -154,7 +154,7 @@
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 57,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 9
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 9
   },
   {
@@ -219,15 +219,15 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
-   "possiveis": 2
+   "aceitos": 2,
+   "possiveis": 3
   },
   {
    "fonte": "ES Hoje",
@@ -264,36 +264,52 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 1
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
  "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "outro_estado": 44,
-  "sem_contexto": 535,
+  "outro_estado": 47,
+  "sem_contexto": 528,
   "oficial_sem_tema": 5,
-  "excluir": 36,
-  "possivel": 42,
-  "sem_contexto_com_tema": 30,
-  "generico_sem_ancora": 13,
+  "excluir": 35,
+  "possivel": 43,
+  "sem_contexto_com_tema": 31,
+  "generico_sem_ancora": 15,
   "veiculo_excluido": 36,
   "exterior_sem_ancora": 2,
   "veiculo_outra_praca": 27,
-  "sigla_sem_ancora": 11,
-  "caixa_alta": 1
+  "caixa_alta": 1,
+  "sigla_sem_ancora": 10
  },
  "itens": [
+  {
+   "id": "dd5377a6efbf",
+   "titulo": "Cris Samorini presta contas à Câmara e propõe remuneração mínima para servidores",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/cris-samorini-presta-contas-a-camara-e-propoe-remuneracao-minima-para-servidores/",
+   "data": "2026-12-18T00:57:21Z",
+   "coletado_em": "2026-12-18T01:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "e1713a81e27c",
    "titulo": "Pazolini anuncia Manuelito Pereira Magalhães Júnior como novo presidente da Cesan",
@@ -307,6 +323,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "f1ec9ac5d022",
+   "titulo": "Projeto institui quadro de efetivos e plano de carreira para Agerh",
+   "veiculo": "ES1",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ2lVWC00THdmWGZ0cFJRUEZhS0IzMFg5RXRCbWJGZ0M4Tmw5dDRZc0VrUm5IblJXamVPeGJQekktckZQWVczQm01YzZMZjBucmdqRUNlaFNvdGlGbVlOUDJxcURudmNwWHo5WW04cjM0V0tHbHRRb1o4cHk1RjQwVnVDSElUNEgzTlhNcUJiVQ?oc=5",
+   "data": "2026-12-18T00:04:30Z",
+   "coletado_em": "2026-12-18T01:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "7a0c70f3ce5c",
@@ -1323,7 +1351,12 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWlgxR3VoeEdLVnNTc09KaWNuV3huUDhCQVhxLWw2MGpuM1FnNk9iS1pxZUpSRzVseXg4VWRIYmlKamQycGVINllvdkp3Wm1CeTRaT0NBakZINmdqazlicGplR2xwd1pPSXpjYmNCbl9TQUlGeldia1g5SHpySWpoVWl1MTllbjU3SXFldGNCX2VHMGl2TkVDREVYWHRqT3dHVTVGVlNBOVpRQVM2cUdJblpR?oc=5",
    "data": "2026-12-17T13:53:46Z",
    "coletado_em": "2026-12-17T14:17:21Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlhkTDNVa3NkMWZGZVdvWUFkcm50cmd5TjFNYzY4YWtzeEw4dFZtUW8zamMyamZCVzZlZVpVeXZWTDFKeGxJUTJHUXdBUlRwQUdtY09rbVNiQXdUdGh2bldEVl9ZM3R3cXVkRUFSNnNaY01hYXVIWkJxX2dZeGI1MjZyV0VhbC1GLW1LWFQ4dHN5eHNZbGhuMk1VMVJJLTNjZ29JeDlDYkdxck9LYl9lcU1Vc0o?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
