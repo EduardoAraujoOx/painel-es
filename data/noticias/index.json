@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-18",
- "gerado_em": "2026-12-18T20:31:53Z",
+ "gerado_em": "2026-12-18T21:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,23 +17,23 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 13,
+   "lidos": 32,
+   "aceitos": 14,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 56,
-   "aceitos": 37,
+   "lidos": 55,
+   "aceitos": 35,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 41,
-   "aceitos": 11,
+   "lidos": 42,
+   "aceitos": 12,
    "possiveis": 11
   },
   {
@@ -67,14 +67,14 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 5,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 65,
-   "aceitos": 5,
+   "lidos": 64,
+   "aceitos": 4,
    "possiveis": 6
   },
   {
@@ -130,7 +130,7 @@
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 2
   },
   {
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 56,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 56,
    "aceitos": 6,
    "possiveis": 4
   },
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 23,
+   "lidos": 24,
    "aceitos": 7,
    "possiveis": 5
   },
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
-   "possiveis": 7
+   "aceitos": 6,
+   "possiveis": 6
   },
   {
    "fonte": "Folha Vitória",
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 5,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -274,25 +274,92 @@
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 6,
  "descartes_na_coleta": {
-  "possivel": 30,
-  "sem_contexto": 504,
+  "possivel": 28,
   "generico_sem_ancora": 23,
   "outro_estado": 41,
-  "excluir": 47,
+  "sem_contexto": 504,
+  "excluir": 49,
   "sem_contexto_com_tema": 31,
+  "oficial_divulgacao": 1,
   "oficial_sem_tema": 3,
-  "veiculo_excluido": 35,
+  "veiculo_excluido": 34,
   "sigla_sem_ancora": 10,
   "veiculo_outra_praca": 11,
   "exterior_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "4e68db817d0d",
+   "titulo": "Transcol cria nova linha para atender região de Civit II",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/servicos/2026/12/transcol-nova-linha-civit/",
+   "data": "2026-12-18T21:06:52Z",
+   "coletado_em": "2026-12-18T21:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "0cc248cdbc03",
+   "titulo": "MPES denuncia motoristas em caso de racha e morte de universitária no ES",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/policia/mpes-denuncia-motoristas-em-caso-de-racha-e-morte-de-universitaria-no-es-1226",
+   "data": "2026-12-18T20:59:14Z",
+   "coletado_em": "2026-12-18T21:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "05cc770d3775",
+   "titulo": "MPES dá prazo de 48 horas para empresas explicarem situação do show de Shakira no ES",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/entretenimento/2026/12/mpes-da-prazo-shakira/",
+   "data": "2026-12-18T20:58:12Z",
+   "coletado_em": "2026-12-18T21:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "dbb011392993",
+   "titulo": "Transcol cria linha de ônibus para atender ruas de Civit II, na Serra",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/transcol-cria-linha-de-onibus-para-atender-ruas-de-civit-ii-na-serra-1226",
+   "data": "2026-12-18T20:41:34Z",
+   "coletado_em": "2026-12-18T21:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "82b58d688edd",
+   "titulo": "Pazolini: protagonismo dos capixabas é prioridade",
+   "veiculo": "ES Hoje",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5adkJTX25vY1dXOUVacG1CMldoQko4Nm9wclNjeklhZmIzQ1FPLU9vQ0ZJbVN6bUxZX2VkbEhkdFJFaG9OVXJUeUhIRUkzdkstem12NThQdEVTblk3RWduZVlXdWxxUDBXVkFuY3k4eTFPblJfbDFUOUt3RQ?oc=5",
+   "data": "2026-12-18T20:30:17Z",
+   "coletado_em": "2026-12-18T21:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "0798135f775e",
    "titulo": "Capixabas serão protagonistas do governo, diz Pazolini em diplomação",
@@ -812,7 +879,12 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTNoZDVpQW1yc2J5SWc0ZVlJMDhhblhaZTBybGlHUXhCdkJfOWRtaXpEOGlUVDVwaHR4RUxmOUtva0hJZDF0b2p1MVNCbnNMOS1uaDNqUVRTLTU1aWxwU2xoVHFYa0dSeTZuSWE2b3RETWVRcWRXdzhOUG9SY0c5M1hCOVRFSklxV2stNWUtWW1BR08tbjFqOVpPaE9zdWpTdW1MNkhJMmtxU2hNaEVMbzh3?oc=5",
    "data": "2026-12-18T13:31:34Z",
    "coletado_em": "2026-12-18T14:17:20Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Aqui Notícias",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc05yTEhGaG1majR0Tkt0ZjN5SGI0NXRnX0h1WjE2WS1xOW5IcGRRT1JHdi1MZTNBMTRnV29Gal92c3JHdEpaeVVCcHJDSUxhdGF2c2QydVp5NTNBVXZoX0JxelkzWFc5YU5KYmtBaXpwNzR1YXl3aFdyRzNVQ1lzUk8wWGl4bVVzU1JocnpWdTlYMHY4eVQyakhaQmw3VTYwdmpEWWpNaHF5TkVZdzVpOWdBbG5xUHBqNjhneURxSQ?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
