@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-18",
- "gerado_em": "2026-12-18T00:17:18Z",
+ "gerado_em": "2026-12-18T00:36:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 54,
-   "aceitos": 34,
-   "possiveis": 7
+   "lidos": 56,
+   "aceitos": 35,
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 37,
-   "aceitos": 15,
+   "lidos": 38,
+   "aceitos": 16,
    "possiveis": 4
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 8,
+   "lidos": 7,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 36,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 57,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 57,
    "aceitos": 5,
    "possiveis": 9
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 12,
-   "aceitos": 12,
+   "lidos": 13,
+   "aceitos": 13,
    "possiveis": 0
   },
   {
@@ -251,14 +251,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 8,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "A Gazeta",
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -278,22 +278,36 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "outro_estado": 43,
+  "outro_estado": 44,
   "sem_contexto": 535,
   "oficial_sem_tema": 5,
   "excluir": 36,
-  "possivel": 43,
+  "possivel": 42,
   "sem_contexto_com_tema": 30,
-  "generico_sem_ancora": 12,
-  "veiculo_excluido": 37,
+  "generico_sem_ancora": 13,
+  "veiculo_excluido": 36,
   "exterior_sem_ancora": 2,
-  "veiculo_outra_praca": 26,
+  "veiculo_outra_praca": 27,
   "sigla_sem_ancora": 11,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "e1713a81e27c",
+   "titulo": "Pazolini anuncia Manuelito Pereira Magalhães Júnior como novo presidente da Cesan",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORTItOXZubkZlUEpvaDJwdDZPTENqbkZqT3ZKdWhLX3pKeWthNndxcm5sVVQ4cGdxbGszb2xUeFNUaUlmRm5La3ZVd01wcGoxNGZKemE2WS1YaERCWE42YjZSWW53M0F6aDl6VWRPM29yMkJfZkdheHdWeG8xdjN2alJHT3MxUWJBZ3lNMDhzeFZrMXp3cG15WDdCRVEzYTQzMjlkemFMUlotTGs?oc=5",
+   "data": "2026-12-18T00:30:57Z",
+   "coletado_em": "2026-12-18T00:36:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "7a0c70f3ce5c",
    "titulo": "STF forma maioria para manter início da reforma tributária em 1º de janeiro",
