@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-18",
- "gerado_em": "2026-12-18T22:17:17Z",
+ "gerado_em": "2026-12-18T23:17:17Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,16 +18,16 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 32,
-   "aceitos": 15,
-   "possiveis": 3
+   "aceitos": 13,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 55,
-   "aceitos": 37,
-   "possiveis": 5
+   "lidos": 54,
+   "aceitos": 38,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 42,
+   "lidos": 45,
    "aceitos": 11,
    "possiveis": 10
   },
@@ -89,16 +89,16 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 35,
+   "lidos": 30,
    "aceitos": 4,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 66,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 6
   },
   {
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 19,
-   "aceitos": 6,
+   "lidos": 18,
+   "aceitos": 4,
    "possiveis": 5
   },
   {
@@ -130,24 +130,24 @@
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
-   "possiveis": 0
+   "aceitos": 3,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
-   "aceitos": 2,
+   "lidos": 53,
+   "aceitos": 1,
    "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
-   "aceitos": 3,
-   "possiveis": 2
+   "lidos": 52,
+   "aceitos": 2,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -178,7 +178,7 @@
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
    "lidos": 18,
-   "aceitos": 18,
+   "aceitos": 17,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 24,
-   "aceitos": 7,
+   "lidos": 23,
+   "aceitos": 6,
    "possiveis": 4
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 5
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 11,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
@@ -274,26 +274,98 @@
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 9,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
+  "sem_contexto": 507,
   "possivel": 24,
-  "generico_sem_ancora": 23,
-  "outro_estado": 43,
-  "sem_contexto": 506,
-  "excluir": 45,
-  "sem_contexto_com_tema": 30,
+  "generico_sem_ancora": 22,
+  "outro_estado": 44,
+  "excluir": 44,
+  "sem_contexto_com_tema": 33,
   "oficial_divulgacao": 1,
   "oficial_sem_tema": 3,
-  "veiculo_excluido": 34,
+  "veiculo_excluido": 35,
   "sigla_sem_ancora": 10,
   "veiculo_outra_praca": 11,
   "exterior_sem_ancora": 1
  },
  "itens": [
+  {
+   "id": "8cdfaa2d26fd",
+   "titulo": "Show de Shakira: MPES cobra reembolso de ingressos",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaE9YalZya1JweWNsaGw1WWxoNmVjX3ozWGNickVsY0dzcUp6ZHZ4aFRVTzZwbEl0RUM1V3ZYSWJMRlpoUFVMLUtFaUlOWm0wVEltcEtTUTFHZ0JpRWNyVjZ5V3F5YWJWVFNkWU81ZEtCX3U5RVFzN0x4SXRUQ3JHWQ?oc=5",
+   "data": "2026-12-18T23:13:50Z",
+   "coletado_em": "2026-12-18T23:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "0c61fb1c41c7",
+   "titulo": "Show da Shakira: MPES apura suspensão de venda de ingressos",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/economia/show-da-shakira-mpes-apura-suspensao-de-venda-de-ingressos-1226",
+   "data": "2026-12-18T23:07:00Z",
+   "coletado_em": "2026-12-18T23:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos",
+    "controle"
+   ]
+  },
+  {
+   "id": "6e8e6314b309",
+   "titulo": "MPES denuncia motorista por morte de namorada em racha na Leste-Oeste",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/justica/mpes-denuncia-motorista-por-morte-de-namorada-em-racha-na-leste-oeste/",
+   "data": "2026-12-18T22:46:35Z",
+   "coletado_em": "2026-12-18T23:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "5f9353651d1e",
+   "titulo": "Servidores estaduais recebem pagamento de dezembro e abono salarial no dia 24",
+   "veiculo": "Agora ES",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPanROa2NVUDZoYjc4UDloUDdxWGdVTUpocDFMT1NQNWJrUDFUSUZOVEg2dGlCYUpFa3lROC1yY2JQakJGVXBlMF9SVkQ1MDUydXZUS0d3dnVfZjVrLW9FZkNLc3ZSVlFSYzJiZXJTV3NIaXFaSUxjY2RJeFFodnlNNEJ2V0JjbVNFMGM1VVYxZ0xoVndYaUlRWDltTlk1OEUxWEdQNExrdjdxdEhRTmVidGJWNVg?oc=5",
+   "data": "2026-12-18T22:36:06Z",
+   "coletado_em": "2026-12-18T23:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "5fab42d408e2",
+   "titulo": "Na diplomação, Pazolini propõe pacto social contra feminicídios",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/vinicius-baptista/na-diplomacao-pazolini-propoe-pacto-social-contra-feminicidios/",
+   "data": "2026-12-18T22:34:29Z",
+   "coletado_em": "2026-12-18T23:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
   {
    "id": "1ed323eb6970",
    "titulo": "Governo defende criação de 561 cargos comissionados no MPES em ação no STF",
