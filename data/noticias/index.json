@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-19",
- "gerado_em": "2026-12-19T00:17:18Z",
+ "gerado_em": "2026-12-19T00:30:33Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 31,
+   "lidos": 32,
    "aceitos": 13,
    "possiveis": 4
   },
@@ -25,15 +25,15 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 57,
-   "aceitos": 39,
+   "lidos": 58,
+   "aceitos": 40,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 45,
+   "lidos": 44,
    "aceitos": 11,
    "possiveis": 10
   },
@@ -89,15 +89,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 29,
    "aceitos": 4,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 73,
+   "lidos": 75,
    "aceitos": 4,
    "possiveis": 6
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 19,
+   "lidos": 18,
    "aceitos": 5,
    "possiveis": 4
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 52,
    "aceitos": 1,
    "possiveis": 7
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 51,
+   "lidos": 52,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -153,8 +153,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
-   "aceitos": 6,
+   "lidos": 56,
+   "aceitos": 5,
    "possiveis": 4
   },
   {
@@ -194,8 +194,8 @@
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
    "lidos": 24,
-   "aceitos": 5,
-   "possiveis": 5
+   "aceitos": 6,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
-   "possiveis": 5
+   "aceitos": 8,
+   "possiveis": 4
   },
   {
    "fonte": "Folha Vitória",
@@ -274,26 +274,66 @@
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 513,
-  "possivel": 24,
-  "generico_sem_ancora": 23,
-  "outro_estado": 44,
+  "sem_contexto": 515,
+  "possivel": 22,
+  "generico_sem_ancora": 22,
+  "outro_estado": 45,
   "excluir": 44,
-  "sem_contexto_com_tema": 35,
+  "sem_contexto_com_tema": 32,
   "oficial_divulgacao": 1,
   "oficial_sem_tema": 3,
-  "veiculo_excluido": 36,
+  "veiculo_excluido": 37,
   "sigla_sem_ancora": 10,
   "veiculo_outra_praca": 12,
   "exterior_sem_ancora": 1
  },
  "itens": [
+  {
+   "id": "3c893950e044",
+   "titulo": "Show de Shakira no ES: Sesp dá 48h para empresa esclarecer preparativos de segurança",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/show-de-shakira-no-es-sesp-da-48h-para-empresa-esclarecer-preparativos-de-seguranca-1226",
+   "data": "2026-12-19T00:25:12Z",
+   "coletado_em": "2026-12-19T00:30:33Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "20f94c01cba3",
+   "titulo": "Bastidores da diplomação: política, humor e provocação",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/vinicius-baptista/bastidores-da-diplomacao-politica-humor-e-provocacao/",
+   "data": "2026-12-19T00:19:25Z",
+   "coletado_em": "2026-12-19T00:30:33Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "f18f7818502f",
+   "titulo": "Diplomado governador do Espírito Santo, Pazolini defende pacto social e união pelo futuro dos capixabas",
+   "veiculo": "O Singular Portal de Notícias",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnA3WGRWckxDZUJ5eHZYT1B1NjhPa3ZZSml1M1ZNODA4RTI0dFUzWEM0WnBhWDA4YkIycmFiM0VDaGZkVTVGX2tra25OTWNtR0otS0RDVGpqQmZNczlYNVZ5cWpqb0l1YmZBamNZLUVKdlJfM1cyNWxGM2lpTEZRUGlyX3ZGSlNBSVNrNi0yZUY2cUxfVzNMbEszM3ZUVWd1UWMwZzJLRFBYMUt0QmN4ajFQcUtHZw?oc=5",
+   "data": "2026-12-19T00:14:25Z",
+   "coletado_em": "2026-12-19T00:30:33Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "8cdfaa2d26fd",
    "titulo": "Show de Shakira: MPES cobra reembolso de ingressos",
