@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-19",
- "gerado_em": "2026-12-19T13:17:19Z",
+ "gerado_em": "2026-12-19T14:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -19,14 +19,14 @@
    "ok": true,
    "lidos": 35,
    "aceitos": 14,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 60,
-   "aceitos": 42,
+   "lidos": 61,
+   "aceitos": 41,
    "possiveis": 4
   },
   {
@@ -34,31 +34,31 @@
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 6,
+   "lidos": 10,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 63,
-   "aceitos": 9,
+   "lidos": 64,
+   "aceitos": 7,
    "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 1,
-   "aceitos": 0,
+   "lidos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -66,8 +66,8 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
-   "possiveis": 2
+   "aceitos": 6,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 76,
    "aceitos": 7,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -115,7 +115,7 @@
    "ok": true,
    "lidos": 18,
    "aceitos": 4,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 31,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 43,
+   "lidos": 44,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -154,7 +154,7 @@
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 58,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -170,14 +170,14 @@
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
    "lidos": 9,
-   "aceitos": 7,
-   "possiveis": 1
+   "aceitos": 8,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 20,
+   "lidos": 21,
    "aceitos": 19,
    "possiveis": 0
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 24,
+   "lidos": 23,
    "aceitos": 7,
    "possiveis": 4
   },
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 9,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -274,27 +274,56 @@
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "sem_contexto": 462,
-  "outro_estado": 45,
-  "generico_sem_ancora": 17,
-  "possivel": 18,
-  "excluir": 49,
+  "sem_contexto": 470,
+  "outro_estado": 42,
+  "generico_sem_ancora": 15,
+  "excluir": 50,
+  "possivel": 15,
   "sem_contexto_com_tema": 32,
   "oficial_divulgacao": 1,
   "oficial_sem_tema": 3,
   "caixa_alta": 1,
-  "veiculo_excluido": 35,
+  "veiculo_excluido": 33,
   "exterior_sem_ancora": 1,
   "sigla_sem_ancora": 7,
-  "veiculo_outra_praca": 15
+  "veiculo_outra_praca": 19
  },
  "itens": [
+  {
+   "id": "296f29b202fc",
+   "titulo": "Entre a técnica e a política, Time Pazolini vai ganhando forma",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/vinicius-baptista/entre-a-tecnica-e-a-politica-time-pazolini-vai-ganhando-forma/",
+   "data": "2026-12-19T14:11:14Z",
+   "coletado_em": "2026-12-19T14:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "00f992b4da4f",
+   "titulo": "Pazolini anuncia construção de novo presídio durante diplomação e aponta superlotação no sistema prisional do ES",
+   "veiculo": "Jornal Espírito Santo Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZkY0T3hwRUhReEtVamdKbW9KWmVzTlMtbnNuTHB4cDFTa1QwV0FEOVlfTkJRcm5fWHZfMFNtc2QyeHdSanNRdFc4Z2ZPVlNSWEJNSVBaTDFZQllsT0c5d0Y4S0pFQ2N5QmFXMVpKMnBQTW1MazctR2VMdThyVmdyQ0ZlV3hTRUVJV1VrU2lzaDJGYXZjSnNnMFhWdFVQcVRNVDJTZ1hIY3VoSGo4aG5HT2dLRmVodm9aRUVaZG5jS3JYVlRjM05NRWd4b0pfZFh0SW1xUFBzV0d5WWdNZHZQVHd0NjA?oc=5",
+   "data": "2026-12-19T13:35:17Z",
+   "coletado_em": "2026-12-19T14:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
   {
    "id": "7612a664af3a",
    "titulo": "Governo do ES antecipa salário e abono de R$ 1 mil na véspera de Natal",
@@ -650,9 +679,14 @@
    "veiculo": "Agora ES",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPanROa2NVUDZoYjc4UDloUDdxWGdVTUpocDFMT1NQNWJrUDFUSUZOVEg2dGlCYUpFa3lROC1yY2JQakJGVXBlMF9SVkQ1MDUydXZUS0d3dnVfZjVrLW9FZkNLc3ZSVlFSYzJiZXJTV3NIaXFaSUxjY2RJeFFodnlNNEJ2V0JjbVNFMGM1VVYxZ0xoVndYaUlRWDltTlk1OEUxWEdQNExrdjdxdEhRTmVidGJWNVg?oc=5",
    "data": "2026-12-18T22:36:06Z",
-   "coletado_em": "2026-12-18T23:17:17Z",
-   "outras": [],
-   "possivel": true,
+   "coletado_em": "2026-12-19T14:17:20Z",
+   "outras": [
+    {
+     "veiculo": "Governo ES",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLU5mLS03bjAzdFZRbERqX1pJTVpFRmJVUXN2Z1BHN0VNWTl0ZXZacmJULUZ2SXpzc01ObTl5WWxTaHRRQjByNGJyS0phQkRGRGJ5M0xUTDhTYmVFWnpOUktNZXJMWHQ0MTRLSDVTYkpua1JON3d4X052dTI1c2VtNzROS1VWWjNjaXlFbTVxb0xncFFnaG9iTW44QWFJUnh2?oc=5"
+    }
+   ],
+   "possivel": false,
    "triagem": 9,
    "temas": [
     "pessoal"
