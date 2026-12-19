@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-19",
- "gerado_em": "2026-12-19T15:17:15Z",
+ "gerado_em": "2026-12-19T16:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 33,
-   "aceitos": 13,
+   "lidos": 28,
+   "aceitos": 10,
    "possiveis": 3
   },
   {
@@ -27,7 +27,7 @@
    "ok": true,
    "lidos": 60,
    "aceitos": 40,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -49,15 +49,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 64,
-   "aceitos": 9,
+   "lidos": 62,
+   "aceitos": 7,
    "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -89,15 +89,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 21,
-   "aceitos": 2,
+   "lidos": 20,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 78,
+   "lidos": 80,
    "aceitos": 7,
    "possiveis": 3
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 17,
-   "aceitos": 4,
+   "lidos": 16,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 31,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -139,14 +139,14 @@
    "ok": true,
    "lidos": 54,
    "aceitos": 1,
-   "possiveis": 7
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 44,
-   "aceitos": 2,
+   "lidos": 40,
+   "aceitos": 0,
    "possiveis": 2
   },
   {
@@ -162,7 +162,7 @@
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -170,8 +170,8 @@
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
    "lidos": 9,
-   "aceitos": 8,
-   "possiveis": 0
+   "aceitos": 7,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -278,22 +278,51 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 466,
-  "outro_estado": 42,
-  "generico_sem_ancora": 15,
-  "excluir": 53,
-  "possivel": 16,
-  "sem_contexto_com_tema": 34,
+  "sem_contexto": 467,
+  "outro_estado": 44,
+  "generico_sem_ancora": 16,
+  "excluir": 51,
+  "possivel": 18,
   "oficial_divulgacao": 1,
   "oficial_sem_tema": 3,
+  "caixa_alta": 1,
+  "sem_contexto_com_tema": 31,
   "veiculo_excluido": 33,
   "exterior_sem_ancora": 1,
-  "sigla_sem_ancora": 7,
-  "veiculo_outra_praca": 20
+  "sigla_sem_ancora": 8,
+  "veiculo_outra_praca": 16
  },
  "itens": [
+  {
+   "id": "d5c8df20e550",
+   "titulo": "Nova LOA reduz verba para frota policial a patamar inferior ao de 2026",
+   "veiculo": "Olhar Direto",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUncxREtnYU54SFpPbHF4UUUtdy1jY1doQzhzcUozNlVGRVlXZFR1am0tbE9WLUlaOURMLThqVU53cDZHOURiN1JHaU1XNU9OZThXXzBPdk02eV9WTXVLVWRiMTFsUnA3VFh5WnN3b0w4X016cFFnUE9nbjNOTGFIQ3ZidlctbjBkOVVlUkpHYmV5ZzJ0UzJkSmxSamFxaUMyVnNmbE16dzBaU2RKc3Zz?oc=5",
+   "data": "2026-12-19T15:43:00Z",
+   "coletado_em": "2026-12-19T16:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "52ec9557853d",
+   "titulo": "Servidores do ES vão receber salário e abono de R$ 1 mil no mesmo dia",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/servidores-do-es-vao-receber-salario-e-abono-de-r-1-mil-no-mesmo-dia/",
+   "data": "2026-12-19T15:28:05Z",
+   "coletado_em": "2026-12-19T16:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "aea43d8e5630",
    "titulo": "Servidora de Jaguaré morre em acidente na BR 101 em São Mateus",
@@ -315,6 +344,18 @@
    "url": "https://www.folhavitoria.com.br/esportes/vitoria-vaa-e-campea-estadual-de-canoa-havaiana-veja-o-ranking/",
    "data": "2026-12-19T14:29:11Z",
    "coletado_em": "2026-12-19T14:59:33Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "0fe6e9af39ca",
+   "titulo": "Bob Seger — RockBase · 89 A Rádio Rock",
+   "veiculo": "89 A Rádio Rock",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WZUgyOUhhQncxM0FRR21HNEZ3cHVSdFJtc0EyY1ZBamxiWEI3ZnJiYmtsMnlwNWhCdXFPczhReF8wQzBySkJSbmJjeEpJRFNuVG5LcGlUTnNwZm8?oc=5",
+   "data": "2026-12-19T14:26:54Z",
+   "coletado_em": "2026-12-19T16:17:16Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
