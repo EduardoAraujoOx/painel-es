@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-19",
- "gerado_em": "2026-12-19T12:17:19Z",
+ "gerado_em": "2026-12-19T13:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -65,9 +65,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0
+   "lidos": 10,
+   "aceitos": 5,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 5,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 21,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 33,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 58,
    "aceitos": 5,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -170,8 +170,8 @@
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
    "lidos": 9,
-   "aceitos": 8,
-   "possiveis": 0
+   "aceitos": 7,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 8,
    "possiveis": 2
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 10,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -278,23 +278,51 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 468,
-  "outro_estado": 47,
-  "generico_sem_ancora": 16,
-  "possivel": 16,
-  "excluir": 46,
-  "sem_contexto_com_tema": 34,
+  "sem_contexto": 462,
+  "outro_estado": 45,
+  "generico_sem_ancora": 17,
+  "possivel": 18,
+  "excluir": 49,
+  "sem_contexto_com_tema": 32,
   "oficial_divulgacao": 1,
   "oficial_sem_tema": 3,
   "caixa_alta": 1,
-  "veiculo_excluido": 36,
+  "veiculo_excluido": 35,
   "exterior_sem_ancora": 1,
-  "sigla_sem_ancora": 8,
-  "veiculo_outra_praca": 13
+  "sigla_sem_ancora": 7,
+  "veiculo_outra_praca": 15
  },
  "itens": [
+  {
+   "id": "7612a664af3a",
+   "titulo": "Governo do ES antecipa salário e abono de R$ 1 mil na véspera de Natal",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/economia/governo-do-es-antecipa-salario-e-abono-de-r-1-mil-na-vespera-de-natal-1226",
+   "data": "2026-12-19T13:15:58Z",
+   "coletado_em": "2026-12-19T13:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "55c2998d2b70",
+   "titulo": "“Não pode existir xenofobia”, diz Pazolini sobre secretários de fora do Estado",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT3dRWER3OV9xWTk5MlBwb2pDdUFnR2NGbU9XV3VmRHhkNDFqaF8yTGpIdkhiYmRwd2o3blRQcW9Eek1lYTV5YVgybGtpemtzQWhJN194NGtCQVI1ZXR2Yjc4b2Q5Vm5keC1tRUh1S3dhcF9mTEx4VnNYYUJ3VU1TQ1JlS242NjVxUXZMVFhGTkdLU203QWo2VmJuZkc0cjVJcXFJb2w5M3Q3cV9abmRBaHdGRHdlSG9Rd0QwSElVeVpVNjd4VUNN?oc=5",
+   "data": "2026-12-19T13:06:28Z",
+   "coletado_em": "2026-12-19T13:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "496b77638e5f",
    "titulo": "Novo secretário estadual de Cultura – e outras notas culturais",
