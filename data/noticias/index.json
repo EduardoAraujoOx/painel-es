@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-19",
- "gerado_em": "2026-12-19T09:17:18Z",
+ "gerado_em": "2026-12-19T10:17:17Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 36,
-   "aceitos": 14,
+   "lidos": 35,
+   "aceitos": 13,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 60,
-   "aceitos": 43,
+   "lidos": 58,
+   "aceitos": 41,
    "possiveis": 4
   },
   {
@@ -42,7 +42,7 @@
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
    "lidos": 10,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -51,7 +51,7 @@
    "ok": true,
    "lidos": 64,
    "aceitos": 10,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 18,
+   "lidos": 19,
    "aceitos": 4,
    "possiveis": 4
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 50,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 52,
    "aceitos": 1,
    "possiveis": 7
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 49,
+   "lidos": 46,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -153,8 +153,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
-   "aceitos": 5,
+   "lidos": 57,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 24,
-   "aceitos": 6,
+   "lidos": 25,
+   "aceitos": 7,
    "possiveis": 4
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -278,23 +278,49 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 486,
+  "sem_contexto": 483,
   "outro_estado": 54,
+  "generico_sem_ancora": 20,
   "possivel": 21,
-  "generico_sem_ancora": 19,
   "excluir": 47,
-  "sem_contexto_com_tema": 32,
+  "sem_contexto_com_tema": 33,
   "oficial_divulgacao": 1,
   "oficial_sem_tema": 3,
   "caixa_alta": 1,
-  "veiculo_excluido": 38,
+  "veiculo_excluido": 34,
   "exterior_sem_ancora": 1,
   "sigla_sem_ancora": 7,
   "veiculo_outra_praca": 13
  },
  "itens": [
+  {
+   "id": "392ffee4ff87",
+   "titulo": "Concurso SESA Amapá: provas neste domingo (20); veja quando sai o gabarito",
+   "veiculo": "FiiBrasil",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jREI1Ynk3VXVrSkExU3pIclpId0tsSlBQOUtMSHRNWjBRcVdUWnl4LUh4QjBSdWVPWGhFMzdteWJRLXFmOEpabUthb0JuOExrdkVDWElWNUVQRFFOcmZvN3IyWDRHVXFQMDFxZHhvN3J2Zw?oc=5",
+   "data": "2026-12-19T09:56:14Z",
+   "coletado_em": "2026-12-19T10:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "4fdc81f9f025",
+   "titulo": "Diplomado senador, Casagrande diz que levará experiência do ES em gestão fiscal e segurança pública a Brasília",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWFo2dU5OUUpXeEpuM3EwMUNfbVZMVi1mRzlGNDZFS0xUMndvWUVKQjN2Q2hORkFrYkJnMFd0SFN5bnhrUG5OM1BvbFdGOXZvbGNueF9ZbVZ3RVN0TDZLWjh4QTlPNlVMYlE3RU1mS3llem1CMzZ4YnRqWFI4U29NN1B4VDlqYWh2dGFXVFNGbFg3NzhSYld4bWl5NDVBdkpQaUpuV29TTGtWRkVYQUpZNF9GalNwU1RYaUFUSEhsb3RNYUlwT2hWQ3VsNUduS1RydVdSdUE4S0lpZHc?oc=5",
+   "data": "2026-12-19T09:47:13Z",
+   "coletado_em": "2026-12-19T10:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "94693aef8f31",
    "titulo": "Diplomado governador do ES, Pazolini propõe pacto social e união em torno dos desafios capixabas",
