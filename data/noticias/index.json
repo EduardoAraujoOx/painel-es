@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-19",
- "gerado_em": "2026-12-19T22:10:35Z",
+ "gerado_em": "2026-12-19T23:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 60,
+   "lidos": 59,
    "aceitos": 34,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -41,17 +41,17 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 7,
+   "lidos": 10,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 57,
+   "lidos": 56,
    "aceitos": 4,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -129,15 +129,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 45,
-   "aceitos": 2,
+   "lidos": 43,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 54,
    "aceitos": 2,
    "possiveis": 8
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 35,
+   "lidos": 36,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
-   "aceitos": 1,
-   "possiveis": 1
+   "lidos": 60,
+   "aceitos": 0,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -177,7 +177,7 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 16,
+   "lidos": 15,
    "aceitos": 14,
    "possiveis": 0
   },
@@ -195,7 +195,7 @@
    "ok": true,
    "lidos": 19,
    "aceitos": 5,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -234,8 +234,8 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 4,
-   "possiveis": 1
+   "aceitos": 3,
+   "possiveis": 3
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,22 +278,36 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 468,
-  "outro_estado": 39,
-  "generico_sem_ancora": 12,
-  "excluir": 51,
-  "possivel": 16,
+  "sem_contexto": 456,
+  "outro_estado": 40,
+  "generico_sem_ancora": 9,
+  "possivel": 18,
+  "excluir": 52,
   "oficial_divulgacao": 1,
   "caixa_alta": 1,
-  "sem_contexto_com_tema": 37,
-  "veiculo_excluido": 33,
+  "sem_contexto_com_tema": 35,
+  "veiculo_excluido": 38,
   "exterior_sem_ancora": 1,
-  "sigla_sem_ancora": 8,
-  "veiculo_outra_praca": 23
+  "sigla_sem_ancora": 10,
+  "veiculo_outra_praca": 22
  },
  "itens": [
+  {
+   "id": "074bcc626ba5",
+   "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana; veja valores",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/bc-limita-repasses-dinheiro/",
+   "data": "2026-12-19T22:43:53Z",
+   "coletado_em": "2026-12-19T23:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "2eb452c5be77",
    "titulo": "STF mantém início da reforma tributária em janeiro de 2027",
@@ -351,13 +365,30 @@
    ]
   },
   {
+   "id": "168e16c75a9b",
+   "titulo": "Detran orienta condutores sobre os cuidados antes das viagens de fim de ano",
+   "veiculo": "Rede da Notícia",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNFluVmV3Y05STnowYTllc2MyWmVKd19hdko0NFRWMURHSl9rMGVqS0NyeUpGck84bEZScV9hU0tVSWR4b3g1b3VmRXAzb1phNDRoZzRGUUFTMTc3ZGdNdm1fMzdNTGNCOHN3aXljbU1ubFhZX3p1SzF2QWVRTENJdWJBaW14cWFpanJBUFJNT01uNzUxSkRkMHdGQndSdUJONEdwNmh5UEw?oc=5",
+   "data": "2026-12-19T17:16:32Z",
+   "coletado_em": "2026-12-19T23:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "9dfb2db2e04d",
    "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
-   "veiculo": "Tribuna Online",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSXQ4V0tjeHBvT1pMLVd0T2xjUlBrVkloOVVfTG0xWDNMZ1BsREFNRHVxOHNFYXJZRUpqbk1BRFAzcFAzeVZIb2ZyTFRUU1RReFNYODE5cnpyNVA5ZmdDRVJNajVvUlhBQWNBcU81RE5FWE1RWG9jclZlaXk2OG1PdGJzMlY5Ym1wS1drbUNTdlJhNTltTmJCTnRIN05lemxoVE1DSVI4Ujl0ak5QNkJIRVZIUzZGZw?oc=5",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/lula-orcamento-emendas/",
    "data": "2026-12-19T16:33:51Z",
    "coletado_em": "2026-12-19T17:17:18Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Tribuna Online",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSXQ4V0tjeHBvT1pMLVd0T2xjUlBrVkloOVVfTG0xWDNMZ1BsREFNRHVxOHNFYXJZRUpqbk1BRFAzcFAzeVZIb2ZyTFRUU1RReFNYODE5cnpyNVA5ZmdDRVJNajVvUlhBQWNBcU81RE5FWE1RWG9jclZlaXk2OG1PdGJzMlY5Ym1wS1drbUNTdlJhNTltTmJCTnRIN05lemxoVE1DSVI4Ujl0ak5QNkJIRVZIUzZGZw?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": [
@@ -1412,6 +1443,18 @@
    "temas": [
     "pessoal"
    ]
+  },
+  {
+   "id": "0b2d504e7bcd",
+   "titulo": "g1 em 1 Minuto Pará: fim da paralização dos ônibus e leilão do Detran",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSjNNdnN6Qmw5TzlLcWJweGxRUGQxMWZSaHNDaUM4ang0eDFEYjUwU2g2QkxCY3pnZ2tEeEdkWjZMTGQyMGVubWJSZXg3azZxUmJTOEVyT0loQUpDbVBmNjhRNnZsVzJnNG5Zc2VwckFHeWZhQmdwQlBiS0lEWk1XQmttOExieC1nUEYwbWpJbWxNTUxLLUJWX20tWHZBSU90b1JsRVA3Zk9ZWTdLSURnSzZqaUVEeVVXeG1jVFlEVEt0SFdLNFdVWGZLbTk3UdIB3AFBVV95cUxNUzQ4Y0pXOTZsRVVZRnVRX0RxS3RMbDRiRGgzT0o4ZE9tZlZuRm1tSmpXVUJLMUdIUWVhQWJZQ2RudnFqSEY1MWx5LVF0Q09MNlcwZ2NEUFZkNVpUZ21iVWp4d0ZLYUR4OENrUFA1MmYwdFBVZ1E0WTJjZnk0UFhyeFppbzdMQ0RzVk1EMUFCMGR0UTZVcG16aDdYd3UxR0VGcE9zM21hSG9ULXpoWVRGOGszWTdjYXVldHdEXzZydVotbVhJdmRMeVdQSExxUF9KSDQtVWNGMGhuZThZ?oc=5",
+   "data": "2026-12-18T16:42:59Z",
+   "coletado_em": "2026-12-19T23:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "b334921e3bce",
