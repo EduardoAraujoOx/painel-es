@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-19",
- "gerado_em": "2026-12-19T00:30:33Z",
+ "gerado_em": "2026-12-19T01:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 32,
+   "lidos": 33,
    "aceitos": 13,
    "possiveis": 4
   },
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 58,
-   "aceitos": 40,
+   "aceitos": 42,
    "possiveis": 4
   },
   {
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 44,
-   "aceitos": 11,
+   "lidos": 41,
+   "aceitos": 10,
    "possiveis": 10
   },
   {
@@ -67,7 +67,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 5,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 29,
-   "aceitos": 4,
+   "lidos": 27,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 75,
-   "aceitos": 4,
-   "possiveis": 6
+   "aceitos": 3,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 18,
+   "lidos": 17,
    "aceitos": 5,
    "possiveis": 4
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 53,
    "aceitos": 1,
    "possiveis": 7
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 53,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 55,
    "aceitos": 5,
    "possiveis": 4
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 17,
-   "aceitos": 17,
+   "lidos": 19,
+   "aceitos": 18,
    "possiveis": 0
   },
   {
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 24,
-   "aceitos": 6,
-   "possiveis": 4
+   "lidos": 26,
+   "aceitos": 7,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -218,8 +218,8 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
-   "possiveis": 0
+   "aceitos": 3,
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -278,22 +278,95 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 5,
  "descartes_na_coleta": {
-  "sem_contexto": 515,
-  "possivel": 22,
-  "generico_sem_ancora": 22,
+  "sem_contexto": 510,
+  "possivel": 25,
+  "generico_sem_ancora": 23,
   "outro_estado": 45,
   "excluir": 44,
-  "sem_contexto_com_tema": 32,
+  "sem_contexto_com_tema": 31,
   "oficial_divulgacao": 1,
   "oficial_sem_tema": 3,
-  "veiculo_excluido": 37,
+  "caixa_alta": 1,
+  "veiculo_excluido": 34,
   "sigla_sem_ancora": 10,
-  "veiculo_outra_praca": 12,
+  "veiculo_outra_praca": 14,
   "exterior_sem_ancora": 1
  },
  "itens": [
+  {
+   "id": "4ed58d56bd6b",
+   "titulo": "Diplomação dos eleitos tem fotos de Bolsonaro e nomes “desconhecidos”",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/diplomacao-dos-eleitos-tem-fotos-de-bolsonaro-e-nomes-desconhecidos/",
+   "data": "2026-12-19T01:01:55Z",
+   "coletado_em": "2026-12-19T01:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "ba43bf3d77ce",
+   "titulo": "Ao lado da esposa e da filha, Lorenzo Pazolini se emociona ao ser diplomado governador do ES",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQTZndXl6Tm5hekxRSTZHVm0wcGlBd1FWUmxtODhHQjBrZ2lKRkpJak1WaEs2Zlo3ZV8ybTVYekpwd1RNWEVfMzc0cGNtZUM5RE5fekJpbzNmSXdlUkg4OUxmWk03V0xPSHhHbUs0eFZRVzhlMDc4SmN3VGU0ODR2OXdRdDU3TXctd3lZUjZvWWhqRmZ4Vk1KRXlsQldQekFvZk1tNV9KTFVXT3dTUE1vRUd0UUo2SHhqWGVGOFNuMVJZT05BX1E?oc=5",
+   "data": "2026-12-19T00:48:00Z",
+   "coletado_em": "2026-12-19T01:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "b549805a5252",
+   "titulo": "Em diplomação, Pazolini anuncia que vai construir novo presídio no ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/em-diplomacao-pazolini-anuncia-que-vai-construir-novo-presidio-no-es/",
+   "data": "2026-12-19T00:42:13Z",
+   "coletado_em": "2026-12-19T01:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
+  {
+   "id": "698eba12033f",
+   "titulo": "Pazolini propõe pacto social contra feminicídios após diplomação",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZmw3SzN2Skt3Ql85VmZZS2M2VXNJbS1NN2h2aHFGa2o5aW9sLThOM0NhY01FR1hjOVZ0bERQeWVsT3ZVRi1BdjZrXzRFSXRhc0U4WTlNc2RaRHZNcTItelZTVEhhdk8tYmZTd21CR3dBa0FoQVRzbkgzcDBhamFtVG1ydExaS0xqQ0JXeHdDM19QVXFNelJ1Q1BWbkN0TWlkM3c?oc=5",
+   "data": "2026-12-19T00:42:00Z",
+   "coletado_em": "2026-12-19T01:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
+  {
+   "id": "79c5ad713964",
+   "titulo": "Franco Fiorot é diplomado deputado estadual e reafirma compromisso com o Espírito Santo",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnhJMnpHMkI1Zmoxa1QxZDRMbU5ZZ1lsNGNCc2ZtZEpqV2RRUUluTFpKc09BNXhvQm0xcUgxT2dxUnZESlFISEZnYXd0SXhVRTV4TGdLNEZXdGc5R2l6QUR4U2RmQ0pZREV5dEhOalpoektMMW1xRkQ5WmNrdTZXdEdIakZsdmVNbTNKR1FpVGU4QTF5WHNTWTdZdVM1RWo4dVVDZVZwYk43UDZBcUEyODlPRGVFOTYxbUxKQ2hXQ1o?oc=5",
+   "data": "2026-12-19T00:39:00Z",
+   "coletado_em": "2026-12-19T01:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
   {
    "id": "3c893950e044",
    "titulo": "Show de Shakira no ES: Sesp dá 48h para empresa esclarecer preparativos de segurança",
@@ -349,6 +422,20 @@
    ]
   },
   {
+   "id": "35804c8d53f2",
+   "titulo": "Ministério Público cobra explicações sobre show de Shakira e reembolso de ingressos",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaE9YalZya1JweWNsaGw1WWxoNmVjX3ozWGNickVsY0dzcUp6ZHZ4aFRVTzZwbEl0RUM1V3ZYSWJMRlpoUFVMLUtFaUlOWm0wVEltcEtTUTFHZ0JpRWNyVjZ5V3F5YWJWVFNkWU81ZEtCX3U5RVFzN0x4SXRUQ3JHWQ?oc=5",
+   "data": "2026-12-18T23:13:50Z",
+   "coletado_em": "2026-12-19T01:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
    "id": "0c61fb1c41c7",
    "titulo": "Show da Shakira: MPES apura suspensão de venda de ingressos",
    "veiculo": "A Gazeta",
@@ -375,6 +462,21 @@
    "triagem": 9,
    "temas": [
     "controle"
+   ]
+  },
+  {
+   "id": "c527f598001c",
+   "titulo": "Tribunal Regional Eleitoral faz cerimônia de diplomação de Lorenzo Pazolini",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWVhDVFBfTDJ2OXJrc1BtT0c5X2Y5eWxYV21SUXo2T0JaaF9vWmpCRWhPaGxHNDg3YmQ0Nldyb2FtUUwxSnhqZTNMcmdWSEdrMU1sRWY3UmUxc1dJbTgzS1RaRUhDWDFNQjhiaWYwZEREazR3OW0wX1RlMVEweXc5WWFvSm1fdkRVUzhVUFdPbTJoRF9udmp2OExJNHB1NHJfTGhhSkZtcEhfSXNIXzZBQW55dVZ5NEx5QnYwWDdpSGhHSXU3TkpJVWpZejVTbzNMcmUzeFJyMlRZQ0JhbW9YWkl1WjU2UXlMNmI0VNIB-wFBVV95cUxNZ3dHY1VCX2Jhb29IUTVBMElua0ZmQ3RCS0JwTHdoWTRWRk9Sby0zWWJGSEF1MFNlQWFYWnhaUDNVZ051S0hyeTRCc19GZVJKaVNWUXc4azFQTG1aUjMzaS0xcVZoU2hoZjk5RmNhM0JaclNtVHA1MWhERUxNVHVpOWJHZldBdWlRSG9qQTd0UFhRV052bmUxV1ZlMHRid0psRFdXZzQ5d25tYzI3d3k0cFFaYTFSY21yN0pHTkR4RHhzQkFBM252YzcwLVFJZnZPcWpiczh6WWpVVS1lZThuVGhERlNNZFJNRWFBVjU2UVZxU0pyTm9VeW1kdw?oc=5",
+   "data": "2026-12-18T22:40:07Z",
+   "coletado_em": "2026-12-19T01:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
    ]
   },
   {
