@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-20",
- "gerado_em": "2026-12-20T00:58:52Z",
+ "gerado_em": "2026-12-20T01:17:29Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 22,
-   "aceitos": 8,
+   "lidos": 23,
+   "aceitos": 9,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 59,
-   "aceitos": 36,
+   "lidos": 58,
+   "aceitos": 35,
    "possiveis": 2
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 67,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 32,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 13,
-   "aceitos": 12,
+   "lidos": 12,
+   "aceitos": 11,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 28,
-   "aceitos": 6,
+   "lidos": 27,
+   "aceitos": 5,
    "possiveis": 2
   },
   {
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 3
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -264,36 +265,52 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 4,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
  "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 472,
+  "sem_contexto": 453,
   "outro_estado": 40,
   "generico_sem_ancora": 9,
-  "excluir": 45,
+  "excluir": 44,
   "oficial_divulgacao": 1,
   "caixa_alta": 1,
-  "sem_contexto_com_tema": 39,
-  "possivel": 18,
+  "sem_contexto_com_tema": 38,
+  "possivel": 15,
   "veiculo_excluido": 36,
   "exterior_sem_ancora": 1,
   "sigla_sem_ancora": 10,
   "veiculo_outra_praca": 19
  },
  "itens": [
+  {
+   "id": "4361b837e8c5",
+   "titulo": "Hartung ironiza apoio de prefeitos a Ferraço e diz que governo pertence a todos",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUnVFLS1wWElNczdpTURjWm1TRV9NMVVjaHZkUnVhdVdEUEtHZFdRVnRFNDBCTDg3dWRJaFd2LXhjdGE5aENNaG96bjNjMGV6cUd3aWlZb3lOVGxkUjlaWkNPcVZxZkp4M0xUcVBHYVVOOGZKN2NZU1ZjclhMV1BNNnJQX0VBZ1FxeGdaRE9SSUNtWDdzTXNyeThNUVhBWDVtNlFlQl96T2NzbkUzV2t3LUdDUQ?oc=5",
+   "data": "2026-12-20T01:05:46Z",
+   "coletado_em": "2026-12-20T01:17:29Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "980446b74b17",
    "titulo": "Pazolini volta a falar em pacto social ao ser diplomado governador eleito pelo TRE-ES",
