@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-20",
- "gerado_em": "2026-12-20T17:17:16Z",
+ "gerado_em": "2026-12-20T18:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 18,
-   "aceitos": 8,
+   "lidos": 16,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -26,14 +26,14 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 59,
-   "aceitos": 30,
+   "aceitos": 29,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 37,
-   "aceitos": 3,
+   "lidos": 33,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -90,14 +90,14 @@
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 88,
+   "lidos": 86,
    "aceitos": 5,
    "possiveis": 8
   },
@@ -130,22 +130,22 @@
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 52,
    "aceitos": 1,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 23,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 45,
+   "lidos": 43,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 5,
+   "lidos": 6,
+   "aceitos": 4,
    "possiveis": 2
   },
   {
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 54,
+   "lidos": 55,
    "aceitos": 4,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -278,22 +278,51 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 529,
-  "outro_estado": 39,
+  "sem_contexto": 523,
+  "outro_estado": 33,
   "excluir": 34,
   "oficial_divulgacao": 1,
   "possivel": 25,
   "caixa_alta": 1,
-  "sem_contexto_com_tema": 37,
-  "generico_sem_ancora": 4,
-  "veiculo_excluido": 29,
-  "exterior_sem_ancora": 2,
+  "sem_contexto_com_tema": 38,
+  "generico_sem_ancora": 5,
+  "veiculo_excluido": 27,
+  "exterior_sem_ancora": 3,
   "sigla_sem_ancora": 5,
-  "veiculo_outra_praca": 11
+  "veiculo_outra_praca": 7
  },
  "itens": [
+  {
+   "id": "f9a729046a73",
+   "titulo": "Entidades empresariais apoiam adiamento da reforma tributária, mas queriam seis meses",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/entidades-empresariais-apoiam-adiamento-da-reforma-tributaria-mas-queriam-seis-meses/",
+   "data": "2026-12-20T18:07:53Z",
+   "coletado_em": "2026-12-20T18:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "d47920d61f03",
+   "titulo": "Licitação de R$ 37 milhões do CREA-ES driblou o controle interno do governo estadual?",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVhxZ0ZUUWxsdUdJdEw2TkRZU1M0QXYxbTBQVjdRZnItZnJMZmV3d3U5TU91NmJJMXR4eHY0UzNvUGFyZml1T0h5QWpIUkZOZjZlN01iVXNVT0Q4ZjVKXzkxY1hPX04wMWNFbjBXcDJ2VmRvMldTa0tZOU1BUUswNy1tcG9EYnVodUpIMUFuN3dXWU5YR3JpZVVFQS1wamdwS2x1d05ucTQ2UQ?oc=5",
+   "data": "2026-12-20T17:22:55Z",
+   "coletado_em": "2026-12-20T18:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "contratos"
+   ]
+  },
   {
    "id": "8b44fcaae5e0",
    "titulo": "Governo bate o martelo sobre novo aumento no Bolsa Família para 2027",
@@ -816,6 +845,18 @@
    "coletado_em": "2026-12-19T12:17:19Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "f6c4af16f629",
+   "titulo": "Soldado Sampaio exonera secretário da Fazenda de Roraima, alvo da PF",
+   "veiculo": "O Cafezinho",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOenhTZVlVaUtwaGlRWlgwVzItUHJtcjlmYm9OVW9OQ0VFWmJWV1ZuRTBZd3o4bnQ0d0JwRDJGT0JGS0hZc0hsMlJsZ243ZzFsb0pkN3BUbXk0UlZOemF6bzdLdjREMHByN2JQSDl6VW82NnBCeTNUYm5SMS13NU1OczMwcERPcDF2dkNISklqamZOMXVyZXFWRFF5VGVhcklWSWRkSW12cE9fZ9IBrwFBVV95cUxOMkpwckxDWDJEWjNsckhZdGNNbjRnS0FtNFlnOEtFRmQxcEl1N2J2bTBYd1RXV05zRTRaeC1sWm5oT0IwbHh0WmNYMWtrUGpPYkJGTkJJLUkxbS1hTGxLSkdkVzVrd09WMlNSc3NvcnRmZWk2Smh6bXVaWjlUbHBDdE9Scm5oTTcyZTdsakU0YU1LX1p1SHJZNWtFNTlCTkFod3JpbGgyNDlDQWZ4bWgw?oc=5",
+   "data": "2026-12-19T11:45:00Z",
+   "coletado_em": "2026-12-20T18:17:16Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": []
   },
