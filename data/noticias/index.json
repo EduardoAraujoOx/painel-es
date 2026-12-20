@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-20",
- "gerado_em": "2026-12-20T00:17:17Z",
+ "gerado_em": "2026-12-20T00:58:52Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 23,
+   "lidos": 22,
    "aceitos": 8,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 59,
-   "aceitos": 34,
+   "aceitos": 36,
    "possiveis": 2
   },
   {
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 9,
+   "lidos": 10,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 56,
+   "lidos": 57,
    "aceitos": 4,
    "possiveis": 3
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 77,
    "aceitos": 7,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 58,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 36,
+   "lidos": 33,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 14,
+   "lidos": 13,
+   "aceitos": 12,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 26,
-   "aceitos": 5,
+   "lidos": 28,
+   "aceitos": 6,
    "possiveis": 2
   },
   {
@@ -278,17 +278,17 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 466,
-  "outro_estado": 42,
+  "sem_contexto": 472,
+  "outro_estado": 40,
   "generico_sem_ancora": 9,
-  "possivel": 18,
-  "excluir": 47,
+  "excluir": 45,
   "oficial_divulgacao": 1,
   "caixa_alta": 1,
-  "sem_contexto_com_tema": 37,
-  "veiculo_excluido": 38,
+  "sem_contexto_com_tema": 39,
+  "possivel": 18,
+  "veiculo_excluido": 36,
   "exterior_sem_ancora": 1,
   "sigla_sem_ancora": 10,
   "veiculo_outra_praca": 19
@@ -363,6 +363,20 @@
    "triagem": 9,
    "temas": [
     "controle"
+   ]
+  },
+  {
+   "id": "a6e51f32e54a",
+   "titulo": "Show de Shakira é cancelado em Balneário Camboriú",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ka1ljY19BS3BlWmdhcDBlZWh5ckMxREJMSk5KNURyWXMxZFFXN2syZ0ZVS25PUWl1QTJWcnNUU0pxWWxFbGdQZUlOZWZhREN6THJoZkFuNWhGSHpGcW1FdThhU3hxZ3N2UVM5T0RjUQ?oc=5",
+   "data": "2026-12-19T19:05:34Z",
+   "coletado_em": "2026-12-20T00:58:52Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
    ]
   },
   {
@@ -994,6 +1008,20 @@
    "temas": [
     "contratos",
     "controle"
+   ]
+  },
+  {
+   "id": "dd241f2bc993",
+   "titulo": "TRE-ES encerra processo eleitoral com a diplomação das eleitas e dos eleitos",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUElHTnhuMk1weGpWQk9saWt1TWczMTUwaEdpMlZLWGNKT2VSVnlGY0pvUnU4RmVJWEVTcktDUHBjN1V0VnMyTkNaeGtJZUlONVpFbjZ1d2RpMWxzV0dqWDlVeDVHVWh6NEhlSUxyUTBhT1RwUTBsZkNQaU9xR2F6VGVteUpnT21TdEsxM3EzUWVoSHNFZm9jZk1FQ09ScE54XzBJ?oc=5",
+   "data": "2026-12-18T21:57:36Z",
+   "coletado_em": "2026-12-20T00:58:52Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
    ]
   },
   {
