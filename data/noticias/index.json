@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-20",
- "gerado_em": "2026-12-20T09:17:23Z",
+ "gerado_em": "2026-12-20T10:17:21Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 53,
+   "lidos": 52,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 27,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 56,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 52,
+   "lidos": 51,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 3
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -265,36 +264,34 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 4,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 519,
-  "outro_estado": 40,
+  "sem_contexto": 546,
+  "outro_estado": 41,
   "excluir": 41,
   "oficial_divulgacao": 1,
   "caixa_alta": 1,
-  "sem_contexto_com_tema": 37,
-  "possivel": 13,
+  "sem_contexto_com_tema": 36,
+  "possivel": 16,
   "generico_sem_ancora": 6,
-  "exterior_sem_ancora": 2,
-  "veiculo_outra_praca": 23,
-  "veiculo_excluido": 31,
-  "sigla_sem_ancora": 8
+  "exterior_sem_ancora": 3,
+  "veiculo_outra_praca": 21,
+  "veiculo_excluido": 30,
+  "sigla_sem_ancora": 7
  },
  "itens": [
   {
