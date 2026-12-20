@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-20",
- "gerado_em": "2026-12-20T12:17:19Z",
+ "gerado_em": "2026-12-20T13:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 8,
    "possiveis": 0
   },
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 60,
-   "aceitos": 36,
+   "lidos": 62,
+   "aceitos": 37,
    "possiveis": 2
   },
   {
@@ -42,14 +42,14 @@
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
    "lidos": 10,
-   "aceitos": 10,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 48,
+   "lidos": 46,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -74,14 +74,14 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 5,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 16,
+   "lidos": 15,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 81,
+   "lidos": 84,
    "aceitos": 7,
    "possiveis": 6
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 2,
+   "lidos": 9,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -130,7 +130,7 @@
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 28,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 51,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 9,
+   "aceitos": 8,
    "possiveis": 2
   },
   {
@@ -278,22 +278,51 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 540,
-  "outro_estado": 40,
-  "excluir": 37,
+  "sem_contexto": 544,
+  "outro_estado": 41,
+  "excluir": 38,
   "oficial_divulgacao": 1,
   "caixa_alta": 1,
-  "sem_contexto_com_tema": 38,
+  "sem_contexto_com_tema": 37,
   "possivel": 16,
   "generico_sem_ancora": 6,
-  "exterior_sem_ancora": 3,
-  "veiculo_outra_praca": 21,
-  "veiculo_excluido": 30,
+  "exterior_sem_ancora": 2,
+  "veiculo_outra_praca": 20,
+  "veiculo_excluido": 29,
   "sigla_sem_ancora": 7
  },
  "itens": [
+  {
+   "id": "ac151d0def8b",
+   "titulo": "Operação mira suspeitos de ameaçar servidor estadual em Marilândia",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/agora/operacao-mira-suspeitos-de-ameacar-servidor-estadual-em-marilandia-1226",
+   "data": "2026-12-20T13:10:50Z",
+   "coletado_em": "2026-12-20T13:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "6429f8cecc2b",
+   "titulo": "Diplomação no ES: Pazolini e Eliane Leal recebem diplomas",
+   "veiculo": "ES Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLWVRMHlmLWtDSjNhYnY1eXltZ2VBREF2YWZaMmRjRWJjSklwMm1wc1JON3hEdFJrZnVaVDdlRFZWOENxZDdrcEhZSDUzT0k5a2phTk9sbWI4aFRzd3g4T0MwZUpEVE5lN2xQVkhlZDlpQU5DWE9xOFZEZXJsenpBWGpn?oc=5",
+   "data": "2026-12-20T12:43:45Z",
+   "coletado_em": "2026-12-20T13:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
   {
    "id": "6d7cf3551028",
    "titulo": "Servidora de Jaguaré morre em batida que deixa filhos feridos",
@@ -407,6 +436,18 @@
    "temas": [
     "financas"
    ]
+  },
+  {
+   "id": "3295a46f1be1",
+   "titulo": "Detran orienta condutores sobre os cuidados antes das viagens",
+   "veiculo": "MidiaNews",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vVzR0ZXNQM3VPaXJmT2NXYnNuUVpMWFE0YldiaThCMHNFaGdRUnhOSDBMZ3J5V1ZETWZwQ3JaMHg2bmVCV3NhcDRiblBaWTdzWnhrbkZBZDFYdHYtZkd4bThMdWgxaFNkNXc?oc=5",
+   "data": "2026-12-19T21:00:00Z",
+   "coletado_em": "2026-12-20T13:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "a663d0120d74",
