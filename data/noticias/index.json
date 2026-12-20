@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-20",
- "gerado_em": "2026-12-20T15:15:36Z",
+ "gerado_em": "2026-12-20T16:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 59,
-   "aceitos": 31,
+   "lidos": 60,
+   "aceitos": 32,
    "possiveis": 3
   },
   {
@@ -41,7 +41,7 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 9,
    "possiveis": 0
   },
@@ -51,7 +51,7 @@
    "ok": true,
    "lidos": 39,
    "aceitos": 3,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 11,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 87,
    "aceitos": 6,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -130,7 +130,7 @@
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -139,21 +139,21 @@
    "ok": true,
    "lidos": 56,
    "aceitos": 1,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 28,
+   "lidos": 26,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 46,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -195,7 +195,7 @@
    "ok": true,
    "lidos": 57,
    "aceitos": 4,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 4
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -265,38 +264,48 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 3,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 507,
-  "outro_estado": 43,
-  "excluir": 36,
+  "sem_contexto": 529,
+  "outro_estado": 39,
+  "excluir": 35,
   "oficial_divulgacao": 1,
-  "possivel": 17,
+  "possivel": 24,
   "caixa_alta": 1,
   "sem_contexto_com_tema": 40,
-  "generico_sem_ancora": 5,
+  "generico_sem_ancora": 4,
+  "veiculo_excluido": 27,
   "exterior_sem_ancora": 2,
-  "veiculo_outra_praca": 18,
-  "veiculo_excluido": 28,
-  "sigla_sem_ancora": 7
+  "veiculo_outra_praca": 15,
+  "sigla_sem_ancora": 6
  },
  "itens": [
+  {
+   "id": "8b44fcaae5e0",
+   "titulo": "Governo bate o martelo sobre novo aumento no Bolsa Família para 2027",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWxYZExTQU9ETEVlVk0wR0hwUHprNFpyWmV1VHdJWW4wY2tSR2c2RVByR3Z3NHJWbHI4QWM0dTBEX1RDbWdVdFZrT1lDY3NoMlhyX0FhMVJ6bk5nZXRMRUdPcURJeVpQaElKbU5SWVFPZkx6RnJJLVd1NmJ2bDN1ZlJ3aXFuOTJWSHg0QlAyb3prc3JwU1g0WHlwWFdWUEk0OTBKSklOV3FBVGxvd0E?oc=5",
+   "data": "2026-12-20T15:22:00Z",
+   "coletado_em": "2026-12-20T16:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "a86af30cb35c",
    "titulo": "Pazolini precisa de Lula",
