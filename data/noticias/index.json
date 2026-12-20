@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-20",
- "gerado_em": "2026-12-20T01:17:29Z",
+ "gerado_em": "2026-12-20T06:21:26Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 23,
+   "lidos": 21,
    "aceitos": 9,
-   "possiveis": 2
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 58,
+   "lidos": 64,
    "aceitos": 35,
    "possiveis": 2
   },
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 57,
-   "aceitos": 4,
-   "possiveis": 3
+   "lidos": 51,
+   "aceitos": 5,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 5,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 77,
+   "lidos": 82,
    "aceitos": 7,
    "possiveis": 5
   },
@@ -114,7 +114,7 @@
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 67,
+   "lidos": 88,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
-   "aceitos": 2,
-   "possiveis": 8
+   "lidos": 52,
+   "aceitos": 1,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 32,
+   "lidos": 33,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 58,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 4,
+   "lidos": 5,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "lidos": 12,
    "aceitos": 11,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 27,
-   "aceitos": 5,
+   "lidos": 48,
+   "aceitos": 6,
    "possiveis": 2
   },
   {
@@ -227,23 +227,22 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 3,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 3,
+   "possiveis": 3
   },
   {
    "fonte": "G1 Espírito Santo",
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -251,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -259,44 +258,55 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 4,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 453,
+  "sem_contexto": 530,
   "outro_estado": 40,
-  "generico_sem_ancora": 9,
-  "excluir": 44,
-  "oficial_divulgacao": 1,
+  "excluir": 43,
   "caixa_alta": 1,
-  "sem_contexto_com_tema": 38,
-  "possivel": 15,
-  "veiculo_excluido": 36,
-  "exterior_sem_ancora": 1,
-  "sigla_sem_ancora": 10,
-  "veiculo_outra_praca": 19
+  "sem_contexto_com_tema": 40,
+  "possivel": 17,
+  "generico_sem_ancora": 6,
+  "veiculo_excluido": 34,
+  "exterior_sem_ancora": 2,
+  "veiculo_outra_praca": 20,
+  "sigla_sem_ancora": 9
  },
  "itens": [
+  {
+   "id": "93964adcdaa3",
+   "titulo": "Hartung ironiza apoio de prefeitos a Ferraço e diz que governo pertence a todos: “principalmente à turma que nasce em Guaçuí”",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUnVFLS1wWElNczdpTURjWm1TRV9NMVVjaHZkUnVhdVdEUEtHZFdRVnRFNDBCTDg3dWRJaFd2LXhjdGE5aENNaG96bjNjMGV6cUd3aWlZb3lOVGxkUjlaWkNPcVZxZkp4M0xUcVBHYVVOOGZKN2NZU1ZjclhMV1BNNnJQX0VBZ1FxeGdaRE9SSUNtWDdzTXNyeThNUVhBWDVtNlFlQl96T2NzbkUzV2t3LUdDUQ?oc=5",
+   "data": "2026-12-20T01:05:46Z",
+   "coletado_em": "2026-12-20T06:21:26Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "4361b837e8c5",
    "titulo": "Hartung ironiza apoio de prefeitos a Ferraço e diz que governo pertence a todos",
@@ -1233,6 +1243,20 @@
    ]
   },
   {
+   "id": "356ef536de8d",
+   "titulo": "Câmara de Anchieta dobra emendas impositivas e destina R$ 13,6 milhões ao município em 2027",
+   "veiculo": "Jornal Espírito Santo Notícias",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSk5UdU5lbHluV2NEN1ZYZnhqMGN4eFpqN2xpdmVENHd3RGZkYkYyWmZwNnRTQV81ZHJIb3NuTU5qdjNhYm1WTzdkNGZhbXE4NnlfNnpkeDZYemtDMm5yWEV6TDdqMkJkY2F0VVhoRmxXRUs4OWEwNGZzbFlSWXM3R2xIbXdGbFRTUGRIZFRZQUdzMy1ZS0twc1ZwQU5OWWJHdlNQTURlZ296d2cyNk9UQ1VzQmpYU3RvTkJPaGpaT0NxNHE1WlE?oc=5",
+   "data": "2026-12-18T20:27:28Z",
+   "coletado_em": "2026-12-20T06:21:26Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
    "id": "cb624b3840c8",
    "titulo": "Pazolini é diplomado governador e sela a maior vitória política do Espírito Santo em duas décadas",
    "veiculo": "Jornal do ES",
@@ -1658,6 +1682,20 @@
    "temas": [
     "restricao",
     "contratos"
+   ]
+  },
+  {
+   "id": "057ba06dcaaa",
+   "titulo": "Linhares ganha mais um nome no primeiro escalão de Pazolini: o ex-prefeito Bruno Marianelli",
+   "veiculo": "Tribuna Norte Leste",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNl82RTBlOU9HenhpWFNNT2cwdkphWV83ai1BWGxmZ1NiZ1EtTmI1TlBJRVJZelVlVnV2MlBFQ2dxeVFSRlB0SFlhSk5GLVlhQ3Q1M0NRamZZLTAyeHRNY2hBX3g3VlAyVktQYktMYUd2Q2d3TU1salFmc3VIb28zY1ZmWGhVOWhUQnltRkZVZUc3b2hvbEpQSkE1RngxWC1zeFRWdE40WmFNektsXzdhalRNRmFUYnY2NGZRUkRkOWFqQQ?oc=5",
+   "data": "2026-12-18T14:50:01Z",
+   "coletado_em": "2026-12-20T06:21:26Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
    ]
   },
   {
