@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-21",
- "gerado_em": "2026-12-21T18:17:18Z",
+ "gerado_em": "2026-12-21T18:58:32Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,39 +18,39 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 56,
-   "aceitos": 20,
-   "possiveis": 5
+   "lidos": 55,
+   "aceitos": 21,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 2,
+   "lidos": 3,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 6,
+   "lidos": 10,
+   "aceitos": 7,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 13,
-   "aceitos": 2,
+   "lidos": 14,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -65,23 +65,23 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 2,
+   "lidos": 3,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 4,
+   "lidos": 7,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 30,
    "aceitos": 4,
    "possiveis": 2
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 78,
+   "lidos": 76,
    "aceitos": 1,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 2,
+   "lidos": 4,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 30,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 52,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 43,
+   "lidos": 40,
    "aceitos": 0,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -194,7 +194,7 @@
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
    "lidos": 38,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 6
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 3
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -267,7 +267,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Sim Notícias",
@@ -278,21 +278,107 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
+  "sem_contexto": 436,
   "excluir": 20,
-  "sem_contexto": 432,
-  "sem_contexto_com_tema": 32,
-  "oficial_sem_tema": 1,
+  "sem_contexto_com_tema": 27,
+  "oficial_sem_tema": 2,
   "possivel": 23,
-  "veiculo_excluido": 27,
-  "outro_estado": 35,
-  "generico_sem_ancora": 6,
+  "outro_estado": 31,
+  "generico_sem_ancora": 5,
+  "veiculo_excluido": 29,
+  "sigla_sem_ancora": 11,
   "exterior_sem_ancora": 4,
-  "veiculo_outra_praca": 9,
-  "sigla_sem_ancora": 10
+  "veiculo_outra_praca": 9
  },
  "itens": [
+  {
+   "id": "7a8d3b390501",
+   "titulo": "Sefaz intensifica bloqueios preventivos no setor de combustíveis",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkNRQVhqeXBDcG9mbWtDZlltY3hKZ0lEaFdVQXl4U1hHOEM3UXVjZlhGdmRlR2RMSWs4UGpmaTBTUlF3TWMzdmw0ZzdFc25LekxvbHRhTGNBTXlvY2tQSlppV3lzdDltSVFDSzFfRWpKdWtDLTNfNzc3RTBRT3lZZV9pMUxNZnptZnhJbGl5c1VqTEJWYnNpZkZ3VUhjYU9US3c5UEVwUWFpUVk?oc=5",
+   "data": "2026-12-21T18:48:18Z",
+   "coletado_em": "2026-12-21T18:58:32Z",
+   "outras": [
+    {
+     "veiculo": "Agora ES",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPblhIZHZXWTFwNm9mS3JtVUN0ejVwUkhURzRjc3VCSGNJOWJ1NzRodHF4TThGdWNPbHNhYzMxRHRzb0dnemVMS3pwZFg4RVgxZEVPWFB4UXZOZEF4QTEybWZ3M3VLSWdUdGJUamE5ME5Bcm01dmxoSlNDbmE4Szlkb1dRSDkyWHlVUTRNemNkSHlmZFE0WU1hMGdKTnJXX3NyRjVZ?oc=5"
+    }
+   ],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "c01cab4948d4",
+   "titulo": "Vitória anuncia nova secretária municipal de Educação",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/politica/vitoria-anuncia-nova-secretaria-municipal-de-educacao/",
+   "data": "2026-12-21T18:46:15Z",
+   "coletado_em": "2026-12-21T18:58:32Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "7f2c7af66196",
+   "titulo": "Capixaba Denis Jr. vence tailandês e conquista segunda vitória consecutiva na ONE Championship",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWdoa25vXzI3LUZKcGRlTzJ3MWk2T3hfYVA2YnoxVWI2em5RR2NYQl9NOUp6Q1pNcmlxWDhrX3kxYWRnSmt6MDFLYjBqZnAtMERyM1BlU1NvaEtwN3VjMjVtN01XaTFSZkJfZE1vaUNJa0ZPMlBVbjhYMnl5U2NoaWdEM3pLZVhTLWlvcGtaeTNoOVVVdmJ0U3F2SDNBVUZHaDN1MmM3cTBUTkFweUhmLWZoNVBLUQ?oc=5",
+   "data": "2026-12-21T18:45:00Z",
+   "coletado_em": "2026-12-21T18:58:32Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "ea9963661acf",
+   "titulo": "A coluna descobriu tudo: veja valor de rombo e por que Shakira não deve mesmo fazer show no ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cultura/a-coluna-descobriu-tudo-veja-valor-de-rombo-e-por-que-shakira-nao-deve-mesmo-fazer-show-no-es/",
+   "data": "2026-12-21T18:30:55Z",
+   "coletado_em": "2026-12-21T18:58:32Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "d810377d503c",
+   "titulo": "Pazolini herda R$ 7 bilhões em caixa e o maior orçamento da história do ES. E agora?",
+   "veiculo": "Portal Tempo Novo",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYl9maTJDc0hBRE51WmMzUy1WU1lvUmxLUWZla2FGR01GSDdFRFpCeEoxU211VVYzeUppM1gzaHg4ZXIwdDRCS1Q4aXY4Tzg5LXNncm04UUVfVTVzZFpQc09jM2c3MFF2ZkxHWFQ1dUxrSkYzaDgxT2NXWXBoZjVVQk13?oc=5",
+   "data": "2026-12-21T18:29:00Z",
+   "coletado_em": "2026-12-21T18:58:32Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "financas"
+   ]
+  },
+  {
+   "id": "407bffa6530a",
+   "titulo": "Por que o abono dos servidores do ES foi de R$ 1 mil em 2026",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/leticia-goncalves/por-que-o-abono-dos-servidores-do-es-foi-de-r-1-mil-em-1226",
+   "data": "2026-12-21T18:19:00Z",
+   "coletado_em": "2026-12-21T18:58:32Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "561c54c8e127",
    "titulo": "Assembleia tem castração e vacinação gratuitas nesta terça e quarta",
