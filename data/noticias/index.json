@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-21",
- "gerado_em": "2026-12-21T17:17:15Z",
+ "gerado_em": "2026-12-21T18:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,14 +18,14 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 57,
+   "lidos": 56,
    "aceitos": 20,
    "possiveis": 5
   },
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -89,15 +89,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 29,
    "aceitos": 4,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 75,
+   "lidos": 78,
    "aceitos": 1,
    "possiveis": 7
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 28,
+   "lidos": 29,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 51,
+   "lidos": 53,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -145,15 +145,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 21,
+   "lidos": 26,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 43,
    "aceitos": 0,
    "possiveis": 6
   },
@@ -169,9 +169,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 37,
-   "aceitos": 2,
+   "lidos": 38,
+   "aceitos": 4,
    "possiveis": 6
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 3
   },
   {
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -278,21 +278,62 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "excluir": 17,
-  "sem_contexto": 425,
-  "sem_contexto_com_tema": 31,
-  "possivel": 22,
+  "excluir": 20,
+  "sem_contexto": 432,
+  "sem_contexto_com_tema": 32,
   "oficial_sem_tema": 1,
-  "veiculo_excluido": 21,
-  "outro_estado": 31,
-  "generico_sem_ancora": 7,
+  "possivel": 23,
+  "veiculo_excluido": 27,
+  "outro_estado": 35,
+  "generico_sem_ancora": 6,
   "exterior_sem_ancora": 4,
-  "veiculo_outra_praca": 8,
-  "sigla_sem_ancora": 9
+  "veiculo_outra_praca": 9,
+  "sigla_sem_ancora": 10
  },
  "itens": [
+  {
+   "id": "561c54c8e127",
+   "titulo": "Assembleia tem castração e vacinação gratuitas nesta terça e quarta",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMFR0aFpCV3ptZm5vWWc4VzRka2VNa2hUdHdITkNCX1lYbDV2eUdRMl9DRGwxOWxYcWxPZmxLV3hnRVJhX2N0ZFNGZ1FqV01ialhLdGFKMGUtMGx1c21rdXdNd3hrQWZYRXJIUldsUnN5TXUxdkkzY0JnaFFnTk9NU3Z2a0ZTeTFrTHNXWnNucTU4RnZ1?oc=5",
+   "data": "2026-12-21T17:23:28Z",
+   "coletado_em": "2026-12-21T18:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "9d41d837abf0",
+   "titulo": "Editais da Secult têm pagamento atrasado, dizem escritores",
+   "veiculo": "Surgiu",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVhOcWhJR182ZjNDb3VjQnZnQjg2YVk4TlY5NzNwQVhtcmg1eElpN1FsSEZkSC1HbEYtM2FoS0pPQWREaHVteU9talNiQlVQcHBORlZTbUVTYWZrRnY2MDhmZG1SWTV3Wl9aMWs2T3NTUl9veENyVm1IdHBVekVUb0FuZ04?oc=5",
+   "data": "2026-12-21T17:17:00Z",
+   "coletado_em": "2026-12-21T18:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao"
+   ]
+  },
+  {
+   "id": "12729632b65f",
+   "titulo": "Decreto do ES define regras de governança, conferência e ateste da folha de pagamento do Executivo estadual",
+   "veiculo": "atlaspublico.com.br",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRW51X1BGOFBvTER6RGVJbFk3RXRCZVpsUEdrcTZydnB3YkV2LWRudnVUSV9QS1p0RXNQelBpVFI3MGZpTzl4YXVXelUzMkVfUzRfcFp5VU1MWmYzSmJLdExzdTZ5RGZlOXB6UUdnMkJWVEdqaV9hY2kxNGdRaWpSQ3RsZHdndHM2c1hUX3dheXBqUmR2QVc1ejhkVDljMlpueW1NTHd1UGFZdFo3Mk9J?oc=5",
+   "data": "2026-12-21T17:13:51Z",
+   "coletado_em": "2026-12-21T18:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "pessoal"
+   ]
+  },
   {
    "id": "1c6a3b9a9911",
    "titulo": "Ricardo deixa R$ 7 bilhões em caixa e uma régua para Pazolini",
