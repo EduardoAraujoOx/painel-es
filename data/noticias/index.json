@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-21",
- "gerado_em": "2026-12-21T14:27:28Z",
+ "gerado_em": "2026-12-21T15:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -19,15 +19,15 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 4,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 38,
-   "aceitos": 14,
-   "possiveis": 3
+   "lidos": 42,
+   "aceitos": 15,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 9,
+   "lidos": 11,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 14,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 76,
+   "lidos": 77,
    "aceitos": 1,
    "possiveis": 8
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 32,
+   "lidos": 30,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -138,8 +138,8 @@
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 51,
-   "aceitos": 1,
-   "possiveis": 1
+   "aceitos": 0,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 39,
+   "lidos": 40,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 37,
+   "lidos": 34,
    "aceitos": 1,
    "possiveis": 6
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 4,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
@@ -234,8 +234,8 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 2
+   "aceitos": 3,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -280,18 +280,59 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "excluir": 17,
-  "sem_contexto": 407,
-  "generico_sem_ancora": 4,
-  "sem_contexto_com_tema": 36,
-  "possivel": 24,
-  "outro_estado": 34,
+  "excluir": 18,
+  "sem_contexto": 410,
+  "oficial_sem_tema": 1,
+  "sem_contexto_com_tema": 35,
+  "possivel": 22,
+  "veiculo_excluido": 21,
+  "outro_estado": 29,
+  "generico_sem_ancora": 5,
   "exterior_sem_ancora": 4,
-  "veiculo_excluido": 17,
-  "veiculo_outra_praca": 7,
+  "veiculo_outra_praca": 8,
   "sigla_sem_ancora": 5
  },
  "itens": [
+  {
+   "id": "37bdcc5b1718",
+   "titulo": "Relatório da equipe de transição no Amazonas: \"terra arrasada\" nas finanças e saúde \"colapsada\"",
+   "veiculo": "18horas.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTm8wMDB5bDVhWHV5ZUVSSU00ektLbmxrMGZRcGMwSUFCX2x6clM0b293QlJETm9KUkVKa2pUYnRKUkFaMnQ4dVNkYkhXUjVWbkRMdW5iQUR2TkZqcnpUOUI4SnpuZG1YTmpUczdFWHJ6ZEg0MzBReTN0M0o0U09lQ0kzbUJZczRkRS14UC1SeS10YmNhWklZY0I1R1d2ZzZES3FmSVFJY01CWU1wMTZsV01EQ2FjdU9PQ0g0QmRhS0U?oc=5",
+   "data": "2026-12-21T15:12:31Z",
+   "coletado_em": "2026-12-21T15:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "a347d178d8e6",
+   "titulo": "Vacinação contra brucelose vai até 31 de dezembro",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FRGxvcjFEOHNyYnRzTFRlTm0wUzVWT1R2X2pYd1k5RXZnaE92NkhxLXhTMFhXeTFsaUxxTkZrTDRwSUZZbGszOVA4RnZzTTRZaGNWWWt3YzRvb2N3eEM5cS15SGRrcUhWYmNQWHFiUmhEc3RYTHJ2REZ6WQ?oc=5",
+   "data": "2026-12-21T14:58:08Z",
+   "coletado_em": "2026-12-21T15:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "e0b9eed06bee",
+   "titulo": "Ferraço defende modelo fiscal que combina controle de gastos e investimentos",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/ferraco-gastos-investimento/",
+   "data": "2026-12-21T14:42:01Z",
+   "coletado_em": "2026-12-21T15:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "62ebb2ea6607",
    "titulo": "Ricardo garante entregar Estado com R$7 bilhões para Pazolini",
@@ -337,7 +378,12 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWmd3RHdTNHV3YUM5ZEx4VWNjNEdYbjZQQzJ4SFI2aGtqVlRkQ2gyUWxwekFheGE1OFBRbDhXMDF4Q2wzc1ptaDM2dFIwaXdZU2FBeV9WNWM0T09qNjJhRFd2U01nQnY1VFY1UUtjVVdfdnJvTEpjNzBFdE1HemdhR0ppaHRHUktlaFNVVDBXbkM5Zw?oc=5",
    "data": "2026-12-21T12:37:01Z",
    "coletado_em": "2026-12-21T13:17:17Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjJjOXNKMmtVVVBKSzhlcXFsMmdDVjFKTlNXNDgzZW10VjJKQ1dQZGZSTnRaTHJweS1ZZEdqZVZXQkpQRjRXY1l4QlhoZFlsOVF6MTdjRE04VjFpSm1oQVRKTGZWcndIazI3RFNXRUFsc05TcFZZX2VlZENUX2RJeXhfSDhkMDhHdmRhdWozbjdmRzNCVVYxVVhYOU55RTNHRWVqV2t0QQ?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": [
