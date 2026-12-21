@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-21",
- "gerado_em": "2026-12-21T21:17:34Z",
+ "gerado_em": "2026-12-21T22:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 58,
-   "aceitos": 24,
+   "aceitos": 22,
    "possiveis": 7
   },
   {
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 18,
+   "lidos": 17,
    "aceitos": 4,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 34,
+   "lidos": 35,
    "aceitos": 6,
    "possiveis": 2
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 84,
+   "lidos": 89,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -129,9 +129,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 40,
+   "lidos": 39,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 28,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 47,
+   "lidos": 51,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -169,9 +169,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 57,
-   "aceitos": 7,
+   "lidos": 63,
+   "aceitos": 8,
    "possiveis": 7
   },
   {
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -265,37 +264,90 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 2
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "sem_contexto": 446,
-  "excluir": 18,
+  "sem_contexto": 488,
+  "excluir": 20,
   "oficial_sem_tema": 3,
   "sem_contexto_com_tema": 27,
   "outro_estado": 39,
-  "possivel": 25,
-  "generico_sem_ancora": 7,
-  "veiculo_excluido": 37,
-  "sigla_sem_ancora": 10,
-  "veiculo_outra_praca": 11,
-  "exterior_sem_ancora": 4
+  "possivel": 26,
+  "generico_sem_ancora": 5,
+  "veiculo_excluido": 39,
+  "sigla_sem_ancora": 11,
+  "veiculo_outra_praca": 13,
+  "exterior_sem_ancora": 4,
+  "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "f73f9acf8c2c",
+   "titulo": "Ales oferece castração e vacinação gratuitas para cães e gatos",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/servicos/2026/12/ales-castracao-e-vacinacao/",
+   "data": "2026-12-21T22:16:17Z",
+   "coletado_em": "2026-12-21T22:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "29aaa5b5975a",
+   "titulo": "Contrato de R$ 220 mil: alunos de faculdade capixaba já faturam alto antes de se formar",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/contrato-de-r-220-mil-alunos-de-faculdade-capixaba-ja-faturam-alto-antes-de-se-formar/",
+   "data": "2026-12-21T21:30:00Z",
+   "coletado_em": "2026-12-21T22:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "9d6e0010f1b5",
+   "titulo": "BRASIL: Espírito Santo acumula R$ 3,1 bilhões em fundo soberano com royalties do petróleo",
+   "veiculo": "Prensa Mercosur",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMUJjeWdpZ3lWOGxtRHExOEFPTkc2R2NRNFNTMFM3ejRpSXhFYnROTlZHa2xRM2prVU5VNm1lTzgyVUl3WWhMOWJkV1Yzdzd4ZVJVNjJ3NlNHV2V2ZmQ3OHRFLXA0WkdSUWRmcXVFdGpyVGFJZnNxQWgzQ0xOWVFueXFuS3hYMHo0X2VRSXNaZTR3Q3BCRFBFWlpsMzdlOUdqRzVKemJPOWlwTDJQdG84OFhyUERWNWNoUHcwUHRZbERfczg?oc=5",
+   "data": "2026-12-21T21:25:58Z",
+   "coletado_em": "2026-12-21T22:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "bff8c6b1231f",
+   "titulo": "Análise: Câmara se esbalda com cargos e emendas no apagar da luz",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/politica/analise-camara-se-esbalda-com-cargos-e-emendas-no-apagar-da-luz/",
+   "data": "2026-12-21T21:22:57Z",
+   "coletado_em": "2026-12-21T22:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "87e510bdf12a",
    "titulo": "Precisa organizar as finanças e evitar dívidas? Acesse a planilha que ajuda a controlar o orçamento",
@@ -322,6 +374,20 @@
    "triagem": 9,
    "temas": [
     "transicao"
+   ]
+  },
+  {
+   "id": "6dcb342706f1",
+   "titulo": "\"Estamos entregando o ES como o Estado menos endividado do país\", aponta Ferraço em balanço da gestão",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYVlsWEhkWWtPdG1zak5DWWsxWG4yZml1REFpaEZpTm16WHRISWFGYzFfcFRQVEtWSEllOWdyeGE4UTZlZTRrZUJPekRoVmRWYlBTU21xRzMzbjlseVlpOVY3RjNZb3dZbkNuYUFzN2thNUhzVXNZOGdLMWRFQWVVb0pPZjh2LURTVDJuY1lUQnY5OGhOZjhrNWFSTHNHSFV6dWkxZUJKRWtBVVpRNnE2WndOOXBpZkRjX1JuelFKa29faDBwU0FORE9lRQ?oc=5",
+   "data": "2026-12-21T20:01:09Z",
+   "coletado_em": "2026-12-21T22:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
    ]
   },
   {
