@@ -1,16 +1,19 @@
 {
- "ref": "2026-12-18",
- "gerado_em": "2026-12-18T23:17:49Z",
+ "ref": "2026-12-21",
+ "gerado_em": "2026-12-21T05:42:20Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-11-05",
  "baseline": false,
  "contagem": {
-  "decreto": 32,
+  "decreto": 33,
   "transicao": 1,
   "fiscal": 20,
-  "lei": 29
+  "lei": 30
  },
- "novos": [],
+ "novos": [
+  "2087622",
+  "2087630"
+ ],
  "edicoes_lidas": [
   11522,
   11524,
@@ -101,7 +104,8 @@
   11742,
   11747,
   11749,
-  11752
+  11752,
+  11754
  ],
  "ignoradas": [
   "2040862",
@@ -130,6 +134,34 @@
   "2084322"
  ],
  "itens": [
+  {
+   "id": "2087630",
+   "edicao": 11754,
+   "data": "2026-12-21",
+   "tipo": "decreto",
+   "temas": [
+    "outro"
+   ],
+   "titulo": "DECRETO Nº 6547-R - Decreto governança e gestão de folha de pagamento.rtf",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Dispõe sobre a governança e a gestão da folha de pagamento no âmbito da Administração Direta e das autarquias e fundações públicas de direito público do Poder Executivo Estadual e dá outras providências.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2087630/11754",
+   "visto_em": "2026-12-21T05:42:20Z"
+  },
+  {
+   "id": "2087622",
+   "edicao": 11754,
+   "data": "2026-12-21",
+   "tipo": "lei",
+   "temas": [
+    "cargos"
+   ],
+   "titulo": "LEI COMPLEMENTAR Nº 1.163",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Institui o Quadro de Cargos Efetivos da Agência Estadual de Recursos Hídricos – AGERH, estrutura o Plano de Carreiras, e dá outras providências.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2087622/11754",
+   "visto_em": "2026-12-21T05:42:20Z"
+  },
   {
    "id": "2085326",
    "edicao": 11738,
