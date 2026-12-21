@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T15:17:46Z",
+ "gerado_em": "2026-12-21T21:24:51Z",
  "ref": "2026-12-21",
  "desde": "2026-10-04",
  "estados": [
@@ -22,21 +22,21 @@
    "nome": "Amazonas",
    "eleito": "Omar Aziz",
    "partido": "PSD",
-   "total": 321
+   "total": 367
   },
   {
    "uf": "MA",
    "nome": "Maranhão",
    "eleito": "Eduardo Braide",
    "partido": "PSD",
-   "total": 229
+   "total": 238
   },
   {
    "uf": "MG",
    "nome": "Minas Gerais",
    "eleito": "Cleitinho Azevedo",
    "partido": "Republicanos",
-   "total": 753
+   "total": 754
   },
   {
    "uf": "PA",
@@ -50,35 +50,35 @@
    "nome": "Paraná",
    "eleito": "Sergio Moro",
    "partido": "PL",
-   "total": 615
+   "total": 619
   },
   {
    "uf": "RJ",
    "nome": "Rio de Janeiro",
    "eleito": "Douglas Ruas",
    "partido": "PL",
-   "total": 453
+   "total": 454
   },
   {
    "uf": "RN",
    "nome": "Rio Grande do Norte",
    "eleito": "Cadu Xavier",
    "partido": "PT",
-   "total": 355
+   "total": 356
   },
   {
    "uf": "RS",
    "nome": "Rio Grande do Sul",
    "eleito": "Luciano Zucco",
    "partido": "PL",
-   "total": 570
+   "total": 572
   },
   {
    "uf": "RO",
    "nome": "Rondônia",
    "eleito": "Marcos Rogério",
    "partido": "PL",
-   "total": 186
+   "total": 195
   },
   {
    "uf": "RR",
@@ -92,7 +92,7 @@
    "nome": "Tocantins",
    "eleito": "Vicentinho Júnior",
    "partido": "PSDB",
-   "total": 347
+   "total": 350
   }
  ],
  "temas": {
@@ -106,11 +106,841 @@
   "fndr": "FNDR e reforma tributária"
  },
  "contagem": {
-  "total": 4344,
-  "medidas": 1432,
-  "equipe": 2912
+  "total": 4420,
+  "medidas": 1465,
+  "equipe": 2955
  },
  "itens": [
+  {
+   "id": "a6cca0108809",
+   "titulo": "Transição de Omar Aziz aponta déficit de R$ 14 bilhões no Amazonas",
+   "veiculo": "AmazoniaPress",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ2ZWTng4VVV1SDJIelE4ZDBKY25RVld4bmJPVnQyRncwbGlBeTlWak9TOHM5WF9HdHpEbk96T3RwMkZSVzVWbmI5eHJvcl9hYWtsQ2ZWeldMUUhMU2JSUURsVzhKTzUyZjVEVWp4d1QwSnBYTTVxcEFiM0ltbHBlRXVsNFZBc1pieWJZVklQVkFkZVE1dl9acFZaNA?oc=5",
+   "data": "2026-12-21T21:12:45Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "35646adbf3ef",
+   "titulo": "Marcos Rogério anuncia na terça-feira os primeiros nomes do secretariado de Rondônia, e Patrícia Rigotti e Ludmila Tavares estão entre os citados",
+   "veiculo": "Eu Ideal",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPNFpUMG9HUE5KVGRmRXVzTWRTbEZ2WURmX1pkTk8tTmNtVWxfTjZORllBYmpPZmFmUl9MSmpxMWxDNFRfMUVVZlltR3BHOGpVTjZKVVZOZ01ya0Y1bkxLLUlGRm9ZdUQtY3NVNmdZWHppTl9naHRBcmZlRWswUTJTb0w5aDJ1d1lKWjBsU0MwOEtmOXBZVEdDcXpWVVNnNE5HeU9SUTBXanpDbmlNVGZ3emR3NmNiSUtVVmwxREFuR3ZaQ3VBSWZ4QTF6WFV6QmFGdzd1Z3c2RmtCaWc3c18wT0ZZN2t1X0lHNXdNRmxZOWtKNUhCa1cwZnY4WHM5SWQtVGNOS3kweEplSUZMeWMtUmxHSWkyVEc5cGNqVmM2RXlFSHUyM3d3SmRxRHRBUQ?oc=5",
+   "data": "2026-12-21T20:49:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "RO"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "baca1156fcf0",
+   "titulo": "Omar Aziz anuncia secretariado com experiência e renovação para o governo do Amazonas",
+   "veiculo": "MSKTV",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN1FUYmJrTmxGRmtfNmVZWXF3TGIyRWtfbFhaRlN6VURndHVWNlRKVDNiRURacENuT0J5NFJiQm9MWTM5NFRXMURuN3NLQXdNVTFJc0lJVUl3aEkzY2VtVFFsWjZUQjdnLVQ1THR3cFFIY2NfbUNnMGozQ1BISm41YkdzbHhTcGt6RzNOSnlpaWQ0eVhNZEJFZ2JWV0VBVm9yWTgtdVJqYmVZNjg?oc=5",
+   "data": "2026-12-21T20:48:01Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "b2690f56b9b8",
+   "titulo": "O relatório de transição do governo de Rondônia, entregue em dezembro de 2026, coloca a Superintendência Estadual de Compras e Licitações (Supel) entre os principais gargalos da máquina pública. O diagnóstico será um dos primeiros desafios da nova",
+   "veiculo": "Instagram",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GRUlPMjktV3N2alFvN1Z2dnR3MjJiTUsxNVY4b2tNb0IzZV8zNTh3ODZldV96VnhWVl9lLXpzejFVVnJsTUxWLXZteGN0X1ctTFE?oc=5",
+   "data": "2026-12-21T20:41:41Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "RO"
+   ],
+   "temas": [
+    "gastos",
+    "diagnostico",
+    "contratos"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "cc7561136242",
+   "titulo": "Marcos Rogério define nomes para seu primeiro escalão em RO",
+   "veiculo": "Tudo Rondônia",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc212bHpRVDJycXhjWGZKdUJrRW1na0FrdXYzN1o3U0dGMVU2bk5MZE9qRVVDSkhnejAzUkhYWjR1am5XQVVRR3JGVVdrU1VHZDQyMWg1ay12WWw0SjNIX2QxbURzdFhLclU2dVlnNlJRS29kS1VMWS0yaXBkTUF4cXJ5NnVINDMyOVhBaHpvb1VNcXJfRnlLbHk4R3BUYThsRFVLUjZNcVhaZ194eHJZ?oc=5",
+   "data": "2026-12-21T20:39:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "RO"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "14e6d80a3d42",
+   "titulo": "Relatório de transição aponta Supel como gargalo e cita 32 processos de compras parados na Saúde de Rondônia, alguns há mais de 300 dias",
+   "veiculo": "Eu Ideal",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOQ0lHRWE0ZUIycHFUUHZ1N2Q3a1ZOTTVDSktFeEV2ZGRrSlpCUnVqamJmcnlSaUIzMjBieEt3Mmd2ZXFPMzVxODVZbTVnZUpkSWNLTWFPRkZKRi1TNmVfZHctSnNiVlpPdEV1UHlRNWk0RzdvZTFUMnphRjRGaGhWR3Rtc0l1V2hadXlrMHhRSmgwVWpoQVZwNHlQdjZjRW9iOElRTDlMUEs5ZG5JY25yV1laT19BcGVuRjVhR0FBNEloZGZ4a19CeEM4R2R2RUx2QXgybzFFdGJocGEtM1pJZlFyUXNfLVhmUy01cTVvNWJFam53Z0hVY29DV1o1NjZBQUdza20yOXMxekhEZm4tWHVDZkFoc0NkVklodzNESjJIZw?oc=5",
+   "data": "2026-12-21T20:37:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "RO"
+   ],
+   "temas": [
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "c21166e6a408",
+   "titulo": "A transição entre o governo de Marcos Rocha e o do governador eleito, Marcos Rogério (PL), ganhou um novo ponto de atenção: a estimativa de que cerca de 14 mil servidores comissionados sejam exonerados até o fim do ano. O número foi publicado na c",
+   "veiculo": "Instagram",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0R0tqXzlTZ0pZc0xKeXlzZWRmOHV0d3JYV0ZCbHNfUi1SY01LdkstM1FDenZOTVhKZnBXZFRHS0xxdWFnODZnTzdUVzYzYWw3LWc?oc=5",
+   "data": "2026-12-21T20:36:02Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "RO"
+   ],
+   "temas": [
+    "pessoal"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "c32445d0f65c",
+   "titulo": "Estimativa de 14 mil exonerações de comissionados agita transição do governo de Rondônia, mas número não é oficial",
+   "veiculo": "Eu Ideal",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNDdlZFZLMURSMWNhWjkwOWw2a3pPcURKREVkdVQxcGRJWHZrODNuMGM1UDZmdmpXVEFzOW9aeGsycUJHdVhlSXd5djVuYUFBdW1HY2xJZVB0T1lsRUM0REZCTkJsSUJsd1c5bFRUX19FSlpIcnZmVzVTOGl0eHJPejNSa2FxUkt4ZzJWMklrUU50Y1dUcHo3c2lFTFdtTXMtRmdTdURyaXB3VWFHTDBfa1NRWEFpOV9OUWh1dDBSQk5PNGZqX24ya05mVTQxWnBHM2Z5Y3gxS3pvSFFObkJEMzJCVUtyaUhtS0NZQVRmQXUtOWd1SUpGMUxTbm4wRXotLVRRWQ?oc=5",
+   "data": "2026-12-21T20:31:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "RO"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "b324efddd187",
+   "titulo": "Governador eleito Eduardo Braide anuncia mais duas mulheres para composição de sua equipe de secretariado",
+   "veiculo": "Maranhão Hoje",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNkdVUUxIb3g1NXV3WlNibXc2S2NEYXluX1hiWHhVa21PaThYUG5qM242OUY1Q0M5SVl4RHJWMVl4bmk2UFA3cXNBaXNEZ2RHM0VLRW53cW9LRzdKUDhSMm5iSjBDWkVjSnMwMU8tM3VhNnZQX3lkSWE4elhUVGpMbnhWMHY0QmUxMC13b0RFYldlTVlQY0VJbGplTWR2RFQ3XzJLWmNxOE5HT0lNVlNWRFRDQmZBNDNzNm81bG1LdFF6LUQtLUMw?oc=5",
+   "data": "2026-12-21T20:20:15Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "MA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "455d33c0729d",
+   "titulo": "Governador eleito Vicentinho Júnior articula em Brasília a continuidade de financiamento de US$ 100 milhões e a inclusão de recursos para a saúde do Tocantins no Orçamento da União",
+   "veiculo": "Sou de Palmas",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOa3h1d2ZXR0xUYUdydU5hampHQ0gzQzZnRWhBcnZiSkxZYXRQN19QbU9HakJxQmNwR1l2YldaalpNdXA0Y2xlMnl0WW9zMWtWS3FiRklNRlZON3NOemR4ekNuZ3M3RjVSUUk1VVhaX1liUk1rY3VyemtqNDZJLUhHRnV3Yk9lMl9ockFBYndoa1EtaEZyUW5LbUZROFBiS2M3MS1TLVV6T1FDVVQzWUdJZ3dNdmVuTTlxdDBPVDZKMEtCdVducjJBUjlFdEkxbm5Mel9jTjU4eUZVMW1McVc3Z2RqRlRFT3dmX0pOd1NMMXh4MW1wUUNqZWlBaXBxeDRtbkZ4dDhVZlZwV0g1eHZJWHh4aGtFRkh2aHI3LXNKRWZMWlRULXlqTnFfenBsckdaclFZcDdraWJaNDA?oc=5",
+   "data": "2026-12-21T20:16:20Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "TO"
+   ],
+   "temas": [
+    "economia"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "ef4024673206",
+   "titulo": "Omar Aziz anuncia novos secretários para governo do Amazonas",
+   "veiculo": "Diário do Estado",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdW85Vkp1cnh5QkhDaDlPS0FPdEZOQy1ZbENoSGduUGdRVkl6Zm9BSVZXQXN6c0sza1lqRXo4YldsUU1nX3FjSW9CX1A1MW1SYTVTWHNpNXdURmswQU1yOE5YNHM4NEVWcDhhRW8zZUJabnhKb0VvRkpKQm10cnJ1QTRkcXNsZG5kSURSX2s4WHhsWThjUk00cw?oc=5",
+   "data": "2026-12-21T20:08:23Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "9ffb57d59a0b",
+   "titulo": "Omar Aziz assumirá governo do Amazonas com déficit de pelo menos R$ 14 bilhões",
+   "veiculo": "Rádio Rio Mar",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTGwxLVBWZnlyU0x1SHd2QllCdExDY3FnTUxPRUxKbHdEOVBMVFBrYWRVS2xXRnd4V2hka2l3VXQ0MWJvZ0Vpa0F4WXZpU1dYRm5aaHFycEtOZGM5ZzVzZ1QzMTB6Z1BxNER6dGd2V29KZlpFa0FxSmZYeTh5bjA0SnRoa3NONWV1QXpSb3JoQjlDNW04M2tsQU43VWdVN3RWcEhLLUIxVFJrcm8?oc=5",
+   "data": "2026-12-21T20:07:17Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "1f0c5c884e82",
+   "titulo": "Omar Aziz vai extinguir duas secretarias e estuda recriar a de Ciência e Tecnologia",
+   "veiculo": "BNC Amazonas",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMm1JVnY5bUFEd1gycS1GUkt2MnU5bWU0TGF3cU5tc2NrNGVoUUJRelZLUUs2b1ViVFAyQXVpd3VsVktmOWFSbEczdlViczZscmZjeVV5S2pwRUJTOUZVRjZweElJZ0JmMHItUjk4Z1pNX2UtVndNZXdQLXJKLXlVRHdwQlR5aHdHa3RVWTJMczI5dlQyN0JvTUd2Y2c5VGhP?oc=5",
+   "data": "2026-12-21T19:05:14Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "4b31503307a4",
+   "titulo": "Omar Aziz anuncia novos secretários para o governo do Amazonas a partir de janeiro de 2027",
+   "veiculo": "Vanguarda do Norte",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXZjOV9rUzhveVU4SS1xZzlCdzNySXp6bXRKMEFCT0pOLWpnVF9zX1d0dXg3MFhJT0dsNWp6cjhPdzl5emhaTmdXVE1mYVFvRTJjeXhKd3JUVXpTX1N1NkdjbndfVlpBdUhRS0tHdDZpMEhTSjV3aTRpRS12OXR6ZG9EVnRDTV9oZ005OEFvUl8wUC1tSllPNUoxbTFsaldkVVlOM25NU25zSkNYR0d3eGduMW4xOG9CVTdtLXU4R0p3T1R2MjJaN0UtTHQ?oc=5",
+   "data": "2026-12-21T18:59:02Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "449e1eb09820",
+   "titulo": "Marcos Rogério confirma primeira-dama para a Secretaria de Assistência Social em Rondônia",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS0lLTHd6TjRweHZZNGlSR2hRV3ZkVVZJWWtzYWNsZWNjdkI2UUdGMHdWLWNtNFlXeXlBa2lLd3dzNFlkZ3E5eXJ1TVpZWWZWd0padDFDZWVwc2FfRUdidDN6VU9LQ0hUY2FHLUtvdGVFQ2VNWDVYSFJMRDhha21aM0ZlVUJNaWpaQlJVRlFsZ0VlckFfVUJFa1lJUlMwUXNVWi0xQVA3bVlGNmo1dG0xZ292LXh2N0tOeGYzTGc5NDh4cFNQeEVNOWEwVXNjaHdIY3hJUTYwLXNfdkRGMzdzb9IB7wFBVV95cUxPYmRVNkg3V2hfYVVQRHBUbTlrcUh0UTM4YmVOaXYycldZbHdnYVVuS3g0Ul8wbVZ1U1lpNmlYc2d3bGtrN2J1RXc5b3pmQWpIUmtCTHpLWnp1b3dtY3QxRmYzRHRPeFkxYjhuSk9PS0dBczJZNGZmRGEyZ2Y5N3k4Z1d4XzRKZFVFR3B5LVliZ0ZObzNvR3FSdXFJeU5rZzVoZC12d1JNRERrdFpJQm5vdTd5N0pfeDJNVGQ3S3ZTb1J4bHVnUERtc3FYTnNfNGMtRUxBMW41aEVkSXJwYU5PbWFBWktlbU1TZ1VQQVh6cw?oc=5",
+   "data": "2026-12-21T18:38:59Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "RO"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "91d41f99700e",
+   "titulo": "Omar Aziz expõe rombo bilionário, contratos sem pagar. “ É uma falta de espírito público nunca visto na história do Estado do Amazonas",
+   "veiculo": "No Amazonas é Assim",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVWtWSnd4RXBwREZIeWx6Qk5BSDhQSTBzR3loZzloaURlb1pNWFh2VFNEQU5DclJVSzB2U2F4VVlWTlgtWXo1M1RUaTlBaEVTTDg1NlN5V0R2Z214Q2l2WWRrakdhcDV6ZG9KcUpILWUtc3VZVUI4a1R3Mmc1VlVuMVNjLTRmVWhzYWJkcm40bTloOFpkT0Ywa2dkazMxM2xSZGZPOEFSWW8wd1BfdTlmc2VZaU9Ba2haWFgyLURkeG5McWlVZE5raU85MHg2QVFzOXF1Wkp1WDliMnBmZEJaTGlsdm12UVFPQnFxSVVsVGxLdw?oc=5",
+   "data": "2026-12-21T18:33:27Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "diagnostico",
+    "contratos"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "aac978af0ebc",
+   "titulo": "“Não era nem pra ter antes”: Omar Aziz promete pente-fino em todos os contratos ligados à família de Roberto Cidade",
+   "veiculo": "Portal CM7",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWGdmSmpJLXhtNjBEVFkyVHZyRU5CczRrQXppN080dVk0Sk9NNklmRmd3WE1uTlZTaW02N29aSmh0Q0hoMHB0TWxsdGpNWFlJMWptZ2VPMjdOQVBXbUs1TkplZ3VMRGlZcU9STEo0XzJ0Y2xwbld1ekVucEJBZHduOXRscDhzaGR0TmxUbTliTm9kY05VSU13cUhTM05aQklIQ2dMOWpTWVZXRXdldTNDUjkzbzRNQkMtY25aaS1RVVBWMkZiTkxvdFh1Q3R5eWMtWTJyUEVBWkRzZUtyWGNLUkdlOE5lVDZFZm9pODdB?oc=5",
+   "data": "2026-12-21T18:29:39Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "diagnostico",
+    "contratos"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "cfc138ce3344",
+   "titulo": "Rondônia prepara exoneração em massa de comissionados na transição de governo",
+   "veiculo": "AGÊNCIA CENARIUM",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGp4TG9BRGo0SGhQVlVBZXpCUjFXVUpIb0VqUUhydzFpdlI5TTlPRXhVWGlfRENWbndDUFF4dlN2SUZ5NUVhNE5sMEpNQ19zbHZWMTFoRWRVd1JHM2FQc080UTdsUjNKNGhEekl0ZkppdEtRY3E3b1hFTjB3YXNpZFJXYWd2M0N5aWdvS0F0SURrNmVNaFNxNnhmeHJPVFF5M0VUdFFBa1NaUDhfMXc?oc=5",
+   "data": "2026-12-21T18:29:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "RO"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "bbff8d1d7e14",
+   "titulo": "Omar Aziz apresenta equipe que comandará secretarias do Amazonas a partir de janeiro de 2027",
+   "veiculo": "AmazoniaPress",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYTNUZnRac2FFQ2s4clp6VFh1Vm5HRkxUTXFfRVBqM0NjVkJYcjhSdERVXzNKLWoxekhxelJjTmtHQlphZGFvRnB0UDY3NGpNa3dxMVJDbzVGdVBsc3BpTm5ERFRuMTNTMzI2WEtvNkMwVXpNYzlIdUxSSDhyU0gyYldtRlFKRkd5Y2lCZktMTHVqRDJWdmN4NUdRMVZDclhCZ290SmttLUg0OF81NUFHMS1SYUJUNk5Id0ZIWDloMA?oc=5",
+   "data": "2026-12-21T18:28:38Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "23f90a42c84d",
+   "titulo": "12 em Ponto: calendário do 13º dos servidores e pacto proposto por Cadu Xavier pautam a bancada",
+   "veiculo": "Portal 98 FM Natal",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaGVrc1FZNGlkc2VUbUFYa0lmNkxTVlN3ZjM0d2FRaWFVM1NyTlRvTUltMGR6bVlrM05JX0VSVXdxbERBWmZucUUzOUlSQTA3VFRfTWRWV2g0TDVSRmppa3QtSkx2VUVOSzdScjlRTHBRWm9jQU5hcUVTNDVsTU1keFJKTFFmQkY0MjZrZHhtT2FWZVZZS2c3OXpqd282X3JvTUVfNnlzLVIzWXF1MFoxWTMxVjgzZnN1ZExtbmh4a3RXZ1Z5czNncVZ4YXBESk1TQXc?oc=5",
+   "data": "2026-12-21T18:10:32Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "RN"
+   ],
+   "temas": [
+    "pessoal"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "416010e5fdbd",
+   "titulo": "Omar Aziz anuncia o nome dos 14 secretários que vão compor o Governo do Amazonas",
+   "veiculo": "Portal Barelândia",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcFY5X0JtZmZrUzkwcFlGZ3RYZUh3QXdkX0FvenpzOUVYcmlYTDNRZmZoQTBWZXp0RThsblY0RVYwM3FvNklSU250dkVtV3o0V2lKMkhzQVpZU0RXSVVkZVpMbmt6Z2pFal9jelRSZnEzWmJaR1dpTWtkQllHZHNnNVFtVGdwdDJFX25JUURwWjE0WDJvdV9QbjJkYW9TeUdBMElGV241ekVaWTBwU05MNDVFbWlYSm8?oc=5",
+   "data": "2026-12-21T18:04:21Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "e977f2cee212",
+   "titulo": "\"Terra arrasada\", diz Omar Aziz ao anunciar auditoria em todos os contratos do Amazonas (vídeo)",
+   "veiculo": "Radar Amazônico",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ3VwREI4QzNxZ0ZxYV9uUW84Y3dfOUZFam1oaEYxdG91Qjg2NHFEbWY4OUdTa3R0RFBZRFZkTnRkU0J5MkRWNDhyOUFIcEtodWwxVlU3YjZ1YUZiZXJJSU4yQVFnVTdrSkZxSFBJTlJ4ck9veVMzV09MUGdFNTN1ZjBCNGptdmk4Si02SThtYmQ4V01jRlcxbGI4QUlyblJYSmpIcWFjQ3VuTTJiT0w5b1BFSzQ1aXlObEVQRDRB?oc=5",
+   "data": "2026-12-21T18:03:53Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "diagnostico",
+    "contratos"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "367fcccf322d",
+   "titulo": "Omar Aziz define novos secretários e prepara reforma administrativa no Amazonas",
+   "veiculo": "O Chefão da Notícia",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSGFjYy11QnZFMGw4cm1YbjZCX0NFcnl1MWxpOENRT19WVFVFdXNrTGRHZXFrSTRBbW1ka2ZEaE5MZUNsUUFmbmFrS19GZWw5TTU4ZTA2TzN0REgxZGJac0YtWmNQUjFFYTZIWHViNDljcHRKUjIwN0dWQVIwUmxDT0dJQk5lUkNCTXR6cUJlUjRGZ0xmcHU5MHJ3R1haaXROSlFqaUxHRGJNOFkzSkFjbDNNcFgzZjFsc3UtVlF3?oc=5",
+   "data": "2026-12-21T17:55:55Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "estrutura"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "5ac1a1936da4",
+   "titulo": "Amazonas acumula R$ 14 bilhões em dívidas e despesas pendentes, aponta equipe de transição de Omar",
+   "veiculo": "Portal Em Tempo",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZVZNNE9hQ0t3VzRuZVFoVHFYd0taVVlrVE5OYWh1REhoRUJDeWVKMHluWXRuUnZvUnBKTUZicTlsdlVaY2NMYl9LdlppLW1WYmJuVmZHeWZPc3hNZzNKb3FUSk5FYnMta25VMmxBVXhadGhCT1g5RHI2WVFRVEZOWXhoMFRMaWdpeDFYN0I3U29ZZnM?oc=5",
+   "data": "2026-12-21T17:53:04Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "gastos"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "ec1a5e8f8df1",
+   "titulo": "Omar Aziz confirma 12 nomes para o secretariado e anuncia mudanças na estrutura do governo do Amazonas",
+   "veiculo": "Jornal do Commercio do Amazonas",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTDZ0eVRqMFFVWW5LWGdmUVc3X0dwSHNwVExkY29KajJUM0gxUmE3MFZkaVRYbG8xT3A3Y01RU1JxOHo4bXBEY1V5ZmFpSEZ3YVVod3lfa2NPcXhmanVzTXZnR1owbm5XQXA4RmJ6VXJQZGtpQW1BY1BUakwwUE8wVXl2ZGwycFdkQmVVcGZfTEE4RkE3aTd6STFYSzRMY0dxOEl5Wk1pTG05V1V1ZFhzOURXNTRnLXR3dXVxcmZDRktvN0JqVmF5X05BNDE?oc=5",
+   "data": "2026-12-21T17:49:02Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "estrutura"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "cc788328a662",
+   "titulo": "Exclusivo: Omar Aziz confirma Bi Garcia como seu 14º secretário",
+   "veiculo": "BNC Amazonas",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdTVzMjIwZVBlRi14dEJ4ZjZpRmRPM0xLX2xPWEhHZDBBSHpwSVA0clRQWEVZOTRfU0xzN1B3MWc1aHNyUEFsM29xMEJqNUJ6aDUxU29PYTlGdGduQ0NEWF9LdnY4aW5VVkdBMEdrcjhmcWRMN3E1N3ZRd1luYzA5SVhPQzFKcWx3X25rc1BCeWxUQnlESGVDVkx1Y0c?oc=5",
+   "data": "2026-12-21T17:43:13Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "9accd01c5da3",
+   "titulo": "Equipe de Omar identifica R$ 6,26 bilhões em despesas sem formalização no Amazonas em 2026",
+   "veiculo": "cenarium",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTd6dzdEbEdLLXNidnBEeXFDb1VSOUVmSjhaYjlhZnhvRzhETkJVaVZsUlJIM3JOeHhGUkVVaW01VElKYmVBc3RJUUVvRXp4Q3p0RWRaV2RBb3ctOVhTcnp4MklpLUlXaUktQzRPWWZBMl85WS1weGdNT3dqS3YySmRDSHhzbElMVW9mODRVQVFwRVk4allhRlVwNUhzZFJacHRvZGVCZk5IYWF2ZnRUOE8tU0wxZmRoU3JQMg?oc=5",
+   "data": "2026-12-21T17:42:24Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "gastos"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "ae32a1088ec6",
+   "titulo": "Omar Aziz confirma Bi Garcia como secretário da Infraestrutura",
+   "veiculo": "Rede Onda Digital",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZlZ1d3B4VjY1UUVqM2RPaE1kQTgwQ1lqazZiY0VHV0VwLWxpQ0pjd2tINk1WYmc5cjdjdVdDZENpNmFWdEZZTWh4LUZoc1NwLTg4dExINkVTWndtblREX0hsc0dJWXU2U05KSGlfWW5ZanhOcmhCb0lJVk1wa3p4U3UxNWFIWlR1VmtxMUZFUjJjeVdTVzFIM2RZMC1UMEdFMGw2Rg?oc=5",
+   "data": "2026-12-21T17:34:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "e48b314a801d",
+   "titulo": "Braide faz história ao escolher enfermeira negra para comandar saúde do Maranhão",
+   "veiculo": "Elias Lacerda",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcWhLbjJFbmNES3FidUt2aTdjQUVpcTlPUjg4TWxIWmVhUUoxMkNNcm8wOTBOWmtWcWxFZTF3MVBULU40ZnA1TlMzSzVHUnA5U3dSVDZZcDJiSDcxeG85X0FwRFB2MXJ4NWJ6X2pqbjVtMmNHd002cFhvTHhlNkxFcXg3MUllTUx4N0lyQ1pRUzJHOGc4OUF5cTdDcUhCdUNWV3dJWm16Q1I0YWozNXJfN1d0b3N5dw?oc=5",
+   "data": "2026-12-21T17:23:48Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "MA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "4630b8c8b136",
+   "titulo": "Resistindo à classe política, Braide “cata” técnico nas próprias pastas para montar secretariado…",
+   "veiculo": "Marco Aurélio D'Eça",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT3dwaEExZ0U0MlNTX1lYYzhTSkh2MVlVaWNqX1RsR1J5S2wyZEs5TnJ3RHdYZ2Q0Qnd3dDBsN2I1d1dMN1FCT01ZQ0JkajBlaVJOLTJrdGVxbHB3dHlnN0I2eHloTHQ5Q0NONjA5WnFDQmhvY0hiVlhVSkVYcHFpLUg0VEJseEhIR1F3eUNRT2x1dWEtNkFGMEtKMUhxY0dZeWxFZllXRGVmNnUwR1YtM2VnT2V2U2wxeDcyVU5adWs2aFJ6TU9paVZrZ3N1OGkxTVpXQWc0YkHSAdgBQVVfeXFMUE93cGhBMWdFNDJTU19ZWGM4U0pIdjFZVWljal9UbEdSeUtsMmRLOU5yd0R3WGdkNEJ3d3QwbDdiNXdXTDdRQk9NWUNCZGowZWlSTi0ya3RlcWxwd3R5ZzdCNnh5aEx0OUNDTjYwOVpxQ0Job2NIYlZYVUpFWHBxaS1INFRCbHhISEdRd3lDUU9sdXVhLTZBRjBLSjFIcWNHWXlsRWZZV0RlZjZ1MEdWLTNlZ09ldlNsMXg3MlVOWnVrNmhSek1PaWlWa2dzdThpMU1aV0FnNGJB?oc=5",
+   "data": "2026-12-21T17:06:55Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "MA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "f5260e78c1cb",
+   "titulo": "Omar Aziz promete suspender contratos e descarta acordos com família de Roberto Cidade",
+   "veiculo": "Portal Tucumã",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ3ZVOXItcXoyZGxtbnVJR1pKWWVNZDUyOWFmb2swMmlMYVN6MUZ1VzlsTFFISTctbm1VRDJEbjZDN2dBNk9mVzVJempjQkpKY2JuR0dkN3ZKelVHQ21xY0tUUjdjSzdjdXQzeFlQcE8xQXJTemdXMENNVklBMmdJRFNEd2tXbVhzQmhrNk91M2QtekUyb3FxQm1PN015RkdWY3lpTlRORkxxQk1jR3NFejdRS0dOQQ?oc=5",
+   "data": "2026-12-21T17:00:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "contratos"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "5f112b53b9f7",
+   "titulo": "Eduardo Braide anuncia mais dois nomes para o secretariado do Maranhão",
+   "veiculo": "Jornal Imperatriz",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQVNRelpybS1GSlFzZm1JMzVraXNyZVhIRzE3THhrbWU5MlY2Yk56Q0pfdE9UQjhRWDAtcXBzUHQ1Vm5KbnJwanEwQ2Q4OFNBVjdmdkZoRVZ3dG43ZzF1OVFUWnRWYXN0dEJHd2ZoSlgxZDlhd0wxb1ZjYjI1YW02UzZNYm1LRGM2MGp4b1JVc2ZjWHV3ODlfNmNvMFBTLUlMYWRsV05LNmZVSWtQV2tQRXFpVTA?oc=5",
+   "data": "2026-12-21T17:00:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "MA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "d758038dfb27",
+   "titulo": "A ideologia dos números: de ‘Zaffa Mãos de Tesoura’ a Lula e Zucco, a cirurgia plástica do Orçamento 2027",
+   "veiculo": "Seguinte",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU2hjWkc4ODFnUWprZ1dzV2ZwTExaUmptTDJoTWVQRk9qZkRPUTlZZ1M3djc5WlM2emVJVE9WTEJYWE9xZzNQNk4wSnpFZXpJeWw5Q3VfNTFSZnhkaTdBTWstMjczS292cm1QLUJMMnFHZkVrQi1PNUUyU280Nl9FUzRSeE9WbXlxRFdtTTF6emNZcHAxbEdaWnRHN2RUeTQ1TkJ1YzI3WHFVdndkeG1IWG9IMlR6VmJTbHlzSHJlTU5ieFhH?oc=5",
+   "data": "2026-12-21T16:53:56Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "RS"
+   ],
+   "temas": [
+    "economia"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "e7ec2af410a2",
+   "titulo": "Braide anuncia mais dois nomes da equipe de governo para os próximos quatro anos no Maranhão",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPM1ZXd3JNYTRjZzV5R2QxMmo0XzF6anBoU2FQTlFRTVJ2eXFLa3UtR1pWcHJCUVU1S1pSS1A5LUlCX18xWmwwdlExLTNYWVpjUjJsSFcxb2xhRUJ5MjUyZzJLbThRT2VKOGxFSWhOalNIMFlqTmdvUThSMy1CVU5QTEpsOVIyc01EY2tXSG9henpCY3BoOHpHN0FDdzdQd1JwWTBhZ2FaRTZnY0JUeExURklrcVc0dll6bE9ZNDY5TTZqOHVxc3QwQ0hTRVdXMnlkZ0FZQWJjNFVaVVM2ZFVZMXg1Z1XSAfMBQVVfeXFMTmE1UzN2S3Z3ZU5ObVRScGFTNFo2XzJBMVNaX0tBT2lyS0JWRnNIV2RWMTVacUxvUmk4M2Fna3VaY3ljOXU0SlJmdUh5MGZjZXlWdEdVUjRDdDZnWENwWm41OXItd2ZUYjNqeUZuZXdjYjJrYjFqdHE1ZERmSzcwYXFJbkRodmpFZUNqbWJVVUFpazQtZGFZNm5TQm9DYkVkekR6eHd5NGxMNV9iV2h6X3pqa2J2VldjV2xNR2Jmc0J1cldJRFgyRnNRZDFJY0xKMTlDWWVTYU0wRUR5YTQ5SUxDd2xHMkx4NklWUHZvcm1iS3FZ?oc=5",
+   "data": "2026-12-21T16:53:49Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "MA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "96ef734e01e0",
+   "titulo": "Braide anuncia duas mulheres para as secretarias da Casa Civil e Saúde do estado",
+   "veiculo": "Neto Ferreira",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbmZWVl80UmVaTEh5SGRBTWFCRm5ETVlUajR0UngzdjZqS3RtN0J2aEhFMGlaSXlpNG01dGZxYWhzWkZvNWhLbG9BeWVCN01pWDdKYlZ3eWlYUWM5MkVESlQ4eUNhd0dBNU8td29vb3BERlZ0emJRaWNCY19md1hRY0pSdzVYX2lSdDBSckN4aVdqWkVCSk5IbzNMc3M5UGNFb3BLNFNFNkI1eFliNE9SZ2dGNA?oc=5",
+   "data": "2026-12-21T16:52:36Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "MA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "49d2f4551222",
+   "titulo": "Gestão de Omar Aziz já possui 15 nomes confirmados para secretarias",
+   "veiculo": "A Crítica",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEtFaFVxNVE3b1IzNy1qMEc4LW10eTZFbE9raW5GOFNWTGlFdGxFaVdXMXpXOVlSOTB5Wlp6WGZTMDVOY3NvMm5WX3dEaUFNRlZDZGJKdUNuOGZGZUJZYW9yY1htcE9SRlMwM0RFbmFQamJrUWxYa3ZfbDYwcDVRb3cwcUFYN0RzUE9WMWhuQUVHcmVZWUhmV0loeWJKTW83a21idg?oc=5",
+   "data": "2026-12-21T16:48:23Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "aa7438e72019",
+   "titulo": "Braide anuncia secretárias da Casa Civil e da Saúde e reafirma perfil técnico da equipe de governo",
+   "veiculo": "Blogsoestado",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQTR6RG9OWmtJTzVINkY5MlExTm9lRTRHN1FyMWU4cEsyZmxtSjVPelo0S1VOR1hCaHhhQmJZX3l4N3ZTLXdtT1lneGlLUTB5aXlrX2EwQjZzSjdaRG1XMHNDXzBVc0xOZG95ZlNiMjdSNFN1Mm1UWnhhYU9MX3hXazBWUmc0QzNQVUJUQVhFVVNmTnBiSmgzZFFHZ05VNE9jTUlGUURSN1Z0NjVhYWZWZ3hvLWlqMkFYZmhsMGwwQkZBWDlGRDVQdnVtNGdUNk1aYkgzellORQ?oc=5",
+   "data": "2026-12-21T16:47:37Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "MA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "3716b7fc0dce",
+   "titulo": "Equipe de Omar Aziz revela rombo de R$ 14 bilhões nas contas do Estado",
+   "veiculo": "Toda Hora",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHdJTnVPSFZ6M2x3aFNQMEItSW9Hem55bWU4cGJiVUlCVU1QdHNKX1dXT1BtZXZ6Y3JmV1FuTTAyUkdmTHEyamlxNy1ESS05TFotdWk0UTFCS2phTWJ4WThFUmdnQlVMcFZFdGwyb19WWHQtc0xPMHp3VkFqSTVhaURfbDY5RVktRHAzR1pfQ0FxRERfZXc?oc=5",
+   "data": "2026-12-21T16:22:19Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "5358ffe39afa",
+   "titulo": "Eduardo Braide anuncia mais dois nomes para a equipe de transição do Governo do MA",
+   "veiculo": "Imperatriz Online",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc0dvUVZPU0Jyc0hMQlFmdDI5TjRVbzlCbU9VVGRPVXRMWDNQTDRQVkUxamVjdHpvM0t1T0NZbWE5dE9UYmdoUzV0Vlo1SE1sZTNLbGJwNWoxR0tqNkdEVnRJclFtVkRLVHBXZERtOVoxdHlHS2RjajY3WVFXMDU0d1JsaG5LLXdGLWItV2hHTl9YeGNpZGpiY1Ftc1ZvWURpZ1RidktrdjhQN0NGRmhweEVDcjczdw?oc=5",
+   "data": "2026-12-21T16:21:01Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "MA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "4ceadc974995",
+   "titulo": "Braide anuncia nomes que comandarão as Secretarias de Saúde e da Casa Civil do Maranhão",
+   "veiculo": "John Cutrim",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUlsb0tONGF5eFFsWU84TTBYNDFySFFIeHpDYVF2RXJTQjUxMURPUkZ0SDd5cGQ1RjZBcDNRektXblNQVjdUMlE1emRfWkNWUGxlX3pyNWc4RVJ0c1ptRktEcy1JNHB6RXhzODVWVXlGZnZSQ2oyN0FPWGY5N2xnRlh6ME56NGRDTmdTcm5qZ291MU13Y0JVakF3WUYtX3ozN0JnZVg1SkdWOXNfck9YSmZzQTZ2d3VxeUU5XzlJYw?oc=5",
+   "data": "2026-12-21T16:18:11Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "MA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "c7824f32e878",
+   "titulo": "Omar Aziz anuncia 12 novos secretários e prepara mudanças na estrutura do Governo do Amazonas",
+   "veiculo": "Portal W&G",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTHE0ZWVNTXVneHhtZklFZ1pQekhKY3dfOVBPUGljYjRWRmhyemVBNTRZc1ZpcHRmT0xYZ3hzMTNjelVsaTJXXzNYcGlJNk5aYUgyMHpUNEpoc0VqVEc1OWlqVTFTLXp1czBQVVdaV1FtdDBaZzlwZWgtZXpYZlg1N1NBY2toTnRoUHJwQVQ4UW5FU3BxTk9INlZkeUM0eUZ1TlNwRUJpZ2I0aXRXeFc2QUFIRWluRENrSnc?oc=5",
+   "data": "2026-12-21T16:18:07Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "estrutura"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "74de324ef1bd",
+   "titulo": "Omar Aziz assumirá governo estadual com rombo de R$ 14 bilhões",
+   "veiculo": "A Crítica",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV1RXVjVrbkZHSnBXR2QwTHZsRm9qMTZ3SWNkamkwRWFjMzBHR0NDSXluTHcwT2R0MExZUVQ1UE45NnpIV2l2Q1dCUkZORzFKa0pPdE5idVVSOE9RR05Uc1A5cld3WnZacWRJRG1Fd09vYzRrMDZmdS15dWVSeVZnRkNPczBldVJ0ZU5hd2ZfQ09xTUtyVFFiLQ?oc=5",
+   "data": "2026-12-21T16:16:34Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "c582a4044373",
+   "titulo": "Omar Aziz anuncia 12 novos secretários e chega a 13 nomes para o governo que assume em janeiro",
+   "veiculo": "Diário da Capital",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONjVVdXhXcG5mdUsxRDRMQWZaWm5jSUF6bXI1UUlZNzhDbUZ2LWtjSjhvY3BSWlVGZW9pRDBUVFF0a0NQYkZmS0RNY2c5OGJJRjFKRXc5VE5tUTBQS20tV1NVc21EZThPRHEwbng4VVdrWklOT1N6S2hNNndvTXRJNUlaQkVwcjVJenI2Q1k4S0NmV0o0dENHSE0tT2JTWDN4YUJxRllibDh1aU1wa3Z5S2VwWFdQMTJ5ekoydG1UbDdzcXkwRnRMNDFDLUM?oc=5",
+   "data": "2026-12-21T16:15:04Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "c8359e7bcc9c",
+   "titulo": "Omar Aziz vai trazer de volta à Seduc-AM secretário que já foi condenado a devolver milhões aos cofres públicos",
+   "veiculo": "AM POST",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcTdkZHZkelI4bS00X1JZV0pCVHZFLTRQekV3Z2s3XzhaZ0JJM0g5cURxZzcyZ1hHUnJXazdBOHhtRFRYb2NNODN6djRYOFJlS3hadDBDWEFlRm1NNUdacDQ2ejlrbGhJVDNQODExUUNsd1I4NjkzUU5qd21nTUN0d3FZUnR1Nl9NR3htc242ZVhvUm83VHZCOFZCLVFHSVRuZzF3SXBPc1ZWdFdEWTlUYWlxR2p1bjNnbjFVMHpGd1NlV19yR2loRFpZV3paNlpjQ0doc2lhOEV1V1k?oc=5",
+   "data": "2026-12-21T16:06:31Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "7a0a808a4fdd",
+   "titulo": "Omar Aziz vai trazer de volta à Seduc-AM secretário que já foi condenado a devolver milhões no Amazonas",
+   "veiculo": "AM POST",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUmYyWTNwWTE0WnJsQ25pLVFGaDVNR3hWbk9JamtYUXJGMjFDNE5HYmxBQ2VMTjhWejVVNGYwMmFkekNUdEtVVVRoS0hrUjFtMlg5Y3QxX2lrbHk4VG04T3BJb2o2eWZLMUtfZHNjMm9CTnVLVmxiQW9Rd0prelFTYS1ST1ZZYTZqVkxLaWJFRFlOODJuNnR4RW1QcVBZdnozbUhiS1REVDIteXVQTVd1eGk1WVcyUnhFcDdfNmlZM3Z0VjNNSC1XVU5kRDkxWFNs?oc=5",
+   "data": "2026-12-21T16:06:31Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "4b154417f016",
+   "titulo": "Transição aponta passivo de R$ 14 bilhões no Amazonas; Omar anuncia corte de despesas",
+   "veiculo": "Estado Político",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR1IxanJxMm5Xb0JobklWRkJ5SlJ4alR1QXhISlo0UFl1QjRaSkllU2NSSm1qTWMyaDJyUkVFczVyU2lwbjJBa3hETW1nWGJhX1ltNFgwTGl4bjg3Zzk2ZmZoY1ZRUWxQOW1TX2hJNGhoVnF3OER2M0EzV3NUdUlSdDlZdzVad2pEano0UEtLeE1vWEhHenhOZG1CZmwzMUtRc0NqODFrLUNHRnZMZ0hDTW1pNGlaekJyRVE?oc=5",
+   "data": "2026-12-21T16:04:16Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "gastos",
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "62a81aea931b",
+   "titulo": "Em coletiva, Omar Aziz anuncia 12 mudanças no secretariado do AM para janeiro de 2027 (vídeo)",
+   "veiculo": "Radar Amazônico",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTTNkX0x3enRNWVlQUkRLUWdEQ1FqX3doNERxd0owU3dxTUpocS11RUlrelZKY0ZFMUtLc0xub1RNQ28waVQ3MFBmdW96ZTFJM0tSRU5jV0Z6dnJWTDFDZ2RYcE50TDJWWFI4THVuNEJkb3NIOHltUG9LN2RVdWdsUHVnZXNRSTdUUmFrdUsyQ21wUjBEdFk4U3B6UENwcFFybkVaZDJwbnUzVGZZdW9IOHFjc3BxQ2JlQVlZRE1B?oc=5",
+   "data": "2026-12-21T16:03:50Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "af92c18bb68c",
+   "titulo": "Omar Aziz define secretários do primeiro escalão do Governo do Amazonas",
+   "veiculo": "Portal Em Tempo",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNmV4VXkxdTJMSGdEUDBWekFfVXp2UV91T1RZb2dMNDNEOVV1dlYtSmd6dmN2SElnZjF5QWlNa0FxZm9lR2oyVkVSZlJrUV81YTdiNFBsZFd5NjVibVVzd2NkLTNWRVR2bWJiMTBNOS1EQ3YwQU9RSVMyUUxVMkJ5VmpnSEVLamFJdnRn?oc=5",
+   "data": "2026-12-21T15:51:57Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "2188750b3f34",
+   "titulo": "Transição aponta passivo de R$ 14 bilhões no Amazonas; Omar anuncia auditorias",
+   "veiculo": "Diário da Capital",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFYzYzNqenB2X0lfNG93bEM4ZEp6amtlaTc4SnA2UGVwSzhKcDRUejI4dXVKc19feE1tekVBa2U5Q084TTZMWEZpQklfbTdDd0Iyb3B6c3BfRUZhOWpkbkZ6R2JBVTBJV05TV1FPN0JKMTQ2VEVVRER6VzVoSEZYanZzUFdiaTdRejhmR3JSeFVZaGRjVUJLZ29xSldZUXFpWVB2b3NSamdWdU9mS01LSDJ6Nzg?oc=5",
+   "data": "2026-12-21T15:50:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "e4b20eb73f53",
+   "titulo": "Déficit de R$ 14 bilhões: entenda a conta que fica para o próximo governo do Amazonas",
+   "veiculo": "Rede Onda Digital",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU0tsbFZGX2pUbGRYaExpSFRUVENuNlZpSzBvNlUzdjlPNER5a3h6S3RXamhGZkFIUEttZ0Z0ZmVKN2hqclY3U2o3YUFnVy0wbnh0REVzcVY0UTVhbkRzYnlPQTBrZFdTZlVYQUN2OXZHaUkzS0l6aHJVeXdkZUxlSmRnRUMyZWc3RWQyMnlsdWhXdnhtTHlNLWJKZ1hhRUZ0ZDd3eVVQcWZCNm1zbFNyWWprc0VXak9jclFISjl1bUM?oc=5",
+   "data": "2026-12-21T15:49:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "d8c1f91e2093",
+   "titulo": "Omar Aziz herda rombo de R$ 14 bilhões e terá que reconstruir a saúde, educação e segurança do Amazonas; veja vídeo",
+   "veiculo": "Portal CM7",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMnIxOHQ5TjV4RHlhaEs0RWRXNkpGRWN6TnRFVU5ua00tNnAybFlwVnVpNUZHV244bEhQbGstRVdveEdaM3BGcDN6SHJVZTJWX2ZzMDZiNXprYXMtNEZrSFk4S2N1QTRmWEt1R1V3clQ1dnFUNzgzb0JVSHptQTdDWjNNVnVEY0ZKNjY2bG4yXzhjV1VtLTZGRHBPQ0k3SUdlcmgwQmF3MGF2eGNiazBrUjhYdi1VOEJ6anZxVXpnWl8tM29FUjN6N1JzLUVOenMwcTZyQWRjVXZnTkFpM0o4NzhXQ1lGYWhoNGpXVlhhRHFhS0s4MHMzSHIyTW1iczc2Y2djSA?oc=5",
+   "data": "2026-12-21T15:39:29Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "e445b51277c0",
+   "titulo": "Omar Aziz aponta déficit de R$ 14 bilhões nas contas estaduais e anuncia suspensão de contratos",
+   "veiculo": "Portal Barelândia",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeFZFejR0S0N0QkxmcVpxQms1RElfMGlkWl9adHI0bmVfUThBUDI2MnpBQ2JvQ2RsWlBoMGl5Z2dKNUJSeDkzdlVRU2FIeGNyd051aE9vNGRTNURiUy0yZm81X21tYmRmcEJLZnVCUU1TSEhjNTZXc0dYNFFDT0lmTWlsa09hM1pjcjBGS1Q4QXRpTUlZSU1VVVktRGZGUEdUdThwbUpPMnZHN0lybDdnSm9xWlc1NW1LR3pDT0J1WUF2SDA2YmZFYS1R?oc=5",
+   "data": "2026-12-21T15:39:05Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "diagnostico",
+    "contratos"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "8e060545b3bf",
+   "titulo": "Governo de Omar Aziz projeta auditoria em contratos e aponta déficit de R$ 14 bilhões no AM",
+   "veiculo": "Portal W&G",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOWZGbnVWTi1TM3FEWDViaWlfOGFBN2hoM0pQak5KRVFBQ1g3el9Ia1lhNUdhMXZEX29fVFRUS2poWW9hS09WSmxlS1F1c2xCUmJvVmV2Vm41M1ZvLUFBYVItcWp4YUdhRndqbm50LW4wbnljLXNnUEs3N2tLcG1YZFZTOHh5NGZhLXV0Tm1HRExLSVR1VFpFRlQ2QnpNX0k5V0pXRjhNSU1qV3JxUkVpVHJJRWVuQQ?oc=5",
+   "data": "2026-12-21T15:37:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "diagnostico",
+    "contratos"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "77169b343ec1",
+   "titulo": "Omar Aziz confirma gabinete no Palácio Rio Negro a partir de janeiro",
+   "veiculo": "Portal Em Tempo",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNDlyVnh5c3U5NDFBem96c28zS2Nndzd6ZExZQzNIOE0zQ2xDQTZjUjNDVlZxM2VzeS1OU2lQRHpiUXRNMUJJSzdxLW1RcDhIQjQ3bkQ5dXVZOE1fVV9Xb3BZamhsUno0czYtZUZ6cUVscFNFdkh3VkgydlRBbkJEN3RaaFI3RllLUzBCUg?oc=5",
+   "data": "2026-12-21T15:26:10Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "661f6aba35c2",
+   "titulo": "Omar Aziz anuncia novos secretários e prepara mudanças na estrutura do Governo do AM",
+   "veiculo": "Portal Tucumã",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWcwbmxNQ2dYcHNuZDlxbXJITWpKcU5pOWRJWEdEQ0F6enM0YXR3VmFNSEFhQVAxM2d2UF9KRmlYX2NEV2V5V2ZOWlBoRGJZZlBMNG4xRldHQmpMSHhXa1VqQVkzNkZZeHNobWE0b1k5UVJmV1lMR211X1pQcGxtVHhJeUg2M1RsVDFTTW9UbUh4NlFIMUlCWk93blhLa2c3d0hMUTNXaXBJbnRMWXJYLU5RUQ?oc=5",
+   "data": "2026-12-21T15:21:53Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "estrutura"
+   ],
+   "categoria": "medida"
+  },
   {
    "id": "37bdcc5b1718",
    "titulo": "Relatório da equipe de transição no Amazonas: \"terra arrasada\" nas finanças e saúde \"colapsada\"",
@@ -128,6 +958,34 @@
    "categoria": "medida"
   },
   {
+   "id": "5f417b537658",
+   "titulo": "Douglas Ruas prioriza nomes técnicos e rejeita filtro ideológico na montagem do governo do Rio",
+   "veiculo": "Clique Diário",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQTJneFN0bXd0S1ROTTdLb0VoeDk4ZkV1N1lTYkp5aXBaUE5URFlrbW45ZEZtSklReGJPRTRDVlJtM2tuYnhibWJuV3hGdTZLbnBGU05lbTBhYWhHd3d2eUtKUHN0QzREWXhFNXRwRk9LbEpBRW5BOHJ4T3JpYlNueFE1V0ZEaXdkSk1PVWtkaklrNXJjLTdSQUtJdWltZk1MQTd3Nm9vaXVhVC1tRmo4SmhFS2Vlbzc0WHVHUkVPaVJUdFFDVkxVU3hkd9IB0AFBVV95cUxNWVlBY2VLb3hfMklhN2VWZEplaGxscFZablJYdTJJUGZ2UUNJdmJUS050V0I1NHRpNGZRUzktTXBHNm82ZzI1U0pfNmxnV0Y4eHZaWUNrVkRTc0s0VUU5T1AtRE5Fbm12NWo5V2czOWpvYkpGV1hRVkp3alFVaVR4ZmY5dnJUM0Q4RkNuQndESmhSVVY2aUhETFRESzhfeWFmMlFONkxvT3FoOUMyeWVZQV9ydjAzdUNIRk1OZDdaWnE3TW5UbkUzdzR6Yl92MFdy?oc=5",
+   "data": "2026-12-21T15:09:50Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "RJ"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "d58265249a61",
+   "titulo": "Sete pessoas envolvidas em acidente com equipe de Vicentinho Júnior recebem alta em Palmas",
+   "veiculo": "Portal Agora Tocantins",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRmhFcG1SUXhoelRfQTBCdmoyN1RyRUdNM29Hb2tGOXVTVHJmMENPano5NmpMTFNaTW5YYmZQOUpZc0V4NWliTzNjazdCWFdIZW1Kc25lbGtRbHlicnBlQVdYdWdDX3d0SFZuYm5ROU40cm5sLUhEMk1idGIxVG1OOWhRSXlfVnhlMG1OV1dHRUJjX0Q3M3lqUUdSdXF2RzVFNUpLVkxXdk5ZMENhcV9vX0I4OThkZw?oc=5",
+   "data": "2026-12-21T15:08:06Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "TO"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
    "id": "f7062ca93df5",
    "titulo": "Rossieli Soares é confirmado como secretário de Educação do AM no governo Omar Aziz",
    "veiculo": "Portal Em Tempo",
@@ -140,6 +998,22 @@
    ],
    "temas": [],
    "categoria": "equipe"
+  },
+  {
+   "id": "127a4cc2eabc",
+   "titulo": "Omar Aziz fala em “terra arrasada” no Amazonas e promete auditoria para revelar nomes de pessoas e empresas que saquearam o estado",
+   "veiculo": "AM POST",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYkQzb1VFd0M0WjhCRmpKU2JWUlBuejBXMmFZLXNsb3hYQm8yNFVaVFhlUHFpQnd4ek1WWmxMdHdDeTFBUmtFRVQxdnNocy05VDhMSWxhNjV4dTBlOHNmOFlDV2V6bDhSMG1jaGx3a21oOG1rREdWS2NHSkVmSGpxNmFUc1ZnaE13UGtwbWhyNHNSZFZTbmdkZEpCdHZtMzA5WFVlOWRLcU9tVDNzbHk3aTEtN2cxTjhuM0pOQXEwVnMtVXktUVc0ZjJMcXNGNV9yYTlvaGlxMEk0bEd4SHRXeGJ1XzlTRmNlQnoxNGR4UU1xdw?oc=5",
+   "data": "2026-12-21T14:58:50Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "diagnostico"
+   ],
+   "categoria": "medida"
   },
   {
    "id": "7871526a512c",
@@ -168,6 +1042,22 @@
    ],
    "temas": [],
    "categoria": "equipe"
+  },
+  {
+   "id": "42eac4e6de67",
+   "titulo": "Omar Aziz anuncia novos secretários e prepara reforma na estrutura do Governo do Amazonas",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWV8wU2ZBaWduZkE5TVZhLUtxV1VTZmZtWTMxNzh3ZU9RTUJWZHZKTjRYdXdDXzNKNkJrYjNhR1NaRWFmLVkta2N5R1N5WUs1ZkFZNk5MTUxQV0NDN0JGclZLN21RZFlzM3BBNi01MkV2bGZhRGY3SUxRcXljbTdGbk8tcGRzR05HWE14YnZ2OWRsYXBFdV9HNklGZl9takFRNGdRSjh5RWRSX2tsenhoaTdHS3huMXdQS0ZFZ2t5cE44VG5OblZpWDNVVXgwaGJaRl9yM1pSNW4xQWVha2s5VNIB7wFBVV95cUxPbHo4bVhyOHRTRlMtNjEzRGs3cjVfT2F2VmYyTlBUR1dzQmEzSVN0cjA0ejU1S044TGhIQzVtQWxMc1IyVVZsUkw0M2loR2hXS0tRMU14S2x6NlVmSUI1UWxZTERqS2ZvSWxTY2hJb2hjbE9yblR3UGV0cnMzSlBjalNRa0w1bDQ3TjFIWXRsNUdGM1JSbF8tNHdGeTREMlUwTDEtYTROTnJ3bm5sWmVoQmppNndVTURhZTRmRlhja1dsdkxwWDd4dFBjYUFJbkwtN1JCM1A4NUxKOERVNGszNDVHeWtwV0J0eXJSNl9Naw?oc=5",
+   "data": "2026-12-21T14:52:14Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "estrutura"
+   ],
+   "categoria": "medida"
   },
   {
    "id": "b8e154335249",
@@ -228,6 +1118,20 @@
    "categoria": "equipe"
   },
   {
+   "id": "cfe54c9187de",
+   "titulo": "Omar Aziz anuncia mais 12 secretários; veja nomes",
+   "veiculo": "BNC Amazonas",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQREpjdFpYcW5sMDNLQk1IRVVEbXI3dFEtQzFSREtmU1NxSi1UWXdyS0RNZTJjcGtvd3UzZ3RtV3RMNFNJdS1ydXNXZmcwWWFZbWdTbmotdGlIQmdzanNTYy04Z1pXTGJWeE9RY0hFQmNYbU5LN3NibDVTVHc1RDB6eFNVUTlneGhwc3c?oc=5",
+   "data": "2026-12-21T14:37:04Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
    "id": "2eecbdbf8057",
    "titulo": "Omar Aziz define nomes de 12 secretários para compor o novo governo do Amazonas",
    "veiculo": "Imediato Online",
@@ -240,6 +1144,22 @@
    ],
    "temas": [],
    "categoria": "equipe"
+  },
+  {
+   "id": "7b64d05a58b5",
+   "titulo": "Omar Aziz anuncia convocações para polícias Civil e Militar e prevê novos concursos no Amazonas",
+   "veiculo": "Amazonas1",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcnNPWXpyNDRCd2RabFhQTXNFaVRPbmlsYW9JOGs1NTJUdXRhSjZCZzhQLXhaVUNfSE9fSzhra2xqVHpSWFZhR3FPbm0zVVJ1SFh5bU5hMVE3TV9rSHRIczFQa3JuM0RBQUpWaGZYTHEwYngxcm91ZGg3UWM5QktYc2k0Z1Z0QWZ6dmNqTGVZMlFyb25KcjViUHFsMVdVSXR4Y2xJcXk2Rk1XanZtelY4dGRRLVNWeWxCWWFkQnF3?oc=5",
+   "data": "2026-12-21T14:34:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "pessoal"
+   ],
+   "categoria": "medida"
   },
   {
    "id": "e65ba327eec9",
@@ -264,6 +1184,34 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEVTTU9hZElKYVJ5WDc0dlEtb3VuUGphY3hhc0ZMaUpfYmFhbFF0dXFjWF93V1V1UmZ6eUwyUVBEc1ZIdkdLLVN4ZEMyN252T3U3OXZpeDE4clhfSXhkT3JiTWstMG92SEttS0FNLThhYW82dm5ieDF3dnd1eU5UOTR6aFRNcTRnVG1zOWlJMTNKS3JKNHJEaDZqWFBrODI2NUFuRWtQRUpBMjBkV2c?oc=5",
    "data": "2026-12-21T14:32:13Z",
    "coletado_em": "2026-12-21T15:17:46Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "fa6329617bdd",
+   "titulo": "Omar Aziz anuncia 12 nomes para secretariado do governo do Amazonas",
+   "veiculo": "Amazonas1",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOEFJYi10eWxfQVZGU0Rjd3NXWXlKcGNiMDgzSHNrMXhsTnA0SjVZeGFpemtJMlhVdlp0UFFwZVVrYlJqM1MtZk9MVEY4VXFqQzFXcmhkX2R5YkpMci0tX2g0M3lva2ttc2E3c283eFN1MmdnXzRPTEhBZm16eFg1S3F3UGMydUtjTFl6T0ItSlNzd2tPdjhweA?oc=5",
+   "data": "2026-12-21T14:26:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "dffa89e885f1",
+   "titulo": "Dan Câmara vai comandar a SSP-AM na gestão de Omar Aziz",
+   "veiculo": "Estado Político",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOUJ4RURJVzZrUHJVUS1MRTBlMmlWWVhUeUJ2RTloVVB3X3VoSUxuSTlqdVgwaE1nNEJWWEFacUs3aFNQaTdmSjFBRHZhVDZvc1R5MUVLQUlDUUprNzR4Zm9BbjNjakJNUmNWZ3dEakI5UHpKZElvUE9ONU8yVncxSzN5M09DY2RRN3BqYllDNmJBRWVo?oc=5",
+   "data": "2026-12-21T14:23:55Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
    "outras": [],
    "ufs": [
     "AM"
@@ -379,6 +1327,34 @@
    "categoria": "medida"
   },
   {
+   "id": "e97048212ec2",
+   "titulo": "Omar Aziz confirma 13 secretários do Governo do Amazonas; veja quem são",
+   "veiculo": "cenarium",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTTkxNmFfUnpzaEh2WTM3YWJNRFQxT1RGS2h2VHlzMVJMbHVwTWtleDhfR0FTYUcweENkYkFILW9uQWhyWW9BeHR0X05xT1FTWWlkYWNoYUsxbzdXbjBWMm8ydmlvUnJnZHJqTXFqSUVsRWYxMTR0a0E2VmpIMWJFU28xV2hYTkJOYjhSb1VVRU5TMWs2dm9GLWVFcnoxNS1odDJ3dQ?oc=5",
+   "data": "2026-12-21T14:07:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "0a8a0b8934c2",
+   "titulo": "Omar Aziz anuncia novos secretários do Governo do Amazonas; veja quem são os escolhidos",
+   "veiculo": "cenarium",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRzdVcno3VTgxV3JtMHFGZktLeDNrUzdlN2tsRkJ0NlZtNGVCMEFBUWg5ekhjZVNDVk5OcEx0LWxJZmxRYVZ4OGtuUjVieUJpbjUwM0xSMEJ1eGdGaG54eWNUN3NkM2ZkalQwdVItZG82UEJaZVN2S1laNFE0ZDc3Y2dUcUNBMGJZX0R4YUhsdHJUQXlQZkkySUk4TlEzOTU4UUJaN0VTRQ?oc=5",
+   "data": "2026-12-21T14:07:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
    "id": "3240b99ffa01",
    "titulo": "Déficit de R$ 14 bilhões, fila de 496 mil pacientes e falta de medicamentos: equipe de transição de Omar Aziz aponta 'colapso' em contas do Amazonas",
    "veiculo": "G1",
@@ -415,6 +1391,22 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdmY0UjU3SjNhTHdiS2t2LXE1cmJkdVhJY1M1RnpKaGZNRXY3RUdCU2g4UldWOGc4QWJDa3pHRWtSTDdiZU40OVRLOTV4LTR2UG8tei1tVmRvWXVUMzNablZFTWFrNktMWG5ISllSeVFTUWRPRHJ6aF9kb0pMeEtjY1J2OG1jNDJLbjJJRi1XbW1WWVV1cVZfc19zeDdEVC1sTDJ5aVd4ZWlEZDJrZHM3UG82VQ?oc=5",
    "data": "2026-12-21T13:34:00Z",
    "coletado_em": "2026-12-21T15:17:46Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "554b19dd1a5f",
+   "titulo": "Equipe de transição de Omar Aziz aponta déficit de R$ 14 bilhões nas contas públicas do AM",
+   "veiculo": "cenarium",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENtR3F4YXBJTEM3VW1RV2tWQUpxRlBybVpCX0FpQ0ZTNXRJTjV1Mk1TTHVpN3IySC1LTDI1N0hvSFpIVkNwSWNRS19NeUlZWW9aczZJaUt3UWhiSURGTE9uRzdCRHc4dzVPZ2JlZ2Zydmp2SzRLbEo2TG54cTNvYTNtU1pBbHJlWlJRY1RqOTVGVUhmNy01Y1o5SUk0RUpRQ3l1OFVsOHNrZ3lBWE5RSDZJRS0tS1NDSDVaTmFB?oc=5",
+   "data": "2026-12-21T13:28:19Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
    "outras": [],
    "ufs": [
     "AM"
@@ -464,6 +1456,34 @@
    "outras": [],
    "ufs": [
     "MA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "87b5f79eb953",
+   "titulo": "Todos os sete envolvidos em acidente com equipe de Vicentinho Júnior recebem alta hospitalar",
+   "veiculo": "Gazeta do Cerrado",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUzFlSmw0YjY3dk9MeWV4U3B5d0dmeDQzS3BjU1FOM3ROVWZEY2VEdGhVRnc4Yi1HMTE0VngxNjU5VkEzNHV3MFdDemVPSVJCaEVOTkd1TmhVQWlZdVRtWklzdV9hM1NzSmFIczZMNW1HMk9kZXBPTlhKaVFfZTZmUDBiUzcwSWlNODduNndxWllGOUdZM3lYRW1DSGw5OXlHalBQMEoyUUtTMjFpanVHMzVWbnRPemg5WDlrMzZIaHh2bVVnaUZDMUtUYngxbDg?oc=5",
+   "data": "2026-12-21T12:43:36Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "TO"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "a745b9030565",
+   "titulo": "Sílvia Cristina diz que dormiria nos hospitais se fosse secretária de Saúde e revela conversas com Léo Moraes e Marcos Rogério",
+   "veiculo": "Rondônia Dinâmica",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdkN4d0pXaXBRVkdvQ2JUR1VIWUxTUUYwQzEtSEJtT0R5S0xwNUNYaEpMY0U3VHk4VExYeVJseVZoMWlnZE0yTnpOY2VIOGV0bEpaWk5qRnVES1VDM3RObzRtWUZ4ckxmbmxNbDgzWEZUYUpkbF9CeXM4SlJjVFB0WXNlVmctVzNvMzFDZk41S2c5WUJ1bmV6ZDI0c1dPc3BodU5hVm4td0tZRV9hRzNzU2JySXI1cTQ3VUxpd28yblhUcUFQUW94VjlNUzBwaDJRSXYzSngzenljblFERXoxdUxXUWp4YUlVNi1vcjVIS3BENTRSTE9ERzFhVlBaVDJOUDdfZTJOSzRHTWFiRjRBdWN3SkpQRFVY?oc=5",
+   "data": "2026-12-21T12:43:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "RO"
    ],
    "temas": [],
    "categoria": "equipe"
@@ -551,6 +1571,22 @@
    ],
    "temas": [],
    "categoria": "equipe"
+  },
+  {
+   "id": "c5ee123c6659",
+   "titulo": "Omar Aziz anuncia pacote de medidas para reorganizar contas do AM e elevar investimentos a 20%",
+   "veiculo": "Portal do Holanda",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV2J4Ml9IT3Q3c1ZwaElKbXNBRkhDdHZMTUE2YThRV0t2Qk5vcUNPbFY2ZmxJQmFTTjkxZGo0WUNuTWNKb3ZmdVhNenJZM3JlRTRBNF9rMW1QZ3p6dkVPYXFzRjhVUTJabHRhTC1QQzJsYVN6VDhoVzdfZ1R1VUZVNUViM1FRMWp6UHgybjNWQXJCeXVWdjUzLWdlLTR2YUVzNHZ5QUNoRXhXeEk4UzQtM1pjc2hSdUxVRkZIZTNFb2syN011V3lRNlNxc1pRal9hRElr?oc=5",
+   "data": "2026-12-21T11:55:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "economia"
+   ],
+   "categoria": "medida"
   },
   {
    "id": "5e7656f9361e",
@@ -661,6 +1697,22 @@
    "categoria": "medida"
   },
   {
+   "id": "681fa0cee70e",
+   "titulo": "Omar Aziz aciona MPF e PF após relatório apontar rombo “incalculável” na Aadesam",
+   "veiculo": "Portal do Holanda",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZVhhcFdPNHRuQWxrOXhtOFRLSk8tSktYdHd3ZDc5V1Eta3pRRHBVUWE1b0h5Z2ZSc3NfZFJPYVRBU2huYWdaUHZwUGNHaGlzbnRPbjhyb0huYzFyWjhCT1dteWV5cFZUbmZJVDNxR0FKRU5YUG9jcUVZYmFzaVBMLWhnWERhai1teGs3QkZpaVo0MUd0eGtNUldnOGxTUHRHRjhwN2tsbGtfZEJHZ0UyYVBjcGRWNzc5Ujh5OTlqaw?oc=5",
+   "data": "2026-12-21T10:17:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "AM"
+   ],
+   "temas": [
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
    "id": "8f15b2f4c04f",
    "titulo": "Cadu Xavier promete “corte na própria carne” para controlar despesas se for eleito governador",
    "veiculo": "mossoró news",
@@ -729,6 +1781,10 @@
     {
      "veiculo": "Jornal de Brasília",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOamRCcC0yQ2FiblZrc3BSRkNVbjB0S2hIaERxQjNLWXplRmExRk1qNldzai0xRGZ5ZVYwUmhROGxCUjFGck5KMjdyY0hyWTlrT3lPTm8xRGtLeFhzdHQ2SEUxdjVWTXhMeFc3cVB5NTV1VTIweVFOV0Uzems0NW84TWV1SFEwbjViX1FSSWphTkplcmVWU3ljWG1MTzJEb2ZwWXY4QlV1cVZlRGdDRmIwSGNRUU8zb3ctU2FRQVBfZTVpV2J3ZVRveVEtZlV5UFJ6d3VyWlRiRUtORTlWNHR5YnJB?oc=5"
+    },
+    {
+     "veiculo": "Santa Portal",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc0dmMGxIcXdpel9OZEVnNk44eHIxcWdWR3ZPQkljTFowaGtkVUVSa2Z2MTZYWk8yRmtVZ3BST1NJdlJyTlVqamJCSnZ4dUhsdi0xckUwU1ltUEoza3JjYl9Db21uaUdDOV82UV94QnEzQWJEdElCY0xTcWJrQVpBUGp3bXNLV1MtRGdmeWdyYks4SENGb1VzS3lsZ3JnR1lWcjN1Y3JDb2FRelFYUDhGTGNOcVlXaHpMeUl6cVVQZ1M?oc=5"
     }
    ],
    "ufs": [
@@ -774,7 +1830,12 @@
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN0hHRjFBb1VYdTRjaDdka09xbmg3eHBvZHl3ZF9rTzUwLWxjNUdSRW1ZaG5fcHJKSE1NVFpQazczS0hKRy1lRmJpczBtcF9ubWhfU053eWV5OF92X3plTkZHNExjUEE3Yy1IYkUtMl93WWpOM1R0QXJTRmx4UDZtVl9RUE5XbUtVWm1zZk1KS0Q0aFRqZzBCRy1QRF8wN2tXRm5ydFhTa0RnNUthUXhtQVJZUTN5Mmh4c05hckhBQkkwYmc2bjNMcHdsdldKQdIB3AFBVV95cUxPRHd5YlVva0NEUm9qVFFBUTl2ZF9tMDZiVnlOQXl5bmw4R1MtdjNsZGNuNUR0UHNCRVUzcWxDdmtDQVdSb0d3RGhhOWFWU3A3TjZOZTJoTTFzS3pTdlRRenRyZlJUSjI4TW1QVFBiTFFnNzNPc3dLVkhzOE1STUM0TF9sOWd6RDNjUzQ1bXlMbFZnMWc3ZExqekhqMGJpQk5zbzBMYjJtblI2bXpQbTdyYmItYURrU0JZQ1RoUUhmQzJaTDFTVjYtMUpQWU9NZ2VueWhzblEwZWRITkh6?oc=5",
    "data": "2026-12-20T21:56:34Z",
    "coletado_em": "2026-12-21T11:17:43Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Jornal Folha do Progresso",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc3YyaWxfOXpSTjZiVWp6Tmd4ckZhYW9NLWtaNk15Q2hGTFVaTUoxLThvNlkyYm9oQ3FnajBCTEp5SmZSYnRvN2FtYTZMRUFFX1Y3Z2FfN3FlZ3VoNzU3cEVoSmZ3akgtY1FaUTBTVzlwMnJsUDF1eGFpcllDN0tIZE9FVkx3QzZBTm9LYkNGWXljckE4ZDFlUnA4LUpFSjg5N1NuMHMxRmFjdWpMNENVZ2NpTHdiZXFD?oc=5"
+    }
+   ],
    "ufs": [
     "PA"
    ],
@@ -1465,7 +2526,12 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjd6X1RPdTFEb1p0UmRGd2hKMzZWN2FFY0VSd09aekR6Yk5xMHU4dlB3alltSXhqV3Atd2x3dlVJMkNld2JidEUtVlRWOExvQUlKM0ZLd1hjQ25jYTdTZllXTEpYOVIybEVtMVUwemJHVmZRNkVCWEpQTmUwUkV2OUtRQ056M016MXBSSmNrNXRWTFlCdGdULWRJTnJjLXJSM2hlWUw3WFQydWVRcHlYcExOMVhTUFBqbndnSklOcGVRTEtRd1JfVWlhRmhmektR0gHfAUFVX3lxTE9hN2JyU0JyRWVUeWc1cjVoQlBhUjRYZWpQalozbnpvNDNNQzU1UW16enEyclo0Zk1JUm5ZNGRnR2hHVHh4NWtpZUhzUkxvbWQ3VmEwNkE3NkVIc1YyNldKazR2MktWQ2hiRmFoOW9HcTFXazJ1ajhBa1dPYjJjVTViY3J5MFZ0cFYwalgzVW9qS3NpSnc2SW5oUnlhRWpRbE5tQlZNNFpTRDEzN0NEWktJdUVCS3lGYkpSVlZSeVFqLURiVjRPdWphMlViUHpMd2dSeFRodVN3QWFlNFltWjQ?oc=5",
    "data": "2026-12-19T13:08:25Z",
    "coletado_em": "2026-12-19T21:17:57Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Jornal Folha do Progresso",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTGhRbWlYY05vTUt5NWhkbUlWa2JPeXJjTnVfS3RVMUdoRmU5ZC1DOVA0bDdNcDJ6YnVnWHlzU1NOekY5OGx4MkxIbVJPMjZyZDdHM0xpMVhjU1NwZ2pMaS1MR1FISHhQMjJQbGRJeldHMWJWc0dvT0N4Q0ExVExYY1RfUTJCY1JFX0o5QmloTWNaUWMwT0ROck41T2I1OHRqSkJNTzJHVHRhT0xhSVFudUlDMUpZeTBYdFJZ?oc=5"
+    }
+   ],
    "ufs": [
     "PA"
    ],
@@ -1598,6 +2664,20 @@
    "outras": [],
    "ufs": [
     "PA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "e08a0c79aaaf",
+   "titulo": "Moro completa secretariado e avança na escolha de dirigentes do novo governo do Paraná",
+   "veiculo": "Paraná Central",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR280eFUzRVBwYUQ4VGNhdFVGNGp6cHE3ZjQ0MG5lbVpEYjZ0Q0cyRFZXRm9sVS1fTHQ0MHRDQi1ndkJkei12X1BLaDZnZ1N1enRfSkxvdjExSHo1a29GaEh5SGY1ZUw2ZkpQcGMzNkFWTzktQkNST3lRajR0V0diRUI5ck1aU2tPZmk5Y1RBcmtKQng3MEl0UW5tdmJkWVVQc3YyTU1XQk9mSXV1a3Z0aC1NY0ljUQ?oc=5",
+   "data": "2026-12-19T08:00:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "PR"
    ],
    "temas": [],
    "categoria": "equipe"
@@ -2542,6 +3622,22 @@
    "categoria": "equipe"
   },
   {
+   "id": "290e888b8163",
+   "titulo": "Cleitinho Azevedo corta patrocínio de R$ 30 milhões ao Minascentro e intensifica medidas de austeridade fiscal em Minas Gerais",
+   "veiculo": "Jean Brito Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbVg2MUZBeU1QTG9XSzZUeDJQUF82Sm9WUHNXWHRvZjJIYzY5VzRUaXRKdWlmaGdIMVZWUDBmTnBFYWwtUXBZYnVobjdXek1ESDlSbl9ST3JRQmR0Ym52XzJiOS11X0FXLVZYREVGaEp4Y2UzbnRTdnhBWVozVFBuejlYSjRwSWR3ek5CM1FSTVJQRWZkZkZRbzZUNldxRkZCOG9nZDdzQ3BaTHVZWkVMOHBuOER5NldtU2VSRDJOUm1wNk16OUU4VTdrdzZta0J2Q1ZIN2hvYm9SUEtLTUIyWmFYZnhKUkJDdk5XWHVPWlkyOVFZUWVB?oc=5",
+   "data": "2026-12-18T13:49:15Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "MG"
+   ],
+   "temas": [
+    "gastos"
+   ],
+   "categoria": "medida"
+  },
+  {
    "id": "84a5be98ca69",
    "titulo": "Estudo aponta a Omar Aziz que estado ampliou receita e perdeu investimento",
    "veiculo": "BNC Amazonas",
@@ -3005,7 +4101,12 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRWl5dDM5SU5TSjJCcWowZmZlSkZJZG91eTNQRHdCNUk3X25NNzNud28xMWRvQWZGbFA1bkFGVEN4N0hQQUJrbXpqMkNWZjZlUE4xQjMxWFAydzVNOWxsUUhFcEhBREMxX3JOOWlIcm9RNVBNRkVpdEVrelBHeTZOdVNtZTBiT1U1MVoxclJCcUgtaTF6OVZaQkNOS1NaaWFXVG9rWDlIenFNOUpsdzF0T1ZiYnBHMzN5ZUQ1c2hEaWdwcDJKb2Jjb3VOTzVjX2hfV2txRzZCV3I5bTBSeUE4?oc=5",
    "data": "2026-12-17T21:23:00Z",
    "coletado_em": "2026-12-18T11:25:05Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Tudo Rondônia",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1hjS3dNc2U5Z3k1RF9TWjhjbm1WYW5zZFdtMXYxYVM1Yjd5XzI2bFAwTVNPM1YyOGVDWG95dFZKblI1MVR5dVNnUDE2WVA0TUlfajVzdXNnSW9KYkoxdEl2eTV2TTFKM003MGZBZml4aVdmNEMzaVd5aEZaVVRKV1lOZHlxTE1waHFTb3NLZWlPR0FzLVgwSGw2MnpFTUd1ZHhMNUxOZHplaFE4U2QzcjhzN2l0ckpaWm9n?oc=5"
+    }
+   ],
    "ufs": [
     "RO"
    ],
@@ -10377,6 +11478,20 @@
    "categoria": "equipe"
   },
   {
+   "id": "0153b91b8f95",
+   "titulo": "Sergio Moro indica esposa para chefiar secretaria no governo do Paraná",
+   "veiculo": "Tem Londrina",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZDdLUEhjMUtqQnZGS2RLdWhKYUVPdEdhQWZ4eUl4ejNDaFN1NlRjMmJkN3kzbVJ0TGRwSDA1ZnNjbzlpT3h0UmJlZW4tOFpCUk5tV09Qd25nRFB1MnlCR1JhdHFMRzJWYWpyQ09JRkpWb0hlNG9hUTZxR0U1dlpwWWU5MXh4ZG52Z3RPRG9iUTBhNnp3bjdyaWxXOEZieEZZYUpfQ19tcnE?oc=5",
+   "data": "2026-12-10T08:00:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "PR"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
    "id": "7513e0300786",
    "titulo": "Julgamento sobre nepotismo em cargos políticos no STF pode impactar nomeação de Rosangela Moro como secretária estadual do Paraná; entenda",
    "veiculo": "G1",
@@ -10855,6 +11970,20 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNk1ocTlaMTl6YVhHUkREeURfTEtRajZqODUxeGJwY2dZLXRrdldaeG5lXzRkWDhXajdKOW5zbzBFd2JFUDlPLXJpTEQyRFpkdVNiRVh1b1UxTDlNeldEcEdxYjdxSHpvX0k0R3QtYmhHM3ltNFpfTkpQenNqYkE2VXQwaHc1RE1xVGRra3E2a0JwYkY4a25SRkNXSkUtNVFURVHSAaoBQVVfeXFMTkROTkZLSUZWN213R25OOEJ4cFlZczMyZkxZUTRMNFBpbFdUc29INEIzLUZsWS0xV2JEZFpETmZ0ZjVhdW5Gb09SLU4xaXIwNlRzOFBHYlhjbE84LVVlOFJhMWJGMEwyLUVzMUpuVnFsNmd3QlVDSDhOVm05dFhpZS1MdloyeXdmYl95c0xxU29OV0NIXzF1UXVESFZlMzAtY2FhNzBhNldwSFE?oc=5",
    "data": "2026-12-09T19:58:39Z",
    "coletado_em": "2026-12-10T11:17:47Z",
+   "outras": [],
+   "ufs": [
+    "PR"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "6bf1a279693e",
+   "titulo": "Bakri ganha espaço na articulação da transição de governo no Paraná - aRede",
+   "veiculo": "aRede",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX244aW8xMHF0RURXdGF5RjYwTWl2TkJhVkF4OW1pMnVZd3k4YmhrbmxWS1l5STdZTkF0LXpob1ZzT2dNY0tWRlNSMG1aTXBxd29xSzU3bWxxalpobUNZWjhkSHVTRjJmaXA3SHVEMTlJMW16Y3htUHZ1WHFSRUxOU0VyeEhmLS1hMzdPMGI2MFEtVlBjYThfMXNQREtoTTh3eHM5SmRB0gGuAUFVX3lxTE1ibVNwMVdtZk1pYUczOGNkREswa1ZWVVNIOTRKMFFYbHIwbzQ2YmRSR1JXQkdTTmJ2eVNlN0ppLXVBV1lpS0h4cUZGTHp6YTVmMWd2bEtCQTVDNkZFYWtDWHdpVGZjT09VU1JzNWFXajV6ZENIZEo5ZUpCS0dlNW5QaGRPSzNEdzBWbFNOY19VdHlIa2JDZ3pmXzYwYnE4OERKdFJHck5GbjFQazNjQQ?oc=5",
+   "data": "2026-12-09T19:58:39Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
    "outras": [],
    "ufs": [
     "PR"
@@ -12653,6 +13782,20 @@
    "outras": [],
    "ufs": [
     "AL"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "66ef7fd64ed0",
+   "titulo": "Moro publica no Instagram perfil de futuros secretários no Paraná; confira",
+   "veiculo": "Metrópoles",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY2lWWVJDcHBxZHpHNVhialQ2dUJEdDIyVXJyWGxocFpoVzR5X1BiTWxtU293U2JlNmZvendMQUZmMi11dWZXel8tZFh3UXVJb2tvOC1TUGdyMFROYzJOcFpzM0dDRGVCXzBzbklmV1RrbFp3RVZYaXc5SWJxODRVbk1ORzBLdDRxbVF4anRrb0cwQ3p5VGk4b0dNbmNQZU52MTV4bzktZnAySWc?oc=5",
+   "data": "2026-12-09T08:00:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "PR"
    ],
    "temas": [],
    "categoria": "equipe"
@@ -23937,6 +25080,20 @@
     "diagnostico"
    ],
    "categoria": "medida"
+  },
+  {
+   "id": "0067a741597e",
+   "titulo": "Zucco reúne nomes da equipe Bolsonaro em conselho econômico no RS",
+   "veiculo": "Claudio Dantas",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYTR3RW1KcGRISERMQnFHMFhsaXVsTDVSVmJqajFqbGpzdkpWYXVtMXdURV93c3hPSktPR3NDUVFqd3Z2TFJGZ0ZBTUhZaFZqTW8yeEFPdjNNdXQ4YkFLZlhVeFY4WUh6RTNKbTNuMVlKeEJ4MGZiUTJwMF8zR0RwLVRtWnZGMnVSQXZoeTJ6U3dqdWI1UkR4Qllpcw?oc=5",
+   "data": "2026-11-27T08:00:00Z",
+   "coletado_em": "2026-12-21T21:24:51Z",
+   "outras": [],
+   "ufs": [
+    "RS"
+   ],
+   "temas": [],
+   "categoria": "equipe"
   },
   {
    "id": "40420ca7b573",

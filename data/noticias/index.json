@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-21",
- "gerado_em": "2026-12-21T20:17:20Z",
+ "gerado_em": "2026-12-21T21:17:34Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 7,
+   "lidos": 12,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 57,
-   "aceitos": 23,
+   "lidos": 58,
+   "aceitos": 24,
    "possiveis": 7
   },
   {
@@ -42,16 +42,16 @@
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
    "lidos": 10,
-   "aceitos": 7,
-   "possiveis": 1
+   "aceitos": 6,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 16,
+   "lidos": 18,
    "aceitos": 4,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -98,7 +98,7 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 84,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 5
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 40,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -139,13 +139,13 @@
    "ok": true,
    "lidos": 53,
    "aceitos": 0,
-   "possiveis": 4
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 27,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 48,
+   "lidos": 47,
    "aceitos": 0,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 40,
-   "aceitos": 6,
-   "possiveis": 6
+   "lidos": 57,
+   "aceitos": 7,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 1
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -264,35 +265,65 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 455,
-  "excluir": 20,
+  "sem_contexto": 446,
+  "excluir": 18,
   "oficial_sem_tema": 3,
-  "sem_contexto_com_tema": 25,
-  "outro_estado": 36,
+  "sem_contexto_com_tema": 27,
+  "outro_estado": 39,
   "possivel": 25,
-  "generico_sem_ancora": 6,
-  "veiculo_excluido": 33,
-  "sigla_sem_ancora": 13,
-  "exterior_sem_ancora": 3,
-  "veiculo_outra_praca": 11
+  "generico_sem_ancora": 7,
+  "veiculo_excluido": 37,
+  "sigla_sem_ancora": 10,
+  "veiculo_outra_praca": 11,
+  "exterior_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "87e510bdf12a",
+   "titulo": "Precisa organizar as finanças e evitar dívidas? Acesse a planilha que ajuda a controlar o orçamento",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/precisa-organizar-as-financas-e-evitar-dividas-acesse-a-planilha-que-ajuda-a-controlar-o-orcamento/",
+   "data": "2026-12-21T21:06:52Z",
+   "coletado_em": "2026-12-21T21:17:34Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "8fcf8af87cab",
+   "titulo": "Entidades do setor de produção animal apresentam demandas ao futuro governo do Espírito Santo",
+   "veiculo": "O Presente Rural",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTkNvQ1YxQ0NKbVN6Z1RzamQ3Umluc0gzU3BWaENuVFBzZGtpc21Ea0JvV19nTmdaYkg5aWxaUEVKMkJxeXpVVVlrLTRybHhNaHhweFZlTXBFQ3ZCZ29Cc2V6VzVNOHBnSDVOSFhielp4UTlDT3Y2dTFpVUtaNXJuQWxUSFB4bFREMFdwMmpkYkdEMjF3VHNYWTI0Tkg4UGIxS1JRUkVLdHFjajRFT01zSEoycUxPbHZZT1IyMUg5dmphdw?oc=5",
+   "data": "2026-12-21T20:19:45Z",
+   "coletado_em": "2026-12-21T21:17:34Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
   {
    "id": "1d0c5e39b770",
    "titulo": "Toffoli adia cobrança de novos impostos da reforma tributária para março de 2027",
@@ -729,6 +760,21 @@
    ]
   },
   {
+   "id": "3240b99ffa01",
+   "titulo": "Déficit de R$ 14 bilhões, fila de 496 mil pacientes e falta de medicamentos: equipe de transição de Omar Aziz aponta 'colapso' em contas do Amazonas",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOVkZocXNFTzNLSlUtdmQwVGdiY2ZndF92T01GTThnNnYzZUYxWXB5UTJjbFd1SmRxTTh4TmtTSkp0bU1jYWxpcGs0VVUzWDVGNWFjd0xjaVpHNDMwbk5TT2dwOEJHVnM3ay1HUnV5TGxtangzNGQ2NzhTX3hpdVdWMkZQZC1LY0s0STFJZ1lZcGx3Wlo1RWY3QXFhMGRWamlvTm5lYWJiR1dic1VZSnVRMVdYc2taMnR4QTluWGZ2T0otMVk4LThOQkRHb1BuSlBFcFVMU2ZwaVcyR1ZsNm0yZFJyTy1UNUI1MU1YRjNTbUFwLXB6S29iU3oyRWlCS0NOXy1MOFJuUkhIa2ZEVUtrdE92dU93N2gxSjdPUEZ4MWlBd1hsYjMyMNIBtwJBVV95cUxQYTFFdFViY2ZZaW14eDBaUlIyazZZYVpCSUFtZHNSck1udGZfa0dHYnlOX1lORDFlZEp1SXBnVzV0TEJqeHdIbDV6T09HeFdyVEVGOEhqd1NFNWZkVkd3czR3S2Fhb0RvVjVIRU9fTzFBNWs3SnNYMkVNeUN4RkVGZnlscGhNMjR5QjYxUENZSXRtelljOHlDb0RsNGkwekdCbUh3SmljOW1KZUt1aS1ZNzNWa3dvWm5LblR6WU04OWMtN1NGeGZ5Q1dSOEZ1UFN6SVFBVWx5ZEl5Y0Zncmhwbm5jVmF1UHJSNS0yMmZ5cXVKdFZ6dWpnTnNMRU9pQXJvQ3E4ZG12bmJuNnNGX1pwMXY5Nzl3cTRvWk5GNW9rMERyczZFQTFWTGlZUmJST00yc0lzbm5fSQ?oc=5",
+   "data": "2026-12-21T14:04:25Z",
+   "coletado_em": "2026-12-21T21:17:34Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "financas"
+   ]
+  },
+  {
    "id": "4dc0b8d865f0",
    "titulo": "Detran reforça fiscalização nas rodovias do Pará durante festas de fim de ano",
    "veiculo": "Cidade 091",
@@ -765,6 +811,18 @@
    "temas": [
     "controle"
    ]
+  },
+  {
+   "id": "e10bdeeb0538",
+   "titulo": "Vai pegar a estrada? Confira as orientações do Detran para evitar transtornos",
+   "veiculo": "O Bom da Notícia",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYXc0ekMycEFFN2VPSlBRRFpCaWFpNGt6ODBPNnV2cDdlMVpMUXFDTjB2T0xoenJaMk1KMC1OM2kwenpPY1I2MmRYSVF3LUJMOVFnQUxzcXJ6ekx2Q2Yzc0dLc0M2OHZlczdmYnYydTc0VHd3V213bEp1MG1HVWRCVzRGTm4zY3JDdlBNU1E2ZjlZbkdDUE1qUzRXN3FGVXY3dkFrb0tvVFlKMDhpcm1nNXJOSWR3TlR0WF96am1yZHhBQQ?oc=5",
+   "data": "2026-12-21T12:48:00Z",
+   "coletado_em": "2026-12-21T21:17:34Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "b7ad3bfd92f8",
