@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-21",
- "gerado_em": "2026-12-21T05:41:53Z",
+ "gerado_em": "2026-12-21T09:17:26Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 46,
+   "lidos": 44,
    "aceitos": 17,
    "possiveis": 2
   },
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 1,
+   "lidos": 10,
+   "aceitos": 0,
    "possiveis": 1
   },
   {
@@ -65,16 +65,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 3,
+   "lidos": 2,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 4,
-   "aceitos": 3,
+   "lidos": 3,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 70,
+   "lidos": 61,
    "aceitos": 2,
    "possiveis": 7
   },
@@ -114,7 +114,7 @@
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
    "lidos": 4,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 38,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 46,
+   "lidos": 45,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 17,
+   "lidos": 15,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 32,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -169,16 +169,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 1,
+   "lidos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 4,
+   "lidos": 4,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 42,
+   "lidos": 40,
    "aceitos": 1,
    "possiveis": 5
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 4
   },
   {
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 5
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -250,7 +251,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -258,7 +259,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -278,20 +279,34 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 385,
+  "excluir": 21,
+  "sem_contexto": 360,
   "outro_estado": 27,
-  "possivel": 26,
-  "excluir": 30,
-  "veiculo_excluido": 24,
-  "sem_contexto_com_tema": 32,
+  "possivel": 21,
+  "sem_contexto_com_tema": 34,
   "generico_sem_ancora": 2,
-  "sigla_sem_ancora": 5,
-  "veiculo_outra_praca": 5,
+  "veiculo_excluido": 19,
+  "sigla_sem_ancora": 6,
+  "veiculo_outra_praca": 6,
   "exterior_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "e62eab202476",
+   "titulo": "GWM Brasil articula fábrica de Aracruz com governo do ES e projeta 32 mil carros em 2026",
+   "veiculo": "Brasil Inovador",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdk5DZ3lsX1pTWjdZZ0dEM3NBRzJTZUxuLWU4bmZTZFoxNXQ1ZFhRS3JhakFOV0YtLThQTlA5UWw1TTRFX2pMOXNwNm5mTHFKZUNHNWRqQ1Z4NjRwcGpLTVlHcTRWLWpJcHZHWTlQVkpQbU9yV0hZZjlHV19wbGFUb1VQdVFzZVFxbjQwekNPblBZOThrUlBsRy16MnQzSG5hSDNjVVVucUhHdlJJN0o0YWlaUmlPY1hla2hn?oc=5",
+   "data": "2026-12-21T07:15:05Z",
+   "coletado_em": "2026-12-21T09:17:26Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "ab8f68334ba7",
    "titulo": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária",
@@ -574,6 +589,18 @@
     "transicao",
     "governador"
    ]
+  },
+  {
+   "id": "064b7bfe2a8d",
+   "titulo": "Leilão do Detran em Araguaína reúne 374 veículos",
+   "veiculo": "Surgiu",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9teHFpNlR4NEdodWxBNHMtSVN0bmktaklqSUxFd1ZvYmtDbkVWMVZ2c1JHOEtxd01JYlZncW00MkdBRHllM3l4ZENmQXlfM0hwekRUUzNVQzJMYmVubnRsbC0yYmdWZUE3?oc=5",
+   "data": "2026-12-20T12:13:00Z",
+   "coletado_em": "2026-12-21T09:17:26Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "6d7cf3551028",
