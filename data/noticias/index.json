@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-21",
- "gerado_em": "2026-12-21T09:17:26Z",
+ "gerado_em": "2026-12-21T10:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,15 +18,15 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
-   "possiveis": 0
+   "aceitos": 4,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 44,
-   "aceitos": 17,
+   "lidos": 43,
+   "aceitos": 15,
    "possiveis": 2
   },
   {
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 2,
+   "lidos": 3,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 38,
+   "lidos": 35,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -139,13 +139,13 @@
    "ok": true,
    "lidos": 45,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 15,
+   "lidos": 14,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 40,
-   "aceitos": 1,
+   "lidos": 39,
+   "aceitos": 0,
    "possiveis": 5
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 4
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -275,24 +274,50 @@
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "excluir": 21,
-  "sem_contexto": 360,
-  "outro_estado": 27,
-  "possivel": 21,
-  "sem_contexto_com_tema": 34,
-  "generico_sem_ancora": 2,
-  "veiculo_excluido": 19,
-  "sigla_sem_ancora": 6,
-  "veiculo_outra_praca": 6,
-  "exterior_sem_ancora": 2
+  "excluir": 22,
+  "sem_contexto": 381,
+  "outro_estado": 32,
+  "generico_sem_ancora": 3,
+  "possivel": 25,
+  "sem_contexto_com_tema": 33,
+  "veiculo_excluido": 15,
+  "sigla_sem_ancora": 5,
+  "veiculo_outra_praca": 7,
+  "exterior_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "7929a8e03cc4",
+   "titulo": "Bispa Eliane Leal promete atuação diária no Governo Pazolini",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/vinicius-baptista/bispa-eliane-leal-promete-atuacao-diaria-no-governo-pazolini/",
+   "data": "2026-12-21T10:00:12Z",
+   "coletado_em": "2026-12-21T10:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "3f18b5ed631e",
+   "titulo": "Fire assina campanha que celebra os grandes resultados do Banestes",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/fire-assina-campanha-que-celebra-os-grandes-resultados-do-banestes/",
+   "data": "2026-12-21T09:59:59Z",
+   "coletado_em": "2026-12-21T10:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "e62eab202476",
    "titulo": "GWM Brasil articula fábrica de Aracruz com governo do ES e projeta 32 mil carros em 2026",
