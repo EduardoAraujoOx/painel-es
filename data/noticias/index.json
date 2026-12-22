@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-22",
- "gerado_em": "2026-12-22T13:17:20Z",
+ "gerado_em": "2026-12-22T14:17:21Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,23 +17,23 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 9,
+   "lidos": 14,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 56,
-   "aceitos": 31,
-   "possiveis": 8
+   "lidos": 55,
+   "aceitos": 30,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -43,7 +43,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 7,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 7,
+   "lidos": 8,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -75,7 +75,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 6,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -89,17 +89,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 43,
-   "aceitos": 6,
+   "lidos": 47,
+   "aceitos": 8,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 93,
+   "lidos": 94,
    "aceitos": 1,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 11,
+   "lidos": 10,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 22,
+   "lidos": 26,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 63,
    "aceitos": 0,
-   "possiveis": 8
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -178,8 +178,8 @@
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
    "lidos": 7,
-   "aceitos": 6,
-   "possiveis": 1
+   "aceitos": 7,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 45,
+   "lidos": 47,
    "aceitos": 9,
    "possiveis": 8
   },
@@ -201,7 +201,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 0,
+   "lidos": 1,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 5,
-   "possiveis": 2
+   "possiveis": 0
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 3
   },
   {
@@ -278,21 +278,117 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 6,
  "descartes_na_coleta": {
-  "sem_contexto": 454,
-  "excluir": 22,
-  "generico_sem_ancora": 7,
+  "sem_contexto": 474,
+  "excluir": 23,
+  "generico_sem_ancora": 6,
   "oficial_sem_tema": 3,
-  "outro_estado": 37,
-  "sem_contexto_com_tema": 23,
-  "possivel": 41,
-  "veiculo_excluido": 50,
-  "sigla_sem_ancora": 15,
-  "veiculo_outra_praca": 13,
+  "outro_estado": 38,
+  "sem_contexto_com_tema": 24,
+  "possivel": 34,
+  "veiculo_excluido": 52,
+  "sigla_sem_ancora": 16,
+  "veiculo_outra_praca": 14,
   "exterior_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "0f9d8a9d64d8",
+   "titulo": "Ricardo Ferraço tem 48% de aprovação e ocupa 20ª posição em ranking nacional",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/ricardo-aprovacao-quaest-dezembro/",
+   "data": "2026-12-22T14:10:48Z",
+   "coletado_em": "2026-12-22T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "5bc8a547bdb9",
+   "titulo": "Audifax no governo Pazolini é uma ótima notícia para a Serra e faz justiça à trajetória do ex-prefeito",
+   "veiculo": "Portal Tempo Novo",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qbk5VSGYwVnQzLXV4N2ZiNDBkOE94RXhJeHF1M0xqc09CbEFmdU16LUVDMmliOFIzakZTR2RnZnFMSkpJMXRkVGh0dzVDN2EyOUNGdGxfdVhzS1plSnByS3hSLWJPN28zVTRQRXd6OFFCRjhM?oc=5",
+   "data": "2026-12-22T14:04:00Z",
+   "coletado_em": "2026-12-22T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "9c631fd30123",
+   "titulo": "Ferraço tem 48% de aprovação e fica em 20º no ranking",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1VU1qeHY5QzFfQXVGWERZYVlobm92bDFOaGk2UXR2STJ6Q0liX1JsUGdWXy1SNHVEbnFzVXBkRnFPb0h1VFNKcnkzUWJMOW9ieXUyTU4ybDA2aUE?oc=5",
+   "data": "2026-12-22T13:52:36Z",
+   "coletado_em": "2026-12-22T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "2cae3c612187",
+   "titulo": "Ales aprova projeto contra golpe do falso advogado",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFVFpMRlQwNlNYSC1ubk9PR1pEV0tXTDZkLUlfaUN5M09zMi0xVTl1MVRSZUNxZ0htQWgzZTVXdnd1WFpQQjd3Q2sxcGxpaGxIcm1rZzJKUEZMOEk1OWlBaQ?oc=5",
+   "data": "2026-12-22T13:50:36Z",
+   "coletado_em": "2026-12-22T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "5b0420ddab83",
+   "titulo": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOFBPMmx4TW83dVRabnRIbVpGcVk2VTVVTW9STHI4dVFkai1aR203UnFfZnBWRGJCME1uRDNablo5aV9DTE5BLVlpODNsa3RBYU94QTltUi1FcG9tbl9XdFpUdjRYa254cFJMUG5HSW1FSUNKcXBQZ2F0VDB1Q2ZuTExodFJtV0tFRFZBcmY4V1R6c1REa3FtMnZtbmZodmZHMllSQ1h6ZVN3UHROaFZBQWF3?oc=5",
+   "data": "2026-12-22T13:49:39Z",
+   "coletado_em": "2026-12-22T14:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "a36fe5432b40",
+   "titulo": "Sefaz mantém 26 bloqueios preventivos no setor de combustíveis do ES em 2026",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTkFTcU0tSDVzUmhnejlwaXVvbzQySjBuYVNvb1pZVEV4UXppa193SXUwb1VZTGczVmVCbTRydjlPN0FzaFBDSkZBTnZDUVZKZEFFUVplV2dUZ2tUZHZsSEZHRFJNaUtvOWY2TWRLdTROQjMwb2YydTlLWnZsSk01YU9pQzlOcXM1RF9oWXlVeTR6UFhCekxpalZPSjhqR3N3?oc=5",
+   "data": "2026-12-22T13:42:14Z",
+   "coletado_em": "2026-12-22T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "2afda5c30e09",
+   "titulo": "Ricardo Ferraço tem 48% de aprovação e é o 20° governador em ranking nacional da Quaest",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/ricardo-ferraco-tem-48-de-aprovacao-e-e-o-20-governador-em-ranking-nacional-da-quaest-1226",
+   "data": "2026-12-22T13:26:00Z",
+   "coletado_em": "2026-12-22T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "151b851a0f17",
    "titulo": "Governo federal vai estudar pela 1ª vez a saúde dos atingidos pela lama de Mariana",
