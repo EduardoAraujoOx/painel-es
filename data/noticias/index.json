@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-22",
- "gerado_em": "2026-12-22T16:47:36Z",
+ "gerado_em": "2026-12-22T17:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 16,
-   "aceitos": 9,
+   "lidos": 17,
+   "aceitos": 10,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 57,
-   "aceitos": 26,
-   "possiveis": 5
+   "lidos": 53,
+   "aceitos": 24,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -35,7 +35,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 4,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -49,15 +49,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 28,
+   "lidos": 31,
    "aceitos": 13,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 6,
+   "lidos": 7,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 54,
    "aceitos": 7,
    "possiveis": 2
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 97,
+   "lidos": 96,
    "aceitos": 1,
    "possiveis": 7
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 13,
+   "lidos": 16,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 34,
+   "lidos": 33,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 64,
+   "lidos": 63,
    "aceitos": 1,
-   "possiveis": 10
+   "possiveis": 11
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 44,
+   "lidos": 43,
    "aceitos": 10,
    "possiveis": 6
   },
@@ -280,20 +280,46 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "possivel": 34,
+  "possivel": 32,
   "sem_contexto": 493,
   "excluir": 29,
-  "generico_sem_ancora": 6,
+  "generico_sem_ancora": 7,
   "oficial_divulgacao": 1,
-  "outro_estado": 37,
+  "outro_estado": 38,
   "oficial_sem_tema": 1,
-  "sem_contexto_com_tema": 20,
+  "sem_contexto_com_tema": 21,
   "veiculo_excluido": 49,
-  "sigla_sem_ancora": 19,
+  "sigla_sem_ancora": 20,
   "veiculo_outra_praca": 13,
   "exterior_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "52bff0908bb3",
+   "titulo": "Ricardo Ferraço apresenta modelo capixaba de segurança pública a futuro ministro",
+   "veiculo": "rede noticia es",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeEJucmNzbDQ3czFZY3ZaT19sZVA1Nm5GYTlYWTRvWHM1UG42TkFzMFhpSjNTUmM5cFJVYVFZRWpIQVExZFVwZEJqSnN2UDQwQjRCZV9heHBjOUtVTXloUVVtTHdEQlpnOGRuSm9Tb1VfaWJJNHBUaTFpd2EybDJiekdFejhQR0hqQ3N3YVdkMVR1V21yanR4YVZWWmJBSWt4NHFpX0I5MA?oc=5",
+   "data": "2026-12-22T17:05:12Z",
+   "coletado_em": "2026-12-22T17:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "e059d02f4f7f",
+   "titulo": "ATENÇÃO ÀS REGRAS | Detran orienta condutores sobre o transporte correto de crianças e animais de estimação durante viagens",
+   "veiculo": "Primeira Hora",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUlBUR2pKTGE1QloyZTFpQ1ZQSzV3RnphTUFrS2YtMzlRQ2tIbkRUNTJUVFMzemx4TmFKSVRqcS1pMG1SUXlLMFdzRWM5ZGFuNm1xT3pZTzdCLXZfZFZ1SWhTcVdFSUNMRVBZRG4zYUhsQjkwZ21xY2swN2EwTC1kUnhlQzdGMEh6VUJwU0dlczM3cDltVWJya25LVTRWajBUQkp6bzVuSWlidmtMZ3BxZ1RtbDBFVmdIM2ZtMnE1SWxMMnFyVW5mQ2lsX3pQQlRqWGJBZUVFclEtNFJIdGFSdm1MUzg?oc=5",
+   "data": "2026-12-22T17:00:00Z",
+   "coletado_em": "2026-12-22T17:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "efd3af1b9a54",
    "titulo": "Ricardo Ferraço apresenta modelo capixaba de segurança pública a Geraldo Alckmin",
@@ -667,6 +693,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "47d1a6acf66c",
+   "titulo": "Assembleia Legislativa do Paraná fecha 2026 como a mais transparente do Brasil pelo segundo ano consecutivo",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVTdHd3M3NVdFbTdzQnpONWdKbUxkcTJiR2o5OUJVSkwtSzI1NkozZjMtcTF0RllZbVVMc0s5ZkQ2U3RLNi13Qndka3ZIX1RnVTg5a3NJRUZnamFGR1dOYmJYdVF4UlJkNnB4SlZobTBwbzVwZXFmSzZuMEFvblZpallBNERzS1E1WWxwRkptN3hmNXpVM3hYaFFfSHNlVTdYRFMwaUFlMnBiVlJXbUpCYy16N2ZHb1ZhMTdjLXM0dG1CZzlwX09jajBhSElWUHFLV0lZLVRuVzI2b3FyQlBSNHR2Qk8?oc=5",
+   "data": "2026-12-22T12:26:12Z",
+   "coletado_em": "2026-12-22T17:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
   },
   {
    "id": "ce915ed66d8b",
