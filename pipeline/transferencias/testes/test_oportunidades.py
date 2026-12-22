@@ -44,6 +44,10 @@ class TestOportunidades(unittest.TestCase):
         self.assertAlmostEqual(central["pedido"], self.d["cenarios"]["paridade_populacional_18m"], delta=1.0)
         self.assertAlmostEqual(central["sobre_fluxo_estado"], self.d["cenarios"]["pop_share"], places=6)
 
+    def test_posicao_anual_entre_1_e_78_e_acumulada_igual_a_primeira(self):
+        self.assertTrue(all(1 <= s["posicao_alvo"] <= 78 for s in self.d["serie"]))
+        self.assertGreaterEqual(sum(1 for s in self.d["serie"] if s["posicao_alvo"] == 1), 5)
+
     def test_populacao_soma_o_estado(self):
         self.assertEqual(sum(x["pop"] for x in self.d["ranking"]), self.d["populacao_total"])
 

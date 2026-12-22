@@ -245,7 +245,7 @@ def principal(alvo="Vitória"):
         serie.append({"ano": a, "estado": float(s.sum()), "alvo": float(s[alvo]), "conv": float(conv.loc[alvo, a]), "rep": float(disc.loc[alvo, a]),
                       "pc_alvo": float(s[alvo] / P[alvo]), "pc_mediana": float((s / P).median()), "pc_p25": float((s / P).quantile(.25)),
                       "pc_media_outros": float(s[outros].sum() / P[outros].sum()), "reg_alvo": float(reg.loc[alvo, a]),
-                      "participacao_alvo": float(s[alvo] / s.sum())})
+                      "participacao_alvo": float(s[alvo] / s.sum()), "posicao_alvo": int(rank_menor(s / P, alvo))})
     pop_share = float(P[alvo] / P.sum())
     cons_share = float(cons[alvo] / cons.sum())
     rcl_share = float(rcl[alvo] / rcl.sum())
