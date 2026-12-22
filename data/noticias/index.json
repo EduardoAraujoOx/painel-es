@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-22",
- "gerado_em": "2026-12-22T12:17:19Z",
+ "gerado_em": "2026-12-22T13:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 14,
+   "lidos": 15,
    "aceitos": 9,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 57,
+   "lidos": 56,
    "aceitos": 31,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 6,
+   "lidos": 9,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 38,
+   "lidos": 43,
    "aceitos": 6,
    "possiveis": 2
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 95,
+   "lidos": 93,
    "aceitos": 1,
-   "possiveis": 9
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 16,
+   "lidos": 22,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 60,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 48,
+   "lidos": 54,
    "aceitos": 0,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 5,
+   "lidos": 7,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 47,
+   "lidos": 45,
    "aceitos": 9,
-   "possiveis": 9
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
-   "possiveis": 2
+   "aceitos": 5,
+   "possiveis": 5
   },
   {
    "fonte": "Folha Vitória",
@@ -251,14 +251,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "A Gazeta",
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -280,19 +280,83 @@
  ],
  "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 448,
-  "excluir": 21,
+  "sem_contexto": 454,
+  "excluir": 22,
+  "generico_sem_ancora": 7,
   "oficial_sem_tema": 3,
-  "outro_estado": 34,
-  "sem_contexto_com_tema": 22,
-  "possivel": 38,
-  "generico_sem_ancora": 6,
-  "veiculo_excluido": 46,
-  "sigla_sem_ancora": 13,
-  "exterior_sem_ancora": 3,
-  "veiculo_outra_praca": 14
+  "outro_estado": 37,
+  "sem_contexto_com_tema": 23,
+  "possivel": 41,
+  "veiculo_excluido": 50,
+  "sigla_sem_ancora": 15,
+  "veiculo_outra_praca": 13,
+  "exterior_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "151b851a0f17",
+   "titulo": "Governo federal vai estudar pela 1ª vez a saúde dos atingidos pela lama de Mariana",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/pela-1-vez-governo-federal-vai-pesquisar-saude-de-atingidos-pela-lama-da-tragedia-de-mariana-1226",
+   "data": "2026-12-22T13:03:00Z",
+   "coletado_em": "2026-12-22T13:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "2b41f390acd3",
+   "titulo": "Prefeito recua e anuncia abono de R$ 1 mil a todos os servidores de Cachoeiro",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/prefeito-recua-e-anuncia-abono-de-r-1-mil-a-todos-os-servidores-de-cachoeiro-1226",
+   "data": "2026-12-22T12:56:03Z",
+   "coletado_em": "2026-12-22T13:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "82c12c67a413",
+   "titulo": "Detran divulga calendário de pagamento do licenciamento de veículos para 2027",
+   "veiculo": "DeFato.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdnlxdWl3Y2dCNjJ3Q2RTOHV0LVBuRXZxTk16VV92OWdyazFEQXNfVzJEamhhV0JUbHpLbHR1YmVSdkJVQ2RwOEdaWmRMTDBReE1vbENXakZHWFB1M2QxcEs1NEdKNUNneDZ1RGZ5Q0ROVzRPRF8xWDdxQVZwRklWcFN0a0M0UE5oSVRlQTl0SnA2N3BzYTV1aEd5SjZTa0FaUWRnM0VpVk51cFd5d0E?oc=5",
+   "data": "2026-12-22T12:52:07Z",
+   "coletado_em": "2026-12-22T13:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "9399dae4c28c",
+   "titulo": "Pazolini anuncia Audifax Barcelos para comandar a Sedurb",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaUd5NVVLb3lfem5vdGM1cF93bUlKUTQ2NUJfNlZka2dOSWRlcjVwNFFoeFZKZmY0NHotbkZrVnhjZlU1MmhvM2hDQ0R0aGU1b3BZX0NaNUJwcU1RdWFOMHplelhpcUJOQlZ5OGlmb1dzWHdyTWhraXVIMk1Oa1F4WFdVNENmcXRDQ0Vr?oc=5",
+   "data": "2026-12-22T12:32:48Z",
+   "coletado_em": "2026-12-22T13:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "bd24a2daa577",
+   "titulo": "A bancada cristã e o desmonte do Estado laico",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/elda-bussinguer/a-bancada-crista-e-o-desmonte-do-estado-laico-1226",
+   "data": "2026-12-22T12:30:28Z",
+   "coletado_em": "2026-12-22T13:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "ce915ed66d8b",
    "titulo": "Orçamento do ES avança 10,6% em 2027, mas despesas obrigatórias pressionam início do governo Pazolini",
@@ -574,6 +638,10 @@
     {
      "veiculo": "portal jornal do norte",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1p4SFlIZnFSQnNwVXN2R1gtNXhHdV9aTzZPZFV6WWZxMGNrVEVINkhnZDdrZ3Y4U2o2TkhiZnVNUE9qaGxTYmVyM0k2LUFuN0lnZ0gyclpic2dJSExJZ2JyS3o5c2Jnc2FhTjJ4YjJycWZsSWdjQlk1YzFRcURwS1hTZTl0X1lnMmZEaTJ0TmkzZG02MEJHUWVB?oc=5"
+    },
+    {
+     "veiculo": "Aqui Notícias",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbW9UUUxmNzRyNnRJc2xFWFU5UjFMNnN3T1dKdFJpdGR3UVRBdGowYjg5NGRKdzFDZnptZmxuU0dlQWM1cEQxRnBsWnlYZkRfZUZoSzlpMl9lWkEza0J1d0Z2VWt6Zm5La1N0UXBXdzAwVkRvcE1sS1VvSzR0SUhaZW9kWGhibnBzVzc0MkQ3cXZiN3FJWGpULUl3?oc=5"
     }
    ],
    "possivel": false,
@@ -780,7 +848,12 @@
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT3JIQmprSUxpSEtNNlBjcXRjekFrNG5OMHlNRnlxZDljeGJXeGVLTG1iaG5BVFVzb0VuRmpFbkpuVnBlQXc4RXNLVTJ5VXpZT00tek9uN2RDRU9lOUxCOEd1ZWpBU3BaeFdEY1dNTUM1R1R3S2d0SkYwQjRUSlh5aGNyWDNKNEc5ZTBNdUpmWnc5RlZhSFVnYkhNT0p0V3hsZW5MUHkxejVodFNoSk5BZnNoWldObHNlOWZfU2t6ZEVDOTU1WkVQNFhfd3BXLVhIY3B3NzJYbkx5S0pXaVE?oc=5",
    "data": "2026-12-21T19:35:00Z",
    "coletado_em": "2026-12-21T20:17:20Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Agência da Notícia",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWGNLMzJKcmNER0xmalpKX25fRVlTb2ctc1pmMGVab0pCSGY5c1JhWWZsRHdYbHc2M3R4SFBwWGVKX1NkdGNpang1dld1SklUQjFKV3pYNnlXUEtxdDNHbGlZRVM1TldlNUw1RGZQRTNRaTBGNXY2TXhONW1ua3dMeHFwWk02cm0tVEFoUWxJLUpEZnRULTN1REZzQVNnem1JMFlnaU1YTFkyZGtycVBfQ0hYVU5kNDR2X0ctS1ZueEViUFoyRi1uMWt4MEg4a0FzWUQzbE1YeThHSHUzcGR3Tjg1Wnk3azdtVURodi16X3hVdw?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": [
