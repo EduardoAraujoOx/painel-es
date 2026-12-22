@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-22",
- "gerado_em": "2026-12-22T19:17:20Z",
+ "gerado_em": "2026-12-22T20:17:17Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,31 +17,31 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 22,
-   "aceitos": 15,
+   "lidos": 23,
+   "aceitos": 16,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 45,
-   "aceitos": 25,
-   "possiveis": 3
+   "lidos": 41,
+   "aceitos": 22,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 5,
+   "lidos": 10,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 7,
    "possiveis": 1
   },
@@ -49,15 +49,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 33,
+   "lidos": 32,
    "aceitos": 14,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 4,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 56,
-   "aceitos": 6,
+   "lidos": 55,
+   "aceitos": 5,
    "possiveis": 3
   },
   {
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 1,
-   "possiveis": 8
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 16,
+   "lidos": 17,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -121,15 +121,15 @@
    "fonte": "Google Notícias",
    "consulta": "(atraso OR atrasados) pagamento fornecedores \"governo do ES\" OR \"Governo do Estado\" Espírito Santo",
    "ok": true,
-   "lidos": 0,
-   "aceitos": 0,
+   "lidos": 1,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 18,
+   "lidos": 19,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 34,
+   "lidos": 36,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -195,7 +195,7 @@
    "ok": true,
    "lidos": 42,
    "aceitos": 8,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 5
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -226,16 +226,16 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
-   "possiveis": 2
+   "aceitos": 3,
+   "possiveis": 1
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 0
+   "aceitos": 2,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,22 +278,67 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 11,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "possivel": 33,
-  "sem_contexto": 489,
-  "generico_sem_ancora": 6,
+  "possivel": 32,
+  "sem_contexto": 486,
+  "generico_sem_ancora": 7,
+  "oficial_sem_tema": 4,
   "oficial_divulgacao": 1,
-  "excluir": 30,
-  "oficial_sem_tema": 1,
-  "sem_contexto_com_tema": 16,
-  "veiculo_excluido": 47,
-  "sigla_sem_ancora": 21,
-  "outro_estado": 39,
+  "excluir": 32,
+  "veiculo_excluido": 52,
+  "sem_contexto_com_tema": 18,
+  "outro_estado": 34,
+  "sigla_sem_ancora": 20,
   "veiculo_outra_praca": 13,
   "exterior_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "0676605db3d5",
+   "titulo": "Exclusivo: calote de produtora argentina cancela show de Shakira no ES",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/entretenimento/2026/12/calote-de-produtora-shakira/",
+   "data": "2026-12-22T20:03:05Z",
+   "coletado_em": "2026-12-22T20:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao"
+   ]
+  },
+  {
+   "id": "c8e263341957",
+   "titulo": "Pazolini anuncia mais um secretário de Vitória para o governo do Estado",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/pazolini-anuncia-mais-um-secretario-de-vitoria-para-o-governo-do-estado/",
+   "data": "2026-12-22T19:51:00Z",
+   "coletado_em": "2026-12-22T20:17:17Z",
+   "outras": [
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWlBX1JXZWJEZjJ5OUcxaUxncWpIRFAzSjBpSjZiZW04NTg3bzlPaGZjYzNsanV4amZ2UWRuZWxIWEhveF9HVjJudXk4QXZQcmY1MGcyaER3OUlaeV8zWUt5VGJfNV9LMmdaRFRCZExHbGh3dDZiR2Fpa2lyNW9maTQ4V1oya3hmdHlkb2w5d3AzbTRQWmhDa2xuaTM2VnFiYVFDTGhyWWhOREk?oc=5"
+    }
+   ],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "c9d443b4af93",
+   "titulo": "Ceturb-ES avança na regularização das lojas dos terminais do Transcol após mais de uma década de tratativas",
+   "veiculo": "Ceturb-ES",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTF9mSWJuaGJXWk5tOGtGOC1zc3JkUUpXOHI5cGE5V3c1RVRZbXpZc1hMNXZFbHk0eDhnalJkd0EyODN6S05xckRkQ1JWWHl5RWdyWFI3RFBPTk9CN01Rd2hnZkpsQVhfbk1UeFFfY1lYdHFvWXZLTWZMdlFEMEhPbmxWRmdScHAyV1BHODRucDd1TjVVSWtDR3dYM01xOWVPUDBjcm9JYVlWbGNhYXY4Ylg2TGpPbXBuSG5YSHpXUjRkN2l4QXpxNG9ubkU?oc=5",
+   "data": "2026-12-22T19:29:00Z",
+   "coletado_em": "2026-12-22T20:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "f307b060109e",
    "titulo": "Pazolini anuncia novo secretário de Mobilidade e Infraestrutura",
@@ -467,7 +512,12 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTjRHYUxRNEV4RE5uMVFWeTJSZWJ5MGJMdjlDSlJ2VkplWXFXemhSQWZNUGhsMGNpNVNEZkMxRGo0b0hTSTQwV3RvUkVZLXhnZmhsbWMzYTZwSnBQRUdhN1RoNnRmZ0ExajZ3d0lZX1FLa0piRHdrS01pM2I3SDRkMkp5akhfMmRXMnpyNTUtcmJ6R2hvSExYVXloWmI2OE00eEJ6ci1hdDByQQ?oc=5",
    "data": "2026-12-22T17:28:00Z",
    "coletado_em": "2026-12-22T19:17:20Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "estadomaior.com.br",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRHVycUR3QWRfVUZ6T19tczhZcnkwWFdXSlhKOWJKajhxOGUzdndlM0JDRUstRnFxNUU3dnl1eTl6cGdzWWMwNTl4S2pTYm1RcWdoZF9fRGpkUmthUDA5YTlMbzVsOVVZdWtNLWFHSXM5bWFjZjNLWWlscC1DWWQ0WnNyNDJGMWF3dzJVVW9wYUYyN09yUVVvMDRpUzZDazU4T2dOM2RZS1NiY1A2a19ZZ3NldUsya1dzVGI3R0RSYjB2d3Z3?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -818,6 +868,18 @@
    "temas": [
     "financas"
    ]
+  },
+  {
+   "id": "c78b5d806c77",
+   "titulo": "Espírito Santo encerra 2026 com contas equilibradas, R$ 7 bilhões em caixa e recorde em investimentos",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQak01TWI4V25LY19KaEhQQktOcEpMWnlLcXh4RUROYUZ2ZnMtem81MGsxU2lPS0ZoZXhYbUFtWVQ1ZjVVcGRicjRBbS12SmlPMUFoRUhqUExMelNjY1F5aEt5eTFaS1RUV0RZc09tbjBvbThGenVOUV9SZE1Mc2FOUER1VDU0MTVocWw4R1h5YVNWdzZIV253NnpxZHJ0R1pkbVNaRWJoSlFlN1VtWnZra3lxT240cU5KREplb3hn?oc=5",
+   "data": "2026-12-22T13:34:00Z",
+   "coletado_em": "2026-12-22T20:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "2afda5c30e09",
