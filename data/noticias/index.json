@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-22",
- "gerado_em": "2026-12-22T16:17:21Z",
+ "gerado_em": "2026-12-22T16:47:36Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -26,8 +26,8 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 57,
-   "aceitos": 29,
-   "possiveis": 8
+   "aceitos": 26,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -42,7 +42,7 @@
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
    "lidos": 10,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -57,7 +57,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -74,7 +74,7 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 53,
    "aceitos": 7,
    "possiveis": 2
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 96,
+   "lidos": 97,
    "aceitos": 1,
    "possiveis": 7
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 16,
+   "lidos": 13,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 22,
+   "lidos": 21,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 58,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 32,
+   "lidos": 34,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 65,
+   "lidos": 64,
    "aceitos": 1,
    "possiveis": 10
   },
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 45,
+   "lidos": 44,
    "aceitos": 10,
    "possiveis": 6
   },
@@ -278,22 +278,68 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
   "possivel": 34,
-  "sem_contexto": 487,
-  "excluir": 26,
+  "sem_contexto": 493,
+  "excluir": 29,
   "generico_sem_ancora": 6,
   "oficial_divulgacao": 1,
-  "outro_estado": 38,
-  "oficial_sem_tema": 4,
+  "outro_estado": 37,
+  "oficial_sem_tema": 1,
   "sem_contexto_com_tema": 20,
-  "veiculo_excluido": 53,
-  "sigla_sem_ancora": 18,
-  "veiculo_outra_praca": 14,
+  "veiculo_excluido": 49,
+  "sigla_sem_ancora": 19,
+  "veiculo_outra_praca": 13,
   "exterior_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "efd3af1b9a54",
+   "titulo": "Ricardo Ferraço apresenta modelo capixaba de segurança pública a Geraldo Alckmin",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemRSQlhxVS1GZnlVa3l6WFdSN0R1YVlEYkJOMWpfU1VPODlRREpRMDZMMnh5ZXNRMnEyQ0J1bWZzaHBzSUFpYWNuNHhnd0tLSmNWU3M1WDh5VWU5RU5ONzF4Z1FiWXA2NGNHeGFPQjJDOFBRSWhFOUJmb3E1ajhjMnh1SWdSUE1oNXQ5RjZmODM1OURDRHpiQjR5NkxjUDB3RURBc3NnQTJOa1l0NE9VN2dZQUUyRlZ3OFBJ?oc=5",
+   "data": "2026-12-22T16:37:50Z",
+   "coletado_em": "2026-12-22T16:47:36Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "1bf62f177d8c",
+   "titulo": "MPF cobra Sefaz sobre contrato sem licitação, e número bate com acordo de R$ 209 milhões; veja os documentos",
+   "veiculo": "www.al102.com.br",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdUdsUlZiLWZVUGwxU0lsMEo0c3pZQTN5UmdSS2MtZWY3bnBJMm85V01JaXZDSFFuRlFyMEdzdk9nOXFBSnMxOG9pZFJaV1FZN253b1hOMTEzcFhvQUx2QURPUElJbTduY1p6NDdFWlpVRkZENGpEN2ZsSGtLdVZEUGp1ZDlUZjFoMFdUOTlXdEJRTXdjWEZyMkVTYVViT09iamlfNWkxaXJNbDhybEkyODNjeGd4dS1ZWm94SHItZ3B6TjJMWmk3bklDeDJNMUFjMkdxRm8yck4tMEwzb0E?oc=5",
+   "data": "2026-12-22T16:36:00Z",
+   "coletado_em": "2026-12-22T16:47:36Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "contratos",
+    "controle"
+   ]
+  },
+  {
+   "id": "250ecfb05990",
+   "titulo": "Pagamentos de contrato de R$ 58,6 milhões para instalação de totens do Detran de Rondônia seguem suspensos pelo TCE",
+   "veiculo": "portalofato.com.br",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQd1FlQm96alp5Y0t2dXA4X3F5eHJqUGQtNUtmU2lIUWt3UWtFZGtFN1lLUmIxWTNENVlWYlIyNDZGaTBDQzZmWmhVNWlHTU1BbnRkYy1kWVc0RFBsQmZ5UjE3WkJYeUViUjI2dXJ6OVBuTFQzdmUyWkVLb2t2aUhfWjhSUER4XzV0NE5YcXdFblFOTDVHdUNvM1ZJVzRzWWZ6bndyU0J6T1prY2djczREWnNwZTNYN3FCelI0MWMyVnk2TjNEV3dxeEdIQzBiYmhnQ3VPZnF5RktiUndQREVkQUtTc3RZLXM?oc=5",
+   "data": "2026-12-22T16:17:25Z",
+   "coletado_em": "2026-12-22T16:47:36Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao",
+    "contratos",
+    "controle"
+   ]
+  },
   {
    "id": "c27185e0ada9",
    "titulo": "Governador Ricardo Ferraço apresenta Programa Estado Presente ao futuro ministro da Segurança Pública",
@@ -301,7 +347,12 @@
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOclpYV1ZBUUMxa2ZKRUthUWR6UzJtQ2IzdmhUaHdwbHFTSnVTSHVKNTJINndFMktvUUZCY0I2TEdmTFRITXh3Ym54WnlkVUlKU0Q2a24zVE9SZjdCdkRfcUoxYTJOU2sxeDRKOTR6SWxjWkhQTndrZUN6QlRxUm04NEprRWhON3V4UkZFS2FYT3ZGaHJfNWF1ajZKVW1rRWpGWW9PNnNlZ3JFRGlMcnNiS2dhWHlxMWM0YWdGT0ZuekMtZEVkR1BRRlpvRUN4NkczNktBeg?oc=5",
    "data": "2026-12-22T16:12:04Z",
    "coletado_em": "2026-12-22T16:17:21Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "REDE BRASIL DE TELEVISÃO",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOGl2a3kweW5ET0ZYVDJlVVl2TEtKOFFYc2dWVTRteWlUNk5KaWg1Mnl3YXUyZm1HaGVYcmFYblpEMU0zTDF4SXFJZHdhSXhPZlpZTUFWblRNbVVMZUVvOUxiaEh2ZkNPeTlEVTYyVVZoam9GU2lZTi1raTFjUVNEWGtjTTRLdUF1ZU1ra3BKdXFQamJHNWNWeDRPbWdvOEdSNjVBNnc3Tk1NWGE5T2xrZEtPU2hWdzVDdVJ1OGl3al8yU2poX2p0R0g0RmZ5U0Nk?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
