@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-22",
- "gerado_em": "2026-12-22T14:17:21Z",
+ "gerado_em": "2026-12-22T15:17:17Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 8,
-   "possiveis": 1
+   "lidos": 16,
+   "aceitos": 9,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 55,
-   "aceitos": 30,
+   "lidos": 56,
+   "aceitos": 31,
    "possiveis": 6
   },
   {
@@ -41,16 +41,16 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 7,
-   "possiveis": 0
+   "lidos": 9,
+   "aceitos": 5,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 27,
-   "aceitos": 11,
+   "lidos": 28,
+   "aceitos": 12,
    "possiveis": 2
   },
   {
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 6,
+   "lidos": 9,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -89,15 +89,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 47,
-   "aceitos": 8,
+   "lidos": 49,
+   "aceitos": 7,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 94,
+   "lidos": 93,
    "aceitos": 1,
    "possiveis": 7
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 10,
+   "lidos": 18,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 25,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -139,13 +139,13 @@
    "ok": true,
    "lidos": 60,
    "aceitos": 0,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 33,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -154,8 +154,8 @@
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 63,
-   "aceitos": 0,
-   "possiveis": 9
+   "aceitos": 1,
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 47,
+   "lidos": 49,
    "aceitos": 9,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -278,21 +278,133 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 6,
+ "novos_na_coleta": 5,
  "descartes_na_coleta": {
-  "sem_contexto": 474,
+  "possivel": 36,
+  "sem_contexto": 482,
   "excluir": 23,
   "generico_sem_ancora": 6,
-  "oficial_sem_tema": 3,
-  "outro_estado": 38,
+  "oficial_divulgacao": 1,
+  "outro_estado": 43,
+  "oficial_sem_tema": 2,
   "sem_contexto_com_tema": 24,
-  "possivel": 34,
-  "veiculo_excluido": 52,
-  "sigla_sem_ancora": 16,
+  "veiculo_excluido": 50,
+  "sigla_sem_ancora": 18,
   "veiculo_outra_praca": 14,
   "exterior_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "768b9298f3ff",
+   "titulo": "Ricardo Ferraço tem 48% de aprovação em pesquisa sobre continuidade do governo Casagrande no ES",
+   "veiculo": "www.noroestenews.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSkF4em5OVGJhYTFLWWw3RGlWd3FlTUhNejJNcTE1UFktNmwxbDVYdEY5dVdtb0w2eFVUVjEyUmhJVzIya2dKMnVvWHZWUzMxSWp4M3hZUDMtUnZmZ1pmWGF3TEhuV2R0QkpmaUVTcjc1NWpocDk1bHRCNUpiR2h4VEhIUFZLdw?oc=5",
+   "data": "2026-12-22T15:07:00Z",
+   "coletado_em": "2026-12-22T15:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "8fe3541db599",
+   "titulo": "PARÁ – Vai viajar no fim de ano? Detran começa hoje operação com 217 agentes e Lei Seca nas estradas",
+   "veiculo": "Ver-o-Fato",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeXV5aUE4VUVmR0k0ZkJWV0lXSEdhNDE0NjF2QUNBZ1c5RnljTTNPM2lsMTJyY0E3RW96ektpZVVjQTlFYUE5T3l4cThQYTR5d2phajdSWTBKT3VRZ2RwUzE3b19XM2xNWmFBMEZCWHZBR1FqLUZzOWxpVk1YbVJsQXlGU1hJWTFYUVhfNFJJOV9KaFpnOHJkLUpyaHFNRkxiVUJBVTJwREdLa1NPRDZMZEx1dDIzRWNEQkJ4a1ozQlVYQQ?oc=5",
+   "data": "2026-12-22T15:00:00Z",
+   "coletado_em": "2026-12-22T15:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "a09393888823",
+   "titulo": "Sefaz Maceió estabelece regras para cancelamento de NFS-e emitidas por MEIs e empresas do Simples Nacional",
+   "veiculo": "Correio dos Municípios",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc1lNaFJpM3JWVzRyUm1BUmNUNkp2YnVPMVZKSlRTUEljbHptNXNGMXhMSmpTR1RTZjVXbTFfenZaVXcxbDV3MXpkT2Z4NEZfMzE4akRnRWctanA4ZjNkUTZZU25MNm1sWkRHS1hQU3NHRndFVW1pUUNhMDJRZlV6TFpiOFo4OG9NLS1yU0RBN1dnRFpWbWNIcVREbkVlb19YQlN2ZWxHczMwb2pna3o0Y2VKR0pJdF9kaU0wdzlBR3JlMFdfT2ExUEpBMUNRaU9id000RWVsMTFwS3pZcVJtN2JRUlJyc2owSlgwaXM0LVhTdWViTkZXcDdsV25rdw?oc=5",
+   "data": "2026-12-22T14:36:51Z",
+   "coletado_em": "2026-12-22T15:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "contratos"
+   ]
+  },
+  {
+   "id": "3bc60a34f2b2",
+   "titulo": "Ricardo Ferraço diz que deixa R$ 7 bilhões em caixa para o governo Pazolini",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSkl3Tm0tU1pIUk04YTVSYjJ1QTFVM2RVeVl2ZHc2cExBQTdHOG14b09mM3BKZUJibVJiYkRiUDF4VWJNemZ0OWw5NW53b093QVFvNy1NZ0dTTTdXVVBFZHJsd19mRHNieFMwTnAtVXJxYndrcjJMR3V3bFpRM3N6ekN1NzVkYmx2SmxZYVF0ZDNqOFZkdlY3WkgyOEEyTWM5M2c?oc=5",
+   "data": "2026-12-22T14:35:50Z",
+   "coletado_em": "2026-12-22T15:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "e7af145babf7",
+   "titulo": "Funcionamento do Detran|ES no fim de ano",
+   "veiculo": "Detran-ES",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tckpTY0FKcC1RVmpOV2d4Uy14aW1NbDdLZG14ZGhUWDVJcTQtazFBWnlQWU53bHRlMThCLUdXOWZvSzl4eDEzTGdKWXVfYXJBRnZpNEZUdExmdm9aUVBIMlhtZVE1U1pIMGVvUF9rM3UxYlE?oc=5",
+   "data": "2026-12-22T14:33:00Z",
+   "coletado_em": "2026-12-22T15:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "89dd32bb5b15",
+   "titulo": "Comissionados em licitações poderão atuar até 2027",
+   "veiculo": "ES Hoje",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdVFmcjA2cERfY2Zaekh5eG04OHNRYWkwRVZVOVJnNmpTRWV0T0kweE01eGJHT3pweW9hajFhb2tSeEg1cEx4clJEY0JDSHJJMDhCX3NTNVl1MllIWGtSNmxnMlVYS21mVFgwQ3BwOUtiZUdYRlAtQTM0NTQxN3c0cmtnZnAtTjRpVVBJa0x2Rjk4TEdOM3ozcko3QThOX0dRb2JRLTktbmNGN0dPOU1tdWdhZ1N0TFk?oc=5",
+   "data": "2026-12-22T14:21:21Z",
+   "coletado_em": "2026-12-22T15:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos",
+    "pessoal"
+   ]
+  },
+  {
+   "id": "7d50283bf74a",
+   "titulo": "Deputados dp Espírito Santo prorrogam prazo para comissionados em licitações",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/deputados-dp-espirito-santo-prorrogam-prazo-para-comissionados-em-licitacoes/",
+   "data": "2026-12-22T14:21:21Z",
+   "coletado_em": "2026-12-22T15:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos",
+    "pessoal"
+   ]
+  },
+  {
+   "id": "009d7422c846",
+   "titulo": "Davi Esmael se despede da Câmara e leva inclusão à Ales",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/davi-esmael-se-despede-da-camara-e-leva-inclusao-a-ales/",
+   "data": "2026-12-22T14:13:34Z",
+   "coletado_em": "2026-12-22T15:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
   {
    "id": "0f9d8a9d64d8",
    "titulo": "Ricardo Ferraço tem 48% de aprovação e ocupa 20ª posição em ranking nacional",
