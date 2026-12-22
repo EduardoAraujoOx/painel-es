@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-22",
- "gerado_em": "2026-12-22T09:17:41Z",
+ "gerado_em": "2026-12-22T10:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 56,
-   "aceitos": 27,
+   "aceitos": 29,
    "possiveis": 7
   },
   {
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 7,
+   "lidos": 9,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 95,
+   "lidos": 96,
    "aceitos": 1,
    "possiveis": 7
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -139,7 +139,7 @@
    "ok": true,
    "lidos": 56,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 43,
+   "lidos": 44,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 51,
+   "lidos": 49,
    "aceitos": 9,
    "possiveis": 9
   },
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 3,
+   "possiveis": 3
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -265,38 +264,52 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 2
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 3,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 426,
-  "excluir": 18,
+  "sem_contexto": 449,
+  "excluir": 20,
   "oficial_sem_tema": 3,
-  "sem_contexto_com_tema": 22,
-  "possivel": 30,
-  "outro_estado": 32,
+  "sem_contexto_com_tema": 21,
+  "possivel": 35,
+  "outro_estado": 29,
   "generico_sem_ancora": 6,
   "veiculo_excluido": 44,
-  "sigla_sem_ancora": 10,
-  "exterior_sem_ancora": 3,
+  "sigla_sem_ancora": 12,
+  "exterior_sem_ancora": 4,
   "veiculo_outra_praca": 13,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "bd34b65ff5e7",
+   "titulo": "MPF cobra informações da SEFAZ sobre contrato e dispensa de licitação em Alagoas",
+   "veiculo": "Cadaminuto",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV3VveGRNSzVWenVSUUR2S1cyWUV2MVBtUXlTTnlmNE0zZ2M2TGQ3T0FSVEFBME9MdHhQbzB2LUxtU29BdFlQbWQzazhObGpWcHFScTlLclJacTVqaTIxTHNtdUlVS0d6Rk1MUVJ1WmpLNHpWWUpfenhmX29ZaXM1VzJpT0RmeG0xMVlyWFJTdWFPWUlscGZzNmVHVlluOGpBTDBIRkstMlQ5clZWZGsxSnhXVFZObDNfakdnU21KVlBuNzFhQ3hjYQ?oc=5",
+   "data": "2026-12-22T09:35:38Z",
+   "coletado_em": "2026-12-22T10:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "contratos",
+    "controle"
+   ]
+  },
   {
    "id": "dc5644d13136",
    "titulo": "Brasil: Espírito Santo prevê fechar 2026 com R$ 7 bilhões em caixa e superávit de R$ 8,8 bilhões",
@@ -322,6 +335,35 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "d1722714b486",
+   "titulo": "Audifax: do palanque de Ricardo para o secretariado de Pazolini",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/vinicius-baptista/audifax-do-palanque-de-ricardo-para-o-secretariado-de-pazolini/",
+   "data": "2026-12-22T03:52:00Z",
+   "coletado_em": "2026-12-22T10:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
+  {
+   "id": "56e9d18c628b",
+   "titulo": "ES Hoje 22/12: Reforma tributária 2027: empresas estão prontas?",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/edicao-digital/2026/12/es-hoje-22-12-reforma-tributaria-2027-empresas-estao-prontas/",
+   "data": "2026-12-22T03:00:39Z",
+   "coletado_em": "2026-12-22T10:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "f485343b64f5",
