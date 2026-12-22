@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-22",
- "gerado_em": "2026-12-22T17:17:19Z",
+ "gerado_em": "2026-12-22T18:17:31Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 17,
+   "lidos": 19,
    "aceitos": 10,
    "possiveis": 2
   },
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 53,
-   "aceitos": 24,
-   "possiveis": 4
+   "lidos": 48,
+   "aceitos": 22,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 7,
+   "lidos": 9,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -89,9 +89,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 54,
-   "aceitos": 7,
-   "possiveis": 2
+   "lidos": 56,
+   "aceitos": 6,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 16,
+   "lidos": 19,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -129,9 +129,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 21,
+   "lidos": 19,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 34,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 63,
+   "lidos": 62,
    "aceitos": 1,
    "possiveis": 11
   },
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -194,7 +194,7 @@
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
    "lidos": 43,
-   "aceitos": 10,
+   "aceitos": 9,
    "possiveis": 6
   },
   {
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -250,7 +251,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 3
   },
   {
@@ -258,42 +259,72 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "possivel": 32,
-  "sem_contexto": 493,
-  "excluir": 29,
-  "generico_sem_ancora": 7,
+  "possivel": 30,
+  "sem_contexto": 469,
+  "excluir": 28,
+  "generico_sem_ancora": 6,
   "oficial_divulgacao": 1,
-  "outro_estado": 38,
   "oficial_sem_tema": 1,
-  "sem_contexto_com_tema": 21,
-  "veiculo_excluido": 49,
+  "outro_estado": 41,
+  "sem_contexto_com_tema": 20,
+  "veiculo_excluido": 46,
   "sigla_sem_ancora": 20,
   "veiculo_outra_praca": 13,
   "exterior_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "a4ccbddf6b62",
+   "titulo": "Reforma tributária fica para março de 2027",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CbHRheHBLVmk0UGx1a3g2SE12UDVmVVBlUGtrZGc5OFA2TUJxbHlrSjd2ZV9RWlFSSFoydE1DeFdvOGZvYVZLOXA0R0NXZnhvOGtNb3dXZUM2QmZqdGVsSDV5OU1jYzFNQ1J4SGxCTmszM28?oc=5",
+   "data": "2026-12-22T18:03:42Z",
+   "coletado_em": "2026-12-22T18:17:31Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "91c62c41927b",
+   "titulo": "Audifax sela cota do PP e reforça ala ex-Hartung no governo Pazolini",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/leticia-goncalves/audifax-sela-cota-do-pp-e-reforca-ala-ex-hartung-no-governo-pazolini-1226",
+   "data": "2026-12-22T17:46:19Z",
+   "coletado_em": "2026-12-22T18:17:31Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "52bff0908bb3",
    "titulo": "Ricardo Ferraço apresenta modelo capixaba de segurança pública a futuro ministro",
@@ -377,6 +408,10 @@
     {
      "veiculo": "REDE BRASIL DE TELEVISÃO",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOGl2a3kweW5ET0ZYVDJlVVl2TEtKOFFYc2dWVTRteWlUNk5KaWg1Mnl3YXUyZm1HaGVYcmFYblpEMU0zTDF4SXFJZHdhSXhPZlpZTUFWblRNbVVMZUVvOUxiaEh2ZkNPeTlEVTYyVVZoam9GU2lZTi1raTFjUVNEWGtjTTRLdUF1ZU1ra3BKdXFQamJHNWNWeDRPbWdvOEdSNjVBNnc3Tk1NWGE5T2xrZEtPU2hWdzVDdVJ1OGl3al8yU2poX2p0R0g0RmZ5U0Nk?oc=5"
+    },
+    {
+     "veiculo": "SiteBarra",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGRrVW1EYVkwZjZqRVBrcEprM3l3QnIzM3dQSERUTTZxQzFDRHltYndqUkNuN0MyekpYUkRfYUhhSXVKVEREU2VscGlCODlyMUl6V1Mta1RSTGprcmRsSjJHRldIY0ZPNFpvQmY2MTZqT09XUXhwNUhXalNwV3FqV0FtaDJVX21tTXFiM1ItcGpZTVFkNGhTUXFvVm9TNURSakJWOENFTmhBNmhVRWNXeFYwWndhdVExVmFyYi1IcVpJWkJDTy1WX2x3?oc=5"
     }
    ],
    "possivel": false,
