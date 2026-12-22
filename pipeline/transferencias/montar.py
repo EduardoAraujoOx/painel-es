@@ -150,8 +150,8 @@ def montar_convenios():
 # ---------------------------------------------------------------------------------------------------------------
 # Bloco B: repasses sem instrumento no cadastro
 # ---------------------------------------------------------------------------------------------------------------
-def carregar_despesas(cv):
-    d = pd.concat([c.ler(C + f"despesas-municipios-{a}.csv") for a in (2025, 2026)], ignore_index=True)
+def carregar_despesas(cv, anos=(2025, 2026)):
+    d = pd.concat([c.ler(C + f"despesas-municipios-{a}.csv") for a in anos], ignore_index=True)
     for k in ("ValorEmpenho", "ValorPago", "ValorRap"):
         d[k] = c.numero(d[k])
     d["ano"] = d.Ano.astype(int)

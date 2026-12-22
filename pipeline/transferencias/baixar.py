@@ -13,7 +13,7 @@ Fontes (todas SIGEFES/SEFAZ, exceto o cofinanciamento, que é da SETADES):
   - Índice de Vulnerabilidade Fiscal do TCE-ES (só a receita corrente líquida, usada como denominador);
   - Orçamento da despesa do exercício (OrcamentosDespesa-AAAA): dotação por ação e município localizado.
 
-Resultado em .cache/transferencias/. Uso: python3 -I pipeline/transferencias/baixar.py [--sem-despesas]
+Resultado em .cache/transferencias/. Uso: python3 -I pipeline/transferencias/baixar.py [--sem-despesas] [--historico]
 """
 import json
 import os
@@ -125,6 +125,18 @@ def siga(anos=range(2020, 2027)):
                 curl(rs[k], os.path.join(CACHE, f"siga-{pref.lower()}-{a}.csv"))
 
 
+def historico(anos=range(2019, 2025)):
+    """Série de 2019 a 2024 para o relatório de oportunidades: transferências a municípios (Despesas) e orçamento da despesa por ano."""
+    rd = recursos("despesas")
+    for a in range(2019, 2026):
+        destino = os.path.join(CACHE, f"orcamento-despesa-{a}.csv")
+        if not os.path.exists(destino):
+            curl(rd[f"OrcamentosDespesa-{a}.csv"], destino)
+    with ThreadPoolExecutor(3) as ex:
+        for ano, n in ex.map(lambda a: despesas_municipais(a, rd[f"Despesas-{a}.csv"]), anos):
+            print(f"despesas {ano}: {n} linhas de transferência a municípios", flush=True)
+
+
 def main():
     os.makedirs(CACHE, exist_ok=True)
     tarefas = []
@@ -152,6 +164,8 @@ def main():
     ro = recursos("despesas")
     tarefas.append(("orcamento-despesa-2026", ro["OrcamentosDespesa-2026.csv"]))
     siga()
+    if "--historico" in sys.argv:
+        historico()
     if "--sem-despesas" not in sys.argv:
         rd = recursos("despesas")
         despesas_investimentos(ANO_CORRENTE, rd[f"Despesas-{ANO_CORRENTE}.csv"])
