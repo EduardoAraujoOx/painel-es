@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-22",
- "gerado_em": "2026-12-22T18:17:31Z",
+ "gerado_em": "2026-12-22T19:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,24 +17,24 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 19,
-   "aceitos": 10,
+   "lidos": 22,
+   "aceitos": 15,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
-   "aceitos": 22,
+   "lidos": 45,
+   "aceitos": 25,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 4,
+   "lidos": 9,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -42,15 +42,15 @@
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
    "lidos": 9,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 13,
+   "lidos": 33,
+   "aceitos": 14,
    "possiveis": 2
   },
   {
@@ -74,7 +74,7 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 96,
+   "lidos": 100,
    "aceitos": 1,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 19,
+   "lidos": 16,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 19,
+   "lidos": 18,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 59,
    "aceitos": 0,
    "possiveis": 6
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 60,
    "aceitos": 1,
    "possiveis": 11
   },
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 7,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 43,
-   "aceitos": 9,
+   "lidos": 42,
+   "aceitos": 8,
    "possiveis": 6
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 5
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 3,
+   "possiveis": 0
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -251,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 9,
    "possiveis": 3
   },
   {
@@ -259,44 +258,166 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 2
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 3,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 11,
  "descartes_na_coleta": {
-  "possivel": 30,
-  "sem_contexto": 469,
-  "excluir": 28,
+  "possivel": 33,
+  "sem_contexto": 489,
   "generico_sem_ancora": 6,
   "oficial_divulgacao": 1,
+  "excluir": 30,
   "oficial_sem_tema": 1,
-  "outro_estado": 41,
-  "sem_contexto_com_tema": 20,
-  "veiculo_excluido": 46,
-  "sigla_sem_ancora": 20,
+  "sem_contexto_com_tema": 16,
+  "veiculo_excluido": 47,
+  "sigla_sem_ancora": 21,
+  "outro_estado": 39,
   "veiculo_outra_praca": 13,
   "exterior_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "f307b060109e",
+   "titulo": "Pazolini anuncia novo secretário de Mobilidade e Infraestrutura",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/politica/pazolini-anuncia-novo-secretario-de-mobilidade-e-infraestrutura/",
+   "data": "2026-12-22T19:12:22Z",
+   "coletado_em": "2026-12-22T19:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "2aab9d0d9ba1",
+   "titulo": "Cachoeirense vai comandar Mobilidade e Infraestrutura do ES no governo Pazolini",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaklPeXpDd2V4RENZS3B3RG9id3lhUjJUUE1JYTdoVHFOWXFnZGZDTkpNSHVVZDc2dUlVQTZkb1N1RFRVZWxzRGExQ0ZIVkZWQTJhS2V1aFY0ZlI1c3lHdGEzMDRWLWtJNThwQzFaMkZ4YmlubWIzMTk4WEhyUS0zekE4SjZ2cHQxYXNNaThxVGZrRjdaM0wtUXJXZENyZnp6TzJYLVRpODhFOWVyRjVUQ2F5OA?oc=5",
+   "data": "2026-12-22T19:07:39Z",
+   "coletado_em": "2026-12-22T19:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "603e4436e63d",
+   "titulo": "Gustavo Perin vai comandar Obras no governo de Pazolini no ES",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/gustavo-perin-vai-comandar-obras-no-governo-de-pazolini-no-es/",
+   "data": "2026-12-22T18:56:05Z",
+   "coletado_em": "2026-12-22T19:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "75c29b02ee5a",
+   "titulo": "A indicada por Marcelo Santos para o governo Pazolini",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/vitor-vogas/a-indicada-por-marcelo-santos-para-o-governo-pazolini-1226",
+   "data": "2026-12-22T18:54:00Z",
+   "coletado_em": "2026-12-22T19:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "3dde5fd83696",
+   "titulo": "Mobilidade e infraestrutura: Gustavo Perin será secretário no ES",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pT01LSjRXNm9nbDhUNVFfRzh0SkwxLTNXeVRCYlIwaFlXWUEzSFk1YXZTMHVTZ09TeG9BakctWnRvOE5hMzcxR3hVX0VKSXhabHJXSmF3c05LUzRyY1RfdENLcGpnOFFROHg3Qm1SRG9DOEx1X04wRw?oc=5",
+   "data": "2026-12-22T18:51:57Z",
+   "coletado_em": "2026-12-22T19:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "4370799d273b",
+   "titulo": "Pazolini escolhe secretário de Obras de Vitória para comandar a Semobi",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/pazolini-anuncia-gustavo-perin-como-secretario-de-estado-de-mobilidade-e-infraestrutura-1226",
+   "data": "2026-12-22T18:47:00Z",
+   "coletado_em": "2026-12-22T19:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "be0bb5cd431b",
+   "titulo": "Ricardo Ferraço ocupa apenas a 20ª posição entre os 27 governadores avaliados, um dos piores desempenhos do país.",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR0JCMHNrRlYxaVFodHRENTlYM1VrTFJVVkdHRUxyOUY0bzlIRWVpcV9YWld3VnVIMUJnZTVveFc5YXlCblRFRm12VTVubWpmZzZFRFQ4TEVmMmVJamRsSV9pWUFScWRRWWtHOVhlVTFZY1VtUUkyTy1EYTcySURNQjZjeHhOUF9PUkRZXzlZTlpRUEI5c1F6dVVfLUhhOUFZMlM2a3dSMTFLVTdWRmRuSjNFWWdraTVKMWVNWkRrSUJ3c2h3M09QZGJBZzlNWm5uMmc?oc=5",
+   "data": "2026-12-22T18:36:44Z",
+   "coletado_em": "2026-12-22T19:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "d753c8fdf83e",
+   "titulo": "Pesquisa revela nível de aprovação de Ricardo Ferraço na reta final da gestão",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkJ1ZEw5VnY0aXFnZjE3dDV1MzVxU01DMW0zMUc3UWNjeklIejVjVmdSX0I5Wmh0US1nVnJJN1Y2ZzdaZTdmXzF1b205cF9yNXJFMjc5MlZ6UnNDYVMzNGIzazJ2blhsd3FNSGVvbnBzRnEwYXZzRDUtQlI4SEJta2JhaTRiS2NXdzlBR0NrTDYzNFVlMFh0V01scm4tTEhyZURZZEJmSDliUDBNV0xwdQ?oc=5",
+   "data": "2026-12-22T18:31:50Z",
+   "coletado_em": "2026-12-22T19:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "ac28c90be560",
+   "titulo": "Aprovação de Ricardo Ferraço fica abaixo de 50%, aponta Quaest",
+   "veiculo": "ES Hoje",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81Vlg0Qzg3Z0QzVHZQdE9XTG44OUNzLTJzelZ1VEo5ekMxR0ViT0hncGFOT0xoWWVCaTNuRGFVSmNNa21YdkhzbVEtRGxiZk5fQXIxdm1SMzNlYjF5RU9kWE1NV29hVHVxTnhORkdYLWZNM3JxMUE?oc=5",
+   "data": "2026-12-22T18:17:54Z",
+   "coletado_em": "2026-12-22T19:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "a4ccbddf6b62",
    "titulo": "Reforma tributária fica para março de 2027",
@@ -318,6 +439,34 @@
    "url": "https://www.agazeta.com.br/colunas/leticia-goncalves/audifax-sela-cota-do-pp-e-reforca-ala-ex-hartung-no-governo-pazolini-1226",
    "data": "2026-12-22T17:46:19Z",
    "coletado_em": "2026-12-22T18:17:31Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "ff0566f1cc20",
+   "titulo": "Estado Presente volta ao radar federal como vitrine de Casagrande em meio à transição no ES",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/bastidores-da-politica/2026/12/estado-presente-volta-ao-radar-federal-como-vitrine-de-casagrande-em-meio-a-transicao-no-es/",
+   "data": "2026-12-22T17:44:17Z",
+   "coletado_em": "2026-12-22T19:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "3f3767d00eaa",
+   "titulo": "Governo do Estado acompanha lançamento de edital para duplicação de trecho da BR-262",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTjRHYUxRNEV4RE5uMVFWeTJSZWJ5MGJMdjlDSlJ2VkplWXFXemhSQWZNUGhsMGNpNVNEZkMxRGo0b0hTSTQwV3RvUkVZLXhnZmhsbWMzYTZwSnBQRUdhN1RoNnRmZ0ExajZ3d0lZX1FLa0piRHdrS01pM2I3SDRkMkp5akhfMmRXMnpyNTUtcmJ6R2hvSExYVXloWmI2OE00eEJ6ci1hdDByQQ?oc=5",
+   "data": "2026-12-22T17:28:00Z",
+   "coletado_em": "2026-12-22T19:17:20Z",
    "outras": [],
    "possivel": false,
    "triagem": 9,
@@ -412,6 +561,10 @@
     {
      "veiculo": "SiteBarra",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGRrVW1EYVkwZjZqRVBrcEprM3l3QnIzM3dQSERUTTZxQzFDRHltYndqUkNuN0MyekpYUkRfYUhhSXVKVEREU2VscGlCODlyMUl6V1Mta1RSTGprcmRsSjJHRldIY0ZPNFpvQmY2MTZqT09XUXhwNUhXalNwV3FqV0FtaDJVX21tTXFiM1ItcGpZTVFkNGhTUXFvVm9TNURSakJWOENFTmhBNmhVRWNXeFYwWndhdVExVmFyYi1IcVpJWkJDTy1WX2x3?oc=5"
+    },
+    {
+     "veiculo": "Arena de Notícias",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNekZwV1JXdFdBamFOU3dHWVBOMGlLMmlNbmpYSE1mMFJ2SUFLSmVta1lBMTFWbHg3LWgtVXFmMFFqYnNqUHE1c05IbkxlSkRGNU1YYXFyU3RJak1vWEI2TGIxd2FwZXEtR0hhM3o1NkFVZFJwOXg4V3ZRQlY2Ui1mblZialRNb0N3R2dhbGFWemxual9Lb2ctMkFrWWZ1TFhKWEtES3d5NXBIQ2M4N2dsN1dMQjIwUWJ5b0tLRVNtN2N3Rll1aWxtNFZYMVhGVkNJckNVdDdGNDdKcDg0TjR0cA?oc=5"
     }
    ],
    "possivel": false,
@@ -547,6 +700,21 @@
    "url": "https://eshoje.com.br/politica/2026/12/deputados-dp-espirito-santo-prorrogam-prazo-para-comissionados-em-licitacoes/",
    "data": "2026-12-22T14:21:21Z",
    "coletado_em": "2026-12-22T15:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos",
+    "pessoal"
+   ]
+  },
+  {
+   "id": "6301afe550ba",
+   "titulo": "Deputados do Espírito Santo prorrogam prazo para comissionados em licitações",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/deputados-do-espirito-santo-prorrogam-prazo-para-comissionados-em-licitacoes/",
+   "data": "2026-12-22T14:21:21Z",
+   "coletado_em": "2026-12-22T19:17:20Z",
    "outras": [],
    "possivel": false,
    "triagem": 9,
@@ -736,7 +904,12 @@
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVTdHd3M3NVdFbTdzQnpONWdKbUxkcTJiR2o5OUJVSkwtSzI1NkozZjMtcTF0RllZbVVMc0s5ZkQ2U3RLNi13Qndka3ZIX1RnVTg5a3NJRUZnamFGR1dOYmJYdVF4UlJkNnB4SlZobTBwbzVwZXFmSzZuMEFvblZpallBNERzS1E1WWxwRkptN3hmNXpVM3hYaFFfSHNlVTdYRFMwaUFlMnBiVlJXbUpCYy16N2ZHb1ZhMTdjLXM0dG1CZzlwX09jajBhSElWUHFLV0lZLVRuVzI2b3FyQlBSNHR2Qk8?oc=5",
    "data": "2026-12-22T12:26:12Z",
    "coletado_em": "2026-12-22T17:17:19Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Arena de Notícias",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeDVySEtJakQxc1VtdzVQQlcwVTFRZTIyMVdIbFdKbHIyVmR5ZDZmZWRiTWhveExjM3laZVdTOUFBOHdpZ25VN1hpaVExSlIzZzQzeUZ2MlhUdlRBME9wVXhzTUlxdTBhbG5VNEN1dE5jNzc2azlYaXYwSklfbnQ3TjdISzVSU2tUVXpXTl9QamRlb09aOV92SlV1aTRvTm9KTHV3TVVIek9sU0p0dTFrSGtXdC12Z1IyVmhEclFud3YyQTZvb3FoOVJ5LWdwT1pwLVFFYWFqbEI3WWhMYjJjNHpuSzJ6OUJN?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": [
