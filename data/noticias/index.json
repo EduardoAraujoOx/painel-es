@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-22",
- "gerado_em": "2026-12-22T22:17:20Z",
+ "gerado_em": "2026-12-22T23:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 39,
-   "aceitos": 25,
+   "aceitos": 26,
    "possiveis": 5
   },
   {
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 2,
-   "possiveis": 7
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 21,
-   "aceitos": 3,
+   "lidos": 22,
+   "aceitos": 4,
    "possiveis": 2
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 17,
+   "lidos": 16,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 60,
    "aceitos": 0,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 38,
+   "lidos": 37,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 57,
    "aceitos": 1,
-   "possiveis": 9
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -171,7 +171,7 @@
    "ok": true,
    "lidos": 7,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 40,
-   "aceitos": 10,
-   "possiveis": 6
+   "lidos": 42,
+   "aceitos": 11,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -278,22 +278,76 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 475,
-  "possivel": 34,
-  "generico_sem_ancora": 7,
+  "sem_contexto": 474,
+  "possivel": 37,
+  "generico_sem_ancora": 8,
   "oficial_sem_tema": 4,
   "oficial_divulgacao": 1,
-  "excluir": 28,
-  "veiculo_excluido": 49,
-  "sem_contexto_com_tema": 16,
-  "outro_estado": 35,
-  "sigla_sem_ancora": 18,
-  "veiculo_outra_praca": 16,
+  "excluir": 29,
+  "veiculo_excluido": 48,
+  "sem_contexto_com_tema": 17,
+  "outro_estado": 33,
+  "sigla_sem_ancora": 19,
+  "veiculo_outra_praca": 15,
   "exterior_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "3cf5696f6fc7",
+   "titulo": "Pazolini confirma Perin na Secretaria de Mobilidade e Infraestrutura",
+   "veiculo": "Tribuna Norte Leste",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFl4Q2hSNVYxLW4zNS03MkxOM3o0RkwybWlZb2djZnNfSzM3VlIyZEpsS05mb3hBOGtac0Vpa2s2aTVZQXhmeXFlZHl1TmktUTZ0NGtfOWN3UG5ZNmpzMmlPVTk2UThRTkVLcURFOFlKbUx6Rml2ajVERUQyUjJITU90SDFEd0kzZFltem91RDFzbUk4emlmcGtxcGYtQ18ycExwZw?oc=5",
+   "data": "2026-12-22T22:55:16Z",
+   "coletado_em": "2026-12-22T23:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "6cc509f2e184",
+   "titulo": "Governo de frente ampla: Guimarães cobra lealdade a Lula",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcDRIY2g3eXQycGFPTWUxa0pRN3FOUzV2NUZVUGIwcHd0SjlkdjZ1LXBCZ09ld2plS1luSmFLLWM5cmZlZkxvNmprZmg4RnRrUlZYcVkyM0phcjJkc2tKZmNaSjhxV3RMWnlWXzVGT0pmT0tVVXI5QjFsay1CMnkySDZoRkt3MTd5OFE?oc=5",
+   "data": "2026-12-22T22:41:16Z",
+   "coletado_em": "2026-12-22T23:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "b172bd3e7bef",
+   "titulo": "[Pesquisa] Ricardo Ferraço conclui gestão aprovado pela maioria dos capixabas",
+   "veiculo": "Jornal Espírito Santo Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRTByS25id3ZYUFowSjEyWmFLM2pzdXJVTmxvc29SSkVTZGJqU1EwSXZvODZDSEFkMXZvY19KS09KbTB1NDBPZk9ub0pqNTc3MXhJNThRaXZMbTAxQVBHWk1GYlZPWFlaWFNrLVlZWW9HNUZhd1dPV2FHTkZSNjIwUXQzZm80Q0ZaVmcyRDZEUmR0UnBNeE9lZS1MbUV2QVk0MEhVUm5ySGMza1dRcjhZU19nRQ?oc=5",
+   "data": "2026-12-22T22:41:15Z",
+   "coletado_em": "2026-12-22T23:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "e55ead5a877f",
+   "titulo": "Veja a fortuna que dono de Ferrari de R$ 5,7 milhões terá que pagar de IPVA em 2027",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd2ctZmRxZEgtczhsbDlzQXJDU2E5aUFFdW1uX1hPalo0cVJGMkNYNnNBeVZVQ1dhVnZOYml1RVpFUUVidWNZeEZraFBMaXRrUDVob25VRjU5UmpRQUVWSkM0NTNoYWo2M2xtTUpyaFNvd3FjWmV3SHNwSURoQUJpemRGcUp6aG4zNDc1OW1KbUdfc1A4bHJsRWtrWmU2SFdWWVM2blpFRWR1d0dwUFlIcm9uRHNkQk0wN1ctNXlkRQ?oc=5",
+   "data": "2026-12-22T22:26:00Z",
+   "coletado_em": "2026-12-22T23:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "f4d52a8bb939",
    "titulo": "Veja quem já foi anunciado por Pazolini para o Governo do ES",
@@ -697,6 +751,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "517bb4fa81d6",
+   "titulo": "Detran orienta condutores sobre o transporte correto de crianças e animais de estimação durante viagens",
+   "veiculo": "SITE AGITOS MUTUM",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWnB3bk5jUTY1WWZyNldmQ2ZCWWdkc2Q5T3IwMkVwY0sxTG4xejMyVDdNUVZmTFhhMC1OTjhCOF8td0VBelU0TkZzYmdQOXlLcGdwNzV3WXdTcl9YNE5VVG5ITElEYjhXSmlJbzNnc0tjWGxoMWNCOElfVnJVeDBBa25XcmtvQWNhUzhpLXhsNmVZZzhHV0dXZF9KNWJRcENoTkpPS29BdGdUUmM1X0dSdFhOcFdTQ2t6eTd1VWFDM3NOcHRvU01PbzhwSlJ2TFdFVklrWl8tTUhUTjA?oc=5",
+   "data": "2026-12-22T18:36:37Z",
+   "coletado_em": "2026-12-22T23:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "d753c8fdf83e",
@@ -2175,6 +2241,21 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "9b91c3134ceb",
+   "titulo": "Assembleia Legislativa aprova projeto de Pivetta que limita despesas correntes de todos os Poderes a 85%",
+   "veiculo": "Repórter MT",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORTJGYW9oY2lwdlJzbVlaNlZqdkZ3Y0FLX1VFTnNJYVlQS3l0RlBzaWs2NFV5VWpBTWNESktIc1NZN0hIenk3dW93d0VYUkp3OWVMcjhoMHJCZlVuSmJCSDBEZUlOSWp4cnM0c1JFSm0yOHZNSVlzYm9pVEtBRmxJWGM5OGIyM05qYTJfa0pVeDJhc0Z5WXRTNGdRczBkb3ZXX2gwUTAybWV5T0ZpU0hLcWljelMxcTZIYzRyUkJHZjFCaGVheGdkQlkzYW9VSlUzTmV5RDJJdU5HQQ?oc=5",
+   "data": "2026-12-21T14:38:00Z",
+   "coletado_em": "2026-12-22T23:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas",
+    "controle"
    ]
   },
   {
