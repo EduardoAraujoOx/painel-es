@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-22",
- "gerado_em": "2026-12-22T11:17:19Z",
+ "gerado_em": "2026-12-22T12:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 57,
-   "aceitos": 30,
+   "aceitos": 31,
    "possiveis": 7
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 28,
+   "lidos": 27,
    "aceitos": 11,
    "possiveis": 2
   },
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 5,
+   "lidos": 7,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 35,
+   "lidos": 38,
    "aceitos": 6,
    "possiveis": 2
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 98,
+   "lidos": 95,
    "aceitos": 1,
    "possiveis": 9
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 10,
+   "lidos": 11,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 12,
+   "lidos": 16,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 57,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -145,15 +145,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
-   "aceitos": 1,
+   "lidos": 31,
+   "aceitos": 2,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 46,
+   "lidos": 48,
    "aceitos": 0,
    "possiveis": 7
   },
@@ -169,16 +169,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 2,
+   "lidos": 6,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 4,
+   "lidos": 6,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 46,
+   "lidos": 47,
    "aceitos": 9,
    "possiveis": 9
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 2
   },
   {
@@ -278,21 +278,50 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 444,
+  "sem_contexto": 448,
   "excluir": 21,
   "oficial_sem_tema": 3,
-  "outro_estado": 30,
-  "sem_contexto_com_tema": 20,
-  "possivel": 39,
+  "outro_estado": 34,
+  "sem_contexto_com_tema": 22,
+  "possivel": 38,
   "generico_sem_ancora": 6,
-  "veiculo_excluido": 45,
+  "veiculo_excluido": 46,
   "sigla_sem_ancora": 13,
-  "exterior_sem_ancora": 4,
-  "veiculo_outra_praca": 13
+  "exterior_sem_ancora": 3,
+  "veiculo_outra_praca": 14
  },
  "itens": [
+  {
+   "id": "ce915ed66d8b",
+   "titulo": "Orçamento do ES avança 10,6% em 2027, mas despesas obrigatórias pressionam início do governo Pazolini",
+   "veiculo": "Portal 27",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTFk3Y3FRTDQ0Q3c3Vjh0V3NQT2V0UVdWeFVpQmhlU0Z2S2p5eHlIWnhVZ09qSFNQaENWSjJROFlXbzcwTHlMV25YNFN4UC1xcUNkWHZQSGRkSm5nMngtbmpFSFd2WTRFVlJxWFVEVkwwcU9SaHNJb0gyRnZ1MTNVVGpCdXlsR3VvaFFZVzAtSkI1M1BiQnBadlFRWk5HekZ6aGNWWF9JbXNXdFFDRGg3RlI4NHRFTElleWFsUnl0M0RBZ1ZNWmc?oc=5",
+   "data": "2026-12-22T12:16:15Z",
+   "coletado_em": "2026-12-22T12:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "financas"
+   ]
+  },
+  {
+   "id": "a5b17c6efd56",
+   "titulo": "Emendas impositivas crescem 91,3% e chegam a R$ 13,6 milhões em Anchieta",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/camara-de-anchieta-emendas/",
+   "data": "2026-12-22T11:46:35Z",
+   "coletado_em": "2026-12-22T12:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "573adb4df954",
    "titulo": "Vila Velha paga benefício extra a servidores e abono de R$ 500 a aposentados",
@@ -541,6 +570,10 @@
     {
      "veiculo": "Aqui Notícias",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGpTbFpjUE1ZcE5xeHhhQjdKcUlsQzhzTmIwdG9Db0hULW5KaEM5RFZpaV90MHROOVk3VzFnSGxsYUc5N3dFR19zcG16VEIxN2tqaWFDSXgwaTBIUHhjSHpjRTdkWGpsdHBILUI5YWxwY0tIenhKSDRTN1BQWmFxZW54TktOaXpPaFJNT2VRZy1ybmdwdU5z?oc=5"
+    },
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1p4SFlIZnFSQnNwVXN2R1gtNXhHdV9aTzZPZFV6WWZxMGNrVEVINkhnZDdrZ3Y4U2o2TkhiZnVNUE9qaGxTYmVyM0k2LUFuN0lnZ0gyclpic2dJSExJZ2JyS3o5c2Jnc2FhTjJ4YjJycWZsSWdjQlk1YzFRcURwS1hTZTl0X1lnMmZEaTJ0TmkzZG02MEJHUWVB?oc=5"
     }
    ],
    "possivel": false,
