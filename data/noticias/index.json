@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-22",
- "gerado_em": "2026-12-22T15:17:17Z",
+ "gerado_em": "2026-12-22T16:17:21Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,15 +25,15 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 56,
-   "aceitos": 31,
-   "possiveis": 6
+   "lidos": 57,
+   "aceitos": 29,
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 5,
+   "lidos": 10,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -50,8 +50,8 @@
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
    "lidos": 28,
-   "aceitos": 12,
-   "possiveis": 2
+   "aceitos": 13,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 7,
+   "lidos": 8,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 49,
+   "lidos": 52,
    "aceitos": 7,
    "possiveis": 2
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 93,
+   "lidos": 96,
    "aceitos": 1,
    "possiveis": 7
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 18,
+   "lidos": 16,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 22,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 32,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 63,
+   "lidos": 65,
    "aceitos": 1,
    "possiveis": 10
   },
@@ -193,15 +193,15 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 49,
-   "aceitos": 9,
-   "possiveis": 7
+   "lidos": 45,
+   "aceitos": 10,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 5
   },
   {
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -278,22 +278,62 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "possivel": 36,
-  "sem_contexto": 482,
-  "excluir": 23,
+  "possivel": 34,
+  "sem_contexto": 487,
+  "excluir": 26,
   "generico_sem_ancora": 6,
   "oficial_divulgacao": 1,
-  "outro_estado": 43,
-  "oficial_sem_tema": 2,
-  "sem_contexto_com_tema": 24,
-  "veiculo_excluido": 50,
+  "outro_estado": 38,
+  "oficial_sem_tema": 4,
+  "sem_contexto_com_tema": 20,
+  "veiculo_excluido": 53,
   "sigla_sem_ancora": 18,
   "veiculo_outra_praca": 14,
   "exterior_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "c27185e0ada9",
+   "titulo": "Governador Ricardo Ferraço apresenta Programa Estado Presente ao futuro ministro da Segurança Pública",
+   "veiculo": "Agora ES",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOclpYV1ZBUUMxa2ZKRUthUWR6UzJtQ2IzdmhUaHdwbHFTSnVTSHVKNTJINndFMktvUUZCY0I2TEdmTFRITXh3Ym54WnlkVUlKU0Q2a24zVE9SZjdCdkRfcUoxYTJOU2sxeDRKOTR6SWxjWkhQTndrZUN6QlRxUm04NEprRWhON3V4UkZFS2FYT3ZGaHJfNWF1ajZKVW1rRWpGWW9PNnNlZ3JFRGlMcnNiS2dhWHlxMWM0YWdGT0ZuekMtZEVkR1BRRlpvRUN4NkczNktBeg?oc=5",
+   "data": "2026-12-22T16:12:04Z",
+   "coletado_em": "2026-12-22T16:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "1b8ca2646a5e",
+   "titulo": "Presente de Natal do Governo: Caixa vai depositar R$ 225 na conta de brasileiros no dia 24/12",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNi1qN1JlTjBLMTc5RXV3eHdyQy1Ga2VEQ2wzM0dpS3A2RUxZZkdMM0RDQlAxMTlzM3pRYW5SNDdaQVRjYVFGdmR1NnRYZWVlMmFrUzNWaXZDR3gxaG5FWkVUd05sYXp4aDU5NWJ1b1lBNmVyUnd5UmZzSktlMGhVOWFheEhIOENsanJxeTlLSmVJaTZDZ1NMNF9oV25qbHA0MVhoMHdlcVJTdHF2dWtpLUdwYll1eEQxUVIyQ1NpR1U5b1hacllwSXJJdHM?oc=5",
+   "data": "2026-12-22T15:39:00Z",
+   "coletado_em": "2026-12-22T16:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "3e782a56aeeb",
+   "titulo": "Moradores acionam MPES e MPF contra obras em área verde do Aeroporto de Vitória",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/moradores-acionam-mpes-e-mpf-contra-obras-em-area-verde-do-aeroporto-de-vitoria-1226",
+   "data": "2026-12-22T15:35:17Z",
+   "coletado_em": "2026-12-22T16:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
   {
    "id": "768b9298f3ff",
    "titulo": "Ricardo Ferraço tem 48% de aprovação em pesquisa sobre continuidade do governo Casagrande no ES",
@@ -315,6 +355,18 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeXV5aUE4VUVmR0k0ZkJWV0lXSEdhNDE0NjF2QUNBZ1c5RnljTTNPM2lsMTJyY0E3RW96ektpZVVjQTlFYUE5T3l4cThQYTR5d2phajdSWTBKT3VRZ2RwUzE3b19XM2xNWmFBMEZCWHZBR1FqLUZzOWxpVk1YbVJsQXlGU1hJWTFYUVhfNFJJOV9KaFpnOHJkLUpyaHFNRkxiVUJBVTJwREdLa1NPRDZMZEx1dDIzRWNEQkJ4a1ozQlVYQQ?oc=5",
    "data": "2026-12-22T15:00:00Z",
    "coletado_em": "2026-12-22T15:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "e2cae6996a3a",
+   "titulo": "Operações integradas registram 126 recusas ao etilômetro no fim de semana no Estado",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTXVFNmpBaU9zaENYamtqQmp3S1dtdFlLUm1aSmFKRkFDRUdtVnpzQ3JES1B2U0ExQmk3Q1MtNWFDNEVOVkhNY2hnTld6cHg5TVNiVlVreUlZdDRfNmdhV3FBejVxQ3FDZzBZdTF1ZTBpUnBPRHpiMVlsMlQ4WjUzWDkzV3ZzR3hLa1pJVW1CaGF1Z29XN3Z4dFd5Yi0xZmFLcTVJOF85UW8?oc=5",
+   "data": "2026-12-22T14:41:00Z",
+   "coletado_em": "2026-12-22T16:17:21Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
