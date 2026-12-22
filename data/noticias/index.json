@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-22",
- "gerado_em": "2026-12-22T21:17:20Z",
+ "gerado_em": "2026-12-22T21:58:38Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 25,
-   "aceitos": 18,
+   "lidos": 28,
+   "aceitos": 20,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 42,
-   "aceitos": 28,
+   "lidos": 41,
+   "aceitos": 26,
    "possiveis": 5
   },
   {
@@ -34,7 +34,7 @@
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -49,16 +49,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 32,
-   "aceitos": 13,
+   "lidos": 33,
+   "aceitos": 12,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 0,
+   "lidos": 6,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -74,7 +74,7 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 12,
+   "lidos": 15,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 19,
+   "lidos": 18,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 57,
    "aceitos": 1,
    "possiveis": 11
   },
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 38,
+   "lidos": 39,
    "aceitos": 8,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 8,
    "possiveis": 5
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 4,
-   "possiveis": 1
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -250,7 +251,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 10,
+   "aceitos": 11,
    "possiveis": 3
   },
   {
@@ -258,7 +259,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -278,22 +279,62 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 9,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 471,
-  "possivel": 35,
+  "sem_contexto": 447,
+  "possivel": 33,
   "generico_sem_ancora": 7,
   "oficial_sem_tema": 4,
   "oficial_divulgacao": 1,
-  "excluir": 29,
-  "veiculo_excluido": 53,
-  "sem_contexto_com_tema": 16,
+  "excluir": 27,
+  "veiculo_excluido": 52,
+  "sem_contexto_com_tema": 18,
   "sigla_sem_ancora": 20,
-  "outro_estado": 32,
-  "veiculo_outra_praca": 14,
+  "outro_estado": 33,
+  "veiculo_outra_praca": 13,
   "exterior_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "5328e9f82b72",
+   "titulo": "Análise: “braço esquerdo” de Pazolini comandará o coração do governo",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/vitor-vogas/analise-braco-esquerdo-de-pazolini-comandara-o-coracao-do-governo-1226",
+   "data": "2026-12-22T21:52:00Z",
+   "coletado_em": "2026-12-22T21:58:38Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "531d76889c19",
+   "titulo": "Mulher passa mal com calor no Transcol e passageiros esperam 1h no sol por outro ônibus",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/transito/mulher-passa-mal-com-calor-no-transcol-e-passageiros-esperam-1h-no-sol-por-outro-onibus/",
+   "data": "2026-12-22T21:34:21Z",
+   "coletado_em": "2026-12-22T21:58:38Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "41a648ff8f30",
+   "titulo": "ES de Ferraço a Pazolini: 5 entregas de negócios de quem sai e 5 desafios para quem chega",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/es-de-ferraco-a-pazolini-5-entregas-de-negocios-de-quem-sai-e-5-desafios-para-quem-chega/",
+   "data": "2026-12-22T21:30:00Z",
+   "coletado_em": "2026-12-22T21:58:38Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "6e04423287e4",
    "titulo": "INSS anuncia novidade para quem pedir aposentadoria em 2027",
@@ -795,6 +836,14 @@
     {
      "veiculo": "Arena de Notícias",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNekZwV1JXdFdBamFOU3dHWVBOMGlLMmlNbmpYSE1mMFJ2SUFLSmVta1lBMTFWbHg3LWgtVXFmMFFqYnNqUHE1c05IbkxlSkRGNU1YYXFyU3RJak1vWEI2TGIxd2FwZXEtR0hhM3o1NkFVZFJwOXg4V3ZRQlY2Ui1mblZialRNb0N3R2dhbGFWemxual9Lb2ctMkFrWWZ1TFhKWEtES3d5NXBIQ2M4N2dsN1dMQjIwUWJ5b0tLRVNtN2N3Rll1aWxtNFZYMVhGVkNJckNVdDdGNDdKcDg0TjR0cA?oc=5"
+    },
+    {
+     "veiculo": "Sudeste Agora",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQXVUZmxySGN1djFNZXJnZkNXb1BFRS1qVmVqQkx5d3Y4VDN0SEtfZHVQYVBqNFpqVHJGMWdqa3dyaTYzRkpmWEhZVHRiRXVTUWg3WnllOE5Fblh2V0lBUXBkd011Y25PZlhDTjVzY1BwMG1ibFR5VVk5cy1GNWxUUEZxWEdXRGJzNWRoUXp1dzVYZDZianA2Nmk5c2o4RGtzbW1pM1NUWXExUWdUNnpaSFNfLWx5R1Ryb3A4U0dEcVM2dWpfQUZpVTFmSnpoSk55clHSAdIBQVVfeXFMTkF1VGZsckhjdXYxTWVyZ2ZDV29QRUUtalZlakJMeXd2OFQzdEhLX2R1UGFQajRaalRyRjFnamt3cmk2M0ZKZlhIWVR0YkV1U1FoN1p5ZThORW5YdldJQVFwZHdNdWNuT2ZYQ041c2NQcDBtYmxUeVVZOXMtRjVsVFBGcVhHV0RiczVkaFF6dXc1WGQ2YmpwNjZpOXNqOERrc21taTNTVFlxMVFnVDZ6WkhTXy1seUdUcm9wOFNHRHFTNnVqX0FGaVUxZkp6aEpOeXJR?oc=5"
+    },
+    {
+     "veiculo": "Governo ES",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYjZzOEI2dENqdDBPTUlfVjNkUDFFZmtKMjdtOXJHWU5WaVI2czBONEN0eFo2ckNLNUNPdHUwa3NzSElUeHBBdDVNWk00T3BHV3k5YjB2VjkyalpyWlZ1VU43bWFmdkhzbHdxcUNCOVo5T3JQUVQ1cFpMTjAxRnhLQk9IanpFUXliRVpoQ2RhcjY4UzQxcWJFckhFTDExV0FEZDFUUkxJYmZ5dXN2M2VOcDNkY3pGUXBXSU1fbVBod3k?oc=5"
     }
    ],
    "possivel": false,
