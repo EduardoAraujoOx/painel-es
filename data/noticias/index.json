@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-23",
- "gerado_em": "2026-12-23T17:17:19Z",
+ "gerado_em": "2026-12-23T18:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,24 +17,24 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 46,
-   "aceitos": 20,
+   "lidos": 42,
+   "aceitos": 22,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 38,
-   "aceitos": 24,
-   "possiveis": 6
+   "lidos": 37,
+   "aceitos": 25,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 7,
+   "lidos": 10,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 39,
+   "lidos": 38,
    "aceitos": 14,
    "possiveis": 6
   },
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 7,
    "possiveis": 1
   },
@@ -81,17 +81,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 5,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 34,
+   "lidos": 32,
    "aceitos": 6,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -137,24 +137,24 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 63,
    "aceitos": 0,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 34,
+   "lidos": 37,
    "aceitos": 2,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 52,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 5
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 37,
+   "lidos": 35,
    "aceitos": 8,
    "possiveis": 5
   },
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 14,
-   "possiveis": 1
+   "aceitos": 13,
+   "possiveis": 2
   },
   {
    "fonte": "Folha Vitória",
@@ -234,8 +234,8 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 2
+   "aceitos": 3,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -251,7 +251,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 13,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "A Gazeta",
@@ -278,23 +278,93 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "oficial_sem_tema": 6,
-  "excluir": 34,
-  "sem_contexto": 441,
-  "outro_estado": 36,
-  "possivel": 37,
-  "sem_contexto_com_tema": 21,
+  "excluir": 32,
+  "sem_contexto": 434,
+  "veiculo_excluido": 53,
+  "possivel": 39,
+  "sem_contexto_com_tema": 18,
   "oficial_divulgacao": 1,
   "generico_sem_ancora": 7,
-  "veiculo_excluido": 50,
+  "outro_estado": 34,
   "exterior_sem_ancora": 4,
   "sigla_sem_ancora": 12,
-  "veiculo_outra_praca": 15,
+  "veiculo_outra_praca": 16,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "c80502d6147d",
+   "titulo": "Justiça dá prazo de 180 dias para Câmara de Vila Velha exonerar comissionados",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX2RmZ0hUd3d5bU9OekNPOEpYdFFpZWd1WUZ6bS1WNDNjWVJVdTZWb19tMEZxaVFHaFlvSGQydTI3bUY3dUpSTXdadjFkX3MzVjhXb3JJcXZOM0lqRUkwMmc5eUlXLVlsajdzbk94blBTdXEzbllNOHZkNzE3dXFyLTV2ZWZBeFFyOVEteFZLMHp4ejg1NkpOeEpQbkNkM3F5dTdZSWVRSWlJb3c3cENFMkxvMEY?oc=5",
+   "data": "2026-12-23T18:06:53Z",
+   "coletado_em": "2026-12-23T18:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "0e76938b6ff6",
+   "titulo": "Servidores da Câmara de Anchieta terão abono de R$ 10 mil",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/servidores-da-camara-de-anchieta-terao-abono-de-r-10-mil-1226",
+   "data": "2026-12-23T18:06:38Z",
+   "coletado_em": "2026-12-23T18:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "875369a31519",
+   "titulo": "Show de Shakira no Espírito Santo é cancelado após impasses",
+   "veiculo": "Band",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcF96VzFqcVJvOWlHeTZsRm4tMzAyd0x4d3pnbENLWHRCelNrOUhROU9KQklWRHUzeEZ4Q1ROc2MxeVJVcFFmVWdzajRvMWJYblNEU2doSXVlU2lDTF9sZmlOcUV4bXhFUDJnazdjeFFvNlRmN2R6TU1veVZiMzUzQU1LNllSM2ZjVndmRm9hNExQTlFJOExrOHdqVDZRRmZJajN6S1lweWw?oc=5",
+   "data": "2026-12-23T17:41:39Z",
+   "coletado_em": "2026-12-23T18:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "b40a81ee75b5",
+   "titulo": "Alvo da PF atua no setor de engenharia e tem contratos com prefeituras da Grande Vitória",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/seguranca/policia/2026/12/alvo-da-pf-atua-no-setor-de-engenharia-e-tem-contratos-com-prefeituras-da-grande-vitoria/",
+   "data": "2026-12-23T17:27:52Z",
+   "coletado_em": "2026-12-23T18:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "9a7f85ea1cf9",
+   "titulo": "Elzair Roque da Silva: contratos milionários da Grount e prisão de empresário pela PF",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa1lZOGNmNVpLQkFsVmlFTlZ1VFZLTW1UNlhuVUVKaDlja3J2X3A0QUI2VFdON1BSQTRtcTZ3ZDZqVHA2NnUwSWd4cVRsaUd0YlIwX3pjSFM5aHZfSHZjSm10bVlVVkItWnhkODQwMHhiMUZTbC1SRnFFb0lvTExMRm9XWW1DWTVKUTVTSkwxNVR2bFhZeW1rUE5XYzNCTDlxQ2JSaVpYRl9YWlE?oc=5",
+   "data": "2026-12-23T17:24:37Z",
+   "coletado_em": "2026-12-23T18:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
   {
    "id": "9eeabe654f13",
    "titulo": "Reforma tributária e acordo para adiar calendário",
