@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-23",
- "gerado_em": "2026-12-23T16:17:18Z",
+ "gerado_em": "2026-12-23T16:39:02Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,7 +18,7 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 50,
-   "aceitos": 21,
+   "aceitos": 19,
    "possiveis": 2
   },
   {
@@ -26,38 +26,38 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 38,
-   "aceitos": 26,
+   "aceitos": 25,
    "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 8,
+   "lidos": 9,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 9,
+   "lidos": 9,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 44,
-   "aceitos": 15,
+   "lidos": 43,
+   "aceitos": 14,
    "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,9 +89,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 41,
+   "lidos": 38,
    "aceitos": 6,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 26,
+   "lidos": 27,
    "aceitos": 6,
    "possiveis": 3
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 61,
    "aceitos": 0,
    "possiveis": 7
   },
@@ -145,16 +145,16 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 38,
+   "lidos": 39,
    "aceitos": 2,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 54,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 5
   },
   {
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 11,
+   "lidos": 10,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 37,
+   "lidos": 38,
    "aceitos": 10,
    "possiveis": 5
   },
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 14,
+   "aceitos": 13,
    "possiveis": 4
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 8,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -278,18 +278,18 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 6,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
   "oficial_sem_tema": 6,
   "excluir": 33,
-  "sem_contexto": 454,
-  "sem_contexto_com_tema": 22,
-  "outro_estado": 38,
+  "sem_contexto": 453,
+  "sem_contexto_com_tema": 23,
+  "outro_estado": 40,
   "possivel": 37,
   "oficial_divulgacao": 1,
   "generico_sem_ancora": 7,
-  "veiculo_excluido": 47,
-  "exterior_sem_ancora": 3,
+  "veiculo_excluido": 48,
+  "exterior_sem_ancora": 4,
   "sigla_sem_ancora": 13,
   "veiculo_outra_praca": 16,
   "caixa_alta": 1
@@ -374,6 +374,18 @@
    "coletado_em": "2026-12-23T16:17:18Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "98fd155b6bd8",
+   "titulo": "Sejus vistoria protótipos de 37 veículos da Polícia Penal",
+   "veiculo": "Folha Nobre",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM0Naemp1elZjVzBDTndaZ2pyaF9mcWRFdE1ndm91TkdYR2VNMnd3ckRrSy03SXhVU2J1RnR4RV9xeE1Zb0VCLXFqVGVGaXNTbTV5ejR0eWNhSTdvMUt1QzhreWFJR3lUbk56LWZobFFqM0tjVjhmdmw2dUptRkdBdw?oc=5",
+   "data": "2026-12-23T15:17:25Z",
+   "coletado_em": "2026-12-23T16:39:02Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": []
   },
@@ -1116,6 +1128,10 @@
     {
      "veiculo": "SiteBarra",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbktjcUtSQWFYa2JtNDNyeFh0UGZxQzF1ZWRuXzFLOERNWFNuS0NhamZ1ZTJQX0g4U0ZNNE1rSVBkYlZ0SklFNjFhRS1RRk94Szg1V1plZEhDWFhKa3FjM2hORk5EVkVEMHg2NHl1Tl85OVlOUm1Zd1I4c0xXOHNhOHRRWXItWGEybFhWM1Baa3VkQVNGREJhX25MOUFLdE9wYWF6eUxreXpJV3VnTF9DWU4wOEU2X1E3bVhYMGwzNDNBcEt5S3dCOUNRY1pkTlN0dHc?oc=5"
+    },
+    {
+     "veiculo": "REDE BRASIL DE TELEVISÃO",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeVg1Tnlza1ZDUzAtX1F5WU9oanBjUkMwd2xPRXZ3SU5iYlRSUHNvVlQtaEJvMzh6WVRpNVJnZzZvNllVcEx1X0lXZmdVSENvU0U5R0dES2UtQzRfLWVtbl9sdDQ0bGx5UkxkNW1sZnJHLXJkaTZNT19nNHBtSGc3VVJSd193RDZtWHI0STdtZFFqRXFNV3I1WjZoYmEwSDJMcFpzYk5PNUkwRnZQRkdxUWlxUzMyVTVta1YwZjlDY3Z3VG5lU3VjbjVUN0ZUcHM3WkFRTm53WlY?oc=5"
     }
    ],
    "possivel": false,
