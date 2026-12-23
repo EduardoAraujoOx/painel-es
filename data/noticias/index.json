@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-23",
- "gerado_em": "2026-12-23T14:17:15Z",
+ "gerado_em": "2026-12-23T15:17:34Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 32,
-   "aceitos": 19,
+   "lidos": 35,
+   "aceitos": 21,
    "possiveis": 2
   },
   {
@@ -33,8 +33,8 @@
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 6,
+   "lidos": 10,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 42,
+   "lidos": 41,
    "aceitos": 15,
    "possiveis": 5
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 43,
    "aceitos": 6,
    "possiveis": 2
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 22,
-   "aceitos": 5,
+   "lidos": 23,
+   "aceitos": 6,
    "possiveis": 3
   },
   {
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 63,
+   "lidos": 61,
    "aceitos": 0,
-   "possiveis": 9
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -147,7 +147,7 @@
    "ok": true,
    "lidos": 40,
    "aceitos": 2,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 37,
-   "aceitos": 11,
+   "lidos": 35,
+   "aceitos": 10,
    "possiveis": 4
   },
   {
@@ -211,15 +211,15 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 11,
-   "possiveis": 3
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
-   "possiveis": 3
+   "aceitos": 2,
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -232,17 +232,18 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 1,
-   "possiveis": 2
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -250,7 +251,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 11,
+   "aceitos": 12,
    "possiveis": 4
   },
   {
@@ -264,37 +265,122 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 1,
-   "possiveis": 2
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 5,
  "descartes_na_coleta": {
-  "excluir": 36,
-  "sem_contexto": 445,
-  "possivel": 39,
-  "sem_contexto_com_tema": 21,
-  "generico_sem_ancora": 9,
+  "possivel": 33,
+  "excluir": 31,
+  "sem_contexto": 414,
+  "sem_contexto_com_tema": 22,
   "oficial_sem_tema": 4,
   "oficial_divulgacao": 1,
-  "veiculo_excluido": 45,
-  "outro_estado": 36,
+  "generico_sem_ancora": 6,
+  "veiculo_excluido": 46,
+  "outro_estado": 38,
   "exterior_sem_ancora": 3,
-  "sigla_sem_ancora": 15,
+  "sigla_sem_ancora": 13,
   "veiculo_outra_praca": 15,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "9d8abdac2c2a",
+   "titulo": "Pazolini quer integrar guardas municipais da Grande Vitória ao Ciodes",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/pazolini-quer-integrar-guardas-municipais-da-grande-vitoria-ao-ciodes-1226",
+   "data": "2026-12-23T15:12:00Z",
+   "coletado_em": "2026-12-23T15:17:34Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "70c7de3be714",
+   "titulo": "Show de Shakira no ES é cancelado; saiba como ter o reembolso do ingresso",
+   "veiculo": "G1 Espírito Santo",
+   "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/23/show-de-shakira-no-es-e-cancelado-saiba-como-ter-o-reembolso-do-ingresso.ghtml",
+   "data": "2026-12-23T15:07:05Z",
+   "coletado_em": "2026-12-23T15:17:34Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "83e860911514",
+   "titulo": "Espírito Santo apresenta primeiro Radar Agtech estadual do Brasil e lança plataforma de inovação do agro",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOFUxeEFidmJSdEpfUVM0QU5HcmQzQ1VOUFBnZVdvU1NMdmt5elFyRUZrdERZNHFaNGFMSlVMVFktdEQ1aE9FMXpWRk1uYkFEcVlXMFk4SXRiaGIyNF9iQWN6NkxXS183VG4yXzNPczhrcXpGbUMxQ3BidDY1dEpSSDduT0NaZllxNzhYRFlPT0VNM2FjTndaZGVTVWJWTWplM1BkWWE5dGp6SS1vcGFLbTYwV2JXNU1UVnNBVjU1Zy0ydkRITHpuUzZfVjhMT3FqWGljcUt2Yi1XakxqeFQ2bA?oc=5",
+   "data": "2026-12-23T15:02:14Z",
+   "coletado_em": "2026-12-23T15:17:34Z",
+   "outras": [
+    {
+     "veiculo": "Agora ES",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYk43MURJT0ZodU9Lemt6Y0dSVEhfR2JHallrcGppeUJ2ZzBGTXJ2djZnV0lJb0ZzdmxOU215d3hNdTFDenQyQjZQN1RKM0gyUWFKMk5ubmJzQ2xCeG9qN2dpVmMteXNXVVpUb1N5am01WC1ndXpLX3pKbEtsdTBkclFaWVFLd2RJTW1TRE0tWnlvUWM1WDg0LUhqb1piZkJTVlBnd25meXUtbXc2S2xYZ0FkdUVYZ004M3ZkdFB5bG1SdWx2LU1wRGFhU28xczA2QkpfRUhZNnE?oc=5"
+    }
+   ],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "23fa05da85fe",
+   "titulo": "Iema divulga resultado preliminar de habilitação para condutores ambientais do Parque Cachoeira da Fumaça",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdFJMVDktclBuN2JNU0h6TmwxWHllVDJ5dWhWTVlZQm5NVVNVTFJGOXlBVkpGVmRrYS1rUUw2d1EwQmhqWk13V0FFZnlyUWF4YS12Z0Vsb3d1ZWwxMHFRYVpFNU51ekRuNE8ybUxHMzIydXB4dGZWbjVTQ2FUZGltVzE2d0txcDZiM3ViMk03Sm5Fd1p4Y0RsVnFDUnhaelZtMGo1eUYwTjkwZ25nWG1pUW9VOWhrOUNVdVNiaDJoSmJyZGpNeVNuanVMRTdMRUpReDZNa0RQYWdCaE5aMi1PUmVn?oc=5",
+   "data": "2026-12-23T15:02:11Z",
+   "coletado_em": "2026-12-23T15:17:34Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "8dd2abdf6863",
+   "titulo": "Falta de água na Grande Vitória pode piorar durante onda de calor, alerta Cesan",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/falta-de-agua-na-grande-vitoria-pode-piorar-durante-onda-de-calor-alerta-cesan/",
+   "data": "2026-12-23T14:59:26Z",
+   "coletado_em": "2026-12-23T15:17:34Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "f043a6d9e771",
+   "titulo": "Show da Shakira no ES é cancelado oficialmente",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cultura/eventos/show-da-shakira-no-es-e-cancelado/",
+   "data": "2026-12-23T14:48:40Z",
+   "coletado_em": "2026-12-23T15:17:34Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
   {
    "id": "1b98803f1509",
    "titulo": "Engenheiro civil será o novo secretário de Obras de Vitória",
@@ -901,7 +987,12 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTF9mSWJuaGJXWk5tOGtGOC1zc3JkUUpXOHI5cGE5V3c1RVRZbXpZc1hMNXZFbHk0eDhnalJkd0EyODN6S05xckRkQ1JWWHl5RWdyWFI3RFBPTk9CN01Rd2hnZkpsQVhfbk1UeFFfY1lYdHFvWXZLTWZMdlFEMEhPbmxWRmdScHAyV1BHODRucDd1TjVVSWtDR3dYM01xOWVPUDBjcm9JYVlWbGNhYXY4Ylg2TGpPbXBuSG5YSHpXUjRkN2l4QXpxNG9ubkU?oc=5",
    "data": "2026-12-22T19:29:00Z",
    "coletado_em": "2026-12-22T20:17:17Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "vamos adiante",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa3lLRVYwU0ttVUVDZWEtdlV0QmpIbW5ZdnB2M3BkaUF1UjVJMmwwT1lsWllWMV9NUGFNMmM0NDN2YXV3TXZaenBZb0Fzd09tTUFDZC1BSXhYV2xtZWUweU8zQzN5ZmVmbXJQTVYzWUFtbm5JdlpWdjNiZzFHUmxTQWFnTkwxS0N1Y0d2X3ZlLWMzMElWSjZFRlFTSDRhZVBfOVJvX1B6RUt4QTE0YnFESDkyZEt1RkdsTlZSTThIeGlEdGJqT0xoUGJuUk5TOXRkNlJZd0J4czNmSUJWNktOaHhNb3M?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": []
