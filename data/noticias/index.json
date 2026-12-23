@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-23",
- "gerado_em": "2026-12-23T01:17:17Z",
+ "gerado_em": "2026-12-23T02:22:00Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 38,
-   "aceitos": 26,
+   "lidos": 36,
+   "aceitos": 25,
    "possiveis": 5
   },
   {
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 43,
+   "lidos": 42,
    "aceitos": 14,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -73,15 +73,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 7,
+   "lidos": 8,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 59,
    "aceitos": 0,
    "possiveis": 7
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 38,
+   "lidos": 39,
    "aceitos": 2,
    "possiveis": 3
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 55,
    "aceitos": 1,
    "possiveis": 10
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 11,
+   "lidos": 10,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 6,
-   "possiveis": 1
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,19 +279,19 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 464,
-  "excluir": 34,
-  "possivel": 36,
-  "generico_sem_ancora": 9,
+  "sem_contexto": 445,
+  "excluir": 32,
+  "possivel": 35,
+  "generico_sem_ancora": 7,
   "oficial_sem_tema": 4,
   "oficial_divulgacao": 1,
-  "veiculo_excluido": 49,
-  "sem_contexto_com_tema": 18,
-  "outro_estado": 34,
-  "veiculo_outra_praca": 12,
-  "sigla_sem_ancora": 18,
+  "veiculo_excluido": 51,
+  "sem_contexto_com_tema": 17,
+  "outro_estado": 33,
+  "veiculo_outra_praca": 11,
+  "sigla_sem_ancora": 19,
   "exterior_sem_ancora": 4
  },
  "itens": [
@@ -1083,6 +1084,20 @@
    ]
   },
   {
+   "id": "af67d0c1d130",
+   "titulo": "Ricardo Ferraço tem 48% de aprovação e fica em 20º no ranking",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1VU1qeHY5QzFfQXVGWERZYVlobm92bDFOaGk2UXR2STJ6Q0liX1JsUGdWXy1SNHVEbnFzVXBkRnFPb0h1VFNKcnkzUWJMOW9ieXUyTU4ybDA2aUE?oc=5",
+   "data": "2026-12-22T15:09:05Z",
+   "coletado_em": "2026-12-23T02:22:00Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
    "id": "768b9298f3ff",
    "titulo": "Ricardo Ferraço tem 48% de aprovação em pesquisa sobre continuidade do governo Casagrande no ES",
    "veiculo": "www.noroestenews.com",
@@ -1425,6 +1440,18 @@
     "governador",
     "financas"
    ]
+  },
+  {
+   "id": "a20590887484",
+   "titulo": "Sedu divulga classificação de agentes escolares em Brejetuba, Conceição do Castelo e Atílio Vivácqua",
+   "veiculo": "capixabadagema.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0RlVW1HOE9LX3k5ZlpHVWxSVEJSWVFrTFB1RmxZOUNrenFvUHpEby1idHNkR2wyREYxbWt2TkhnSmQ1WUp4MjE0U0RyS0ZFUXpXRjhOWG4zSzZkNWpOQ1U2UTEyX0JpUnZaUzR1OVVCalVPTWVDMEdmUmJzSHFtdUJfOWlYS05GYjZFR1IxeDBiY2ZHQk1JSmM1Nzd0TkZYTjNV?oc=5",
+   "data": "2026-12-22T12:00:00Z",
+   "coletado_em": "2026-12-23T02:22:00Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "a5b17c6efd56",
