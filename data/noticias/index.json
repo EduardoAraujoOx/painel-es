@@ -1,6 +1,6 @@
 {
- "ref": "2026-12-22",
- "gerado_em": "2026-12-22T23:17:20Z",
+ "ref": "2026-12-23",
+ "gerado_em": "2026-12-23T00:17:39Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 39,
-   "aceitos": 26,
+   "lidos": 38,
+   "aceitos": 25,
    "possiveis": 5
   },
   {
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 38,
+   "lidos": 44,
    "aceitos": 14,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 5,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 53,
    "aceitos": 5,
    "possiveis": 3
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 22,
-   "aceitos": 4,
+   "lidos": 19,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 16,
+   "lidos": 15,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,23 +137,23 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 59,
    "aceitos": 0,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 39,
    "aceitos": 2,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 58,
    "aceitos": 1,
    "possiveis": 10
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 11,
+   "lidos": 10,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 42,
-   "aceitos": 11,
+   "lidos": 39,
+   "aceitos": 9,
    "possiveis": 5
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 8,
+   "aceitos": 9,
    "possiveis": 5
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 5,
-   "possiveis": 1
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -264,36 +265,64 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 1,
-   "possiveis": 2
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 474,
-  "possivel": 37,
-  "generico_sem_ancora": 8,
+  "sem_contexto": 443,
+  "possivel": 33,
+  "generico_sem_ancora": 10,
   "oficial_sem_tema": 4,
   "oficial_divulgacao": 1,
-  "excluir": 29,
-  "veiculo_excluido": 48,
-  "sem_contexto_com_tema": 17,
-  "outro_estado": 33,
+  "excluir": 31,
+  "veiculo_excluido": 51,
+  "sem_contexto_com_tema": 19,
+  "outro_estado": 32,
   "sigla_sem_ancora": 19,
-  "veiculo_outra_praca": 15,
-  "exterior_sem_ancora": 3
+  "veiculo_outra_praca": 13,
+  "exterior_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "fb1ba8d7e216",
+   "titulo": "Clientes do Banestes relatam falha na realização de Pix",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/agora/clientes-do-banestes-relatam-falha-na-realizacao-de-pix-1226",
+   "data": "2026-12-23T00:06:22Z",
+   "coletado_em": "2026-12-23T00:17:39Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "3c6e420c571e",
+   "titulo": "Assembleia Legislativa de Sergipe aprova projeto de lei que cria oito distritos turísticos e amplia oportunidades de investimentos no estado",
+   "veiculo": "AJN1",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbEJUZi1FNU1XU3h2VHlzWTNWQUdHaXowamdGWnYyeWxoWWc2VnpJODRMTzFHQ3Fhc0JaNlN3WkloWUJOUGFBb2lpaVU2dkVYWGtsWTVXRm5KOG1TX3VVazdnQzFMQ3U4ZmJMcWphaF93QkpVZHIweDhsZklXT0NqV3lqR1BaWXoyQ1N1RzNIQTB1Sk1DM0I3QTJRWUhKMXZDSU1yNVNPMnU1eTAyaTZlRk5LSVZfdVpuMUJKZmllWFRXSHRxTlBWakFMN2h4a0FsV19KRXk1Yk84WmppV05SY2dDT0laRjZUWnRuQXpHX1Nkc3c?oc=5",
+   "data": "2026-12-22T23:59:09Z",
+   "coletado_em": "2026-12-23T00:17:39Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
   {
    "id": "3cf5696f6fc7",
    "titulo": "Pazolini confirma Perin na Secretaria de Mobilidade e Infraestrutura",
@@ -845,6 +874,10 @@
     {
      "veiculo": "estadomaior.com.br",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRHVycUR3QWRfVUZ6T19tczhZcnkwWFdXSlhKOWJKajhxOGUzdndlM0JDRUstRnFxNUU3dnl1eTl6cGdzWWMwNTl4S2pTYm1RcWdoZF9fRGpkUmthUDA5YTlMbzVsOVVZdWtNLWFHSXM5bWFjZjNLWWlscC1DWWQ0WnNyNDJGMWF3dzJVVW9wYUYyN09yUVVvMDRpUzZDazU4T2dOM2RZS1NiY1A2a19ZZ3NldUsya1dzVGI3R0RSYjB2d3Z3?oc=5"
+    },
+    {
+     "veiculo": "SiteBarra",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmQ2b1ZpMTd2OTBNWXFxcXEwMXJ2SnRmd3o1enhlbklabVVVajBNREZWLW1jaVVtbjltNmt3QzEwX01sQTc0VTJzRWpHMnBHdExEMHl6TWFQRDZ0NGROV2hSM3BCOXpETGFBNWlGNV9kb0Z1U01NMTVYMXZFdHVpNHBYSzVxMHZzMHJjeEZSRy1ScGhNeDBJMTRsS2pTZ0lzc3otUzdDQld2dWIxdGVhYW9xRQ?oc=5"
     }
    ],
    "possivel": false,
