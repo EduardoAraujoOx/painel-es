@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-23",
- "gerado_em": "2026-12-23T09:17:18Z",
+ "gerado_em": "2026-12-23T10:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 29,
-   "aceitos": 20,
+   "lidos": 27,
+   "aceitos": 18,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 38,
-   "aceitos": 26,
+   "lidos": 37,
+   "aceitos": 24,
    "possiveis": 5
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 40,
+   "lidos": 39,
    "aceitos": 13,
    "possiveis": 4
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 15,
+   "lidos": 16,
    "aceitos": 4,
    "possiveis": 2
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 41,
+   "lidos": 42,
    "aceitos": 2,
    "possiveis": 3
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 52,
    "aceitos": 1,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 9,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Folha Vitória",
@@ -274,24 +274,25 @@
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 446,
-  "excluir": 30,
-  "possivel": 36,
+  "excluir": 35,
+  "sem_contexto": 447,
+  "possivel": 35,
   "generico_sem_ancora": 8,
   "oficial_sem_tema": 4,
   "oficial_divulgacao": 1,
-  "veiculo_excluido": 51,
-  "sem_contexto_com_tema": 16,
+  "veiculo_excluido": 47,
+  "sem_contexto_com_tema": 17,
   "outro_estado": 33,
-  "sigla_sem_ancora": 16,
-  "veiculo_outra_praca": 15,
-  "exterior_sem_ancora": 4
+  "sigla_sem_ancora": 15,
+  "veiculo_outra_praca": 14,
+  "exterior_sem_ancora": 4,
+  "caixa_alta": 1
  },
  "itens": [
   {
@@ -1022,6 +1023,20 @@
    "temas": []
   },
   {
+   "id": "13a3b3f208ae",
+   "titulo": "Pazolini escolhe ex-prefeito da Serra Audifax Barcelos para comandar secretaria estadual",
+   "veiculo": "Serra Noticiário",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN2NkcGtQSXZONDRfdVg3QVplVjA1Z1JwQUxBUVFmNG9tUk16QXJRMDhFR0poMHFvc0pEaGc1cWdZdHVTNHBRMk1EbUdBMmhLU25UT0dBNmRmUEEzdkRUZHBlc2lXLWxGT0x2d3N5Wk05LTh1QU94YUNjd05kSFNxS1ZEWHN2R211SVhLdlpWd1dfbUZvc01tMnhMVENlZkVfTmV0UngtMGF2Qy1CMlE5cG50YWlRS1o4cUpVYQ?oc=5",
+   "data": "2026-12-22T16:50:00Z",
+   "coletado_em": "2026-12-23T10:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
    "id": "efd3af1b9a54",
    "titulo": "Ricardo Ferraço apresenta modelo capixaba de segurança pública a Geraldo Alckmin",
    "veiculo": "Montanhas Capixabas",
@@ -1151,6 +1166,20 @@
    "coletado_em": "2026-12-22T15:17:17Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "07097a67ea6e",
+   "titulo": "Governo do Estado e UFMG iniciam processo de reconhecimento do Clube da Esquina como Patrimônio Cultural Imaterial de Minas Gerais",
+   "veiculo": "Agência Minas",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOTlBiY3ZtWThHNlpWMU9HT3ZZb2FhODI1NXp0QkF6bzk3M1V0UnVmZE9LRzhDWjFkWkxPTHA0MnBPazNKY0s2LWJKUC1YdGNoQWJielV5ejBoUVo5N1VXajhWeVg3MUMtMjBxdVVSakNlN1FoM0ZtbjNZTUZ4R3NBdnFfbHgwMEF6MThvQmJoTVJ0bkVFTEwxbnVYMkR2ZmhNVkRVdEVaQkdjUENSSnZ1UUVCZ01oNjRsTDdFTHJaZVZheGJIenRVNDlzYmtBLURsczctcW1DQUZWVklRRGRSOUlBMGdqeWkwaGt0NkwwRUNHOVlfNjZJdGhDbUpoTnlqS2FlWTVnbWg2WThmdGh3?oc=5",
+   "data": "2026-12-22T15:04:45Z",
+   "coletado_em": "2026-12-23T10:17:20Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": [
     "governador"
