@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-23",
- "gerado_em": "2026-12-23T20:17:17Z",
+ "gerado_em": "2026-12-23T21:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 38,
+   "lidos": 42,
    "aceitos": 18,
-   "possiveis": 2
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 37,
+   "lidos": 38,
    "aceitos": 26,
    "possiveis": 4
   },
@@ -51,7 +51,7 @@
    "ok": true,
    "lidos": 35,
    "aceitos": 12,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -74,8 +74,8 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 9,
-   "aceitos": 8,
-   "possiveis": 1
+   "aceitos": 9,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 29,
    "aceitos": 4,
    "possiveis": 3
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 3,
-   "possiveis": 10
+   "possiveis": 11
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 22,
-   "aceitos": 5,
+   "lidos": 21,
+   "aceitos": 6,
    "possiveis": 3
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 64,
+   "lidos": 63,
    "aceitos": 0,
    "possiveis": 9
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 56,
    "aceitos": 3,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 4,
+   "lidos": 1,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 10,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 36,
-   "aceitos": 7,
+   "lidos": 35,
+   "aceitos": 6,
    "possiveis": 5
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 9,
+   "aceitos": 8,
    "possiveis": 4
   },
   {
@@ -266,7 +266,7 @@
    "consulta": "https://simnoticias.com.br/politica/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -281,19 +281,71 @@
  "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "oficial_sem_tema": 5,
-  "sem_contexto": 424,
-  "veiculo_excluido": 47,
-  "possivel": 47,
-  "excluir": 32,
-  "sem_contexto_com_tema": 21,
+  "possivel": 50,
+  "sem_contexto": 427,
+  "excluir": 33,
+  "veiculo_excluido": 44,
+  "sem_contexto_com_tema": 20,
   "oficial_divulgacao": 1,
   "generico_sem_ancora": 8,
   "outro_estado": 40,
   "exterior_sem_ancora": 4,
-  "sigla_sem_ancora": 13,
+  "sigla_sem_ancora": 14,
   "veiculo_outra_praca": 19
  },
  "itens": [
+  {
+   "id": "f283e81e6f5d",
+   "titulo": "Deputada federal do ES, Jack Rocha vai assumir ministério no governo Lula",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/deputada-federal-do-es-jack-rocha-vai-assumir-ministerio-no-governo-lula/",
+   "data": "2026-12-23T21:00:41Z",
+   "coletado_em": "2026-12-23T21:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "d095d7a68bd8",
+   "titulo": "Vitória supera R$ 1 bilhão em ISS e prevê orçamento recorde",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/politica/vitoria-supera-r-1-bilhao-em-iss-e-preve-orcamento-recorde/",
+   "data": "2026-12-23T20:42:04Z",
+   "coletado_em": "2026-12-23T21:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "d432b7f014ad",
+   "titulo": "'Senti que era uma convocação', diz Jack Rocha, deputada federal do ES que assumirá o Ministério da Igualdade Racial no governo Lula",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdnZuZWN2S3p1Q2pJa1RES0xUUi1hX0loVXB2bmpMazc0MjJFS01MbGxwV3Z5ZkJzbWNYcVZiUGdpSFd4akpjNGtoX3VBcnZoNUtZMHY2cWlFRHlhTmlHbjBBV2lJNi1zX0hFa0NxZGhCOWUydEZVSnJlLU9KMjlBdUU4S0ZNZDYyMmxFWlB4dVB0Y184c2NGVnVaWTFSbjUxbkMxRlE2MWZYUDhlUnRVVWtKVkZ4Z0xtbGlJUXM1eDA2SFhtcm92amVKV0lNV095TWZWLWIxcHB0c0UzclhUSEZsd1puaGZDNXhuZU1ESl8wNEFMZjMxa2lR0gGIAkFVX3lxTE9iNFd6TUxDT3RKcnFUNnFTNUVxcTd1bFVnaEFVZlA0Y0RuWkc3aDJDdWdHQ01obEFvNk8yQ1h5d0VLUmpuRW5hNHNpLWtJaXVKT0dBZmFlRkF3VzQtUXFkV3FjU0tiV0tnWHhLNlQ2dDAyWW5VbUNsUWFaTTdVdWthaGtHemszUEFFenRKMXB2T3poVjR0cVpPdmZJUURFLU5sUnBDMXU4Zzlqb3VfZXYwMWJrUkx2SFVKWUxpN0l1OWJtbFlWS080SVlKZEJrZ2FaMWVRa3ptb0RBaWNNMzgyVXhMTGlfYlJTaVFnRzFFbTRvT0NLLW5OOUd5SFBJMXFGRjhqUXNoMw?oc=5",
+   "data": "2026-12-23T20:21:21Z",
+   "coletado_em": "2026-12-23T21:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "94a023696510",
+   "titulo": "Estabilidade pré-aposentadoria: decisão unânime do TST",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZSEJyWGJCZXlhNV9SS0xnSGFsbW1GVTdGYXpELWt6ZnB2bGdKOTBVcWlOOHpxUTFHclFTSnRaN2tYNzlJOFVMWDFJTENWTnR0S2FsV1h4YTI1TV9STHBBTV9xcS1nbTdVVzRtQlp3VUtRaWFVY004d0VlTnlBdw?oc=5",
+   "data": "2026-12-23T20:14:27Z",
+   "coletado_em": "2026-12-23T21:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "056529c83e72",
    "titulo": "Quem é Camilo Santana, um dos líderes da virada de Lula que comandará a Casa Civil no novo governo",
@@ -344,6 +396,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "39dd4152939d",
+   "titulo": "Show de Shakira cancelado em Cariacica (ES): veja detalhes sobre reembolsos",
+   "veiculo": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ2twaDVqdVpwbEdtV3BobjBfdlJrYV9mbXBfVDBlS3FkQ0ZzWkkxTjg3cUtxcDExaHNsUGJXdU5GUzI4dGhOQl9DcklsLW1Wd3B5SkdsOWtnZVhIWXQ0ZFdweUczTlVTX0pBaHIxOXZJSml6YVItWWo4bkQyMTlvZ1pDQkIxRWIxN3ZGdVZINkNSRmdmaFU4MXN3b1FZYXhHWDFQcmg4WGRkMGlValBwOHFFQngydEE2aVc4bdIBwgFBVV95cUxPRnNNdnVhZlNnaFp5TkJBSmVERXpUeUFZZDhQZ2c1WGdVb0NOY2lka0lNd3llLVlGNU9pV2ZJYXRTckFwTU9ieXZRTGhIWVFBbHlMMFVXeDhOQXphMTd6Qml5c0xwZG5mSV91ZHN2R2Q3LUo5emt5cWFOS19LcXUwUFNVdXVhZjhSc05KTzVjOTc0cFplMENhRnFOanV1djJyUWxsNDB4OEw5WUNwOXNXTXE2VHJrOFpqbXpjdzlEUmRudw?oc=5",
+   "data": "2026-12-23T19:43:23Z",
+   "coletado_em": "2026-12-23T21:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
    ]
   },
   {
@@ -450,6 +516,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "cba4f03ba8ad",
+   "titulo": "Detran adia licenciamento para junho em 2027 e muda prazos de seis finais de placa",
+   "veiculo": "Região News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZWpLSjlreUpSZGpWS2ZzcFVzSVpxWF96N2VOQngyVEh5blU0bzFUbFM3blp3cjhkNW1ULUJvQUd6VEJLRlR3NnF2UWRRYXUtM2liYkhDVzViVTNodmFxTEx6T1FMQ25ITXl3bmd2eHNjYWtBd296cDg4RUN2YXJ3aEpsNjFaRVIxZXRzbmJ0WjlPZ05qMGdVZkRXOG5veVM1Sm1keEVDa2lhWndjelg2UlduWVVKbnNlUFE?oc=5",
+   "data": "2026-12-23T18:27:00Z",
+   "coletado_em": "2026-12-23T21:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "c80502d6147d",
