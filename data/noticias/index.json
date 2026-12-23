@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-23",
- "gerado_em": "2026-12-23T15:17:34Z",
+ "gerado_em": "2026-12-23T16:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 35,
+   "lidos": 50,
    "aceitos": 21,
    "possiveis": 2
   },
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 37,
-   "aceitos": 25,
-   "possiveis": 5
+   "lidos": 38,
+   "aceitos": 26,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -41,17 +41,17 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 8,
+   "lidos": 10,
+   "aceitos": 9,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 41,
+   "lidos": 44,
    "aceitos": 15,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 7,
+   "lidos": 10,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 43,
+   "lidos": 41,
    "aceitos": 6,
    "possiveis": 2
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 3,
-   "possiveis": 9
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 23,
+   "lidos": 26,
    "aceitos": 6,
    "possiveis": 3
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
+   "lidos": 60,
    "aceitos": 0,
    "possiveis": 7
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 40,
+   "lidos": 38,
    "aceitos": 2,
    "possiveis": 3
   },
@@ -154,7 +154,7 @@
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 54,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 5
   },
   {
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 35,
+   "lidos": 37,
    "aceitos": 10,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 11,
+   "aceitos": 14,
    "possiveis": 1
   },
   {
@@ -218,8 +218,8 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
-   "possiveis": 1
+   "aceitos": 0,
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -251,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 12,
+   "aceitos": 14,
    "possiveis": 4
   },
   {
@@ -265,39 +264,145 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 2
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 6,
  "descartes_na_coleta": {
-  "possivel": 33,
-  "excluir": 31,
-  "sem_contexto": 414,
+  "oficial_sem_tema": 6,
+  "excluir": 33,
+  "sem_contexto": 454,
   "sem_contexto_com_tema": 22,
-  "oficial_sem_tema": 4,
-  "oficial_divulgacao": 1,
-  "generico_sem_ancora": 6,
-  "veiculo_excluido": 46,
   "outro_estado": 38,
+  "possivel": 37,
+  "oficial_divulgacao": 1,
+  "generico_sem_ancora": 7,
+  "veiculo_excluido": 47,
   "exterior_sem_ancora": 3,
   "sigla_sem_ancora": 13,
-  "veiculo_outra_praca": 15,
+  "veiculo_outra_praca": 16,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "9eeabe654f13",
+   "titulo": "Reforma tributária e acordo para adiar calendário",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcEdoeWt4VzhxWGNVUUZoT3hLRTROODljMndJMTNjR1JULS1oRDMtV0NDS1UwVWN4cWZlVURoNjk1RGoyakVHUVo3TGl3ZDZ0cEY4Wmo0WWRFeDd4UkdQQmIzTVJYXzhHaC1PS25fbW5wOXZnTEhNUVdDZUNBQnZOamF4Tjk5cGYtc2ZmSzlFaWtBRU0?oc=5",
+   "data": "2026-12-23T16:06:09Z",
+   "coletado_em": "2026-12-23T16:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "473076b1ab30",
+   "titulo": "Show da Shakira no ES é cancelado; saiba como receber o reembolso",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/hz/cultura/Show-da-Shakira-no-ES-cancelado-saiba-como-receber-o-reembolso-1226",
+   "data": "2026-12-23T16:06:04Z",
+   "coletado_em": "2026-12-23T16:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "c14e98026214",
+   "titulo": "Pazolini diz que é fã de forró e que vai passar o Réveillon em fábrica",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/pazolini-diz-que-e-fa-de-forro-e-que-vai-passar-o-reveillon-em-fabrica-1226",
+   "data": "2026-12-23T15:42:08Z",
+   "coletado_em": "2026-12-23T16:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "b29db47391c1",
+   "titulo": "Pazolini delega a futuro secretário escolha do comando das polícias no ES",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/pazolini-delega-a-futuro-secretario-escolha-do-comando-das-policias-no-es-1226",
+   "data": "2026-12-23T15:26:13Z",
+   "coletado_em": "2026-12-23T16:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "be210bbf6fa5",
+   "titulo": "Consultoria da Câmara divulga Raio X do Orçamento de 2027",
+   "veiculo": "Site da Serra",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQTZjaGdRMG8zR3lvVC1HVEJuQTdoV3RmVzBZMFRVYkJ5cHN6dHZkMXV3eE1xNTZncFVncExnQndoQU9jMzhSdzVFYnRvVFVDQWpLSUtSaTBMcFJUcnBKUDRwNXB5b2hpM2FES3pnS2VmNlV6MFNoSnFENS1lSUlVdDltRldvUnRnaHBfZUppVFBwUklQcVVYSmY5dkw?oc=5",
+   "data": "2026-12-23T15:22:00Z",
+   "coletado_em": "2026-12-23T16:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "15c52791407b",
+   "titulo": "Governo do Espírito Santo cancela reserva de estádio para show de Shakira",
+   "veiculo": "nn1.com.br",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYTJrcWlPd0V1NllKZl9YNDN1WjhCZ3hjWkNqU1luZHdSeWZSbDJkWi1kSDIyZFo1bElSTTlzWlI2QTR3X0theVptLV9pS3l4Y1FmajZtWldoemE1cTlVNXc4U1VXZnR5SC0xdnpRVDFoaGY4WHIyS09nNU9EQ0dXNDh2emVPZUxqMG9LeHNmbEVBVE1PZ2xlQXgyM1BsTG1aTUxCc01n?oc=5",
+   "data": "2026-12-23T15:20:00Z",
+   "coletado_em": "2026-12-23T16:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "0be065d691c1",
+   "titulo": "Após 13 anos de impasse, Ceturb avança na regularização das lojas dos terminais do Transcol",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/espirito-santo/2026/12/ceturb-lojas-terminais/",
+   "data": "2026-12-23T15:16:12Z",
+   "coletado_em": "2026-12-23T16:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "3a7641d8526d",
+   "titulo": "Shakira no ES: tiqueteira inicia reembolso dos ingressos após cancelamento oficial",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/entretenimento/2026/12/show-de-shakira-reembolso/",
+   "data": "2026-12-23T15:15:01Z",
+   "coletado_em": "2026-12-23T16:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
   {
    "id": "9d8abdac2c2a",
    "titulo": "Pazolini quer integrar guardas municipais da Grande Vitória ao Ciodes",
@@ -337,6 +442,10 @@
     {
      "veiculo": "Agora ES",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYk43MURJT0ZodU9Lemt6Y0dSVEhfR2JHallrcGppeUJ2ZzBGTXJ2djZnV0lJb0ZzdmxOU215d3hNdTFDenQyQjZQN1RKM0gyUWFKMk5ubmJzQ2xCeG9qN2dpVmMteXNXVVpUb1N5am01WC1ndXpLX3pKbEtsdTBkclFaWVFLd2RJTW1TRE0tWnlvUWM1WDg0LUhqb1piZkJTVlBnd25meXUtbXc2S2xYZ0FkdUVYZ004M3ZkdFB5bG1SdWx2LU1wRGFhU28xczA2QkpfRUhZNnE?oc=5"
+    },
+    {
+     "veiculo": "Governo ES",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2FlRWwzbU1GcGRyWGFDNHg3VDY5NFI0dFEtNmlCVXl3OTJqbWlJRkp0V2VZVzNGd1hIRFVhREFPT2Rmb0tDbEEzVC10Ym83ZnpFdW9Da0psX2tRcGhnOEFnbmxOVWVROFNkRjdVQ1dFOGEyc0xKemZ3VVRULVpKamVPbGpLS2pQVGczT1l2RDFHa0hIX0Npc0tPWXhFVUlEVEZMN3pBdDRUVXAyQVkwRjltYUw0eXRYM1psNkV5WUYxM0p3?oc=5"
     }
    ],
    "possivel": true,
@@ -364,6 +473,18 @@
    "coletado_em": "2026-12-23T15:17:34Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "ec3fb1c8751b",
+   "titulo": "Sítio Histórico de Santa Teresa tem valor cultural reconhecido oficialmente pelo Estado",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/entretenimento/cultura/2026/12/sitio-de-santa-teresa/",
+   "data": "2026-12-23T14:57:10Z",
+   "coletado_em": "2026-12-23T16:17:18Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": []
   },
@@ -991,6 +1112,10 @@
     {
      "veiculo": "vamos adiante",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa3lLRVYwU0ttVUVDZWEtdlV0QmpIbW5ZdnB2M3BkaUF1UjVJMmwwT1lsWllWMV9NUGFNMmM0NDN2YXV3TXZaenBZb0Fzd09tTUFDZC1BSXhYV2xtZWUweU8zQzN5ZmVmbXJQTVYzWUFtbm5JdlpWdjNiZzFHUmxTQWFnTkwxS0N1Y0d2X3ZlLWMzMElWSjZFRlFTSDRhZVBfOVJvX1B6RUt4QTE0YnFESDkyZEt1RkdsTlZSTThIeGlEdGJqT0xoUGJuUk5TOXRkNlJZd0J4czNmSUJWNktOaHhNb3M?oc=5"
+    },
+    {
+     "veiculo": "SiteBarra",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbktjcUtSQWFYa2JtNDNyeFh0UGZxQzF1ZWRuXzFLOERNWFNuS0NhamZ1ZTJQX0g4U0ZNNE1rSVBkYlZ0SklFNjFhRS1RRk94Szg1V1plZEhDWFhKa3FjM2hORk5EVkVEMHg2NHl1Tl85OVlOUm1Zd1I4c0xXOHNhOHRRWXItWGEybFhWM1Baa3VkQVNGREJhX25MOUFLdE9wYWF6eUxreXpJV3VnTF9DWU4wOEU2X1E3bVhYMGwzNDNBcEt5S3dCOUNRY1pkTlN0dHc?oc=5"
     }
    ],
    "possivel": false,
