@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-24",
- "gerado_em": "2026-12-24T18:17:20Z",
+ "gerado_em": "2026-12-24T19:17:33Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 50,
-   "aceitos": 17,
+   "lidos": 45,
+   "aceitos": 14,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 58,
-   "aceitos": 28,
+   "lidos": 57,
+   "aceitos": 25,
    "possiveis": 6
   },
   {
@@ -34,22 +34,22 @@
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 9,
-   "possiveis": 0
+   "aceitos": 8,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 10,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 22,
+   "lidos": 23,
    "aceitos": 4,
    "possiveis": 6
   },
@@ -66,7 +66,7 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 20,
-   "aceitos": 5,
+   "lidos": 17,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 61,
    "aceitos": 1,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 9,
+   "lidos": 7,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 7,
+   "lidos": 29,
+   "aceitos": 6,
    "possiveis": 3
   },
   {
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 2
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -250,7 +251,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 10,
+   "aceitos": 8,
    "possiveis": 3
   },
   {
@@ -258,42 +259,56 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 1,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
   "oficial_sem_tema": 5,
-  "sem_contexto": 439,
-  "generico_sem_ancora": 7,
-  "possivel": 42,
-  "excluir": 40,
-  "sem_contexto_com_tema": 24,
-  "veiculo_excluido": 32,
+  "sem_contexto": 402,
+  "generico_sem_ancora": 8,
+  "possivel": 41,
+  "excluir": 37,
+  "sem_contexto_com_tema": 25,
+  "veiculo_excluido": 31,
   "oficial_divulgacao": 1,
   "veiculo_outra_praca": 31,
-  "exterior_sem_ancora": 4,
+  "exterior_sem_ancora": 5,
   "outro_estado": 42,
   "sigla_sem_ancora": 11
  },
  "itens": [
+  {
+   "id": "1d9934a79355",
+   "titulo": "Cashback na conta de energia, água e gás: governo confirma para brasileiros que seguem estes critérios",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRWxQZW1wanAxcXQ0b3h5em5ZZjZodWRqSXpFenFsNm9jSkFpOHQ1V1piLUYtLUlhTjBlLW5PWFQybmZqekRQODZTRGJsS2JETnVka3ZjeXp2eVlYdGlBUzkzeWxmSzc1TU1fdGV4VUxVemNWSHVLLXBsY1kzVlhDWkNTTmtXYUs4c2UtQ3VLZWRLNzdTNkl2TnJOeHZod1ZfRTFYSC1DdWxjRG5BSEpXMGRwb1AyX0tXNE8wMXh1VGFYZkIxMEEzc3hUdGRzbEF5cjF1NV9tR1U?oc=5",
+   "data": "2026-12-24T18:35:00Z",
+   "coletado_em": "2026-12-24T19:17:33Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "18f1b1111524",
    "titulo": "Pazolini compartilha almoço de Natal com trabalhadores da limpeza urbana",
@@ -547,6 +562,18 @@
    "coletado_em": "2026-12-24T13:17:27Z",
    "outras": [],
    "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "885718785030",
+   "titulo": "Radar Agtech ES: Seag apresenta resultados na segunda (28)",
+   "veiculo": "ES Brasil",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcmVYeGdHTXVRRWE0aEcyYkFwSXZ2TlhHejBIZnl6SkIxaWRxS0xncWEtWjQ4ZjhuQ25ONC1yVV9ibWhBXzZUNlBVWDhhQl95U24tQkM3cVM5U29kU3hZd2xlbUw0Zm13U1dWQ0JseHZYRElkQWtJcFoyaWNJSzBTYQ?oc=5",
+   "data": "2026-12-24T12:27:00Z",
+   "coletado_em": "2026-12-24T19:17:33Z",
+   "outras": [],
+   "possivel": false,
    "triagem": 9,
    "temas": []
   },
@@ -1508,7 +1535,12 @@
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdFJMVDktclBuN2JNU0h6TmwxWHllVDJ5dWhWTVlZQm5NVVNVTFJGOXlBVkpGVmRrYS1rUUw2d1EwQmhqWk13V0FFZnlyUWF4YS12Z0Vsb3d1ZWwxMHFRYVpFNU51ekRuNE8ybUxHMzIydXB4dGZWbjVTQ2FUZGltVzE2d0txcDZiM3ViMk03Sm5Fd1p4Y0RsVnFDUnhaelZtMGo1eUYwTjkwZ25nWG1pUW9VOWhrOUNVdVNiaDJoSmJyZGpNeVNuanVMRTdMRUpReDZNa0RQYWdCaE5aMi1PUmVn?oc=5",
    "data": "2026-12-23T15:02:11Z",
    "coletado_em": "2026-12-23T15:17:34Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Governo ES",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMjJybUVKSlhvVkZ0LXIzMTg4OGlLOVNKdHNfa2tJNVEtOGJMVURSanMyYVJNT0dNaWlvUlRCRDlxYmwtSzd5a2J5NjVMaVlvb0djQnNkQ25IVFBGYkR2RHJpSW5vTzFyRDBORjlpZ216Yy1sNTBOWUppZDE4SzcxYm9PV3QtOWNmMWFHZjZ5QVFEUVNkQUhLYlN5NHNpX0luNlZ3bGplSUFHdWhuUGQ5R3hNWFdyOWtKVG5PTE02SV80SUhmR1E?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": []
@@ -1702,6 +1734,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "d9f60c1a4c25",
+   "titulo": "R$ 54,9 milhões na véspera da votação do orçamento 2027",
+   "veiculo": "Repórter Nordeste",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUEF6NnlYMm1GSG9XaXBGbWZibk40ajFqdmFuSHQ0M0JWaFlSYlg2eFF1cEpUQVNkbUtzN2ZicW8xb3p2X05vSjZiYWFvNDBVWU9XZFBIUjAwV3psbjdJcWZ5WXZSZGFFSTNmR1I4TDFROUoxNXZRNmppSjVIZnNCNkhteVZzV0dzcF9Bbllzc9IBlAFBVV95cUxQcGFoanExRkZiSTJrbkRLa3ZqQ0c5NHdFN3I1ZjBNWjFxUmtfd2xWUzY4Q2VMbmJ1QkRSN0NrUGJYVXpDRU83a0x6ZFp2cXd2amRjQk5NcFZfLTByUVFSUEc0b05RcGx3eFJqeGdnSXh0VTFOWTBGaXBIX0lmdEpEOFlaQzdEVHA1ZFhpNGJxSVlEQUR4?oc=5",
+   "data": "2026-12-23T09:00:00Z",
+   "coletado_em": "2026-12-24T19:17:33Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
    ]
   },
   {
