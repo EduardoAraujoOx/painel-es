@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-24",
- "gerado_em": "2026-12-24T16:17:20Z",
+ "gerado_em": "2026-12-24T16:30:40Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 56,
+   "lidos": 55,
    "aceitos": 19,
    "possiveis": 3
   },
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 50,
-   "aceitos": 28,
+   "lidos": 49,
+   "aceitos": 29,
    "possiveis": 6
   },
   {
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 54,
    "aceitos": 2,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 1,
-   "possiveis": 1
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,20 +279,20 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
   "oficial_sem_tema": 6,
-  "sem_contexto": 431,
-  "possivel": 44,
-  "excluir": 43,
+  "sem_contexto": 404,
+  "possivel": 43,
   "sem_contexto_com_tema": 23,
-  "veiculo_excluido": 37,
+  "excluir": 41,
+  "veiculo_excluido": 33,
   "oficial_divulgacao": 1,
   "generico_sem_ancora": 6,
   "exterior_sem_ancora": 4,
-  "outro_estado": 41,
+  "outro_estado": 44,
   "veiculo_outra_praca": 25,
-  "sigla_sem_ancora": 12
+  "sigla_sem_ancora": 11
  },
  "itens": [
   {
@@ -412,6 +413,20 @@
    "triagem": 9,
    "temas": [
     "controle"
+   ]
+  },
+  {
+   "id": "b90792bf6de9",
+   "titulo": "Lorenzo Pazolini se reúne com líder da Igreja Cristã Maranata",
+   "veiculo": "Pérola Capixaba",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWDdFM1o0UktFdEhfVlRac0RadXlZN0RTY2E1LWRpZXBwMklyWDY5S3U5LTVpaHY0N2xuNHNYTHY4dlBMeFRvMF9Ud243dGdjWTQ1cWZfR3h6dEk1aUNfbC1Ubm90VFNQckJVXzBSMGMzRWFBdTVYWjJYdVFsd0JNeS1YZnF2eGdJRU9nWUFJOEhvZWZseXBtcG00X3F1TVYwd2s0dFhxVmRoQ0nSAbMBQVVfeXFMTUlFdFpPU2x4b1U0TXE5NlVieHI4c1AzcEhPNU5PT3NxSDloQUtzaEw5Q09kV3Y1SVhkRVFGdW5ucEs0cmtuWGlnMmlGRmNoOVduUGkyR216MzQ2VllVWjk5OWRqb01IX3dhdDFUMjREWW1XUDYxWkNVX01EdTBvMm1GamkzYnp5aXZhMWNiYUtnQ3JVU2dGZWFEQTZpNWVOaXQzbmhzU3Bsb19YcmQ4dkxGNGs?oc=5",
+   "data": "2026-12-24T13:36:44Z",
+   "coletado_em": "2026-12-24T16:30:40Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
    ]
   },
   {
