@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-24",
- "gerado_em": "2026-12-24T17:17:18Z",
+ "gerado_em": "2026-12-24T18:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 52,
+   "lidos": 50,
    "aceitos": 17,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 50,
-   "aceitos": 27,
-   "possiveis": 5
+   "lidos": 58,
+   "aceitos": 28,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 23,
+   "lidos": 22,
    "aceitos": 4,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -73,8 +73,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 8,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -89,9 +89,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 4,
-   "possiveis": 4
+   "lidos": 30,
+   "aceitos": 5,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 18,
+   "lidos": 20,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 34,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 8,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 32,
+   "lidos": 31,
    "aceitos": 7,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 2,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Folha Vitória",
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 11,
+   "aceitos": 10,
    "possiveis": 3
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -281,19 +281,45 @@
  "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "oficial_sem_tema": 5,
-  "sem_contexto": 435,
-  "possivel": 45,
-  "excluir": 39,
-  "sem_contexto_com_tema": 23,
-  "veiculo_excluido": 33,
-  "oficial_divulgacao": 1,
+  "sem_contexto": 439,
   "generico_sem_ancora": 7,
+  "possivel": 42,
+  "excluir": 40,
+  "sem_contexto_com_tema": 24,
+  "veiculo_excluido": 32,
+  "oficial_divulgacao": 1,
+  "veiculo_outra_praca": 31,
   "exterior_sem_ancora": 4,
-  "outro_estado": 43,
-  "veiculo_outra_praca": 28,
-  "sigla_sem_ancora": 10
+  "outro_estado": 42,
+  "sigla_sem_ancora": 11
  },
  "itens": [
+  {
+   "id": "18f1b1111524",
+   "titulo": "Pazolini compartilha almoço de Natal com trabalhadores da limpeza urbana",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSW9zLXRneG1leW53QVV3TVhfVXFjUVlYVW12bXhqUWxacUZoVnFQZEN5eVZ4Z3hOWVJ2QmdyTHpJRkVsR3hHU251aTFNZGpFQkMya2thTUN4bzNtanBWTHVOdzBmXzRPR3FscXFWd25JVTZNOFhnS19HTGxQZnBXZzZEVFBTWG1pcUZ6MFVod0VKbElWbFZJNDc2NWhVZw?oc=5",
+   "data": "2026-12-24T18:11:32Z",
+   "coletado_em": "2026-12-24T18:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "9b823909c280",
+   "titulo": "Pix do Banestes volta a falhar na véspera de Natal",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56SGdHRDVFQ0p5MXgxN21qX2FpOExnSmtsUTN5NHpHSTFraFdjdFg5OXBwQVZRWWNfNEYwaUtwSzBXVXpQOTBOSkJLdzJPNUpDT3RJSGJtakRqX1A2VmtGWU5ZR016V2s3U0lHNUFkc0N5NEtmZTlTbHNWUDF4UQ?oc=5",
+   "data": "2026-12-24T18:04:48Z",
+   "coletado_em": "2026-12-24T18:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "ad46fd064455",
    "titulo": "Servidora do TCE-ES morre em acidente a caminho de casa para passar o Natal",
