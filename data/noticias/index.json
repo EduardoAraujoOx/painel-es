@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-24",
- "gerado_em": "2026-12-24T11:17:34Z",
+ "gerado_em": "2026-12-24T12:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,15 +18,15 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 48,
-   "aceitos": 19,
+   "aceitos": 18,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
-   "aceitos": 27,
+   "lidos": 49,
+   "aceitos": 26,
    "possiveis": 8
   },
   {
@@ -41,16 +41,16 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 6,
+   "lidos": 8,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 30,
-   "aceitos": 7,
+   "lidos": 26,
+   "aceitos": 4,
    "possiveis": 8
   },
   {
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 7,
+   "lidos": 10,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 28,
+   "lidos": 29,
    "aceitos": 5,
    "possiveis": 3
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 21,
-   "aceitos": 6,
+   "lidos": 20,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -139,21 +139,21 @@
    "ok": true,
    "lidos": 59,
    "aceitos": 0,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 36,
-   "aceitos": 1,
-   "possiveis": 5
+   "aceitos": 0,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 57,
    "aceitos": 3,
    "possiveis": 4
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 9,
+   "lidos": 10,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 34,
-   "aceitos": 6,
+   "lidos": 35,
+   "aceitos": 7,
    "possiveis": 5
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 4,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Folha Vitória",
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 3
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -265,38 +264,64 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "oficial_sem_tema": 8,
-  "sem_contexto": 388,
-  "possivel": 48,
-  "excluir": 39,
+  "sem_contexto": 426,
+  "possivel": 50,
+  "sem_contexto_com_tema": 18,
+  "excluir": 41,
   "veiculo_excluido": 45,
-  "sem_contexto_com_tema": 19,
   "oficial_divulgacao": 2,
   "generico_sem_ancora": 7,
-  "outro_estado": 39,
   "exterior_sem_ancora": 4,
+  "outro_estado": 38,
   "veiculo_outra_praca": 21,
   "sigla_sem_ancora": 13
  },
  "itens": [
+  {
+   "id": "5ce6b078f3bc",
+   "titulo": "Nesta quarta-feira (23), a assessoria da Fever anunciou o cancelamento do show que Shakira faria no Espírito Santo. A apresentação estava marcada para o dia 3 de janeiro, no Estádio Kleber Andrade, em Cariacica, na Grande Vitória. A plataforma, respons",
+   "veiculo": "Instagram",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MSzFjSlptMUs1NjBnZ2w5LWlSNWRjLVBybW1LdlVBUzZoeGlwdFBsa3gwVnpNSWFWQ2QtN2lBWnlzRXA1dFB1SXlUaWhKYWhJZnc?oc=5",
+   "data": "2026-12-24T11:41:40Z",
+   "coletado_em": "2026-12-24T12:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "08ba502d602e",
+   "titulo": "Mesmo sem transição, Bárbara defende continuidade da Setur com JHC",
+   "veiculo": "GazetaWeb",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTGMzWGo4NHVlRENxX19KR0pJU0FTc3FuSVpITWxhdmM5cUpTQWR3bFJoVmF3Wktua0hkMTJrZFl1ZzhDOUZOSzB5S1VKandXUlFIdk9iT094VGJheXpkeGljNnlPRHE4OEtPRURSR2xmRG1leGNkRkJ2Yk1SVlhIZlRveGd0emRvM0R3VzNaZVNTTHZZRnByTEpLZkFQejF5aWU0VDhHOGhrZXo3M1BnV09vLUwzTXIxWWI0VtIBxAFBVV95cUxNSXY2SFZGTGNCdzFpcG1GcjdUZ2t3WDFhV1hwaHg5YW9LMk1DbXl3VGVPN29RUDc3NE9PaThIdUVRTFBnRUVrQ0thdWw4V29vdElqX19wQ0hOX3htakhvb25CQUpuVC1wZkNTQjFGeXNselNrbXN3WG1xSVFpb3locHg3MTg2RmpZRURnU0I1cVhvMmtLMnV5aUl5aFRlYUsySWVyUG1hamwzODVBRXFBSE1POXZZamRBc1JpMFJTNFhmV0Zq?oc=5",
+   "data": "2026-12-24T11:00:00Z",
+   "coletado_em": "2026-12-24T12:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
   {
    "id": "cc2f979af2ff",
    "titulo": "Casagrande rebate Pazolini: “Discurso superficial de campanha”",
@@ -2022,6 +2047,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "0327c8e90734",
+   "titulo": "Orletti faz campanha de vendas de carros no ES antes dos efeitos da reforma tributária",
+   "veiculo": "Sim Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOTZEVjlMSXVPMmVKRG45ZnRvVnoyWW91TjIwX3B1NFVySmRmU3JoQVBwTkpZbXN3OW1pVFdBNTgzOVRkc3IxX1JkMnVnYVdyRDhQa241TVUwMldETU9MaWFDV09fWmVBMkZHa3pHdHhiVmdzMUVGa1paS2JQd0wwb0lsMVJMTGpYLURrbV82TU0wWU9OSDYxMUtCai1UZWRyNXVjc3ZVaGItci1zQTY1VnI4NkRpLUFFUm9QMWJMTVVhQzNvem1QUDN1eGhQOGdzNEUtRw?oc=5",
+   "data": "2026-12-22T18:18:00Z",
+   "coletado_em": "2026-12-24T12:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
    ]
   },
   {
