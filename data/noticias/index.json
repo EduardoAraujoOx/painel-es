@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-24",
- "gerado_em": "2026-12-24T09:17:19Z",
+ "gerado_em": "2026-12-24T10:17:32Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 50,
-   "aceitos": 27,
+   "lidos": 48,
+   "aceitos": 26,
    "possiveis": 8
   },
   {
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 7,
+   "lidos": 7,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 29,
    "aceitos": 5,
    "possiveis": 3
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 24,
+   "lidos": 23,
    "aceitos": 7,
    "possiveis": 1
   },
@@ -137,17 +137,17 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 59,
    "aceitos": 0,
-   "possiveis": 9
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 36,
+   "lidos": 37,
    "aceitos": 1,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 0,
+   "lidos": 1,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 10,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 32,
+   "lidos": 35,
    "aceitos": 6,
    "possiveis": 5
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 6,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Folha Vitória",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 3
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -274,26 +275,68 @@
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "oficial_sem_tema": 8,
-  "sem_contexto": 421,
-  "possivel": 52,
-  "excluir": 37,
-  "veiculo_excluido": 48,
-  "sem_contexto_com_tema": 21,
+  "sem_contexto": 397,
+  "possivel": 50,
+  "excluir": 38,
+  "veiculo_excluido": 47,
+  "sem_contexto_com_tema": 20,
   "outro_estado": 41,
   "oficial_divulgacao": 2,
   "generico_sem_ancora": 7,
   "exterior_sem_ancora": 2,
-  "veiculo_outra_praca": 19,
+  "veiculo_outra_praca": 20,
   "sigla_sem_ancora": 13
  },
  "itens": [
+  {
+   "id": "cc2f979af2ff",
+   "titulo": "Casagrande rebate Pazolini: “Discurso superficial de campanha”",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/vinicius-baptista/casagrande-rebate-pazolini-discurso-superficial-de-campanha/",
+   "data": "2026-12-24T10:00:32Z",
+   "coletado_em": "2026-12-24T10:17:32Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "cf688ae3c2b7",
+   "titulo": "Pazolini já anunciou 18 nomes para o governo do ES",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS3FpUWVDM3B1MGZ0SkhMVlF4VDFQSnN6TTBXNzZzWkFCbzdZRzZWSTk0X3E0ZVZ1cTlzemZIRmJzTVJPNTlYQVpwLVB1VUt6U0NWcEJHV3hYckFCWURTWHBrd1U1VmM5X3JQWTNLZU1mSDI2eV9JdFNkUDNsR21MXzhIYw?oc=5",
+   "data": "2026-12-24T09:54:10Z",
+   "coletado_em": "2026-12-24T10:17:32Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "3e84bb9b0c40",
+   "titulo": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/economia/receita-federal-e-comite-gestor-confirmam-adiamento-da-reforma-tributaria-para-marco-de-1226",
+   "data": "2026-12-24T09:37:16Z",
+   "coletado_em": "2026-12-24T10:17:32Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "132bb56b5377",
    "titulo": "Indicação de Gilson Daniel para Pazolini está encaminhada",
@@ -447,6 +490,18 @@
    "temas": [
     "pessoal"
    ]
+  },
+  {
+   "id": "0788c4799b67",
+   "titulo": "Secult Homologa Blocos Carnavalescos E Libera R$ 15 Mil Em Viseu",
+   "veiculo": "Portal & TV Gurupi",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSU9ZQkNQRkIyRUVaSFB5NWdHdGpjTUdwRk1VOVVTWmIzRUJPblZ4MXZ2bVk0MGZMaHJUN0t6c0piTXR6VjQ3emZDN3B5cWV1NlhJM0ZMVWdvcm8yeVFZalN6X21zYWt3d0pTbEFMcHVxQXBXSUxjZmlrejlDalI5c2hmVXlrdDJOWTB4U01mOW02UmRyNjdZ?oc=5",
+   "data": "2026-12-23T23:11:16Z",
+   "coletado_em": "2026-12-24T10:17:32Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "f0c910a54e22",
