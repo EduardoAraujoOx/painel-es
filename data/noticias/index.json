@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-24",
- "gerado_em": "2026-12-24T13:17:27Z",
+ "gerado_em": "2026-12-24T14:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 51,
-   "aceitos": 18,
+   "lidos": 53,
+   "aceitos": 17,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 49,
+   "lidos": 48,
    "aceitos": 26,
    "possiveis": 8
   },
@@ -34,7 +34,7 @@
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 7,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -49,15 +49,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 27,
+   "lidos": 25,
    "aceitos": 4,
-   "possiveis": 9
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -73,8 +73,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 8,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 27,
-   "aceitos": 6,
+   "lidos": 26,
+   "aceitos": 5,
    "possiveis": 3
   },
   {
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 4,
-   "possiveis": 11
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 19,
+   "lidos": 20,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 63,
    "aceitos": 0,
    "possiveis": 7
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 35,
    "aceitos": 0,
    "possiveis": 6
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 55,
    "aceitos": 3,
    "possiveis": 3
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 10,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 34,
+   "lidos": 31,
    "aceitos": 7,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 7
   },
   {
@@ -232,18 +232,17 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -265,38 +264,93 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "oficial_sem_tema": 9,
-  "sem_contexto": 395,
+  "oficial_sem_tema": 7,
+  "sem_contexto": 426,
   "possivel": 46,
-  "excluir": 39,
-  "sem_contexto_com_tema": 20,
-  "veiculo_excluido": 42,
+  "excluir": 38,
+  "sem_contexto_com_tema": 21,
+  "veiculo_excluido": 39,
   "oficial_divulgacao": 2,
+  "outro_estado": 42,
   "generico_sem_ancora": 8,
   "exterior_sem_ancora": 4,
-  "outro_estado": 39,
-  "veiculo_outra_praca": 22,
+  "veiculo_outra_praca": 24,
   "sigla_sem_ancora": 12
  },
  "itens": [
+  {
+   "id": "373169881719",
+   "titulo": "Servidora do TCE-ES morre em acidente a caminho do Natal com a família",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/transito/servidora-do-tce-es-morre-em-acidente-a-caminho-do-natal-com-a-familia-1226",
+   "data": "2026-12-24T14:14:25Z",
+   "coletado_em": "2026-12-24T14:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal",
+    "controle"
+   ]
+  },
+  {
+   "id": "19c8ff6f4b61",
+   "titulo": "Assembleia Legislativa fecha 2026 com avanços do campo ao setor público",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/conteudo-de-marca/assembleia-legislativa-fecha-2026-com-avancos-do-campo-ao-setor-publico-1226",
+   "data": "2026-12-24T14:00:00Z",
+   "coletado_em": "2026-12-24T14:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "8304e2dda44c",
+   "titulo": "Servidora morre em acidente a caminho do Natal com a família no Sul do ES; irmã fica ferida",
+   "veiculo": "G1 Espírito Santo",
+   "url": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/24/servidora-do-tribunal-de-contas-morre-em-acidente-a-caminho-do-natal-com-a-familia-no-sul-do-es-irma-fica-ferida.ghtml",
+   "data": "2026-12-24T13:17:12Z",
+   "coletado_em": "2026-12-24T14:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "3d9985f358c2",
+   "titulo": "Pazolini se reúne com presidente da Igreja Cristã Maranata no Espírito Santo",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVNsVVVWaURueURIQXpWYWtET3Rwc1ZMMUpiN0lwS2NodE9lcXdJcUFoZDJiZThLcDhwWWdlV3NmVmcyNVVmRF9fYmtwRmo3QmN2V3V3N3RoVllTZkdMWHFQQUZVRlJROG5TanFaRXQwUmxnZ3Ezc2J2R1h5TmpnbHJaNWw2bEZ4eGcxdzFqN2wzT0dsb0JaOGFxUFBUM3lMV3AyeDlabGNUZElBVDFN?oc=5",
+   "data": "2026-12-24T13:16:51Z",
+   "coletado_em": "2026-12-24T14:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "f025dd8b5472",
    "titulo": "Turnê de Shakira no Brasil cai pela metade após cancelamento no ES",
@@ -310,6 +364,18 @@
    "temas": [
     "contratos"
    ]
+  },
+  {
+   "id": "c46b080b8acb",
+   "titulo": "Lula publica decreto e novo salário mínimo será de R$ 1.743 em 2027",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IT0xvaEZDcGhVblBDU2tNOVMwTW0xbThUd0NrY0R1ZzBOamlGcVNwMjlKVkFKT2RpM2tXSW1NNlo5V3JjNFpHMnY2Ql9FVGZfNTgzNktqN1ZfS0ZFaHdNeC1UVEJBSk13c1ROdzZPZVdOd2g4NkNxeTVKUQ?oc=5",
+   "data": "2026-12-24T12:30:22Z",
+   "coletado_em": "2026-12-24T14:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "7b106cb6177b",
@@ -414,7 +480,12 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOamw4bXFvc3ZjZHpOWkZGX1JfckF5V0l3VDlIWjNzOFdqckY4Z2RINUkyVUg1VG1MUm1udlljcEhkODNSZjZPVm05TmRSbjRJOTVlQjA2LXloODBKM2JrZTk0UWNrYTAyY0gxRlJaQTJZOFZJV0xFa200c0tyNVdnWjNBUGpEQQ?oc=5",
    "data": "2026-12-24T08:00:00Z",
    "coletado_em": "2026-12-24T09:17:19Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Noroeste News",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQzVQcXdSTDZac0dKQ09UVEhqY3h4Z2JremlHcnMxNW5PNDRESVktdjNPZUVFbmtJWEwwaXBZbjlPOU83LUp5bzl1cE1JZTFoYVhCajBKTHdUQ2s2S1ZJZGZpZ2F0YlktLVI2NmZYQ0h3Um5TNkZEVWl0Nlh4VVFZSlJQNjU?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -483,7 +554,12 @@
    "url": "https://www.folhavitoria.com.br/policia/pf-apura-se-empresas-usavam-contratos-publicos-para-pagar-propina-no-es/",
    "data": "2026-12-24T01:25:57Z",
    "coletado_em": "2026-12-24T02:39:27Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0wxVWpYYUZBSkx2dmxGZlhjZHhVVDU2QjJqWlpNTUhpQXJ2VzRDVFNlWTRhcWhPbDBEcTJOcDB3dG9WLTU4cXVtQjdiTi1yM0VDNmdYSEFrR29EVEtCeXZld0owODVLSm14M3d2RXVhV0g5N1NRdHN4Qmx2Ujc5OG1na19mNkhUek9DSm9pX1hHWWJTOW5RMWFZeF92NkRTLXd1UlUyTm0ydXM?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -1238,6 +1314,18 @@
    "coletado_em": "2026-12-23T15:17:34Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "3e45fa9ca2a8",
+   "titulo": "Notificações de trânsito serão automaticamente eletrônicas",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdTdzQTA2OWxrVzM3V0NaVTdfOXFucEZ1OWMyLVlSZVlrTF9DdkIwSjZMc1lXaURweWpvSmFtU2szV2R6QjZHRnNlWjlpMTVNcFdEZ3dZSVN2MWIzSFZJdFA1U3RHVWZldmJETjRuaFNfYlZ1bS1oNkdMM2MyQTdiUkxpRmdFOTA?oc=5",
+   "data": "2026-12-23T15:01:00Z",
+   "coletado_em": "2026-12-24T14:17:18Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": []
   },
