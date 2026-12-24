@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-24",
- "gerado_em": "2026-12-24T21:17:18Z",
+ "gerado_em": "2026-12-24T21:59:33Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -19,15 +19,15 @@
    "ok": true,
    "lidos": 42,
    "aceitos": 10,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 61,
-   "aceitos": 18,
-   "possiveis": 7
+   "lidos": 59,
+   "aceitos": 20,
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -49,16 +49,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 3,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 4,
-   "aceitos": 2,
+   "lidos": 3,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -74,7 +74,7 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 9,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 29,
    "aceitos": 5,
    "possiveis": 3
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 18,
+   "lidos": 19,
    "aceitos": 4,
    "possiveis": 2
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 55,
    "aceitos": 2,
    "possiveis": 5
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 6,
+   "lidos": 5,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 23,
-   "aceitos": 5,
-   "possiveis": 2
+   "lidos": 22,
+   "aceitos": 4,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 2,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Folha Vitória",
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 3
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -278,22 +278,34 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "oficial_sem_tema": 5,
-  "sem_contexto": 440,
+  "possivel": 44,
   "generico_sem_ancora": 7,
-  "possivel": 41,
-  "excluir": 37,
+  "sem_contexto": 431,
+  "excluir": 36,
   "sem_contexto_com_tema": 24,
-  "veiculo_excluido": 31,
+  "veiculo_excluido": 33,
   "oficial_divulgacao": 1,
-  "veiculo_outra_praca": 29,
-  "outro_estado": 36,
+  "veiculo_outra_praca": 28,
+  "outro_estado": 38,
   "exterior_sem_ancora": 4,
   "sigla_sem_ancora": 11
  },
  "itens": [
+  {
+   "id": "6c633fb2a9ba",
+   "titulo": "Caixa do ES deve fechar 2026 com R$ 7 bi, diz governo",
+   "veiculo": "ES Brasil",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UUlVZUkl1NkVoMjh6cVh3QTdkdWg4aURVRE9yNTdmMTFPYk9pZDdSMG03d182OFAtQktIRkluZVlINjFObjBmWGh5SUFBTHBsT1I5TFdkd0I3dDExRHZtQnNOQ0dwcEMxZ2tFeG5LRQ?oc=5",
+   "data": "2026-12-24T21:17:21Z",
+   "coletado_em": "2026-12-24T21:59:33Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "ddfe2097d264",
    "titulo": "Fãs de Shakira começam a receber reembolso após cancelamento de show no ES",
@@ -1266,6 +1278,20 @@
    "temas": []
   },
   {
+   "id": "0a99272f381b",
+   "titulo": "Pazolini quer integrar guardas municipais ao Ciodes até 2030",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQm5CbUprdlBEUzRWTldxa0ZuWVZROTRzaG11b2JqaDV6aXd1LXBHazBmZEFXUFFzRFhtOThDYXp4N1hXM3RIb0dYOG9vRm5kZW1CeGlkU2k0Y1hQMWM5WnhwVnp4NWEzMG5JWGlZd0JtM3RLTVJCU2NTQm90UUpOUl9BV1haOWh6ZE9MNnp1c01ZbW1zZjdJWmJR?oc=5",
+   "data": "2026-12-23T18:17:42Z",
+   "coletado_em": "2026-12-24T21:59:33Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
    "id": "c80502d6147d",
    "titulo": "Justiça dá prazo de 180 dias para Câmara de Vila Velha exonerar comissionados",
    "veiculo": "Século Diário",
@@ -1380,6 +1406,20 @@
    "triagem": 9,
    "temas": [
     "contratos"
+   ]
+  },
+  {
+   "id": "adb8321f07f8",
+   "titulo": "Pazolini deixa escolha das polícias do ES com futuro secretário",
+   "veiculo": "Pérola Capixaba",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcndaZFNIcWpmRjBzMzVGT3ExcjREaEI2TFUzcTQ0UTVrQnhKMDNyak10MXFhNmpQT1JudldrUXpoVVUzLVBNcjlLc1lRbFRqQVBxemZiN2VqRXdkdVduQkNFeDRCbjJOSjVLYTJzTXNGZUtGU1U1YU4yUzZwQWU2YVdyX2xuYXZUck5zSGFycEMtVl80NFJRZEs2cUZCMllGc0IwTEtqNNIBrwFBVV95cUxPbnozTzlQX2ZUTlBGOEw0bXNzeERLNE9Vc1gwYzlhTmpMa3VzMmNQX041YmNPbTluNFNVUlNnSkVTVTJuWU84QTF0T1J1RWxuaFhHTHk3RVhwaXZFZTZMV1p2ZDQyZ01aNjlmamxCTXBjdUd6a0ZXdE5SMFo1cnNvM2FnUEVubEFRV1hsS21LbkhEeEYzT0F5ZDRxOXMxR1BETHdNbkZkaDgzMU5fODQw?oc=5",
+   "data": "2026-12-23T16:26:21Z",
+   "coletado_em": "2026-12-24T21:59:33Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
    ]
   },
   {
