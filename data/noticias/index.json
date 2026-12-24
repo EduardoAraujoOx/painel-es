@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-24",
- "gerado_em": "2026-12-24T21:59:33Z",
+ "gerado_em": "2026-12-24T23:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,16 +25,16 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 59,
+   "lidos": 62,
    "aceitos": 20,
-   "possiveis": 8
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 7,
+   "lidos": 9,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 19,
-   "aceitos": 3,
+   "lidos": 18,
+   "aceitos": 2,
    "possiveis": 7
   },
   {
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 8,
    "aceitos": 8,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 30,
    "aceitos": 5,
    "possiveis": 3
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 6,
-   "possiveis": 8
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -113,23 +113,23 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 19,
-   "aceitos": 4,
-   "possiveis": 2
+   "lidos": 15,
+   "aceitos": 2,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(atraso OR atrasados) pagamento fornecedores \"governo do ES\" OR \"Governo do Estado\" Espírito Santo",
    "ok": true,
-   "lidos": 2,
+   "lidos": 1,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 57,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 28,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 54,
    "aceitos": 2,
    "possiveis": 5
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 5,
+   "lidos": 4,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 22,
-   "aceitos": 4,
+   "lidos": 21,
+   "aceitos": 3,
    "possiveis": 3
   },
   {
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 2,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -278,20 +278,20 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
   "oficial_sem_tema": 5,
-  "possivel": 44,
+  "possivel": 41,
   "generico_sem_ancora": 7,
-  "sem_contexto": 431,
-  "excluir": 36,
-  "sem_contexto_com_tema": 24,
-  "veiculo_excluido": 33,
+  "sem_contexto": 438,
+  "excluir": 35,
+  "sem_contexto_com_tema": 25,
+  "veiculo_excluido": 34,
   "oficial_divulgacao": 1,
-  "veiculo_outra_praca": 28,
-  "outro_estado": 38,
+  "outro_estado": 33,
   "exterior_sem_ancora": 4,
-  "sigla_sem_ancora": 11
+  "veiculo_outra_praca": 28,
+  "sigla_sem_ancora": 12
  },
  "itens": [
   {
@@ -405,7 +405,12 @@
    "url": "https://www.folhavitoria.com.br/transito/servidora-do-tce-es-morre-em-acidente-a-caminho-de-casa-para-passar-o-natal/",
    "data": "2026-12-24T17:04:29Z",
    "coletado_em": "2026-12-24T17:17:18Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNVB5bGdaRV93bWV5VTNFdV9kcjFZT0tBaGFKZjEtc0YtNV9FUDhkeDlSWExLa25yTFl5ekxia09WTGFSdzJXdm81ZmE1cHNyMUE0eW0tSEtIQkhUX1Nxa3RNRDFTdElGb2NhUzh5SUc5bUhhczBpUWZER1cwTnRNZjMtTHFTLThkU2cwVUJiY3l6SUE5ZC1QbzNqa29jR3JsX1dRVUp6aU1KU2JMS21BRw?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -717,7 +722,12 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS3FpUWVDM3B1MGZ0SkhMVlF4VDFQSnN6TTBXNzZzWkFCbzdZRzZWSTk0X3E0ZVZ1cTlzemZIRmJzTVJPNTlYQVpwLVB1VUt6U0NWcEJHV3hYckFCWURTWHBrd1U1VmM5X3JQWTNLZU1mSDI2eV9JdFNkUDNsR21MXzhIYw?oc=5",
    "data": "2026-12-24T09:54:10Z",
    "coletado_em": "2026-12-24T10:17:32Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNenhpQkhnUlZ1TlJRRE9rdl90dzlya2dRNHJlR0lGcGV3bE1oUG5oRzJsSlpoZEZST0x2Z2FKRC0yVTE3V0NuRVJKckk1TXFPcmpuM1FERk5kU21LRVFnekRrZDBxeFgxcl9Iakd2SW1HdWhHdW94djNGNHhvM2dqUnVnNC1UdnMzdXpPaFI1TQ?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -1406,6 +1416,20 @@
    "triagem": 9,
    "temas": [
     "contratos"
+   ]
+  },
+  {
+   "id": "2155bfe1286b",
+   "titulo": "Itapemirim ganha campos Bom de Bola modernizados pelo Governo estadual",
+   "veiculo": "Pérola Capixaba",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZEViOFhlT0ZnZjdER0RzUUsteWlfcHJuZXFLVDRGeWYzeDU2Mm5RVHk2aGNJdVY1dG5fNG9ENGRaNGhMYTdwbC14Q3B2b2xxSUh0TS1BSkE2X0EyRXRuY1RrQ3hfdGl1M3ZWdzRyRnF3d2UwZ2ZSNGtHeFFWeFRENUUyOWFkTmJVMmh5U1AtMWZkMG51RkJNVkRCZ09VT2FKeXBV0gGrAUFVX3lxTFBwc3dBeXdxYm9fanpZd0stZG93YUR1enBpSHRlZmw3eUszcWk0UmJtSVpNMXRjQVBPZ3FoSEZTUU1yNThiUjVqT3ZsRG9USGk4dEZZTWtVeTMwWC1LdzF2SDRkNHNwTzhVRUt2YlYxRzNWX1hTdE5STHdIZmF0aHphdEVnSV9tTmRmQTNiYUpXUThPQjJCa3lsNE5ka3NUTk5KcWtBbnptcVBZTQ?oc=5",
+   "data": "2026-12-23T17:21:17Z",
+   "coletado_em": "2026-12-24T23:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "governador"
    ]
   },
   {
