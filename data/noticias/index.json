@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-24",
- "gerado_em": "2026-12-24T00:17:19Z",
+ "gerado_em": "2026-12-24T01:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 46,
+   "lidos": 50,
    "aceitos": 20,
    "possiveis": 4
   },
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 36,
-   "aceitos": 11,
+   "lidos": 34,
+   "aceitos": 8,
    "possiveis": 9
   },
   {
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 5,
+   "lidos": 9,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -74,8 +74,8 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 9,
-   "aceitos": 9,
-   "possiveis": 0
+   "aceitos": 8,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 26,
-   "aceitos": 4,
+   "lidos": 30,
+   "aceitos": 5,
    "possiveis": 3
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 23,
+   "lidos": 24,
    "aceitos": 7,
    "possiveis": 4
   },
@@ -145,15 +145,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 42,
-   "aceitos": 2,
+   "lidos": 41,
+   "aceitos": 1,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 52,
    "aceitos": 3,
    "possiveis": 4
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 10,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 7,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Folha Vitória",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -250,8 +250,8 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 12,
-   "possiveis": 5
+   "aceitos": 11,
+   "possiveis": 6
   },
   {
    "fonte": "A Gazeta",
@@ -278,14 +278,14 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "oficial_sem_tema": 5,
-  "sem_contexto": 428,
-  "possivel": 53,
-  "excluir": 38,
-  "veiculo_excluido": 43,
-  "sem_contexto_com_tema": 20,
+  "sem_contexto": 438,
+  "possivel": 55,
+  "excluir": 37,
+  "veiculo_excluido": 35,
+  "sem_contexto_com_tema": 21,
   "oficial_divulgacao": 2,
   "generico_sem_ancora": 8,
   "outro_estado": 39,
@@ -294,6 +294,48 @@
   "veiculo_outra_praca": 24
  },
  "itens": [
+  {
+   "id": "7d5ea24893c3",
+   "titulo": "Cancelamento do show de Shakira: saiba como receber o dinheiro de volta",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdnZNTnNqMFBmMEJfWThhXzF1WVgycVFNeHZETjV0azZUQVNSbDliSkxrdUYxa3I0ZmNmWWMzWG1IOUN4dTJYd1pnWW4yNFBkXzRKQU5JbjJWTFpkZ0Z5RmdybTh4ZEtPR1V2MC1jR0hLWVhTZkRwbmllTjZPNTZPaUVlZm11NEd0ek52S3F1SGR3aFdBRHBEVVoybmdZSWc1Y1kwWndvRFhtV0VMRDEw?oc=5",
+   "data": "2026-12-24T00:59:13Z",
+   "coletado_em": "2026-12-24T01:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "ba84cebebcab",
+   "titulo": "Show de Shakira no ES é cancelado e reembolso será automático",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84X0xNWFc5b010MDlQRld0MTVKWC1CQXlxS3E0OTNQUkZLRzhRdHFwcG9Kbm53V3FrSzNhWFBTcU1jRWRMVXV6ejI4cFEtd2p4NVUyZ3QtR0VwUkRLbUZfOG9TMzE?oc=5",
+   "data": "2026-12-24T00:35:34Z",
+   "coletado_em": "2026-12-24T01:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "4a5e7417998a",
+   "titulo": "Anchieta troca abono por reajuste de até 48% para servidores municipais",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/anchieta-troca-abono-por-reajuste-de-ate-48-para-servidores-municipais-1226",
+   "data": "2026-12-24T00:18:28Z",
+   "coletado_em": "2026-12-24T01:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "f0c910a54e22",
    "titulo": "Quem é Jack Rocha, deputada mais votada da história do Espírito Santo, que vai ser ministra de Lula",
@@ -659,6 +701,20 @@
    "triagem": 9,
    "temas": [
     "pessoal"
+   ]
+  },
+  {
+   "id": "1ed40f2f5f7a",
+   "titulo": "Show de Shakira no Espírito Santo também é cancelado",
+   "veiculo": "Portal Lineup",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeThiQTJNWmt2X0c0RGVLRkw2WmRjM190NEFGOG9uNHVNYlVRbkZLbHNpNkM3bEpaNFpPME5hdlhpVGd0d20tOWZMZ05KREtuYjN2cFVUMXlIcFI2ZXBUQS01aE96TXE2eE82Z25NV29NYWdsazhTNTJCRko1OHdZSzVKaURlZExSMjRhOUgwem9CVW1zdmVlY3NIMzA5Zw?oc=5",
+   "data": "2026-12-23T17:56:00Z",
+   "coletado_em": "2026-12-24T01:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
    ]
   },
   {
