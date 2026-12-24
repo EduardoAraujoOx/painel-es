@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-24",
- "gerado_em": "2026-12-24T12:17:18Z",
+ "gerado_em": "2026-12-24T13:17:27Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 48,
+   "lidos": 51,
    "aceitos": 18,
    "possiveis": 4
   },
@@ -34,7 +34,7 @@
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 8,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 26,
+   "lidos": 27,
    "aceitos": 4,
-   "possiveis": 8
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -65,16 +65,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 8,
+   "lidos": 9,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 9,
+   "lidos": 8,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 29,
-   "aceitos": 5,
+   "lidos": 27,
+   "aceitos": 6,
    "possiveis": 3
   },
   {
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 4,
-   "possiveis": 10
+   "possiveis": 11
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 36,
+   "lidos": 37,
    "aceitos": 0,
    "possiveis": 6
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 56,
    "aceitos": 3,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 35,
+   "lidos": 34,
    "aceitos": 7,
    "possiveis": 5
   },
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -226,16 +226,17 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 4
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 3
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -251,49 +252,77 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 11,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "A Gazeta",
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 1,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "oficial_sem_tema": 8,
-  "sem_contexto": 426,
-  "possivel": 50,
-  "sem_contexto_com_tema": 18,
-  "excluir": 41,
-  "veiculo_excluido": 45,
+  "oficial_sem_tema": 9,
+  "sem_contexto": 395,
+  "possivel": 46,
+  "excluir": 39,
+  "sem_contexto_com_tema": 20,
+  "veiculo_excluido": 42,
   "oficial_divulgacao": 2,
-  "generico_sem_ancora": 7,
+  "generico_sem_ancora": 8,
   "exterior_sem_ancora": 4,
-  "outro_estado": 38,
-  "veiculo_outra_praca": 21,
-  "sigla_sem_ancora": 13
+  "outro_estado": 39,
+  "veiculo_outra_praca": 22,
+  "sigla_sem_ancora": 12
  },
  "itens": [
+  {
+   "id": "f025dd8b5472",
+   "titulo": "Turnê de Shakira no Brasil cai pela metade após cancelamento no ES",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWjVDbkg2WFdNUnpYQ1RTbFpLU3hoVGw5VEM3WUxmaHk3VFc4UktVa0NsMExTeTM5eFZNMHQ4YmVzNVBOaGhacUhqcWVZUFFWdUt1NWVRNkQtakY3N282M29IbkVBeVc4YmM4RVllLU14emtpSXhTbk5OeGpqdmFKNVRTTzNQaTR4UmZ0UmJQYmdQMFU?oc=5",
+   "data": "2026-12-24T12:42:58Z",
+   "coletado_em": "2026-12-24T13:17:27Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "7b106cb6177b",
+   "titulo": "Salário mínimo 2027 será de R$ 1.743 com decreto de Lula",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IT0xvaEZDcGhVblBDU2tNOVMwTW0xbThUd0NrY0R1ZzBOamlGcVNwMjlKVkFKT2RpM2tXSW1NNlo5V3JjNFpHMnY2Ql9FVGZfNTgzNktqN1ZfS0ZFaHdNeC1UVEJBSk13c1ROdzZPZVdOd2g4NkNxeTVKUQ?oc=5",
+   "data": "2026-12-24T12:30:22Z",
+   "coletado_em": "2026-12-24T13:17:27Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "5ce6b078f3bc",
    "titulo": "Nesta quarta-feira (23), a assessoria da Fever anunciou o cancelamento do show que Shakira faria no Espírito Santo. A apresentação estava marcada para o dia 3 de janeiro, no Estádio Kleber Andrade, em Cariacica, na Grande Vitória. A plataforma, respons",
@@ -1890,6 +1919,10 @@
     {
      "veiculo": "REDE BRASIL DE TELEVISÃO",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeVg1Tnlza1ZDUzAtX1F5WU9oanBjUkMwd2xPRXZ3SU5iYlRSUHNvVlQtaEJvMzh6WVRpNVJnZzZvNllVcEx1X0lXZmdVSENvU0U5R0dES2UtQzRfLWVtbl9sdDQ0bGx5UkxkNW1sZnJHLXJkaTZNT19nNHBtSGc3VVJSd193RDZtWHI0STdtZFFqRXFNV3I1WjZoYmEwSDJMcFpzYk5PNUkwRnZQRkdxUWlxUzMyVTVta1YwZjlDY3Z3VG5lU3VjbjVUN0ZUcHM3WkFRTm53WlY?oc=5"
+    },
+    {
+     "veiculo": "Governo ES",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMVdxUVF6UDEwOFpndlM2UGNxMmRNZW93RzRHRjVuaVRGbmdlMVZyd25TNWR2TmNsVDVLaHh6OG9Ca3R6RGJfWTVEYlJuRWJZRnVPUW5LakZob2paSmFzekNqOFlGUTJFdEljZUluY0w2SnV4SU9PNFdzZjYzcnItU2pJN0pFam5hc0g0WkdCU0hhQnpkQmQ1cm1MdFVVQmtxRm5pQU43NG5UNUJYUlN6R0FqM241X0RiUHgyRGJjWEdtYmlCSUg5Tw?oc=5"
     }
    ],
    "possivel": false,
@@ -2170,6 +2203,10 @@
     {
      "veiculo": "ES1",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNGd6ZlhrdVNGNC1PdTNueGZHM3d3NzY5RkR4bUkwZWgybkFQMXc1WTVBTjVtZXlQNUljZWNVSjhrcXJFOTJJeVNxVlpaVC1UcmtIdlhFa3ZsMmp4YURHTFJYZS1wT3ZBTTNuZEpXSDhMMlRSelV1QktxaWdGWU1EOW9QS19fVVVyZ3BXakR4MElGaXRIV2Jfd1lBTmNWY1hXWVZYUWVJOA?oc=5"
+    },
+    {
+     "veiculo": "Agora ES",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzZUNXZwR2NQd2RtQzAxUllOZEJSaE5oODVyZm9qSHdsY0V0cWZiZXY3Z3pabE9Dak1BU2w5N1dGMFVGNDZqNm9mQXdJeEtoaWtTTjRJY1BpQjhpeHY4VS1tLWV3R2lpeGtJbThpMW9LankwS2ZiNjZla1lCdjN5TVNEMHkzdGRKaHd0UGxEdjBsbXprUVlrYkxOSl90NjhTZzhWc0NleXpvVVhoOVRVNVdUSk5wSXEyX0hmeTR3?oc=5"
     }
    ],
    "possivel": false,
