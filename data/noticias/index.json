@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-24",
- "gerado_em": "2026-12-24T19:17:33Z",
+ "gerado_em": "2026-12-24T20:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 45,
-   "aceitos": 14,
+   "lidos": 44,
+   "aceitos": 12,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 57,
-   "aceitos": 25,
-   "possiveis": 6
+   "lidos": 61,
+   "aceitos": 24,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -41,23 +41,23 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 9,
+   "lidos": 7,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 23,
-   "aceitos": 4,
-   "possiveis": 6
+   "lidos": 21,
+   "aceitos": 3,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 5,
+   "lidos": 9,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -98,7 +98,7 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 7,
    "possiveis": 9
   },
   {
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 17,
+   "lidos": 19,
    "aceitos": 4,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
+   "lidos": 60,
    "aceitos": 1,
    "possiveis": 6
   },
@@ -145,9 +145,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 34,
+   "lidos": 31,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 54,
    "aceitos": 2,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 7,
+   "lidos": 6,
+   "aceitos": 6,
    "possiveis": 0
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 29,
+   "lidos": 27,
    "aceitos": 6,
    "possiveis": 3
   },
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -265,38 +264,90 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
   "oficial_sem_tema": 5,
-  "sem_contexto": 402,
-  "generico_sem_ancora": 8,
-  "possivel": 41,
-  "excluir": 37,
-  "sem_contexto_com_tema": 25,
+  "sem_contexto": 431,
+  "generico_sem_ancora": 10,
+  "possivel": 44,
+  "excluir": 41,
+  "sem_contexto_com_tema": 24,
   "veiculo_excluido": 31,
   "oficial_divulgacao": 1,
   "veiculo_outra_praca": 31,
   "exterior_sem_ancora": 5,
-  "outro_estado": 42,
+  "outro_estado": 37,
   "sigla_sem_ancora": 11
  },
  "itens": [
+  {
+   "id": "ddfe2097d264",
+   "titulo": "Fãs de Shakira começam a receber reembolso após cancelamento de show no ES",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS2NFTnBzQ0RyTjRaM3I2OFBuNFp0a28yS0lKaHdqOGU3WXY2U281NHF1dFpfdUhLcG1EM3BNSURmUGg3UFl6b2I0Q2J1R3JrLUtzREQ0TGdrV25SMWNTbXhmTEdOVXV5TmtJU0tKV1M1R1B2eWU1cXlwLXVnQTdqWTJzSHpQMF8yWHhOUjNjbFlDaTdUWWxjbld4THVlUFJidzNSTjNZXzUydmhVUjZFa0k3enI?oc=5",
+   "data": "2026-12-24T20:02:41Z",
+   "coletado_em": "2026-12-24T20:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "165d178ba4b2",
+   "titulo": "Licitação de lojas em terminais do Transcol pela Ceturb",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRmVqaTdvaUIzV3Y1N0pxdDZMN19fbkpLM2xJYkZLR2trOG5lXzBJU2tZY244V1ZOdUh0ZU1kRXFIdF9mbjZKRjRpclVQMGtkQkJtT3MwZVBOclMtX1cwajRPNm9LdnFjNzY2V2JmZFdOYV9RZjlQbFBQRlFxOWYzb0Rn?oc=5",
+   "data": "2026-12-24T19:48:13Z",
+   "coletado_em": "2026-12-24T20:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "7d156e590182",
+   "titulo": "Desconto em multas de ICMS para débitos em atraso no ES",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xc3dWT3lDSXdEakl4Sk14VmVmNTBIaVo1VnJPMzJZRC1qQ0o0Z3MxS0JQVFd2aklFY1ZJazRnTW1oOXRuaXFHLTdSODBNdnRUMVFUbzBnNnVMZTNQdHJkMVhIazJ1NlVVemlaTFp5RlptaVNIT1JXejd3?oc=5",
+   "data": "2026-12-24T19:13:12Z",
+   "coletado_em": "2026-12-24T20:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "fe3fb4fe5403",
+   "titulo": "Detran altera prazos para licenciamento de veículos em Mato Grosso do Sul",
+   "veiculo": "Marco Eusébio",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcDFNUHQ3MGpNcHdWSDZyajMxZ3BUS1VmaGMydVRiQWtkSFhod0dGTjBTdzBfeDdxUzZmS1pELWktb0x1dF8xOGpkelNuQUE5YVlCTHRJdmw4QzRqS0ZzcEZSYTNFZTkxRFQyUHdocUs3MWhuTlNOcGJtR2d1dDNnaXZXbVpFSHdRaFRSajdjeWd2SW9GT2I3Yy1KT2Z0UHFDY2pvdDFSOTRXN1k3bzlaMnhPenlleHo0VXc?oc=5",
+   "data": "2026-12-24T18:50:00Z",
+   "coletado_em": "2026-12-24T20:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "1d9934a79355",
    "titulo": "Cashback na conta de energia, água e gás: governo confirma para brasileiros que seguem estes critérios",
@@ -1748,6 +1799,20 @@
    "triagem": 9,
    "temas": [
     "financas"
+   ]
+  },
+  {
+   "id": "ea1f92414e22",
+   "titulo": "Marcelo Santos destaca protagonismo da Assembleia Legislativa",
+   "veiculo": "Conexão Safra",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeVVFRlNtYlpRQm93WVpEOXBCSWpfZlpSRWdaamtHeDNmZE9mN25vd3ZTVDdEZHFRVnpSanZtUTR1d3NOd1h0X2pBSkVfM25LdndReC1WX2x1T3pFR3d4blpwSGsycGF1UmZZQ25xSUJqVk5PVWNZaWk2bDItZEFxX2tRT2I5UEVjYklraE5aWWd1TVo4cVRIaA?oc=5",
+   "data": "2026-12-23T07:24:00Z",
+   "coletado_em": "2026-12-24T20:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "controle"
    ]
   },
   {
