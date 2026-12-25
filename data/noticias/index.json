@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-25",
- "gerado_em": "2026-12-25T20:17:17Z",
+ "gerado_em": "2026-12-25T21:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 26,
+   "lidos": 23,
    "aceitos": 4,
    "possiveis": 4
   },
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 61,
-   "aceitos": 11,
+   "lidos": 56,
+   "aceitos": 10,
    "possiveis": 3
   },
   {
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 16,
+   "lidos": 14,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -73,8 +73,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 5,
+   "lidos": 9,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 29,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 33,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 14,
+   "lidos": 13,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 54,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
@@ -227,7 +227,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "ES Hoje",
@@ -266,7 +266,7 @@
    "consulta": "https://simnoticias.com.br/politica/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -280,19 +280,33 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "possivel": 28,
-  "sem_contexto": 437,
-  "sem_contexto_com_tema": 31,
-  "excluir": 27,
+  "possivel": 26,
+  "sem_contexto": 425,
+  "sem_contexto_com_tema": 33,
   "veiculo_excluido": 22,
   "caixa_alta": 2,
-  "veiculo_outra_praca": 19,
-  "outro_estado": 26,
+  "excluir": 25,
+  "outro_estado": 23,
+  "veiculo_outra_praca": 15,
   "generico_sem_ancora": 1,
-  "exterior_sem_ancora": 4,
+  "exterior_sem_ancora": 5,
   "sigla_sem_ancora": 6
  },
  "itens": [
+  {
+   "id": "f8134b44a905",
+   "titulo": "Governador eleito celebra o Natal em família na Catedral Metropolitana de Vitória",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUW14R1NCNlU0QXY1ZFNfMlh2UlluOVUwMHJNZU5ZTWFrQktqUkhFb1lwOXBoclhwdXJKM0Y4ZHBaRXlNV0txWHM3YWIxVXd5VUhVVGN1N3J1SGF4OXI5Zi1vVU91ejBpaE1IcTFBZC1OV2lTSHo4aW1CclcwdjYxanlnc1dCVEtUMERKTlhsZEtsSG9jelp5TGhGS1c5UHVYRFZEc1pZMDdaQQ?oc=5",
+   "data": "2026-12-25T20:57:26Z",
+   "coletado_em": "2026-12-25T21:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
   {
    "id": "4842d242609c",
    "titulo": "Pix do Banestes apresenta instabilidade e gera reclamações de clientes",
