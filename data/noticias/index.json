@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-25",
- "gerado_em": "2026-12-25T12:17:19Z",
+ "gerado_em": "2026-12-25T13:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 39,
+   "lidos": 38,
    "aceitos": 9,
    "possiveis": 5
   },
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 65,
-   "aceitos": 18,
-   "possiveis": 8
+   "lidos": 63,
+   "aceitos": 16,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 18,
-   "aceitos": 1,
-   "possiveis": 7
+   "lidos": 16,
+   "aceitos": 0,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -66,7 +66,7 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 32,
    "aceitos": 4,
    "possiveis": 3
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 54,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 16,
-   "aceitos": 3,
-   "possiveis": 3
+   "lidos": 13,
+   "aceitos": 2,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 2,
-   "possiveis": 4
+   "aceitos": 3,
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 3
   },
   {
@@ -278,23 +278,47 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
   "oficial_sem_tema": 5,
-  "sem_contexto": 460,
+  "sem_contexto": 459,
   "generico_sem_ancora": 5,
-  "possivel": 41,
-  "sem_contexto_com_tema": 23,
-  "excluir": 30,
-  "veiculo_excluido": 28,
+  "possivel": 38,
+  "sem_contexto_com_tema": 24,
+  "excluir": 31,
+  "veiculo_excluido": 27,
   "oficial_divulgacao": 1,
-  "veiculo_outra_praca": 28,
+  "veiculo_outra_praca": 26,
   "exterior_sem_ancora": 4,
-  "outro_estado": 33,
+  "outro_estado": 31,
   "sigla_sem_ancora": 9,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "9ee63d57ff1c",
+   "titulo": "Natal sem Pix: Banestes continua com instabilidade no serviço",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/agora/fora-do-ar-1226",
+   "data": "2026-12-25T12:38:09Z",
+   "coletado_em": "2026-12-25T13:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "0dfc0334b79f",
+   "titulo": "Governo divulga calendário de pagamento do Bolsa Família em 2027",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGlpOEU2N3lHakhzZ3EwVWFoNk9ZR1dvQ3QxamszTldDNXBDQzF0dThwanBuaDljUmtSVE1kbEhPaTZoOGIyV3NFYWFkYVAxeGN2VDJPRFhoNzZ1M0p5MGV5Xy1kWDRvaUtqMnJRZ1NfYVZTaWJlZnZDSV9vVDdlNjZkZEdsekhEWkR6MXl6VWVMWjI1dmtNWExTM2NrRkVjeTUzMTZR?oc=5",
+   "data": "2026-12-25T12:19:40Z",
+   "coletado_em": "2026-12-25T13:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "161eac386191",
    "titulo": "Lorenzo Pazolini sem pedido de bênção na montagem da equipe",
