@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-25",
- "gerado_em": "2026-12-25T14:17:33Z",
+ "gerado_em": "2026-12-25T16:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 35,
-   "aceitos": 9,
+   "lidos": 32,
+   "aceitos": 8,
    "possiveis": 4
   },
   {
@@ -26,15 +26,15 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 64,
-   "aceitos": 16,
-   "possiveis": 6
+   "aceitos": 15,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 9,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -51,13 +51,13 @@
    "ok": true,
    "lidos": 16,
    "aceitos": 0,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 32,
-   "aceitos": 4,
+   "lidos": 34,
+   "aceitos": 5,
    "possiveis": 3
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -138,14 +138,14 @@
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 52,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
-   "aceitos": 2,
-   "possiveis": 3
+   "lidos": 61,
+   "aceitos": 1,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 11,
+   "lidos": 9,
    "aceitos": 2,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 0
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -251,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 1,
    "possiveis": 2
   },
   {
@@ -265,39 +264,88 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "oficial_sem_tema": 5,
-  "sem_contexto": 421,
-  "possivel": 34,
-  "sem_contexto_com_tema": 26,
-  "excluir": 30,
-  "veiculo_excluido": 29,
+  "possivel": 35,
+  "sem_contexto": 460,
+  "sem_contexto_com_tema": 31,
+  "excluir": 32,
   "oficial_divulgacao": 1,
-  "veiculo_outra_praca": 23,
-  "generico_sem_ancora": 3,
-  "exterior_sem_ancora": 4,
-  "outro_estado": 31,
-  "sigla_sem_ancora": 9,
+  "veiculo_outra_praca": 19,
+  "veiculo_excluido": 25,
+  "generico_sem_ancora": 2,
+  "exterior_sem_ancora": 5,
+  "outro_estado": 30,
+  "sigla_sem_ancora": 11,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "5334acb238e2",
+   "titulo": "“E o PIX! Nada ainda!”: instabilidade no Banestes causa transtornos no Natal dos capixabas",
+   "veiculo": "rede noticia es",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbEtsYVp2LUJtbWsxa3RVd1lPVTNIVmJadlcxaHd2dHJpcnA1WjRWZXlza2E0WnFyVkZCVWtxOG1Xb01Ndkhfekowc0NRd1lRWDJUMmVEUGFmTE5sakx5ZmF5R1NVSjJzTkNVQVFoS2p6NDVZZTVZN280cloyZk10Y1lFOF9QY3hyTVB1NzRWQnh0U2RZYUZYRWxPdFBlMjd4MnJSd0dPNV9TSE5MZUE?oc=5",
+   "data": "2026-12-25T15:54:21Z",
+   "coletado_em": "2026-12-25T16:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "7b304ee7c62c",
+   "titulo": "GDF cria estatal para administrar reestruturação do BRB",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdG1zRHNmVEdvNFkyb0xHdGZiMTZyOTNiN1U1ZmR6ZDhxanFSZ2NzYk1FbXlqX1p0RC03MmhqeWJacE5jRXppUVpYUElzQ3c4VFhuTFBNX2Z2YzJ6Z19kODZTWEtVYmlNamRvUjQxamd5VldsdTF1SlR4ZTN6azM4aWl1dkFmUmZhbUoxekswMTN3OEkyNl8za3hR?oc=5",
+   "data": "2026-12-25T15:33:51Z",
+   "coletado_em": "2026-12-25T16:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "e302be6084ee",
+   "titulo": "Clientes do Banestes seguem sem Pix no Natal no ES",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RM2hEWUd5cmZuSnQ3QktHZzM2YkdMbW5panUtNzlYeU8xbTVqSTZFQmY1Ty1manM2RWhPMGJyN0VScVFmb1JJUFhVa2U3ZjZFMUpyMzBnUWRpSHNhd2x2cVBPYnZtT1JSMEZDZzU2RGFocTgteXY4RUxRaUdsZw?oc=5",
+   "data": "2026-12-25T15:05:08Z",
+   "coletado_em": "2026-12-25T16:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "76b48f2daf11",
+   "titulo": "Confirmado pela Lei Nacional de Trânsito: carteira de habilitação de pessoas que usam o celular enquanto dirigem pode ser suspensa",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcUJybXk0RW5Qb205bDRoaFZmSTFpUU8yRnJVSTg5eHlSVzhKZTZYY3gtQUc5VVptVkJFQWpLWVctTmNOY2M4dVVLZVM0UUVWd1c1VGpNemVwZjRobnRlMTItMU5fOVNmaFNoN1MwenZleW11dU9zblBteFhxR01DcnRqX1FHWlN3X0t6ZlVJOFpZS3JxS0VWeFV6RUJubVR3UXVBaWd4Q05tY3Y5bzdNbktST1FQNlpYRjRPS0RaU1RUa1lvZmZWT2hEV3h1QnJtN29NenZ6UW5hYjJsRDdRRVZTZlZjWWMzbjE5bFpFU0t6RzUwSDhUSFFVMGVsQm8?oc=5",
+   "data": "2026-12-25T15:05:00Z",
+   "coletado_em": "2026-12-25T16:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
   {
    "id": "28c392290979",
    "titulo": "Calendário do Bolsa Família 2027: descubra se o governo já bateu o martelo sobre datas de janeiro",
@@ -337,11 +385,16 @@
   {
    "id": "0dfc0334b79f",
    "titulo": "Governo divulga calendário de pagamento do Bolsa Família em 2027",
-   "veiculo": "Tribuna Online",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGlpOEU2N3lHakhzZ3EwVWFoNk9ZR1dvQ3QxamszTldDNXBDQzF0dThwanBuaDljUmtSVE1kbEhPaTZoOGIyV3NFYWFkYVAxeGN2VDJPRFhoNzZ1M0p5MGV5Xy1kWDRvaUtqMnJRZ1NfYVZTaWJlZnZDSV9vVDdlNjZkZEdsekhEWkR6MXl6VWVMWjI1dmtNWExTM2NrRkVjeTUzMTZR?oc=5",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/ta-no-lucro/governo-divulga-calendario-de-pagamento-do-bolsa-familia-em-1226",
    "data": "2026-12-25T12:19:40Z",
    "coletado_em": "2026-12-25T13:17:16Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Tribuna Online",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGlpOEU2N3lHakhzZ3EwVWFoNk9ZR1dvQ3QxamszTldDNXBDQzF0dThwanBuaDljUmtSVE1kbEhPaTZoOGIyV3NFYWFkYVAxeGN2VDJPRFhoNzZ1M0p5MGV5Xy1kWDRvaUtqMnJRZ1NfYVZTaWJlZnZDSV9vVDdlNjZkZEdsekhEWkR6MXl6VWVMWjI1dmtNWExTM2NrRkVjeTUzMTZR?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": []
@@ -359,6 +412,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "c049882a80df",
+   "titulo": "ES sai na frente e apresenta primeiro Radar Agtech estadual do Brasil",
+   "veiculo": "Conexão Safra",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0laYmpIX3FPcUJjeWUybmlXM3dQXzAxRW9ldE93TklXdlhlYzBDZDZsMzllTlRUSGZPQ3lUamVacEw4aXUtSnZGMlB2aHVKWHEyaldjN1dwdlY0dHYtNlBtOTJQY042c0RhOVlnRGtfM010RklHMFp3WXJhWmhidGNMWFdrbjFxcldud0Q5R3dlVTFLTWl1QlBzbHk5Mlp5OUFz?oc=5",
+   "data": "2026-12-25T07:20:00Z",
+   "coletado_em": "2026-12-25T16:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "fa11840055f1",
@@ -597,6 +662,18 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vMUVRUF84blVuRnE1akxEdjBWNzBnVzdKSGdNZnozb2tHS0NJbXN4WDZHam9CU0VyQlZvUHZJYVo0M2NoQVpLejVNUmF4YnVzTFAwSDl6dHFPS05LdndPVFhESEVVbThMWnc0Z19UQTMwWG8?oc=5",
    "data": "2026-12-24T14:27:00Z",
    "coletado_em": "2026-12-24T21:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "b9794418ad06",
+   "titulo": "Lei Seca: Detran divulga o resultado das fiscalizações de prevenção e repressão em 2026",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNem9VUnpQSjVhZTR1b2FSZDBUWkowX0RIVkx2R1ZwLUNNSEZ3dS1EbVJReWsxZEQ3Q1VleDVyd1VHeDNlWGU4Y2N4QW5OTVVuTHZIMG1pUW1QQjV6M09XLW1ZSTNBUjRWYUFEM3Rqc3NvS09TV0NTdUlzV3prZ2o1dkNkQWVOa3dSeUdJTlVEbnlhNDRsZ1cyZnVKMlEwaVc0QkV1SkFodE1WUTl3NGZxSUlNTE4xWVdKckVEc2ZwalJVWmVZYlhZQTZ2RU5raU1rLTQxUFV2V3N2eUxJTEhvb3Iya05sMk56d2RrNmJLMlhfdHZqWGJF0gGGAkFVX3lxTE9lSEZad0lBYlFKLVAwYzRhWGlFdmplZ0w2bmdXa0xiOGlHdHhaYlNmeUJ1LUtMTnVubUViUEV2OGpJTERjSldmWUNrS1ZTMnhkLWR0c0tua2xGV05Yc0JEWGdKdFA0djExcGJhWEhrUGFub2FjNkxnMXV1QnFhS3JxTUVDZnFwUXQ4cVpaYjdWVXU5Q2d6V1A4N1pLaW8weDE4UUNCQmQ0ZTVkTVFMMnk4Z2wweTdyOXFNcWQxeXp1ZHlsLVhyU3NZbW5jaXhxMGFLVGxKRUxKRXk4RFR4WUdiSlFLWHdMSTZDdC1Yd0V6VC0tNTFmRXNmUnQ0Uk5FNlBiMXUtcXc?oc=5",
+   "data": "2026-12-24T14:24:55Z",
+   "coletado_em": "2026-12-25T16:17:18Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
@@ -1251,6 +1328,20 @@
    ]
   },
   {
+   "id": "1412a78f5273",
+   "titulo": "Show de Shakira no Espírito Santo é cancelado; entenda",
+   "veiculo": "Omelete",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUldFaS0yRlNZbXl6cUNuRS02QWxHcVBhQS1DN2tXRUQ0MGI5TlF2N3F3WXRGZGdRdjk2ZDNPNGNLSkdGN0pGaG11UWdOVENDY1hkdTU5d2hfS3hGd2lSWEZjczBMdmR2WTJ4RVhILV9DRlE1U1IyMXdHOEpsd0ZhYmRseWFlZw?oc=5",
+   "data": "2026-12-23T19:44:00Z",
+   "coletado_em": "2026-12-25T16:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
    "id": "39dd4152939d",
    "titulo": "Show de Shakira cancelado em Cariacica (ES): veja detalhes sobre reembolsos",
    "veiculo": "InfoMoney",
@@ -1368,6 +1459,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "ca98350bf485",
+   "titulo": "Detran realiza abordagem educativa a passageiros no Terminal Rodoviário de Cuiabá",
+   "veiculo": "MOMENTO MT",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzRGdkdnRnZnSktWN0hOZFR2b0NxbXI2UWo3cGppakptaWc4c3habF9NeHF5LVVYcDQxaUxXaU1zYmNCNzNBbk5nYjQzanpZaGlsQTZqVS1sR3lxOTRxVzcxUmFqS0xsVUM0UjdXbXNmMThjZzk3dVpPclRiTjhacFdwWFU4M1Bid2JrcVdRZmtETDExdHc1Qm1JNUxmQjduLTJUeVE4dG5BS0E?oc=5",
+   "data": "2026-12-23T18:33:00Z",
+   "coletado_em": "2026-12-25T16:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "cba4f03ba8ad",
@@ -1539,6 +1642,32 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "e260e1d4d747",
+   "titulo": "Lorenzo Pazolini confirma forró na posse e festa em fábrica no Réveillon",
+   "veiculo": "Pérola Capixaba",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmNNUUpWVHFYWUJ3VEtEbzkzamxEMEFiX1ZadnRyN3dCSkF6LWJyMmRaOVZKZ2dLM2VFb0oxYVBGSmI3RWhmMGQ1SkFJUTlKcElJTmM5Y2Q0eXBweFZ6M2NWMkFaemtubTRqU1hrcWdOT0lNd25QYkVuM0puQUwxNXhQOUFUVXdYUndxUDh4SGtERUlEMEpTZ3hvZXFrSVFhVjBr0gGrAUFVX3lxTE1kWGNXM2lxSExMZ0VCc2JSYm9VajYwSzA4SDIwY283cVAyQ0hEVGR1Ynpub3phUHROM2hlVXBvN2JfU0prQTJpVDNTbEVrVWlOZlRoV1ZyVkhKUlVxb3YtVTc3Nlk3RWhKNVVkQ0V2Yk4zX212UzhJOGJjdDZrZWk5RmNBQl9ZS0xNanEwVndEZ3ppRTBKck5UVDRrODRzeXYxNm9pN3A5dm1rdw?oc=5",
+   "data": "2026-12-23T16:21:12Z",
+   "coletado_em": "2026-12-25T16:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "588f3e2b8d12",
+   "titulo": "Governo de Rondônia vistoria protótipos de carros para a Polícia Penal",
+   "veiculo": "Floresta Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYW1DX2lTOEJuVDNFWnJ4R0gtdTNqOEFpRktURFFoVDZndjdfLThyZmxjTFlCXzVweFpwTzlYVkxVQlk2WGs4MF9tdnRYZEpPVzRQWnZ0ajV5VlhzbjBfZENvZk4tMWZsdF82ZHl0UGxyV1RNUnlXM0hUOGZNenUxSElVWW1kd0V2d25VRlNvRG9raHNyYlEyYnl5R3djRVZiWnJCVmhxbzVsNjZLeDhpb1lOMEo4MjJUZDFqRUx4RnVNT00?oc=5",
+   "data": "2026-12-23T16:19:30Z",
+   "coletado_em": "2026-12-25T16:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "9eeabe654f13",
@@ -1757,6 +1886,10 @@
     {
      "veiculo": "Arena de Notícias",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNFBCUl9yWnMwdVM4bF9sQUF0NjRlUS1JRE5mbzRsM1B0STJwSE43VC1LNzQzanVHWHVteDExQ3pGV0ZHRURyZlNwX2xGaXA4OXhORWNRUjJ5X0YwMEJfZkZ5emlXNzBMakpGczJpR1VuenZjLUQ4blJReGkxUTcwMk1SZ2ktdl9TdzFSNGpHUm9YekNQaUtJZ20yZnFIdFpYQmxZZzBBOWN1S3dOZGdCdG40NjU3M0puZmFlMC1YM1hyTlEzZ2YxM1Q5UFdfemd5WlM3ZGx6eERZc3ZUWkc1NkpSMEs?oc=5"
+    },
+    {
+     "veiculo": "ES1",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQci1jR3FvS2hYMFY5aWNra1JHd1Y2Z1NINFJucTlYQk51REVvdV9Qa04zNTE4RXdkdzNfZXdhNktHRTkyS2h4OFFxMXRBb3NQamFvUzZNS0piZzJSZHozQlY1SWZZNEJRa01xYzlFMWRONVdYRzU3NDNvNnpTS3pDMVh1bm1QNHN3cm9oSnQ3eHk3V3FLYzcxbGJoOUsyd0tnUUJOTXlSaGcxbG41a0MzM2YzMlZLMmVuWkhub29mcmxwZw?oc=5"
     }
    ],
    "possivel": true,
