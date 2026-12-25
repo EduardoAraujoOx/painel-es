@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-25",
- "gerado_em": "2026-12-25T21:17:18Z",
+ "gerado_em": "2026-12-25T21:57:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 23,
+   "lidos": 21,
    "aceitos": 4,
    "possiveis": 4
   },
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 56,
-   "aceitos": 10,
+   "lidos": 60,
+   "aceitos": 11,
    "possiveis": 3
   },
   {
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 6,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 30,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 33,
-   "aceitos": 0,
+   "lidos": 37,
+   "aceitos": 1,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 14,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 55,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 2,
+   "lidos": 4,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -278,11 +278,11 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
   "possivel": 26,
-  "sem_contexto": 425,
-  "sem_contexto_com_tema": 33,
+  "sem_contexto": 431,
+  "sem_contexto_com_tema": 32,
   "veiculo_excluido": 22,
   "caixa_alta": 2,
   "excluir": 25,
@@ -290,7 +290,7 @@
   "veiculo_outra_praca": 15,
   "generico_sem_ancora": 1,
   "exterior_sem_ancora": 5,
-  "sigla_sem_ancora": 6
+  "sigla_sem_ancora": 7
  },
  "itens": [
   {
@@ -306,6 +306,18 @@
    "temas": [
     "transicao"
    ]
+  },
+  {
+   "id": "42a9d25f6bda",
+   "titulo": "Quanto custa tirar a primeira CNH nas categorias A e B no Brasil com as novas regras do Contran, somando taxas do Detran, exames e aulas práticas",
+   "veiculo": "Midiamax",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQeVdSZ3RGWUp6N3V2alVZa1h3OGQ0eFl5NHVFNVplMEtjSmh4TWtpOUxSQnU0YmJVanJHcDZIQms5NjAwbEVrTXV0YU0wR0JudzZLT0ZBQTU4amFsSDJGQVE3T09CZ0J1bHdpQlZac2FmYk96VzJtNDR6WDRzakFaN3JYRVotWU5vS2JhRExWX1VWb3d2SUZOUnhGUkw4SWR4c0lYX0pBaV9JTlpUSUlISnVSXzhBZUlQU1RBTnJZOWRkc3Y5Wm5UVWxkT1Y1YzJFWVRnc1dxcFJJU0RsV2ZMUDhNcUQwU3g5cTZ1QzNMOXNYUUVVMHdrYWZ4aUgyUHdSbzJfaTVHc1pkbWVMNUdhUXBiM2s?oc=5",
+   "data": "2026-12-25T20:35:00Z",
+   "coletado_em": "2026-12-25T21:57:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "4842d242609c",
