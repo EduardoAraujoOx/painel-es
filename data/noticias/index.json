@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-25",
- "gerado_em": "2026-12-25T18:17:18Z",
+ "gerado_em": "2026-12-25T19:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 62,
-   "aceitos": 13,
+   "aceitos": 12,
    "possiveis": 3
   },
   {
@@ -49,16 +49,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 17,
+   "lidos": 18,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 4,
-   "aceitos": 2,
+   "lidos": 3,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -89,9 +89,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 31,
    "aceitos": 5,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 2,
+   "lidos": 1,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 46,
+   "lidos": 43,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -145,9 +145,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 15,
+   "lidos": 13,
    "aceitos": 0,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 59,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 6,
+   "lidos": 5,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 4,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -278,22 +278,46 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "possivel": 33,
-  "sem_contexto": 450,
+  "possivel": 30,
+  "sem_contexto": 448,
   "sem_contexto_com_tema": 30,
-  "excluir": 27,
+  "excluir": 28,
   "oficial_divulgacao": 1,
   "caixa_alta": 2,
-  "veiculo_outra_praca": 17,
-  "outro_estado": 31,
-  "veiculo_excluido": 24,
+  "veiculo_outra_praca": 19,
+  "outro_estado": 27,
+  "veiculo_excluido": 22,
   "generico_sem_ancora": 1,
   "exterior_sem_ancora": 4,
-  "sigla_sem_ancora": 10
+  "sigla_sem_ancora": 8
  },
  "itens": [
+  {
+   "id": "4842d242609c",
+   "titulo": "Pix do Banestes apresenta instabilidade e gera reclamações de clientes",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/pix-do-banestes-apresenta-instabilidade-e-gera-reclamacoes-de-clientes/",
+   "data": "2026-12-25T18:44:55Z",
+   "coletado_em": "2026-12-25T19:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "48401bcb6e9b",
+   "titulo": "Futuro governador celebra o Natal em família na Catedral de Vitória",
+   "veiculo": "Tribuna Norte Leste",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYmx6Z0tNcExtTG9Va0toTXl0Mk04UmxvcHJIWFQwYXRiYzV1UWlFa1lIb19wS0w2QXI0cEhHYW40M0o4LWN1TWV3Z05ZbmJRR1ZhZTJKRzh1ZkRvMEdzWDAyRTVpS2ZFMlpJdW93Qzh3TGlHLWp6a1oyWXBJNHQxMGdXc3dNU3U5ajllUGFZZjgxZmVpOXlFbk1OVGJYQ2RzWGhF?oc=5",
+   "data": "2026-12-25T18:23:55Z",
+   "coletado_em": "2026-12-25T19:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "4856a6fdd477",
    "titulo": "Advogado do ES é condenado a pagar R$ 3,5 milhões por irregularidade em contrato",
@@ -1505,7 +1529,12 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzRGdkdnRnZnSktWN0hOZFR2b0NxbXI2UWo3cGppakptaWc4c3habF9NeHF5LVVYcDQxaUxXaU1zYmNCNzNBbk5nYjQzanpZaGlsQTZqVS1sR3lxOTRxVzcxUmFqS0xsVUM0UjdXbXNmMThjZzk3dVpPclRiTjhacFdwWFU4M1Bid2JrcVdRZmtETDExdHc1Qm1JNUxmQjduLTJUeVE4dG5BS0E?oc=5",
    "data": "2026-12-23T18:33:00Z",
    "coletado_em": "2026-12-25T16:17:18Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "LOCAL MT",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWXRSd214R2VlX0syMWQzYURHS0EyV0x5ZjlvYmNLWUlXUjY4R0t2eWN0SWJpVTJkSm50WWp6S2Z5WUs3UmR0d0lsd0QzWG1jQWkzYWktRFU0bFZRN3JwUjlucUdIVGY2VFg0YS1pdDJBRy1WRnk0elV5ZEI3VlpVczIybWZiTDZUZHk0a2RtcFAwZ2xsSUQ2TGZwUFdHcjUtUlpaQkt6OUtTQWwxZDdzVnBQSzFCTDZ5?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": []
