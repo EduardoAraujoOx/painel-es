@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-25",
- "gerado_em": "2026-12-25T00:17:23Z",
+ "gerado_em": "2026-12-25T01:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 41,
-   "aceitos": 10,
+   "lidos": 39,
+   "aceitos": 9,
    "possiveis": 5
   },
   {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 64,
-   "aceitos": 20,
+   "aceitos": 19,
    "possiveis": 10
   },
   {
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
-   "possiveis": 6
+   "aceitos": 5,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 57,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 24,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 3,
+   "lidos": 4,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -282,17 +281,18 @@
  "novos_na_coleta": 0,
  "descartes_na_coleta": {
   "oficial_sem_tema": 5,
-  "possivel": 39,
+  "possivel": 42,
   "generico_sem_ancora": 7,
-  "sem_contexto": 413,
+  "sem_contexto": 438,
   "excluir": 31,
   "sem_contexto_com_tema": 23,
   "veiculo_excluido": 38,
   "oficial_divulgacao": 1,
-  "outro_estado": 33,
+  "outro_estado": 32,
   "exterior_sem_ancora": 4,
-  "veiculo_outra_praca": 27,
-  "sigla_sem_ancora": 11
+  "veiculo_outra_praca": 26,
+  "sigla_sem_ancora": 11,
+  "caixa_alta": 1
  },
  "itens": [
   {
@@ -1506,6 +1506,20 @@
    "triagem": 9,
    "temas": [
     "controle"
+   ]
+  },
+  {
+   "id": "9dd419b073f2",
+   "titulo": "Show de Shakira no Estádio Kleber Andrade é oficialmente cancelado",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OM2g5dE5TTFJkV09JUU1xYzJxVEJlWGgxQmlSVzgzRXJ3UWZPRWZuWk5qeWhPNkpORDAxSHYtN0ZpR0RMSUVmcUFmY3ZoV0FCQ21MVnRZUHY3c3dlYkRBNFRTQWtHQmJIZkJodUtOck53T2Z0b2c?oc=5",
+   "data": "2026-12-23T15:29:35Z",
+   "coletado_em": "2026-12-25T01:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
    ]
   },
   {
