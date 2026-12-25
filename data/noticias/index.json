@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-25",
- "gerado_em": "2026-12-25T17:17:18Z",
+ "gerado_em": "2026-12-25T18:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 7,
+   "lidos": 28,
+   "aceitos": 4,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 60,
+   "lidos": 62,
    "aceitos": 13,
    "possiveis": 3
   },
@@ -81,17 +81,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 34,
+   "lidos": 33,
    "aceitos": 5,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 49,
+   "lidos": 46,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -153,8 +153,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
-   "aceitos": 1,
+   "lidos": 59,
+   "aceitos": 0,
    "possiveis": 5
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -250,8 +250,8 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
-   "possiveis": 2
+   "aceitos": 2,
+   "possiveis": 1
   },
   {
    "fonte": "A Gazeta",
@@ -280,20 +280,34 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "possivel": 36,
+  "possivel": 33,
   "sem_contexto": 450,
-  "sem_contexto_com_tema": 31,
+  "sem_contexto_com_tema": 30,
   "excluir": 27,
   "oficial_divulgacao": 1,
-  "veiculo_outra_praca": 19,
-  "outro_estado": 30,
-  "veiculo_excluido": 23,
+  "caixa_alta": 2,
+  "veiculo_outra_praca": 17,
+  "outro_estado": 31,
+  "veiculo_excluido": 24,
   "generico_sem_ancora": 1,
-  "exterior_sem_ancora": 5,
-  "sigla_sem_ancora": 11,
-  "caixa_alta": 1
+  "exterior_sem_ancora": 4,
+  "sigla_sem_ancora": 10
  },
  "itens": [
+  {
+   "id": "4856a6fdd477",
+   "titulo": "Advogado do ES é condenado a pagar R$ 3,5 milhões por irregularidade em contrato",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/advogado-do-es-e-condenado-a-pagar-r-3-5-milhoes-por-irregularidade-em-contrato-1226",
+   "data": "2026-12-25T18:09:36Z",
+   "coletado_em": "2026-12-25T18:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
   {
    "id": "f5a1807d0c00",
    "titulo": "Lojistas dos terminais do Transcol têm 30 dias para desocupar espaços já licitados",
