@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-25",
- "gerado_em": "2026-12-25T21:57:19Z",
+ "gerado_em": "2026-12-25T23:17:17Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 21,
+   "lidos": 20,
    "aceitos": 4,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 60,
-   "aceitos": 11,
+   "lidos": 55,
+   "aceitos": 10,
    "possiveis": 3
   },
   {
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 14,
+   "lidos": 10,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 9
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 6,
+   "lidos": 4,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 39,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 49,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 4,
+   "lidos": 2,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -227,7 +227,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "ES Hoje",
@@ -280,19 +280,32 @@
  ],
  "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "possivel": 26,
-  "sem_contexto": 431,
-  "sem_contexto_com_tema": 32,
+  "possivel": 25,
+  "sem_contexto": 428,
+  "sem_contexto_com_tema": 28,
   "veiculo_excluido": 22,
   "caixa_alta": 2,
-  "excluir": 25,
-  "outro_estado": 23,
-  "veiculo_outra_praca": 15,
-  "generico_sem_ancora": 1,
+  "outro_estado": 22,
+  "excluir": 21,
+  "veiculo_outra_praca": 10,
   "exterior_sem_ancora": 5,
   "sigla_sem_ancora": 7
  },
  "itens": [
+  {
+   "id": "b07637bc3f3d",
+   "titulo": "IPVA 2027 já tem descontos definidos em alguns estados; veja quando compensa pagar à vista",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObnBEc0xobWdLeXJOempPdklra3gtcUNIQzhGdXpfd0YtMUduQ0R2Q1gyb1FfNDZ6OXRxdUc2aUg3VV9lWWZzZ21uOWtvVmxNRWlSUU5ZMTQxa0hTbTRxTi00cGwzbklZcjJTalhRUmxBc0dRX1NGcHdDbFRtU1FwbU1JT3RVempfT1VNSkxkZ3MzMElXakFSU1M4R2FFX3JWaTBrZDZIMUg5TmRrUXVESXptYXdsdklyNkVBZVVOQ2R3Rk1TNi1LblBB?oc=5",
+   "data": "2026-12-25T22:07:00Z",
+   "coletado_em": "2026-12-25T23:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "f8134b44a905",
    "titulo": "Governador eleito celebra o Natal em família na Catedral Metropolitana de Vitória",
@@ -318,6 +331,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "d43cd8a4651a",
+   "titulo": "Termina nesta segunda-feira (28) prazo para regularizar dívidas estaduais com descontos",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONFdaMmhlUk5WbnZ2TUE2d2twTTdaLVJUV0NFSkY0cEhnbENySWhxMTk2bFF4TkN2XzE1MTNneE5qeXpwR29OU1otbzFLU1lHZmt3YTVBUTNZcnZRM0NJRHZ1dUJBeFdEX1lsQ2pnbW1ZMV9oY2IyVEFXZkpkYVl6UThBTTU0LXhnbnVBaVNyQmt3ZFBFbnU1MmJEWFRMOUxlTlNqbkJBZFBrNWVpMWxGTDBhYnRiZHctTlRTREkyd2xYT2tXSXZVaDF1bUxadzFRVnFqbjFUWFo5UQ?oc=5",
+   "data": "2026-12-25T19:55:17Z",
+   "coletado_em": "2026-12-25T23:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "4842d242609c",
@@ -524,6 +551,20 @@
    "triagem": 9,
    "temas": [
     "contratos"
+   ]
+  },
+  {
+   "id": "55be0e484958",
+   "titulo": "Bárbara Braga diz que nova gestão ainda não procurou a Setur para transição",
+   "veiculo": "Portal NN1",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd2ZyTXJaSE5KLUpMOWNyTHc5UVAwTXVhY24xd044TWRoRDlSMHlIcWxYeFRDM2NKTHlXR3pwa1FfSHdqVUwzUTViVzBlX0Z6d0RFSmlaRkt1NFRrV2NxSXJhVy1uOGdYT1VLT3dPaGJXLU5JT0JCRUNMbXBVQ1NndUZuQ1FDdnFidmZwcW12RTJFSTAyWkh6VGlXVVNLYm9LTjBJQk1OX1Q?oc=5",
+   "data": "2026-12-25T00:00:00Z",
+   "coletado_em": "2026-12-25T23:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
    ]
   },
   {
