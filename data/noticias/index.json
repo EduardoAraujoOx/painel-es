@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-25",
- "gerado_em": "2026-12-25T16:17:18Z",
+ "gerado_em": "2026-12-25T16:36:11Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 32,
-   "aceitos": 8,
+   "lidos": 31,
+   "aceitos": 7,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 64,
-   "aceitos": 15,
+   "lidos": 60,
+   "aceitos": 12,
    "possiveis": 3
   },
   {
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 7,
+   "lidos": 5,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -57,7 +57,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 51,
    "aceitos": 1,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -278,22 +278,34 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "possivel": 35,
+  "possivel": 36,
   "sem_contexto": 460,
   "sem_contexto_com_tema": 31,
-  "excluir": 32,
+  "excluir": 29,
   "oficial_divulgacao": 1,
   "veiculo_outra_praca": 19,
-  "veiculo_excluido": 25,
-  "generico_sem_ancora": 2,
+  "outro_estado": 29,
+  "veiculo_excluido": 24,
+  "generico_sem_ancora": 1,
   "exterior_sem_ancora": 5,
-  "outro_estado": 30,
   "sigla_sem_ancora": 11,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "f767d241ec6d",
+   "titulo": "Governo Federal divulga datas de pagamento do Bolsa Família 2027",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/governo-federal-divulga-datas-de-pagamento-do-bolsa-familia-2027/",
+   "data": "2026-12-25T16:30:52Z",
+   "coletado_em": "2026-12-25T16:36:11Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "5334acb238e2",
    "titulo": "“E o PIX! Nada ainda!”: instabilidade no Banestes causa transtornos no Natal dos capixabas",
