@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-25",
- "gerado_em": "2026-12-25T19:17:19Z",
+ "gerado_em": "2026-12-25T20:17:17Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 28,
+   "lidos": 26,
    "aceitos": 4,
    "possiveis": 4
   },
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 62,
-   "aceitos": 12,
+   "lidos": 61,
+   "aceitos": 11,
    "possiveis": 3
   },
   {
@@ -34,7 +34,7 @@
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 9,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 18,
+   "lidos": 16,
    "aceitos": 0,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -73,8 +73,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 6,
+   "lidos": 8,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 30,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 2,
+   "lidos": 6,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -137,25 +137,25 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 43,
-   "aceitos": 1,
+   "lidos": 37,
+   "aceitos": 0,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 14,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 55,
    "aceitos": 0,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -227,7 +227,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "ES Hoje",
@@ -278,20 +278,19 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "possivel": 30,
-  "sem_contexto": 448,
-  "sem_contexto_com_tema": 30,
-  "excluir": 28,
-  "oficial_divulgacao": 1,
+  "possivel": 28,
+  "sem_contexto": 437,
+  "sem_contexto_com_tema": 31,
+  "excluir": 27,
+  "veiculo_excluido": 22,
   "caixa_alta": 2,
   "veiculo_outra_praca": 19,
-  "outro_estado": 27,
-  "veiculo_excluido": 22,
+  "outro_estado": 26,
   "generico_sem_ancora": 1,
   "exterior_sem_ancora": 4,
-  "sigla_sem_ancora": 8
+  "sigla_sem_ancora": 6
  },
  "itens": [
   {
@@ -579,6 +578,20 @@
    "triagem": 9,
    "temas": [
     "pessoal"
+   ]
+  },
+  {
+   "id": "5736c4a68a89",
+   "titulo": "Pazolini compartilha almoço de Natal com os heróis e heroínas da limpeza urbana",
+   "veiculo": "rede noticia es",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEJJV1QxUXNqZEV6alVZTUNvRDVvTkdTXzZPQWRTeDlFWUpyY2FrVDlQcHoyQ1BQWVBQb1l2RENEWFZ2bDlmcVFHSk5tVkNQSGpwU3d2Nm9UbDFrY2d3WXg4aldQdFFaV3JsN1hEelMtaXgxVTlvN2ZETEdKOHNrV21rNElfdXI1ei1ZcnZaUERPRjlKa2FCYVh4T3gxWEw3b0ZmWVVR?oc=5",
+   "data": "2026-12-24T18:36:54Z",
+   "coletado_em": "2026-12-25T20:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
    ]
   },
   {
@@ -1207,7 +1220,12 @@
    "url": "https://www.agazeta.com.br/brasil/da-educacao-infantil-ao-1-ano-veja-como-ajudar-as-criancas-na-transicao-durante-as-ferias-1226",
    "data": "2026-12-23T22:13:35Z",
    "coletado_em": "2026-12-24T02:39:27Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Tribuna Online",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRkZlZW85aVFhY2NFdkJjVi02ckxJNWdaMF93NGpHWXBhcTVmV3BYMlNYbXhBRE14dFlHLU1ucXc3VFl5Z0lrc19ndDR4UFgyS1FDdVNtZUhYTVN4dGg0LVoxQTI1NVEzb1ZTN3ZCQWtQaExFY2VSdGVmV2xteWJEbkJ2bXNZNEpRUEJoQnIwNU9FV3FKR3g4bGFaM1FlNExCMjh0UWZwMkxSOVJLRUs0V1hKcUtMUWx3VHpDTzhScFVpZmwwNVpiTDZkb1d3a1F3VElyLW1HNnh3QzdRZDlmYVFqcTg?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": [
