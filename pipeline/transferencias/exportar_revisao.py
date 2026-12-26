@@ -72,6 +72,18 @@ def main():
             linhas.append([tema, "repasse sem convenio", e["municipio"], e["ano"], e.get("ug", ""), e["valor"], "", "", e.get("acao", "") + " | " + e.get("historico", "")])
     feitos.append(grava(pasta, "14-exemplos-do-cardapio.csv", ["frente", "instrumento", "municipio", "ano", "concedente_ou_unidade", "valor_reais", "pago_reais", "situacao", "objeto_ou_historico"], linhas))
     feitos.append(grava(pasta, "15-cobertura-da-localizacao-no-orcamento.csv", ["ano", "parcela_do_investimento_com_municipio"], [[a, v] for a, v in d["cobertura_localizacao"].items()]))
+    rp_origem = os.path.join(RAIZ, "data", "transferencias", f"recursos-proprios-{slug(alvo)}.json")
+    if os.path.exists(rp_origem):                                   # substituição de fonte (recursos_proprios_vitoria.py)
+        rp = json.load(open(rp_origem, encoding="utf-8"))
+        grupos = ("livre", "vinculado_mde_saude", "credito", "transferencias_e_outros")
+        feitos.append(grava(pasta, "16-investimento-por-origem-do-recurso.csv", ["ano", "meses_no_ano", "origem", "empenhada_reais", "paga_reais"],
+                            [[a, v["meses"], g, v["investimento_por_fonte"].get(g, {}).get("empenhada", 0), v["investimento_por_fonte"].get(g, {}).get("paga", 0)] for a, v in rp["por_ano"].items() for g in grupos]))
+        feitos.append(grava(pasta, "17-frentes-candidatas-a-substituicao-de-fonte.csv", ["frente", "origem", "empenhada_2025", "paga_2025", "empenhada_2026", "paga_2026"],
+                            [[f["titulo"], g, f[f"{g}_empenhada_2025"], f[f"{g}_paga_2025"], f[f"{g}_empenhada_2026"], f[f"{g}_paga_2026"]] for f in rp["frentes"].values() for g in grupos]))
+        cab = ["programa", "acao", "codigo_acao", "unidade", "funcao"] + [f"{g}_empenhada_{a}" for a in (2025, 2026) for g in ("livre", "vinculado_mde_saude", "credito")] + ["dotacao_2026"]
+        feitos.append(grava(pasta, "18-acoes-de-investimento-com-recurso-proprio.csv", cab, [[x[c] for c in cab] for x in rp["ranking"]]))
+        with open(os.path.join(pasta, f"recursos-proprios-{slug(alvo)}.json"), "w", encoding="utf-8") as f:
+            json.dump(rp, f, ensure_ascii=False, indent=1)
     with open(os.path.join(pasta, "oportunidades-vitoria.json"), "w", encoding="utf-8") as f:
         json.dump(d, f, ensure_ascii=False, indent=1)
     for nome, n in feitos:

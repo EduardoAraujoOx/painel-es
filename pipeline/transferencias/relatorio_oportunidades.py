@@ -124,7 +124,7 @@ def capa(d):
             Spacer(1, 2 * mm)]
 
 
-def sumario(d):
+def sumario(d, rp):
     a, C = d["alvo"], d["cenarios"]
     L = {x["chave"]: x for x in d["lentes"]}
     fl = {x["chave"]: x for x in C["fluxo"]}
@@ -146,6 +146,10 @@ def sumario(d):
     h.append(par(f"O lastro para valores dessa ordem existe. O Estado celebrou {num(d['n_convenios_catalogo'])} convênios com prefeituras desde 2021, num total de {valor_txt(d['pactuado_catalogo'])}, e assinou obras de {valor_txt(mx[0]['valor'])} com {mx[0]['municipio']}, "
                  f"{valor_txt(mx[1]['valor'])} com {mx[1]['municipio']} e {valor_txt(mx[2]['valor'])} com {mx[2]['municipio']}. Nenhum dos {cd['SEDURB']['n']} convênios da Secretaria de Saneamento, Habitação e Desenvolvimento Urbano (SEDURB) é de {a}, "
                  f"e o Fundo Cidades pagou {mil(d['fundo_cidades']['alvo'])} à capital, contra {valor_txt(d['fundo_cidades']['pares']['Serra']['total'])} a Serra. O cardápio abaixo distribui o pedido central em sete frentes com precedente em outros municípios."))
+    total26, livre26, tres, pedido_ano = numeros_substituicao(d, rp)
+    h.append(par(f"Um segundo caminho é a substituição de fonte. Em 2026, até novembro, a Prefeitura empenhou {valor_txt(livre26)} de investimento com recursos próprios livres. Desse total, {pct(tres / livre26, 0)}, ou {valor_txt(tres)}, estão em três frentes que o Estado já financia em outros municípios: "
+                 f"qualificação urbana e sistema viário, drenagem e orla. Se o Estado assumir etapas ainda não contratadas dessas obras, o caixa municipal fica livre para outras prioridades sem que se crie obra nova. "
+                 f"A parcela de orla, drenagem e pavimentação do cardápio equivale a R$ {num(pedido_ano)} milhões por ano, um quinto do que a Prefeitura aplica nelas (seção 5)."))
     linhas = [[cel(esc(k)), cel(num(v), True), cel(esc(c))] for (k, v), c in zip(MONTAGEM, [
         "Secretaria de Estado do Governo", "SEDURB", "SEDURB", "SEDURB e DETRAN-ES", "SEDURB", "Secretaria de Trabalho, Assistência e Desenvolvimento Social", "SESPORT, SEDU, Fundo Estadual de Saúde, SETUR e SECULT"])]
     linhas.append([cel("<b>Total</b>"), cel(f"<b>{num(sum(v for _, v in MONTAGEM))}</b>", True), cel("")])
@@ -310,11 +314,83 @@ def secao_cardapio(d):
     return h
 
 
-# ---------------------------------------------------------------- 5. grandes precedentes
+# ---------------------------------------------------------------- 5. substituição de fonte
+def base_rp(rp):
+    """Totais de investimento por origem de recurso e das três frentes candidatas (empenhado)."""
+    p25, p26 = rp["por_ano"]["2025"], rp["por_ano"]["2026"]
+    f = rp["frentes"]
+    livres26 = {k: f[k]["livre_empenhada_2026"] for k in ("vias", "drenagem", "orla")}
+    return p25, p26, livres26
+
+
+def numeros_substituicao(d, rp):
+    """Totais usados no sumário e na seção 5: investimento de 2026, parcela de recurso livre, três frentes e peso do pedido de orla e drenagem."""
+    p26 = rp["por_ano"]["2026"]
+    total, livre = p26["investimento_total"]["empenhada"], p26["investimento_por_fonte"]["livre"]["empenhada"]
+    tres = sum(rp["frentes"][k]["livre_empenhada_2026"] for k in ("vias", "drenagem", "orla"))
+    pedido_ano = (37 + 41) / (d["cenarios"]["janela_meses"] / 12)
+    return total, livre, tres, pedido_ano
+
+
+def secao_substituicao(d, rp):
+    """Seção 5: projetos pagos com recurso próprio (TCE-ES) que o Estado poderia financiar no lugar da Prefeitura."""
+    a = d["alvo"]
+    p25, p26, livres26 = base_rp(rp)
+    F = rp["frentes"]
+    sub = {x["subtema"]: x for x in d["por_subtema"]}
+    inv = lambda p, g: p["investimento_por_fonte"][g]["empenhada"]                                  # noqa: E731
+    total26, livre26, tres, pedido_ano = numeros_substituicao(d, rp)
+    h = [CondPageBreak(110 * mm), Paragraph(esc("5. Substituição de fonte: o que Vitória já paga com recurso próprio"), ST["obsh"])]
+    h.append(par(f"Um segundo caminho consiste em pedir ao Estado que assuma obras que a Prefeitura hoje paga com o próprio caixa, o que libera recursos municipais para outras prioridades sem criar obra nova. "
+                 f"Em 2026, até novembro, {a} empenhou {valor_txt(total26)} em investimentos, dos quais {valor_txt(livre26)} ({pct(livre26 / total26, 0)}) com recursos próprios livres, isto é, impostos e transferências de impostos sem vinculação. "
+                 f"Três frentes concentram {valor_txt(tres)}, ou {pct(tres / livre26, 0)} desse total, e todas têm precedente de financiamento estadual em outros municípios: qualificação urbana e sistema viário, drenagem e orla. "
+                 f"O pedido de R$ {num(37 + 41)} milhões do cardápio para orla, drenagem e pavimentação equivale a R$ {num(pedido_ano)} milhões por ano, {pct(pedido_ano * 1e6 / tres, 0)} do que a Prefeitura aplica por ano nessas frentes."))
+    nomes = {"livre": "Recursos próprios livres", "vinculado_mde_saude": "Recursos próprios vinculados (educação e saúde)", "credito": "Operações de crédito", "transferencias_e_outros": "Transferências e outros recursos vinculados"}
+    linhas = [[cel(esc(nomes[g])), cel(mi(inv(p25, g)), True), cel(mi(inv(p26, g)), True)] for g in nomes]
+    linhas.append([cel("<b>Total de investimentos</b>"), cel(f"<b>{mi(p25['investimento_total']['empenhada'])}</b>", True), cel(f"<b>{mi(total26)}</b>", True)])
+    t = tabela(["Origem do recurso (investimento empenhado)", "2025 (R$ milhões)", f"2026 até {['', 'janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'][p26['meses']]} (R$ milhões)"],
+               linhas, [100 * mm, 38 * mm, 44 * mm], direita=(1, 2), retrato=True, finas=True)
+    h += junto(tabela_abnt(f"Investimentos de {a} por origem do recurso", t, "Portal de Dados Abertos do ES, Despesas dos municípios (TCE-ES, CidadES); dados declaratórios. Elaboração própria.",
+                           ["Investimento é o grupo de natureza 4. O dado aberto traz a ação orçamentária e a fonte de recursos, mas não o contrato nem o nome da obra. O Portal da Transparência da Prefeitura, que traria o contrato, recusou o acesso automatizado em teste anterior, e o painel não contorna essa recusa."], retrato=True))
+    f1, f2, f3 = F["vias"], F["drenagem"], F["orla"]
+    par_ = lambda x: f"R$ {num(x / 1e6, 1)} milhões"                                                 # noqa: E731
+    linhas = [
+        [cel("<b>1. Qualificação urbana e sistema viário</b><br/>" + esc(f"Próprio livre: {par_(f1['livre_empenhada_2025'])} em 2025 e {par_(f1['livre_empenhada_2026'])} em 2026.")),
+         cel(esc("A ação é um guarda-chuva e os dados abertos não separam as obras. Reportagens de dezembro de 2026 citam a requalificação da Rua Sete e da Gama Rosa, com drenagem, e o total de 27 km de vias, sem valores.")),
+         cel(esc(f"{sub['Pavimentação']['n']} convênios de pavimentação em {sub['Pavimentação']['municipios']} municípios, de mediana {mil(sub['Pavimentação']['mediana'])}; Marataízes, R$ 67,0 mi com ciclovia, praças e drenagem (2022).")),
+         cel("Pavimentar rua é tarefa típica do município. Resposta: o Estado já o faz em dezenas de municípios, e lotes de até R$ 2,4 mi com projeto pronto são o formato que ele mais executa.")],
+        [cel("<b>2. Drenagem e macrodrenagem</b><br/>" + esc(f"Próprio livre: {par_(f2['livre_empenhada_2025'])} em 2025 e {par_(f2['livre_empenhada_2026'])} em 2026.")),
+         cel(esc("Tribuna Online, de agosto de 2026: macrodrenagem da Grande Santo Antônio (R$ 139,6 mi), requalificação das estações de bombeamento (R$ 93,9 mi) e outras macrodrenagens previstas, estimadas em R$ 197 mi (Ilha de Santa Maria, Cruzamento, Monte Belo, Jucutuquara e Fradinhos). A fonte dos recursos não é informada. As previstas são os melhores candidatos, por ainda não estarem contratadas, o que se deve confirmar.")),
+         cel(esc(f"{sub['Drenagem']['n']} convênios de drenagem em {sub['Drenagem']['municipios']} municípios; Aracruz, R$ 62,9 mi (2021), e Cachoeiro de Itapemirim, R$ 61,9 mi (2022).")),
+         cel("A capital já faz drenagem em grande escala com o próprio caixa. Resposta: o pedido cobre uma fração do que ela aplica por ano, e a drenagem da capital protege a região metropolitana.")],
+        [cel("<b>3. Orla (Vitória de Frente para o Mar)</b><br/>" + esc(f"Próprio livre: {par_(f3['livre_empenhada_2025'])} em 2025 e {par_(f3['livre_empenhada_2026'])} em 2026, além de {par_(f3['credito_empenhada_2025'])} e {par_(f3['credito_empenhada_2026'])} de crédito.")),
+         cel(esc("A Gazeta, de dezembro de 2025: orlas de Santo Antônio, Mangue Seco e Resistência e segunda etapa do Canal de Camburi em planejamento, e urbanização da Beira-Mar a licitar. Os valores divulgados do Canal de Camburi divergem (R$ 122 mi e R$ 179 mi) e não pude confirmá-los. Uma reportagem de dezembro de 2026 que não pude abrir indicaria ordem de serviço em janeiro de 2027, e nesse caso a etapa já estará contratada.")),
+         cel(esc("Vila Velha, requalificação da orla, R$ 37,1 mi (2024) e R$ 35,7 mi (2026); Marataízes, urbanização da lagoa com ciclovia e praças, R$ 67,0 mi (2022).")),
+         cel("Obra grande não termina antes da eleição, e parte já é financiada por crédito. Resposta: pedir um trecho com início físico até junho de 2028 e deixar o crédito para o restante.")]]
+    t = tabela(["Candidato e base de recurso próprio", "Projetos identificados", "Precedente do Estado", "Objeção provável e resposta"], linhas, [44 * mm, 56 * mm, 42 * mm, 40 * mm], retrato=True, finas=True)
+    h += tabela_abnt("Três candidatos à substituição de fonte", t, "TCE-ES (CidadES); SIGEFES; Tribuna Online (3/8/2026); A Gazeta (17/12/2025); ES Hoje (17/12/2026). Elaboração própria.",
+                     ["Valores de recurso próprio em investimento empenhado, em R$ milhões. As reportagens são a única fonte dos nomes e valores das obras, e a lista oficial de contratos por fonte de recurso deve vir da Prefeitura."], retrato=True)
+    esc_ = F["escolas"]
+    h.append(par(f"A substituição só funciona para etapas ainda não contratadas. O Estado financia a execução futura por convênio e, em regra, não ressarce o que o município já pagou, ponto que o decreto estadual de convênios deve confirmar. "
+                 f"O Estado também pode objetar que a capital investe {valor_txt(livre26)} por ano de recurso livre e dispensa ajuda. A resposta é que o pedido corresponde a um quinto do gasto nas três frentes e que a diferença das transferências discricionárias, de R$ {num(L_pc(d))} por habitante contra R$ {num(L_med(d))}, não se explica só pela capacidade fiscal. "
+                 f"Ficam de reserva as escolas, com {par_(esc_['vinculado_mde_saude_empenhada_2026'])} de recurso vinculado à educação em 2026, e a contenção de encostas, com {par_(F['encostas']['livre_empenhada_2026'])} de recurso livre. "
+                 f"Fora do pedido ficam as ações de manutenção, as sentenças judiciais e a tecnologia da informação, que o Estado não costuma financiar."))
+    return h
+
+
+def L_pc(d):
+    return next(x["valor"] for x in d["lentes"] if x["chave"] == "pc_6")
+
+
+def L_med(d):
+    return next(x["mediana"] for x in d["lentes"] if x["chave"] == "pc_6")
+
+
+# ---------------------------------------------------------------- 6. grandes precedentes
 def secao_precedentes(d):
     a = d["alvo"]
     cd = {x["sigla"]: x for x in d["por_concedente"]}
-    h = [CondPageBreak(90 * mm), Paragraph(esc("5. Precedentes de grande valor"), ST["obsh"])]
+    h = [CondPageBreak(90 * mm), Paragraph(esc("6. Precedentes de grande valor"), ST["obsh"])]
     h.append(par(f"O Estado celebrou {num(d['n_convenios_catalogo'])} convênios e auxílios com prefeituras desde 2021, sem emendas, que somam {valor_txt(d['pactuado_catalogo'])}, e a Secretaria de Saneamento, Habitação e Desenvolvimento Urbano (SEDURB) responde por {cd['SEDURB']['n']} deles, "
                  f"em {cd['SEDURB']['municipios']} municípios, nenhum com {a}. Obras de R$ 35 a R$ 113 milhões foram contratadas em todos os anos, em drenagem, pavimentação e orla, e a tabela lista as oito maiores. "
                  f"O maior deles, de {valor_txt(d['maiores'][0]['valor'])} com {d['maiores'][0]['municipio']}, equivale a {pct(d['maiores'][0]['valor'] / d['cenarios']['fluxo'][1]['pedido'], 0)} do pedido central de {valor_txt(d['cenarios']['fluxo'][1]['pedido'])}, "
@@ -330,7 +406,7 @@ def secao_precedentes(d):
 # ---------------------------------------------------------------- 6. calendário e próximos passos
 def secao_calendario(d):
     a = d["alvo"]
-    h = [CondPageBreak(60 * mm), Paragraph(esc("6. Calendário, condições e próximos passos"), ST["obsh"])]
+    h = [CondPageBreak(60 * mm), Paragraph(esc("7. Calendário, condições e próximos passos"), ST["obsh"])]
     h.append(par("A vedação eleitoral organiza o pedido. Ela começa em 1º de julho de 2028 se o primeiro turno ocorrer em 1º de outubro, data inferida porque o calendário do Tribunal Superior Eleitoral para 2028 ainda não foi publicado. "
                  "O artigo 73, VI, alínea a, da Lei 9.504/1997 veda, nos três meses anteriores ao pleito, a transferência voluntária dos Estados aos Municípios. Ficam ressalvados os recursos que cumprem obrigação formal preexistente para obra ou serviço em andamento "
                  "e com cronograma prefixado, além dos casos de emergência e calamidade pública. O Tribunal exige obra efetivamente em andamento, e não apenas cronograma. O jurídico da Prefeitura deve confirmar essa leitura."))
@@ -344,11 +420,11 @@ def secao_calendario(d):
 # ---------------------------------------------------------------- 7. método e limites
 def secao_metodo(d):
     a = d["alvo"]
-    h = [CondPageBreak(50 * mm), Paragraph(esc("7. Método e limites"), ST["obsh"])]
+    h = [CondPageBreak(50 * mm), Paragraph(esc("8. Método e limites"), ST["obsh"])]
     h.append(par(f"A variável é a transferência voluntária à prefeitura, medida pelo valor pago no ano. Os dados vêm do Portal de Dados Abertos do Estado, da receita corrente líquida do Tribunal de Contas do Estado e da população média de 2019 a 2026 do IBGE ({num(d['populacao'])} habitantes em {a}). "
                  f"Os valores são nominais. O ano de 2026 vai até 2 de dezembro, o que subestima o último ano de todos os municípios do mesmo modo. A série de convênios começa em 2021 porque, antes, os pagamentos por convênio não são rastreáveis."))
     h.append(par(f"O investimento direto localizado só é comparável a partir de 2024, porque o orçamento passou a informar o município aos poucos. A cobertura foi de 3% do investimento em 2021 e 2022, 11% em 2023, 27% em 2024, 30% em 2025 e 39% em 2026. "
-                 f"Os precedentes foram classificados por palavras-chave do objeto, e os exemplos citados foram lidos um a um. As informações sobre o Fundo Cidades, o Procidades e a vedação eleitoral vêm de fontes públicas externas e precisam de confirmação. "
+                 f"Os precedentes foram classificados por palavras-chave do objeto, e os exemplos citados foram lidos um a um. Os investimentos próprios da Prefeitura vêm do dado declarado ao Tribunal de Contas do Estado, por ação e fonte de recursos, e os nomes e valores das obras vêm de reportagens, sem a lista oficial de contratos. As informações sobre o Fundo Cidades, o Procidades e a vedação eleitoral vêm de fontes públicas externas e precisam de confirmação. "
                  f"A montagem do pedido e as prioridades da Prefeitura são hipóteses. O pacote de dados que acompanha o relatório permite refazer todas as contas."))
     return h
 
@@ -371,9 +447,10 @@ def main():
     alvo = next((a for a in sys.argv[1:] if os.path.sep not in a and not a.startswith("--")), "Vitória")
     saida = next((a for a in sys.argv[1:] if os.path.sep in a), os.path.join(R.RAIZ, "relatorios", "transferencias", "oportunidades"))
     d = json.load(open(os.path.join(R.DADOS, f"oportunidades-{slug(alvo)}.json"), encoding="utf-8"))
+    rp = json.load(open(os.path.join(R.DADOS, f"recursos-proprios-{slug(alvo)}.json"), encoding="utf-8"))
     os.makedirs(saida, exist_ok=True)
     R.reinicia()
-    h = (capa(d) + sumario(d) + secao_posicao(d) + secao_valor(d) + secao_objecoes(d) + secao_cardapio(d) + secao_precedentes(d) + secao_calendario(d) + secao_metodo(d) + anexo_ranking(d))
+    h = (capa(d) + sumario(d, rp) + secao_posicao(d) + secao_valor(d) + secao_objecoes(d) + secao_cardapio(d) + secao_substituicao(d, rp) + secao_precedentes(d) + secao_calendario(d) + secao_metodo(d) + anexo_ranking(d))
     caminho = os.path.join(saida, f"oportunidades-{slug(alvo)}.pdf")
     R.doc_base(caminho, f"{alvo}: oportunidades de apoio do Estado", f"{alvo}: oportunidades de apoio do Estado · posição em {R.dt_longa(d['gerado_em'])} · fonte: Portal de Dados Abertos do ES (SIGEFES)").build(h)
     print("PDF em", caminho)
