@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-26",
- "gerado_em": "2026-12-26T22:17:17Z",
+ "gerado_em": "2026-12-26T23:17:17Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -65,16 +65,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 3,
+   "lidos": 5,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 3,
+   "lidos": 5,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 20,
+   "lidos": 21,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 77,
+   "lidos": 79,
    "aceitos": 1,
    "possiveis": 9
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 22,
+   "lidos": 24,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 8,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -278,14 +278,14 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 340,
-  "possivel": 19,
-  "veiculo_outra_praca": 8,
+  "sem_contexto": 343,
+  "possivel": 17,
+  "veiculo_outra_praca": 9,
   "sem_contexto_com_tema": 14,
   "excluir": 16,
-  "outro_estado": 17,
+  "outro_estado": 20,
   "exterior_sem_ancora": 4,
   "veiculo_excluido": 6,
   "sigla_sem_ancora": 4,
@@ -323,6 +323,20 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wU0FseHZqQW11SUl1SnBWTlJEZV95eHJxbmVYR29BNWdCTEI4OGU4THJrakhFcnJ0Z3FfeTRWMmlQN2N1M0hxeUxQRGNQbGNWLXdUdkVzNlh4WjFKRUJKdmVxcHYzOFkySlpzYlNwZHNoeVJmR2otOFdxejRXdUk?oc=5",
    "data": "2026-12-26T21:39:46Z",
    "coletado_em": "2026-12-26T22:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "0ebd06fe54eb",
+   "titulo": "Reforma tributária pode gerar economia de mais de R$ 100 mil na venda de imóvel",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wU0FseHZqQW11SUl1SnBWTlJEZV95eHJxbmVYR29BNWdCTEI4OGU4THJrakhFcnJ0Z3FfeTRWMmlQN2N1M0hxeUxQRGNQbGNWLXdUdkVzNlh4WjFKRUJKdmVxcHYzOFkySlpzYlNwZHNoeVJmR2otOFdxejRXdUk?oc=5",
+   "data": "2026-12-26T21:39:46Z",
+   "coletado_em": "2026-12-26T23:17:17Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
