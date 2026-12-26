@@ -18,6 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import relatorio as R                                     # noqa: E402
 from relatorio import FONTE, NEGRITO, ST, esc, mi, tabela, tabela_abnt, valor_txt  # noqa: E402
 from oportunidades import MESES_JANELA, slug              # noqa: E402
+import pleitos as PL                                      # noqa: E402
 
 AZUL = colors.HexColor("#0B3D91")
 VERM = colors.HexColor("#B3261E")
@@ -149,7 +150,7 @@ def sumario(d, rp):
     total26, livre26, tres, pedido_ano = numeros_substituicao(d, rp)
     h.append(par(f"Um segundo caminho é a substituição de fonte. Em 2026, até novembro, a Prefeitura empenhou {valor_txt(livre26)} de investimento com recursos próprios livres. Desse total, {pct(tres / livre26, 0)}, ou {valor_txt(tres)}, estão em três frentes que o Estado já financia em outros municípios: "
                  f"qualificação urbana e sistema viário, drenagem e orla. Se o Estado assumir etapas ainda não contratadas dessas obras, o caixa municipal fica livre para outras prioridades sem que se crie obra nova. "
-                 f"A parcela de orla, drenagem e pavimentação do cardápio equivale a R$ {num(pedido_ano)} milhões por ano, um quinto do que a Prefeitura aplica nelas (seção 5)."))
+                 f"A parcela de orla, drenagem e pavimentação do cardápio equivale a R$ {num(pedido_ano)} milhões por ano, um quinto do que a Prefeitura aplica nelas (seção 5). O anexo A traz três pleitos prontos para protocolo, que somam R$ 98 milhões."))
     linhas = [[cel(esc(k)), cel(num(v), True), cel(esc(c))] for (k, v), c in zip(MONTAGEM, [
         "Secretaria de Estado do Governo", "SEDURB", "SEDURB", "SEDURB e DETRAN-ES", "SEDURB", "Secretaria de Trabalho, Assistência e Desenvolvimento Social", "SESPORT, SEDU, Fundo Estadual de Saúde, SETUR e SECULT"])]
     linhas.append([cel("<b>Total</b>"), cel(f"<b>{num(sum(v for _, v in MONTAGEM))}</b>", True), cel("")])
@@ -413,7 +414,7 @@ def secao_calendario(d):
     h.append(par(f"O ano de 2027 decide o resultado, porque a janela para licitar e iniciar obras é curta. Pedidos entregues no primeiro trimestre entram na primeira programação financeira do governo estadual, que costuma executar acima da dotação inicial. "
                  f"Em 2026, as ações de repasse com base chegaram a {pct(d['taxa_execucao_2026'], 0)} da dotação. Pedidos feitos depois de setembro dificilmente terão obra iniciada antes de julho de 2028. "
                  f"Do lado do município, a transferência voluntária exige a regularidade fiscal prevista no artigo 25 da Lei de Responsabilidade Fiscal, e o Fundo Cidades condiciona a liberação à comprovação dos recursos recebidos em 2022, 2023 e 2025. "
-                 f"Os próximos passos são levantar os pleitos já protocolados e validar as prioridades com as secretarias. Em seguida, convém confirmar as regras e o prazo do Fundo Cidades de 2027 e preparar, no primeiro trimestre, os projetos básicos das frentes de execução mais rápida."))
+                 f"Os próximos passos são levantar os pleitos já protocolados e validar as prioridades com as secretarias. Em seguida, convém acompanhar a abertura do Fundo Cidades de 2027, pois a edição de 2026 encerrou em 29 de julho, e preparar, no primeiro trimestre, os projetos das frentes de execução mais rápida. O anexo A traz os três pleitos prontos para encaminhar."))
     return h
 
 
@@ -429,7 +430,98 @@ def secao_metodo(d):
     return h
 
 
-# ---------------------------------------------------------------- anexo
+# ---------------------------------------------------------------- anexo A: três pleitos
+def pleitos_p(d, rp):
+    """Conteúdo dos três pleitos, com os valores do cardápio (milhões de reais)."""
+    m = dict(MONTAGEM)
+    return PL.monta(d, rp, R.DADOS, {"orla": m["Requalificação de orla ou eixo urbano (um trecho)"], "vias": m["Drenagem e pavimentação de bairros, em lotes"], "fundo": m["Fundo Cidades, plano de aplicação"]})
+
+
+def anexo_pleitos(d, rp):
+    """Anexo A: três pleitos prontos para encaminhar (dois convênios da SEDURB e um pleito ao Fundo Cidades), com base legal, rito e fichas."""
+    a = d["alvo"]
+    P = pleitos_p(d, rp)
+    sd, fu = P["sedurb"], P["fundo"]
+    pp = P["pleitos"]
+    h = [PageBreak(), Paragraph(esc("Anexo A. Três pleitos prontos para encaminhar ao Estado"), ST["obsh"])]
+    h.append(par(f"Três pleitos somam R$ {num(P['total'], 1)} milhões, {pct(P['parcela_do_central'], 0)} do pedido central, e podem ser protocolados com poucas informações adicionais da Prefeitura. Dois seguem como convênios da Secretaria de Estado de Saneamento, Habitação e Desenvolvimento Urbano (SEDURB). Um é para uma etapa de orla, de R$ {num(pp[0]['valor'], 1)} milhões, e o outro para a pavimentação e drenagem de bairros em quatro lotes, de R$ {num(pp[1]['valor'], 1)} milhões. "
+                 f"O terceiro vai ao Fundo Cidades, para macrodrenagem, no valor de R$ {num(pp[2]['valor'], 1)} milhões. "
+                 f"Cada um financia obra futura de uma frente que a Prefeitura hoje paga com recursos próprios. O conjunto equivale a R$ {num(P['por_ano'], 1)} milhões por ano, {pct(P['parcela_das_tres_frentes'], 0)} do que {a} aplicou nessas frentes em 2026 com recursos livres. "
+                 f"A legislação permite os três caminhos, com condições. Dois fatos limitam o desenho, pois a dotação de 2027 é pequena diante dos valores e o prazo do Fundo Cidades de 2026 já encerrou."))
+    linhas = []
+    for x in pp:
+        linhas.append([cel(f"<b>{x['n']}. {esc(x['curto'])}</b>"), cel(esc(x["instrumento"].split(",")[0])), cel(f"<b>{num(x['valor'], 1)}</b>", True), cel(esc(x["ancora"].split(". ")[0] + ".")), cel(esc(x["desembolso"].split(", a validar")[0]))])
+    linhas.append([cel("<b>Total</b>"), cel(""), cel(f"<b>{num(P['total'], 1)}</b>", True), cel(esc(f"{pct(P['parcela_do_central'], 0)} do pedido central de R$ {num(d['cenarios']['fluxo'][1]['pedido'] / 1e6, 1)} milhões.")), cel("")])
+    t = tabela(["Pleito", "Instrumento", "Valor (R$ milhões)", "Âncora do valor", "Desembolso previsto"], linhas, [34 * mm, 40 * mm, 17 * mm, 52 * mm, 39 * mm], direita=(2,), retrato=True, finas=True)
+    h += junto(tabela_abnt("Os três pleitos em síntese", t, "SIGEFES; TCE-ES; PLOA 2027 (PL 525/2026). Elaboração própria.",
+                           ["O desembolso é hipótese de 60% em 2027 e 40% no primeiro semestre de 2028, a validar com o cronograma físico de cada obra."], retrato=True))
+
+    h.append(tit("A.1 O que a legislação abre e o que falta conferir", 2))
+    h.append(par("O convênio entre Estado e município é uma transferência voluntária no sentido da Lei de Responsabilidade Fiscal e segue o Decreto estadual 2.737-R/2011, que a Norma de Procedimento SCV 007, aprovada em novembro de 2025, ainda cita como base. "
+                 "A Secretaria de Estado de Gestão e Recursos Humanos abriu em março de 2025 uma consulta pública sobre um novo decreto de convênios, e não localizei a sua publicação. O Fundo Cidades segue outro caminho, com plano de aplicação e, segundo a edição de 2022, repasse fundo a fundo. "
+                 "Os dois exigem que o município esteja regular, e o quadro abaixo separa o que foi conferido no texto do que não foi."))
+    lin = [
+        [cel("<b>Lei Complementar 101/2000, art. 25</b>"), cel(esc("Define a transferência voluntária e exige dotação específica, regularidade com tributos e empréstimos devidos ao Estado, prestação de contas anterior, limites de educação, saúde, dívida e pessoal, e previsão de contrapartida. Veda o uso em finalidade diversa.")), cel("Texto conferido na fonte oficial.")],
+        [cel("<b>Decreto 2.737-R/2011</b>"), cel(esc("Proposta de plano de trabalho (art. 12), contrapartida quando houver (art. 14), projeto executivo ou termo de referência antes da celebração (art. 15), regularidade do ente (art. 17), dotação específica (art. 20, §5º), análise da Secretaria de Controle em obras acima de R$ 3 milhões (art. 13) e análise jurídica (arts. 24 e 25).")), cel("Lido até o art. 28. Vigência confirmada pela Norma SCV 007. Novo decreto em consulta desde março de 2025.")],
+        [cel("<b>Norma SCV 007 (Portaria SEGER 040-R/2025)</b>"), cel(esc("Rito completo do convênio no sistema SIGA, do credenciamento à publicação (quadro A.3).")), cel("Texto integral lido.")],
+        [cel("<b>Lei Complementar 712/2013 e decreto do Fundo Cidades</b>"), cel(esc("Criam o fundo e regem os pleitos. A edição de 2026 fixa objetos, critérios e prazo por decreto e portaria que o Governo anunciou.")), cel("Lei citada em notícia oficial, texto não lido. Decreto e portaria sem número nas fontes.")],
+        [cel("<b>Lei 9.504/1997, art. 73, VI, alínea a</b>"), cel(esc("Veda, nos três meses anteriores à eleição, a transferência voluntária dos Estados aos Municípios, salvo obra em andamento com cronograma e casos de emergência ou calamidade.")), cel("Texto lido só em resumo. Calendário do TSE de 2028 não localizado, e o primeiro turno em 1º de outubro (domingo) é inferência.")],
+        [cel("<b>Enunciados CPGE 13, 14, 34 e 37</b>"), cel(esc("Transferência em período eleitoral, minutas padronizadas, prazo de vigência e convênios com municípios.")), cel("Citados na Norma SCV 007, texto não lido.")]]
+    t = tabela(["Fundamento", "O que dispõe para o pleito", "Situação da conferência"], lin, [40 * mm, 92 * mm, 50 * mm], retrato=True, finas=True)
+    h += junto(tabela_abnt("Base legal dos pleitos e situação da conferência", t, "Planalto; Governo do Espírito Santo; SEGER (Norma SCV 007). Elaboração própria.", ["A conferência do texto do decreto parou no art. 28. O art. 33, inciso V, que a leitura em resumo indica como vedação de despesa anterior à vigência do convênio, deve ser lido na íntegra."], retrato=True))
+    h.append(par("A leitura do decreto por resumo sugere que o Estado não paga despesa anterior à vigência do convênio, e essa é a razão de os pleitos mirarem só etapas sem ordem de serviço. Se a Prefeitura já contratou o trecho, o convênio não substitui o caixa já gasto, e o pleito deve migrar para a etapa seguinte. "
+                 "O Município também deve estar em dia com o artigo 25 da Lei de Responsabilidade Fiscal, o que o certificado do cadastro de convênios (CRCC) registra. A consulta pública do novo decreto vale um acompanhamento, pois a minuta pretende simplificar o rito e adequá-lo à Lei 14.133/2021."))
+
+    h.append(tit("A.2 Dotação e calendário", 2))
+    h.append(par(f"O convênio só nasce de um programa de trabalho com recursos na lei orçamentária, que a SEDURB cadastra no sistema em até 60 dias após a publicação da lei e disponibiliza no Portal de Convênios. "
+                 f"A ação que financia obras urbanas nos municípios tem R$ {num(sd['ploa_2027'] / 1e6, 1)} milhões na proposta orçamentária de 2027 (PL 525/2026), contra R$ {num(sd['loa_2026'] / 1e6, 1)} milhões na lei inicial de 2026. "
+                 f"Os pleitos 1 e 2, com 60% de desembolso em 2027, pedem R$ {num(P['sedurb_2027_pedido'] / 1e6, 1)} milhões, ou {pct(P['sedurb_parcela_da_ploa'], 0)} da dotação para 78 municípios. "
+                 f"A dotação inicial cresce com créditos ao longo do ano, pois os pagamentos da ação somaram R$ {num(sd['pago'] / 1e6, 1)} milhões em 2026, e por isso o ofício ao Governador pede a suplementação de modo expresso."))
+    h.append(par(f"O Fundo Cidades de 2026 foi lançado em 28 de maio, com prazo de 29 de julho para os projetos, e a edição está encerrada. O calendário de 2027 não foi divulgado, e as edições conhecidas abriram em janeiro de 2022 e em maio de 2026. "
+                 f"A dotação do fundo na proposta de 2027 é de R$ {num(fu['ploa_2027'] / 1e6, 1)} milhões, menos da metade dos R$ {num(fu['loa_2026'] / 1e6, 1)} milhões da lei inicial de 2026, e o pleito de R$ {num(pp[2]['valor'], 1)} milhões equivale a {pct(P['fundo_parcela_da_ploa'], 0)} dela. "
+                 f"O fundo pagou R$ {num(fu['pago'] / 1e6, 1)} milhões em 2026, o que mostra que também ele recebe créditos. Por isso o Fundo Cidades entra como terceiro pleito e complemento, com valor ancorado na média anual de Serra, Vila Velha e Cariacica, e deve ser protocolado quando a edição de 2027 abrir. "
+                 f"A proposta orçamentária deve ser conferida contra a lei aprovada."))
+
+    h.append(tit("A.3 Como se protocola cada caminho", 2))
+    rito = [
+        ["1", "Prefeitura", "Credenciar o Município no SIGA e manter o CRCC ativo. O credenciamento é requisito para propor, e o CRCC, com certidões e declarações válidas e sem inadimplência, é requisito para celebrar."],
+        ["2", "Prefeitura", "Escolher, no Portal de Convênios, o programa de trabalho que a SEDURB disponibiliza depois da lei orçamentária, e conferir os critérios do programa."],
+        ["3", "Prefeitura", "Cadastrar a proposta de plano de trabalho no SIGA, com objeto, metas, etapas, cronogramas físico e de desembolso, plano de aplicação e capacidade técnica (art. 12), acompanhada de projeto ou termo de referência (art. 15)."],
+        ["4", "SEDURB e banco", "Abrir a conta específica. A SEDURB emite o Termo de Abertura de Conta e o Município registra a conta no SIGA antes de enviar a proposta."],
+        ["5", "Prefeitura", "Enviar a proposta com o Checklist de Envio de Propostas assinado e os documentos nele listados, que ficam no Portal de Convênios (aba Ajuda) e não foram lidos."],
+        ["6", "SEDURB", "Analisar a proposta, que pode voltar para complementação em prazo fixado, e aprová-la previamente, com assinatura do prefeito e do ordenador de despesas."],
+        ["7", "SEDURB", "Providenciar a nota de reserva e a declaração de adequação à lei orçamentária, às diretrizes e ao plano plurianual. Sem dotação específica não há celebração."],
+        ["8", "Procuradoria", "Analisar a minuta padrão e a lista de checagem da Lei 14.133, salvo dispensa prevista em enunciado. A Secretaria de Controle analisa obras acima de R$ 3 milhões."],
+        ["9", "SEDURB e Prefeitura", "Designar o gestor, empenhar, assinar e publicar. O convênio passa a existir quando o SIGA registra o empenho, a assinatura e a publicação, e a Câmara Municipal é notificada em até dez dias."]]
+    t = tabela(["Passo", "Quem", "O que fazer"], [[cel(x[0]), cel(esc(x[1])), cel(esc(x[2]))] for x in rito], [12 * mm, 30 * mm, 140 * mm], retrato=True, finas=True)
+    h += junto(tabela_abnt("Rito do convênio no SIGA (pleitos 1 e 2)", t, "SEGER, Norma de Procedimento SCV 007, versão 01 (Portaria 040-R/2025); Decreto 2.737-R/2011. Elaboração própria.", [], retrato=True))
+    h.append(par("O pleito do Fundo Cidades segue outro rito. Na edição de 2026, os municípios encaminharam à Secretaria de Estado do Governo, até 29 de julho, os projetos e pedidos com a documentação exigida. O repasse dependeu da comprovação da aplicação dos recursos recebidos em 2022, 2023 e 2025. "
+                 "Os critérios citados foram impacto social, econômico e ambiental, alcance regional, condições de infraestrutura, áreas de risco e segurança hídrica. Entram ainda o número de pessoas beneficiadas, o Índice Firjan de Desenvolvimento Municipal e a receita per capita, sem pesos divulgados. "
+                 "Os dois últimos desfavorecem Vitória, e o plano de aplicação deve se apoiar nos demais. Em 2022 o fundo exigia ainda fundo municipal com conselho gestor, e a Prefeitura deve verificar se a exigência permanece."))
+
+    for x in pp:
+        h.append(CondPageBreak(120 * mm))
+        h.append(tit(f"A.{x['n'] + 3} {x['titulo']}", 2))
+        campos = [("Instrumento", x["instrumento"]), ("Destinatário", x["destinatario"]), ("Objeto", x["objeto"]), ("Valor", x["valor_txt"]), ("Desembolso", x["desembolso"]), ("Âncora do valor", x["ancora"]),
+                  ("Efeito sobre o caixa", x["efeito_caixa"]), ("Contrapartida", x["contrapartida"]), ("Documentos", x["docs"]), ("Pendências da Prefeitura", x["pend"])]
+        t = tabela(["Campo", "Conteúdo"], [[cel(f"<b>{esc(k)}</b>"), cel(esc(v))] for k, v in campos], [34 * mm, 148 * mm], retrato=True, finas=True)
+        h += junto(tabela_abnt(f"Ficha do pleito {x['n']}", t, "Elaboração própria, a partir de SIGEFES, TCE-ES e PLOA 2027. Os termos entre colchetes dependem de informação da Prefeitura.", [], retrato=True))
+        h.append(par(x["fundamentacao"]))
+        h.append(par("<b>Texto do pedido.</b> " + esc(x["pedido"])))
+
+    h.append(CondPageBreak(60 * mm))
+    h.append(tit("A.7 Ordem de protocolo e providências da Prefeitura", 2))
+    h.append(par("Quatro providências dependem só da Prefeitura e decidem o prazo. A primeira é conferir o credenciamento no SIGA e a validade do CRCC, porque sem eles não há proposta nem convênio. "
+                 "A segunda é escolher o trecho da orla, os quatro lotes e a etapa de macrodrenagem, confirmando que nenhum tem contrato assinado e que os projetos estão prontos. "
+                 "A terceira é levantar os pleitos já protocolados e a prestação de contas dos repasses do Fundo Cidades de 2022, 2023 e 2025. A quarta é pedir à SEDURB os critérios do programa de 2027 e o checklist da proposta. "
+                 "As minutas de ofício ao Governador e dos três pleitos estão no arquivo em Word que acompanha o relatório, com quatro campos entre colchetes para preencher."))
+    h.append(par("A ordem recomendada começa pelo ofício ao Governador, enviado logo após a publicação da lei orçamentária de 2027, para pedir a suplementação da dotação e a prioridade dos três pleitos. "
+                 "Os pleitos 1 e 2 seguem à SEDURB assim que o programa for disponibilizado, o que a norma fixa em até 60 dias da publicação da lei, e o pleito 3 aguarda a abertura do Fundo Cidades. "
+                 "A vedação de 1º de julho de 2028 e o tempo de licitar em 2027 justificam não esperar o segundo semestre. Se o Estado reduzir o valor, a Prefeitura pode manter os três pleitos com menos trechos e lotes, o que preserva o objeto e a fundamentação."))
+    return h
+
+
+# ---------------------------------------------------------------- anexo B
 def anexo_ranking(d):
     cab = ["#", "Município", "Microrregião", "População", "Convênios e auxílios (R$ mi)", "Repasses sem convênio (R$ mi)", "Total (R$ milhões)", "Por hab. (R$)", "2026 por hab. (R$)"]
     linhas = []
@@ -439,7 +531,7 @@ def anexo_ranking(d):
         linhas.append([cel(t(str(i + 1))), cel(t(esc(r["nome"]))), cel(t(esc(r["micro"]))), cel(t(num(r["pop"])), True), cel(t(mi(r["conv"])), True), cel(t(mi(r["rep"])), True),
                        cel(t(mi(r["total"])), True), cel(t(num(r["pc"])), True), cel(t(num(r["pc_26"])), True)])
     t = tabela(cab, linhas, [8 * mm, 34 * mm, 34 * mm, 17 * mm, 22 * mm, 22 * mm, 17 * mm, 14 * mm, 14 * mm], direita=(3, 4, 5, 6, 7, 8), retrato=True, finas=True)
-    return [PageBreak(), Paragraph(esc("Anexo. Os 78 municípios, do que menos recebe ao que mais recebe por habitante (2021 a 2026)"), ST["obsh"])] + tabela_abnt(
+    return [PageBreak(), Paragraph(esc("Anexo B. Os 78 municípios, do que menos recebe ao que mais recebe por habitante (2021 a 2026)"), ST["obsh"])] + tabela_abnt(
         "Transferências voluntárias à prefeitura, 2021 a 2026", t, "SIGEFES; IBGE. Elaboração própria.", [f"{d['alvo']} em negrito."], retrato=True)
 
 
@@ -450,10 +542,15 @@ def main():
     rp = json.load(open(os.path.join(R.DADOS, f"recursos-proprios-{slug(alvo)}.json"), encoding="utf-8"))
     os.makedirs(saida, exist_ok=True)
     R.reinicia()
-    h = (capa(d) + sumario(d, rp) + secao_posicao(d) + secao_valor(d) + secao_objecoes(d) + secao_cardapio(d) + secao_substituicao(d, rp) + secao_precedentes(d) + secao_calendario(d) + secao_metodo(d) + anexo_ranking(d))
+    h = (capa(d) + sumario(d, rp) + secao_posicao(d) + secao_valor(d) + secao_objecoes(d) + secao_cardapio(d) + secao_substituicao(d, rp) + secao_precedentes(d) + secao_calendario(d) + secao_metodo(d) + anexo_pleitos(d, rp) + anexo_ranking(d))
     caminho = os.path.join(saida, f"oportunidades-{slug(alvo)}.pdf")
     R.doc_base(caminho, f"{alvo}: oportunidades de apoio do Estado", f"{alvo}: oportunidades de apoio do Estado · posição em {R.dt_longa(d['gerado_em'])} · fonte: Portal de Dados Abertos do ES (SIGEFES)").build(h)
     print("PDF em", caminho)
+    try:
+        import pleitos_docx
+        print("Word em", pleitos_docx.gerar(pleitos_p(d, rp), d, os.path.join(saida, f"pleitos-{slug(alvo)}-minutas.docx")))
+    except ImportError:
+        print("python-docx não instalado: minutas em Word não geradas")
 
 
 if __name__ == "__main__":

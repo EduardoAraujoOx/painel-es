@@ -84,6 +84,10 @@ def main():
         feitos.append(grava(pasta, "18-acoes-de-investimento-com-recurso-proprio.csv", cab, [[x[c] for c in cab] for x in rp["ranking"]]))
         with open(os.path.join(pasta, f"recursos-proprios-{slug(alvo)}.json"), "w", encoding="utf-8") as f:
             json.dump(rp, f, ensure_ascii=False, indent=1)
+        import pleitos as PL                                          # noqa: E402  (anexo A: três pleitos)
+        P = PL.monta(d, rp, os.path.join(RAIZ, "data", "transferencias"), PL.VALORES)
+        campos = ("instrumento", "destinatario", "objeto", "valor_txt", "desembolso", "ancora", "efeito_caixa", "contrapartida", "docs", "pend", "fundamentacao", "pedido")
+        feitos.append(grava(pasta, "19-pleitos-formalizados.csv", ["pleito", "valor_milhoes"] + list(campos), [[x["titulo"], x["valor"]] + [x[c] for c in campos] for x in P["pleitos"]]))
     with open(os.path.join(pasta, "oportunidades-vitoria.json"), "w", encoding="utf-8") as f:
         json.dump(d, f, ensure_ascii=False, indent=1)
     for nome, n in feitos:
