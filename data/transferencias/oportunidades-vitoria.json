@@ -1,0 +1,3224 @@
+{
+ "alvo": "Vitória",
+ "gerado_em": "2026-12-02",
+ "janela": [
+  2021,
+  2026
+ ],
+ "populacao": 347913,
+ "populacao_total": 4046570,
+ "pop_share": 0.08597725975332195,
+ "rcl_pc_alvo": 10134.694928962126,
+ "rcl_pc_mediana": 7706.559416309099,
+ "rcl_pc_posicao_menor": 70,
+ "ricos": [
+  {
+   "nome": "Vitória",
+   "rcl_pc": 10134.694928962126,
+   "pc": 62.90563698395863,
+   "pop": 347913
+  },
+  {
+   "nome": "Presidente Kennedy",
+   "rcl_pc": 34393.21447035161,
+   "pc": 290.4389861442193,
+   "pop": 13424
+  },
+  {
+   "nome": "Itapemirim",
+   "rcl_pc": 16296.800232141955,
+   "pc": 950.6561329838181,
+   "pop": 39674
+  },
+  {
+   "nome": "Aracruz",
+   "rcl_pc": 9875.896262218592,
+   "pc": 1541.7377466604978,
+   "pop": 101587
+  },
+  {
+   "nome": "Anchieta",
+   "rcl_pc": 15459.01849770826,
+   "pc": 2426.362977018494,
+   "pop": 31199
+  },
+  {
+   "nome": "Marataízes",
+   "rcl_pc": 13618.101127055446,
+   "pc": 2429.0646764214634,
+   "pop": 42509
+  },
+  {
+   "nome": "Vila Valério",
+   "rcl_pc": 9441.679356509401,
+   "pc": 2845.160969137992,
+   "pop": 14095
+  },
+  {
+   "nome": "Divino de São Lourenço",
+   "rcl_pc": 10832.230735533823,
+   "pc": 4179.703243683783,
+   "pop": 4908
+  },
+  {
+   "nome": "Mucurici",
+   "rcl_pc": 11138.115008989573,
+   "pc": 4602.53930420712,
+   "pop": 5562
+  },
+  {
+   "nome": "Dores do Rio Preto",
+   "rcl_pc": 10278.894564321461,
+   "pc": 5083.863475125109,
+   "pop": 6794
+  },
+  {
+   "nome": "São José do Calçado",
+   "rcl_pc": 9704.653385525717,
+   "pc": 6017.44575512062,
+   "pop": 10985
+  },
+  {
+   "nome": "Apiacá",
+   "rcl_pc": 10641.871703127097,
+   "pc": 6558.182470809287,
+   "pop": 7451
+  }
+ ],
+ "serie": [
+  {
+   "ano": 2021,
+   "estado": 374269318.6600001,
+   "alvo": 3292144.23,
+   "conv": 0.0,
+   "rep": 3292144.23,
+   "pc_alvo": 9.462550206517147,
+   "pc_mediana": 163.20235407206985,
+   "pc_p25": 75.05627617669573,
+   "pc_media_outros": 100.30050757072095,
+   "reg_alvo": 5548746.0,
+   "participacao_alvo": 0.008796190512721947,
+   "posicao_alvo": 1
+  },
+  {
+   "ano": 2022,
+   "estado": 889991670.67,
+   "alvo": 4140939.53,
+   "conv": 180954.46,
+   "rep": 3959985.07,
+   "pc_alvo": 11.902227079758445,
+   "pc_mediana": 376.62617835206584,
+   "pc_p25": 239.2976347842447,
+   "pc_media_outros": 239.5060507476092,
+   "reg_alvo": 5385146.0,
+   "participacao_alvo": 0.00465278458941378,
+   "posicao_alvo": 1
+  },
+  {
+   "ano": 2023,
+   "estado": 860249183.13,
+   "alvo": 2174062.9,
+   "conv": 0.0,
+   "rep": 2174062.9,
+   "pc_alvo": 6.24886940125836,
+   "pc_mediana": 289.28602260882707,
+   "pc_p25": 159.44762195393065,
+   "pc_media_outros": 231.99640308090207,
+   "reg_alvo": 10588326.0,
+   "participacao_alvo": 0.002527247851709332,
+   "posicao_alvo": 1
+  },
+  {
+   "ano": 2024,
+   "estado": 1011174500.05,
+   "alvo": 6086281.9399999995,
+   "conv": 0.0,
+   "rep": 6086281.9399999995,
+   "pc_alvo": 17.493689341875697,
+   "pc_mediana": 327.0042528076481,
+   "pc_p25": 167.4260622436094,
+   "pc_media_outros": 271.7441001179617,
+   "reg_alvo": 12279802.92,
+   "participacao_alvo": 0.0060190223741787875,
+   "posicao_alvo": 3
+  },
+  {
+   "ano": 2025,
+   "estado": 1066955190.9300001,
+   "alvo": 4526628.28,
+   "conv": 233175.03,
+   "rep": 4293453.25,
+   "pc_alvo": 13.010805230043143,
+   "pc_mediana": 347.06720417178667,
+   "pc_p25": 186.41766079228705,
+   "pc_media_outros": 287.2471177105636,
+   "reg_alvo": 12965793.4,
+   "participacao_alvo": 0.00424256643435458,
+   "posicao_alvo": 1
+  },
+  {
+   "ano": 2026,
+   "estado": 1243208998.8600001,
+   "alvo": 1665632.0,
+   "conv": 0.0,
+   "rep": 1665632.0,
+   "pc_alvo": 4.787495724505839,
+   "pc_mediana": 438.14832119241726,
+   "pc_p25": 253.47943505005063,
+   "pc_media_outros": 335.67410194024484,
+   "reg_alvo": 12964978.68,
+   "participacao_alvo": 0.0013397843818113882,
+   "posicao_alvo": 1
+  }
+ ],
+ "lentes": [
+  {
+   "chave": "pc_6",
+   "titulo": "Transferências voluntárias por habitante, 2021 a 2026",
+   "valor": 62.90563698395863,
+   "posicao": 1,
+   "de": 78,
+   "mediana": 2056.2908527681266,
+   "media": 2528.469817701248,
+   "formato": "reais",
+   "nota": "Convênios, auxílios e repasses discricionários pagos à prefeitura.",
+   "menores": [
+    [
+     "Vitória",
+     62.90563698395863
+    ],
+    [
+     "Guarapari",
+     271.9358998382262
+    ],
+    [
+     "Presidente Kennedy",
+     290.4389861442193
+    ],
+    [
+     "Castelo",
+     450.11341471040356
+    ]
+   ]
+  },
+  {
+   "chave": "pc_4",
+   "titulo": "Transferências voluntárias por habitante, 2023 a 2026",
+   "valor": 41.54085969768305,
+   "posicao": 1,
+   "de": 78,
+   "mediana": 1485.7685244526742,
+   "media": 1912.1913610037545,
+   "formato": "reais",
+   "nota": "Só os quatro últimos exercícios.",
+   "menores": [
+    [
+     "Vitória",
+     41.54085969768305
+    ],
+    [
+     "Presidente Kennedy",
+     195.25172675804527
+    ],
+    [
+     "Castelo",
+     225.5815945389646
+    ],
+    [
+     "Guarapari",
+     235.51679059104953
+    ]
+   ]
+  },
+  {
+   "chave": "pc_26",
+   "titulo": "Transferências voluntárias por habitante, 2026",
+   "valor": 4.787495724505839,
+   "posicao": 1,
+   "de": 78,
+   "mediana": 438.14832119241726,
+   "media": 622.8668673505292,
+   "formato": "reais",
+   "nota": "Pago até 02/12/2026.",
+   "menores": [
+    [
+     "Vitória",
+     4.787495724505839
+    ],
+    [
+     "Presidente Kennedy",
+     48.420738974970206
+    ],
+    [
+     "Marechal Floriano",
+     87.64891255855454
+    ],
+    [
+     "Castelo",
+     120.01771709960657
+    ]
+   ]
+  },
+  {
+   "chave": "rcl",
+   "titulo": "Transferências voluntárias em relação à receita corrente líquida (média anual, 2021 a 2026)",
+   "valor": 0.10344931844666237,
+   "posicao": 1,
+   "de": 78,
+   "mediana": 4.709798719265924,
+   "media": 5.283009952920355,
+   "formato": "pct",
+   "nota": "Mede o peso da transferência no orçamento da prefeitura; Vitória tem receita alta, o que reduz a razão.",
+   "menores": [
+    [
+     "Vitória",
+     0.10344931844666237
+    ],
+    [
+     "Presidente Kennedy",
+     0.1407443254029996
+    ],
+    [
+     "Guarapari",
+     0.773711619211817
+    ],
+    [
+     "Itapemirim",
+     0.9722318895346218
+    ]
+   ]
+  },
+  {
+   "chave": "icms",
+   "titulo": "Transferências voluntárias de 2026 em relação ao que o município recebe do Estado por repasse constitucional",
+   "valor": 0.2633257369190518,
+   "posicao": 1,
+   "de": 78,
+   "mediana": 27.061075001512535,
+   "media": 34.61267802358541,
+   "formato": "pct",
+   "nota": "Quanto o Estado devolve em convênios e repasses discricionários para cada R$ 100 de repasse constitucional (ICMS, IPVA, IPI, FUNDEB e outros).",
+   "menores": [
+    [
+     "Vitória",
+     0.2633257369190518
+    ],
+    [
+     "Presidente Kennedy",
+     3.6823391892691593
+    ],
+    [
+     "Marechal Floriano",
+     4.529766569018522
+    ],
+    [
+     "Santa Maria de Jetibá",
+     6.7958454187627595
+    ]
+   ]
+  },
+  {
+   "chave": "vol_inv",
+   "titulo": "Voluntárias mais investimento direto localizado por habitante, 2024 a 2026",
+   "valor": 476.9584930715438,
+   "posicao": 1,
+   "de": 78,
+   "mediana": 2174.3829850304137,
+   "media": 2445.377866812522,
+   "formato": "reais",
+   "nota": "Inclui obras do Estado no território; o orçamento só localiza parte delas (30% em 2025, 39% em 2026).",
+   "menores": [
+    [
+     "Vitória",
+     476.9584930715438
+    ],
+    [
+     "Marechal Floriano",
+     574.4857099040821
+    ],
+    [
+     "Vila Velha",
+     620.9342729265987
+    ],
+    [
+     "Guarapari",
+     740.7152911545744
+    ]
+   ]
+  },
+  {
+   "chave": "inv",
+   "titulo": "Investimento direto do Estado localizado, por habitante, 2024 a 2026",
+   "valor": 441.6665027751191,
+   "posicao": 39,
+   "de": 78,
+   "mediana": 452.02989638860413,
+   "media": 933.7811659213037,
+   "formato": "reais",
+   "nota": "Inclui o Cais das Artes (R$ 137,7 milhões), obra do Estado.",
+   "menores": [
+    [
+     "Alto Rio Novo",
+     0.0
+    ],
+    [
+     "Apiacá",
+     0.0
+    ],
+    [
+     "Atílio Vivácqua",
+     0.0
+    ],
+    [
+     "Bom Jesus do Norte",
+     0.0
+    ]
+   ]
+  },
+  {
+   "chave": "inv_sem",
+   "titulo": "Investimento direto localizado, por habitante, sem o Cais das Artes",
+   "valor": 46.01464185011771,
+   "posicao": 24,
+   "de": 78,
+   "mediana": 446.90846321924676,
+   "media": 928.7087061658551,
+   "formato": "reais",
+   "nota": "O Cais das Artes é equipamento cultural do próprio Estado, não obra para a prefeitura.",
+   "menores": [
+    [
+     "Alto Rio Novo",
+     0.0
+    ],
+    [
+     "Apiacá",
+     0.0
+    ],
+    [
+     "Atílio Vivácqua",
+     0.0
+    ],
+    [
+     "Bom Jesus do Norte",
+     0.0
+    ]
+   ]
+  },
+  {
+   "chave": "reg",
+   "titulo": "Repasses regulares e vinculados por habitante, 2021 a 2026 (fora do total do levantamento)",
+   "valor": 171.6888791163308,
+   "posicao": 5,
+   "de": 78,
+   "mediana": 1353.308603204217,
+   "media": 1387.5937370634176,
+   "formato": "reais",
+   "nota": "Cofinanciamento, atenção básica, SAMU, contratualização: critério legal, não negociação.",
+   "menores": [
+    [
+     "Cariacica",
+     116.61377190595117
+    ],
+    [
+     "Vila Velha",
+     116.88162309657434
+    ],
+    [
+     "Guarapari",
+     146.9657813063046
+    ],
+    [
+     "Viana",
+     168.35982525986995
+    ]
+   ]
+  }
+ ],
+ "cenarios": {
+  "estoque": [
+   {
+    "chave": "mediana",
+    "titulo": "Mediana dos outros 77 municípios",
+    "pc": 2079.982099117061,
+    "devido": 701767123.170114
+   },
+   {
+    "chave": "media",
+    "titulo": "Média dos outros 77, ponderada pela população",
+    "pc": 1466.4682811680022,
+    "devido": 488317690.22600317
+   },
+   {
+    "chave": "p25",
+    "titulo": "Primeiro quartil dos outros 77 (os 25% que menos recebem)",
+    "pc": 1503.9347195781233,
+    "devido": 501352751.21258366
+   },
+   {
+    "chave": "grandes",
+    "titulo": "Mediana das 9 outras cidades com 100 mil habitantes ou mais",
+    "pc": 1082.2847276441578,
+    "devido": 354655237.56886184
+   },
+   {
+    "chave": "rm",
+    "titulo": "Mediana dos seis outros municípios da Região Metropolitana",
+    "pc": 1153.8738602698481,
+    "devido": 379562027.46806365
+   },
+   {
+    "chave": "pop",
+    "titulo": "Paridade populacional: o município recebe a sua parcela da população do Estado",
+    "pc": 1345.7938111289313,
+    "devido": 446333473.3312999,
+    "parcela": 0.08597725975332195
+   },
+   {
+    "chave": "icms",
+    "titulo": "Paridade pelo peso nos repasses constitucionais (proxy do peso econômico)",
+    "pc": 1653.1438684417094,
+    "devido": 553264553.8211604,
+    "parcela": 0.10561259727253089
+   }
+  ],
+  "fluxo": [
+   {
+    "chave": "grandes",
+    "titulo": "Piso: igualar a mediana das 9 outras cidades com 100 mil habitantes ou mais",
+    "pc_ano": 231.86158781757103,
+    "pedido": 121001490.90356189,
+    "sobre_fluxo_estado": 0.0648866447044265
+   },
+   {
+    "chave": "pop",
+    "titulo": "Central: receber a parcela da população no fluxo anual do Estado",
+    "pc_ano": 307.2253782487391,
+    "pedido": 160331554.53398034,
+    "sobre_fluxo_estado": 0.08597725975332195
+   },
+   {
+    "chave": "mediana",
+    "titulo": "Alto: igualar a mediana dos outros 77 municípios",
+    "pc_ano": 400.6334803397585,
+    "pedido": 209078394.0681696,
+    "sobre_fluxo_estado": 0.11211758937818213
+   }
+  ],
+  "paridade_populacional_18m": 160331554.53398034,
+  "fluxo_estado_ano": 1243208998.8600001,
+  "recebido_6_anos": 21885688.88,
+  "estado_6_anos": 5445848862.3,
+  "pop_share": 0.08597725975332195,
+  "cons_share": 0.10561259727253089,
+  "rcl_share": 0.12617020857874897,
+  "janela_meses": 18,
+  "grandes": [
+   "Aracruz",
+   "Cachoeiro de Itapemirim",
+   "Cariacica",
+   "Colatina",
+   "Guarapari",
+   "Linhares",
+   "Serra",
+   "São Mateus",
+   "Vila Velha"
+  ]
+ },
+ "ranking": [
+  {
+   "nome": "Vitória",
+   "micro": "Vitória",
+   "pop": 347913,
+   "total": 21885688.88,
+   "conv": 414129.49,
+   "rep": 21471559.39,
+   "pc": 62.90563698395863,
+   "pc_26": 4.787495724505839,
+   "rcl_pc": 10134.694928962126
+  },
+  {
+   "nome": "Guarapari",
+   "micro": "Guarapari",
+   "pop": 130429,
+   "total": 35468327.480000004,
+   "conv": 6348187.210000001,
+   "rep": 29120140.269999996,
+   "pc": 271.9358998382262,
+   "pc_26": 136.99532734284554,
+   "rcl_pc": 5857.822068021682
+  },
+  {
+   "nome": "Presidente Kennedy",
+   "micro": "Itapemirim",
+   "pop": 13424,
+   "total": 3898852.9499999997,
+   "conv": 0.0,
+   "rep": 3898852.9499999997,
+   "pc": 290.4389861442193,
+   "pc_26": 48.420738974970206,
+   "rcl_pc": 34393.21447035161
+  },
+  {
+   "nome": "Castelo",
+   "micro": "Cachoeiro de Itapemirim",
+   "pop": 38381,
+   "total": 17275802.97,
+   "conv": 2249690.93,
+   "rep": 15026112.040000001,
+   "pc": 450.11341471040356,
+   "pc_26": 120.01771709960657,
+   "rcl_pc": 6059.451733670306
+  },
+  {
+   "nome": "Vila Velha",
+   "micro": "Vitória",
+   "pop": 497130,
+   "total": 323742351.09000003,
+   "conv": 125138584.98,
+   "rep": 198603766.11,
+   "pc": 651.2227205962224,
+   "pc_26": 156.95643356868425,
+   "rcl_pc": 4772.7580308571205
+  },
+  {
+   "nome": "Santa Maria de Jetibá",
+   "micro": "Santa Teresa",
+   "pop": 43079,
+   "total": 35927438.61,
+   "conv": 12308669.94,
+   "rep": 23618768.67,
+   "pc": 833.989614661436,
+   "pc_26": 199.32996030548526,
+   "rcl_pc": 7511.391861928085
+  },
+  {
+   "nome": "Linhares",
+   "micro": "Linhares",
+   "pop": 177808,
+   "total": 156535145.99,
+   "conv": 109715282.17999999,
+   "rep": 46819863.81,
+   "pc": 880.3605349028165,
+   "pc_26": 422.8458461374067,
+   "rcl_pc": 7667.0287271101415
+  },
+  {
+   "nome": "Rio Bananal",
+   "micro": "Linhares",
+   "pop": 19735,
+   "total": 17863390.61,
+   "conv": 1470080.85,
+   "rep": 16393309.76,
+   "pc": 905.1629394476818,
+   "pc_26": 254.182772232075,
+   "rcl_pc": 8558.043730934887
+  },
+  {
+   "nome": "Itapemirim",
+   "micro": "Itapemirim",
+   "pop": 39674,
+   "total": 37716331.42,
+   "conv": 19918360.95,
+   "rep": 17797970.470000003,
+   "pc": 950.6561329838181,
+   "pc_26": 579.2288713011039,
+   "rcl_pc": 16296.800232141955
+  },
+  {
+   "nome": "Serra",
+   "micro": "Vitória",
+   "pop": 548441,
+   "total": 583442890.63,
+   "conv": 366984018.9,
+   "rep": 216458871.73,
+   "pc": 1063.8207038314058,
+   "pc_26": 288.10870512963106,
+   "rcl_pc": 5174.732303711794
+  },
+  {
+   "nome": "Afonso Cláudio",
+   "micro": "Afonso Cláudio",
+   "pop": 31375,
+   "total": 33746970.419999994,
+   "conv": 10388360.61,
+   "rep": 23358609.81,
+   "pc": 1075.6006508366531,
+   "pc_26": 253.24498932270916,
+   "rcl_pc": 5994.535287968128
+  },
+  {
+   "nome": "Colatina",
+   "micro": "Colatina",
+   "pop": 125314,
+   "total": 135625428.35999998,
+   "conv": 54929616.08,
+   "rep": 80695812.28,
+   "pc": 1082.2847276441578,
+   "pc_26": 142.223779545781,
+   "rcl_pc": 7762.742490543755
+  },
+  {
+   "nome": "Domingos Martins",
+   "micro": "Afonso Cláudio",
+   "pop": 36096,
+   "total": 39421511.31,
+   "conv": 6875985.29,
+   "rep": 32545526.019999996,
+   "pc": 1092.1296351396277,
+   "pc_26": 237.27408438608154,
+   "rcl_pc": 7361.204082446809
+  },
+  {
+   "nome": "Piúma",
+   "micro": "Guarapari",
+   "pop": 22902,
+   "total": 26649385.560000002,
+   "conv": 3680096.05,
+   "rep": 22969289.509999998,
+   "pc": 1163.627000261986,
+   "pc_26": 231.6398742467907,
+   "rcl_pc": 8606.487469216663
+  },
+  {
+   "nome": "Santa Teresa",
+   "micro": "Santa Teresa",
+   "pop": 23615,
+   "total": 28083056.75,
+   "conv": 1237652.81,
+   "rep": 26845403.939999998,
+   "pc": 1189.2041816641965,
+   "pc_26": 223.64184797798012,
+   "rcl_pc": 7615.1827812830825
+  },
+  {
+   "nome": "Cariacica",
+   "micro": "Vitória",
+   "pop": 374784,
+   "total": 466203943.03000003,
+   "conv": 259869458.03,
+   "rep": 206334485.0,
+   "pc": 1243.9270167082907,
+   "pc_26": 286.01361634968407,
+   "rcl_pc": 4921.975810066599
+  },
+  {
+   "nome": "São Mateus",
+   "micro": "São Mateus",
+   "pop": 131678,
+   "total": 164620598.74,
+   "conv": 54296868.74,
+   "rep": 110323730.0,
+   "pc": 1250.1754183690518,
+   "pc_26": 180.87116868421452,
+   "rcl_pc": 5403.519464830875
+  },
+  {
+   "nome": "Cachoeiro de Itapemirim",
+   "micro": "Cachoeiro de Itapemirim",
+   "pop": 200576,
+   "total": 268506538.31,
+   "conv": 200504767.66,
+   "rep": 68001770.65,
+   "pc": 1338.6773009233407,
+   "pc_26": 125.12298649888322,
+   "rcl_pc": 4830.85619411096
+  },
+  {
+   "nome": "Mantenópolis",
+   "micro": "Barra de São Francisco",
+   "pop": 13955,
+   "total": 19989649.8,
+   "conv": 0.0,
+   "rep": 19989649.8,
+   "pc": 1432.4363883912577,
+   "pc_26": 220.78959441060553,
+   "rcl_pc": 6383.027183088499
+  },
+  {
+   "nome": "São Gabriel da Palha",
+   "micro": "Nova Venécia",
+   "pop": 35479,
+   "total": 52593729.04000001,
+   "conv": 19069284.22,
+   "rep": 33524444.82,
+   "pc": 1482.3904010823305,
+   "pc_26": 511.9188503058147,
+   "rcl_pc": 4951.37364610051
+  },
+  {
+   "nome": "Alegre",
+   "micro": "Alegre",
+   "pop": 30151,
+   "total": 45345135.73,
+   "conv": 15186027.15,
+   "rep": 30159108.580000006,
+   "pc": 1503.9347195781233,
+   "pc_26": 272.57196544061554,
+   "rcl_pc": 5734.707449835826
+  },
+  {
+   "nome": "Viana",
+   "micro": "Vitória",
+   "pop": 78116,
+   "total": 117630434.16999999,
+   "conv": 47589490.01,
+   "rep": 70040944.16,
+   "pc": 1505.8430304931126,
+   "pc_26": 295.1693823288443,
+   "rcl_pc": 7520.424837165242
+  },
+  {
+   "nome": "Pancas",
+   "micro": "Colatina",
+   "pop": 20649,
+   "total": 31225664.28,
+   "conv": 12978943.589999998,
+   "rep": 18246720.689999998,
+   "pc": 1512.2119366555282,
+   "pc_26": 240.3892280497845,
+   "rcl_pc": 6745.636769819362
+  },
+  {
+   "nome": "Aracruz",
+   "micro": "Linhares",
+   "pop": 101587,
+   "total": 156620512.47,
+   "conv": 108156909.03999999,
+   "rep": 48463603.43000001,
+   "pc": 1541.7377466604978,
+   "pc_26": 200.9258268282359,
+   "rcl_pc": 9875.896262218592
+  },
+  {
+   "nome": "Venda Nova do Imigrante",
+   "micro": "Afonso Cláudio",
+   "pop": 25219,
+   "total": 39158241.52,
+   "conv": 18060659.18,
+   "rep": 21097582.339999996,
+   "pc": 1552.7277655735757,
+   "pc_26": 305.47762203100837,
+   "rcl_pc": 6933.787311947342
+  },
+  {
+   "nome": "Guaçuí",
+   "micro": "Alegre",
+   "pop": 30910,
+   "total": 48260838.730000004,
+   "conv": 20623882.26,
+   "rep": 27636956.47,
+   "pc": 1561.3341549660306,
+   "pc_26": 386.85789162083466,
+   "rcl_pc": 6167.918397605952
+  },
+  {
+   "nome": "Montanha",
+   "micro": "Montanha",
+   "pop": 19298,
+   "total": 30218898.770000003,
+   "conv": 5970754.84,
+   "rep": 24248143.93,
+   "pc": 1565.9083205513527,
+   "pc_26": 258.8243507099181,
+   "rcl_pc": 7561.341836977926
+  },
+  {
+   "nome": "Ecoporanga",
+   "micro": "Barra de São Francisco",
+   "pop": 22583,
+   "total": 35364468.21,
+   "conv": 17487757.62,
+   "rep": 17876710.59,
+   "pc": 1565.9774259398664,
+   "pc_26": 546.0028477173095,
+   "rcl_pc": 6817.174969667449
+  },
+  {
+   "nome": "Ibiraçu",
+   "micro": "Linhares",
+   "pop": 12300,
+   "total": 19308465.78,
+   "conv": 5831065.699999999,
+   "rep": 13477400.08,
+   "pc": 1569.7939658536586,
+   "pc_26": 528.376949593496,
+   "rcl_pc": 7999.334560975609
+  },
+  {
+   "nome": "Marechal Floriano",
+   "micro": "Afonso Cláudio",
+   "pop": 17932,
+   "total": 30093600.110000003,
+   "conv": 13228969.120000001,
+   "rep": 16864630.990000002,
+   "pc": 1678.2065642426949,
+   "pc_26": 87.64891255855454,
+   "rcl_pc": 7859.082740910106
+  },
+  {
+   "nome": "Ibatiba",
+   "micro": "Alegre",
+   "pop": 26701,
+   "total": 44907361.34,
+   "conv": 10449609.51,
+   "rep": 34457751.83,
+   "pc": 1681.860654657129,
+   "pc_26": 137.5963780382757,
+   "rcl_pc": 5940.446306505375
+  },
+  {
+   "nome": "Conceição do Castelo",
+   "micro": "Afonso Cláudio",
+   "pop": 12493,
+   "total": 21289607.32,
+   "conv": 2850796.23,
+   "rep": 18438811.09,
+   "pc": 1704.1228944208758,
+   "pc_26": 359.69072120387415,
+   "rcl_pc": 7036.750365004403
+  },
+  {
+   "nome": "Itaguaçu",
+   "micro": "Santa Teresa",
+   "pop": 13950,
+   "total": 24334172.39,
+   "conv": 7272226.72,
+   "rep": 17061945.67,
+   "pc": 1744.385117562724,
+   "pc_26": 553.2387813620072,
+   "rcl_pc": 7359.982924731183
+  },
+  {
+   "nome": "Iúna",
+   "micro": "Alegre",
+   "pop": 29700,
+   "total": 53182024.400000006,
+   "conv": 6041341.68,
+   "rep": 47140682.72,
+   "pc": 1790.6405521885524,
+   "pc_26": 353.2571053872054,
+   "rcl_pc": 5297.425517845118
+  },
+  {
+   "nome": "Muqui",
+   "micro": "Cachoeiro de Itapemirim",
+   "pop": 14607,
+   "total": 27498706.11,
+   "conv": 4220701.789999999,
+   "rep": 23278004.32,
+   "pc": 1882.5704189772027,
+   "pc_26": 719.3049421510235,
+   "rcl_pc": 6378.518793044431
+  },
+  {
+   "nome": "Baixo Guandu",
+   "micro": "Colatina",
+   "pop": 31776,
+   "total": 61062989.08,
+   "conv": 28924845.25,
+   "rep": 32138143.830000002,
+   "pc": 1921.6700994461228,
+   "pc_26": 300.03730331067476,
+   "rcl_pc": 6901.430269700403
+  },
+  {
+   "nome": "Pinheiros",
+   "micro": "Montanha",
+   "pop": 25599,
+   "total": 50004818.720000006,
+   "conv": 11125114.68,
+   "rep": 38879704.04000001,
+   "pc": 1953.3895355287318,
+   "pc_26": 469.1589515215438,
+   "rcl_pc": 7044.083411852025
+  },
+  {
+   "nome": "Santa Leopoldina",
+   "micro": "Santa Teresa",
+   "pop": 13079,
+   "total": 25946507.27,
+   "conv": 6836368.440000001,
+   "rep": 19110138.83,
+   "pc": 1983.8295947702422,
+   "pc_26": 457.9458689502256,
+   "rcl_pc": 7680.156418686443
+  },
+  {
+   "nome": "Jaguaré",
+   "micro": "São Mateus",
+   "pop": 30845,
+   "total": 62695534.86,
+   "conv": 22005036.06,
+   "rep": 40690498.800000004,
+   "pc": 2032.5996064191927,
+   "pc_26": 324.9833587291295,
+   "rcl_pc": 8853.119404765765
+  },
+  {
+   "nome": "Irupi",
+   "micro": "Alegre",
+   "pop": 14044,
+   "total": 29211268.6,
+   "conv": 3192627.25,
+   "rep": 26018641.35,
+   "pc": 2079.982099117061,
+   "pc_26": 917.7587346909712,
+   "rcl_pc": 7374.369238820849
+  },
+  {
+   "nome": "Conceição da Barra",
+   "micro": "São Mateus",
+   "pop": 29531,
+   "total": 64687021.599999994,
+   "conv": 20234826.330000002,
+   "rep": 44452195.269999996,
+   "pc": 2190.478534421455,
+   "pc_26": 395.63273068978367,
+   "rcl_pc": 7712.968031221429
+  },
+  {
+   "nome": "Sooretama",
+   "micro": "Linhares",
+   "pop": 29001,
+   "total": 63707198.410000004,
+   "conv": 13569008.01,
+   "rep": 50138190.4,
+   "pc": 2196.724196062205,
+   "pc_26": 225.02059860004826,
+   "rcl_pc": 8172.2559204855
+  },
+  {
+   "nome": "Barra de São Francisco",
+   "micro": "Barra de São Francisco",
+   "pop": 44693,
+   "total": 100486960.92,
+   "conv": 73734889.73,
+   "rep": 26752071.189999998,
+   "pc": 2248.38254133757,
+   "pc_26": 643.219829950999,
+   "rcl_pc": 5563.438372228313
+  },
+  {
+   "nome": "Itarana",
+   "micro": "Santa Teresa",
+   "pop": 10728,
+   "total": 24297997.64,
+   "conv": 7081861.01,
+   "rep": 17216136.63,
+   "pc": 2264.914023117077,
+   "pc_26": 785.8308156226697,
+   "rcl_pc": 7872.78658836689
+  },
+  {
+   "nome": "Mimoso do Sul",
+   "micro": "Cachoeiro de Itapemirim",
+   "pop": 25366,
+   "total": 59147011.95999999,
+   "conv": 30659704.3,
+   "rep": 28487307.66,
+   "pc": 2331.7437499014427,
+   "pc_26": 484.6476350232595,
+   "rcl_pc": 6412.450544429551
+  },
+  {
+   "nome": "Fundão",
+   "micro": "Linhares",
+   "pop": 19866,
+   "total": 47831483.46000001,
+   "conv": 27100564.63,
+   "rep": 20730918.83,
+   "pc": 2407.7058018725465,
+   "pc_26": 480.90418403302124,
+   "rcl_pc": 8494.303279975838
+  },
+  {
+   "nome": "Anchieta",
+   "micro": "Guarapari",
+   "pop": 31199,
+   "total": 75700098.52,
+   "conv": 35179084.03,
+   "rep": 40521014.489999995,
+   "pc": 2426.362977018494,
+   "pc_26": 468.16370845219393,
+   "rcl_pc": 15459.01849770826
+  },
+  {
+   "nome": "Marataízes",
+   "micro": "Itapemirim",
+   "pop": 42509,
+   "total": 103257110.33,
+   "conv": 81193010.43,
+   "rep": 22064099.900000002,
+   "pc": 2429.0646764214634,
+   "pc_26": 169.90102707661907,
+   "rcl_pc": 13618.101127055446
+  },
+  {
+   "nome": "Nova Venécia",
+   "micro": "Nova Venécia",
+   "pop": 50984,
+   "total": 126354171.87,
+   "conv": 97294426.29,
+   "rep": 29059745.58,
+   "pc": 2478.310290875569,
+   "pc_26": 377.577511179978,
+   "rcl_pc": 7351.65113800408
+  },
+  {
+   "nome": "Vargem Alta",
+   "micro": "Cachoeiro de Itapemirim",
+   "pop": 20681,
+   "total": 54137236.71,
+   "conv": 8999518.04,
+   "rep": 45137718.67,
+   "pc": 2617.7281906097382,
+   "pc_26": 401.33792708282965,
+   "rcl_pc": 6551.743284657416
+  },
+  {
+   "nome": "Rio Novo do Sul",
+   "micro": "Guarapari",
+   "pop": 11455,
+   "total": 30172851.009999998,
+   "conv": 9015937.27,
+   "rep": 21156913.740000002,
+   "pc": 2634.0332614578783,
+   "pc_26": 431.06171278917503,
+   "rcl_pc": 7700.1508013967705
+  },
+  {
+   "nome": "Brejetuba",
+   "micro": "Afonso Cláudio",
+   "pop": 13092,
+   "total": 34974356.96,
+   "conv": 12858447.47,
+   "rep": 22115909.49,
+   "pc": 2671.429648640391,
+   "pc_26": 653.8893377635197,
+   "rcl_pc": 7860.49565765353
+  },
+  {
+   "nome": "Iconha",
+   "micro": "Guarapari",
+   "pop": 13148,
+   "total": 35592670.91,
+   "conv": 13296798.930000002,
+   "rep": 22295871.98,
+   "pc": 2707.0787123516884,
+   "pc_26": 490.5017766960754,
+   "rcl_pc": 9015.77517569212
+  },
+  {
+   "nome": "Laranja da Terra",
+   "micro": "Afonso Cláudio",
+   "pop": 11252,
+   "total": 31011404.61,
+   "conv": 4599311.35,
+   "rep": 26412093.26,
+   "pc": 2756.079329008176,
+   "pc_26": 388.83674724493426,
+   "rcl_pc": 8001.376446853893
+  },
+  {
+   "nome": "Alto Rio Novo",
+   "micro": "Colatina",
+   "pop": 7741,
+   "total": 21632615.06,
+   "conv": 9366400.37,
+   "rep": 12266214.69,
+   "pc": 2794.5504534297893,
+   "pc_26": 445.2349295956595,
+   "rcl_pc": 8049.309032424751
+  },
+  {
+   "nome": "Alfredo Chaves",
+   "micro": "Guarapari",
+   "pop": 14372,
+   "total": 40195310.43,
+   "conv": 12403168.58,
+   "rep": 27792141.85,
+   "pc": 2796.779183829669,
+   "pc_26": 495.99977456164765,
+   "rcl_pc": 8910.27059281937
+  },
+  {
+   "nome": "Vila Valério",
+   "micro": "Nova Venécia",
+   "pop": 14095,
+   "total": 40102543.86,
+   "conv": 17907342.73,
+   "rep": 22195201.130000003,
+   "pc": 2845.160969137992,
+   "pc_26": 989.7903625399077,
+   "rcl_pc": 9441.679356509401
+  },
+  {
+   "nome": "Água Doce do Norte",
+   "micro": "Barra de São Francisco",
+   "pop": 11853,
+   "total": 34404767.22,
+   "conv": 15096994.53,
+   "rep": 19307772.689999998,
+   "pc": 2902.621042773981,
+   "pc_26": 486.85089428836585,
+   "rcl_pc": 7035.93318906606
+  },
+  {
+   "nome": "João Neiva",
+   "micro": "Linhares",
+   "pop": 15171,
+   "total": 49411035.85000001,
+   "conv": 30276597.91,
+   "rep": 19134437.94,
+   "pc": 3256.939941335443,
+   "pc_26": 898.2075070858875,
+   "rcl_pc": 8564.95472678136
+  },
+  {
+   "nome": "Boa Esperança",
+   "micro": "Nova Venécia",
+   "pop": 14361,
+   "total": 47677000.87,
+   "conv": 22590267.340000004,
+   "rep": 25086733.53,
+   "pc": 3319.8942183691943,
+   "pc_26": 567.863964904951,
+   "rcl_pc": 8062.363056890189
+  },
+  {
+   "nome": "Governador Lindenberg",
+   "micro": "Colatina",
+   "pop": 11917,
+   "total": 39883363.24,
+   "conv": 16359018.43,
+   "rep": 23524344.81,
+   "pc": 3346.7620407820764,
+   "pc_26": 672.4275606276748,
+   "rcl_pc": 8268.798979608962
+  },
+  {
+   "nome": "Pedro Canário",
+   "micro": "São Mateus",
+   "pop": 23528,
+   "total": 81910018.82000001,
+   "conv": 24639257.71,
+   "rep": 57270761.11,
+   "pc": 3481.3846829309764,
+   "pc_26": 767.5156383883034,
+   "rcl_pc": 6277.489047942876
+  },
+  {
+   "nome": "Jerônimo Monteiro",
+   "micro": "Cachoeiro de Itapemirim",
+   "pop": 12062,
+   "total": 42028890.76,
+   "conv": 4575852.64,
+   "rep": 37453038.12,
+   "pc": 3484.404805173271,
+   "pc_26": 1553.335599403084,
+   "rcl_pc": 8385.672583319516
+  },
+  {
+   "nome": "Atílio Vivácqua",
+   "micro": "Cachoeiro de Itapemirim",
+   "pop": 11346,
+   "total": 39995970.12,
+   "conv": 13662478.93,
+   "rep": 26333491.19,
+   "pc": 3525.116351136964,
+   "pc_26": 918.5255949233209,
+   "rcl_pc": 8739.714405076678
+  },
+  {
+   "nome": "Ibitirama",
+   "micro": "Alegre",
+   "pop": 9494,
+   "total": 33994628.07,
+   "conv": 4438897.16,
+   "rep": 29555730.910000004,
+   "pc": 3580.6433610701497,
+   "pc_26": 1162.3963440067412,
+   "rcl_pc": 8519.787797556352
+  },
+  {
+   "nome": "Muniz Freire",
+   "micro": "Alegre",
+   "pop": 18128,
+   "total": 69976010.1,
+   "conv": 26886643.479999997,
+   "rep": 43089366.62,
+   "pc": 3860.106470653133,
+   "pc_26": 682.5845498676081,
+   "rcl_pc": 7537.306080097088
+  },
+  {
+   "nome": "Divino de São Lourenço",
+   "micro": "Alegre",
+   "pop": 4908,
+   "total": 20513983.520000003,
+   "conv": 4793972.56,
+   "rep": 15720010.96,
+   "pc": 4179.703243683783,
+   "pc_26": 1284.3997656886716,
+   "rcl_pc": 10832.230735533823
+  },
+  {
+   "nome": "Mucurici",
+   "micro": "Montanha",
+   "pop": 5562,
+   "total": 25599323.61,
+   "conv": 7431810.0600000005,
+   "rep": 18167513.549999997,
+   "pc": 4602.53930420712,
+   "pc_26": 1750.5077849694353,
+   "rcl_pc": 11138.115008989573
+  },
+  {
+   "nome": "Vila Pavão",
+   "micro": "Nova Venécia",
+   "pop": 9213,
+   "total": 42902178.440000005,
+   "conv": 11359110.81,
+   "rep": 31543067.629999995,
+   "pc": 4656.700145446652,
+   "pc_26": 355.3459426896776,
+   "rcl_pc": 8749.583567784652
+  },
+  {
+   "nome": "Bom Jesus do Norte",
+   "micro": "Cachoeiro de Itapemirim",
+   "pop": 10388,
+   "total": 52506352.910000004,
+   "conv": 19091129.229999997,
+   "rep": 33415223.68,
+   "pc": 5054.519918174818,
+   "pc_26": 1163.482069695803,
+   "rcl_pc": 7215.2242125529465
+  },
+  {
+   "nome": "Marilândia",
+   "micro": "Colatina",
+   "pop": 12903,
+   "total": 65562417.9,
+   "conv": 33712064.36,
+   "rep": 31850353.54,
+   "pc": 5081.176307835387,
+   "pc_26": 1838.8173649538867,
+   "rcl_pc": 7776.9621460125545
+  },
+  {
+   "nome": "Dores do Rio Preto",
+   "micro": "Alegre",
+   "pop": 6794,
+   "total": 34539768.449999996,
+   "conv": 10183383.43,
+   "rep": 24356385.020000003,
+   "pc": 5083.863475125109,
+   "pc_26": 1274.6511907565498,
+   "rcl_pc": 10278.894564321461
+  },
+  {
+   "nome": "São José do Calçado",
+   "micro": "Cachoeiro de Itapemirim",
+   "pop": 10985,
+   "total": 66101641.620000005,
+   "conv": 22366511.380000003,
+   "rep": 43735130.24,
+   "pc": 6017.44575512062,
+   "pc_26": 1225.994299499317,
+   "rcl_pc": 9704.653385525717
+  },
+  {
+   "nome": "Apiacá",
+   "micro": "Cachoeiro de Itapemirim",
+   "pop": 7451,
+   "total": 48865017.589999996,
+   "conv": 28954041.700000003,
+   "rep": 19910975.889999997,
+   "pc": 6558.182470809287,
+   "pc_26": 2062.5554368541134,
+   "rcl_pc": 10641.871703127097
+  },
+  {
+   "nome": "São Roque do Canaã",
+   "micro": "Santa Teresa",
+   "pop": 11655,
+   "total": 77715482.22999999,
+   "conv": 48792969.57,
+   "rep": 28922512.659999996,
+   "pc": 6667.995043329042,
+   "pc_26": 1468.1650905190904,
+   "rcl_pc": 7870.264392964393
+  },
+  {
+   "nome": "São Domingos do Norte",
+   "micro": "Colatina",
+   "pop": 8824,
+   "total": 60704231.230000004,
+   "conv": 25835829.369999997,
+   "rep": 34868401.86,
+   "pc": 6879.445968948323,
+   "pc_26": 2086.321957162285,
+   "rcl_pc": 9306.854619220308
+  },
+  {
+   "nome": "Ponto Belo",
+   "micro": "Montanha",
+   "pop": 7115,
+   "total": 53340059.13,
+   "conv": 26997906.54,
+   "rep": 26342152.59,
+   "pc": 7496.845977512298,
+   "pc_26": 2443.8169501054113,
+   "rcl_pc": 8775.606600140549
+  },
+  {
+   "nome": "Águia Branca",
+   "micro": "Nova Venécia",
+   "pop": 9872,
+   "total": 82372394.55,
+   "conv": 15197793.34,
+   "rep": 67174601.21000001,
+   "pc": 8344.043208063209,
+   "pc_26": 3253.4677562803886,
+   "rcl_pc": 9258.448035858995
+  }
+ ],
+ "pares": {
+  "Vitória": {
+   "pop": 347913,
+   "anos": [
+    3292144.23,
+    4140939.53,
+    2174062.9,
+    6086281.9399999995,
+    4526628.28,
+    1665632.0
+   ],
+   "pc": 62.90563698395863
+  },
+  "Serra": {
+   "pop": 548441,
+   "anos": [
+    14882012.18,
+    57952430.03,
+    82901874.71000001,
+    79893899.60000001,
+    189802047.76,
+    158010626.35
+   ],
+   "pc": 1063.8207038314058
+  },
+  "Vila Velha": {
+   "pop": 497130,
+   "anos": [
+    27176837.130000003,
+    49110065.83,
+    37546956.69,
+    62965962.53,
+    68914777.09,
+    78027751.82
+   ],
+   "pc": 651.2227205962224
+  },
+  "Cariacica": {
+   "pop": 374784,
+   "anos": [
+    23442557.79,
+    67564228.15,
+    62649835.31,
+    109344535.25,
+    96009459.34,
+    107193327.19
+   ],
+   "pc": 1243.9270167082907
+  },
+  "Guarapari": {
+   "pop": 130429,
+   "anos": [
+    2022189.13,
+    2727918.87,
+    4761409.19,
+    3524564.13,
+    4564082.609999999,
+    17868163.55
+   ],
+   "pc": 271.9358998382262
+  },
+  "Viana": {
+   "pop": 78116,
+   "anos": [
+    13751327.99,
+    21867234.03,
+    15462252.83,
+    36407453.72,
+    7084714.13,
+    23057451.47
+   ],
+   "pc": 1505.8430304931126
+  },
+  "Fundão": {
+   "pop": 19866,
+   "anos": [
+    3094377.39,
+    9430824.190000001,
+    12061475.920000002,
+    2919370.21,
+    10771793.23,
+    9553642.52
+   ],
+   "pc": 2407.7058018725465
+  },
+  "Cachoeiro de Itapemirim": {
+   "pop": 200576,
+   "anos": [
+    10720947.94,
+    41148177.08,
+    73715277.52000001,
+    54271679.11,
+    63553788.519999996,
+    25096668.14
+   ],
+   "pc": 1338.6773009233407
+  },
+  "Linhares": {
+   "pop": 177808,
+   "anos": [
+    17850997.509999998,
+    7538001.76,
+    7465611.100000001,
+    4357265.25,
+    44137896.16,
+    75185374.21000001
+   ],
+   "pc": 880.3605349028165
+  },
+  "Colatina": {
+   "pop": 125314,
+   "anos": [
+    17401152.78,
+    51202662.17,
+    19934203.38,
+    15173622.989999998,
+    14091156.33,
+    17822630.71
+   ],
+   "pc": 1082.2847276441578
+  },
+  "São Mateus": {
+   "pop": 131678,
+   "anos": [
+    5681447.48,
+    17424172.810000002,
+    37142800.22,
+    53884006.07000001,
+    26671418.409999996,
+    23816753.75
+   ],
+   "pc": 1250.1754183690518
+  },
+  "Aracruz": {
+   "pop": 101587,
+   "anos": [
+    14124913.309999999,
+    33845567.78,
+    38877672.25,
+    33464958.56,
+    15895948.6,
+    20411451.97
+   ],
+   "pc": 1541.7377466604978
+  }
+ },
+ "por_concedente": [
+  {
+   "sigla": "SEDURB",
+   "tema": "Obras urbanas (drenagem, pavimentação, orla, ciclovia, contenção)",
+   "rapidos": {
+    "n": 56,
+    "mediana": 735500.0,
+    "p75": 2416399.6525,
+    "pct_90": 0.7857142857142857
+   },
+   "n": 414,
+   "municipios": 73,
+   "pactuado": 2728017787.94,
+   "mediana": 3255718.585,
+   "p25": 1195570.2625,
+   "p75": 6911132.945,
+   "maximo": 112560752.28,
+   "meses_vigencia": 24.0,
+   "n_antigos": 273,
+   "pct_pago_mediano": 0.9397130691895385,
+   "pct_90": 0.5531135531135531,
+   "alvo": 0
+  },
+  {
+   "sigla": "SESPORT",
+   "tema": "Esporte e lazer",
+   "rapidos": {
+    "n": 112,
+    "mediana": 440385.105,
+    "p75": 1264078.825,
+    "pct_90": 0.8839285714285714
+   },
+   "n": 158,
+   "municipios": 53,
+   "pactuado": 172714996.08999997,
+   "mediana": 491214.195,
+   "p25": 89475.0,
+   "p75": 1386667.905,
+   "maximo": 10337960.9,
+   "meses_vigencia": 12.0,
+   "n_antigos": 112,
+   "pct_pago_mediano": 1.0,
+   "pct_90": 0.8839285714285714,
+   "alvo": 0
+  },
+  {
+   "sigla": "SEDU",
+   "tema": "Educação",
+   "rapidos": {
+    "n": 31,
+    "mediana": 840897.82,
+    "p75": 2491279.89,
+    "pct_90": 0.9354838709677419
+   },
+   "n": 54,
+   "municipios": 36,
+   "pactuado": 165202407.64,
+   "mediana": 1314382.695,
+   "p25": 391935.38749999995,
+   "p75": 3136572.0949999997,
+   "maximo": 19869263.53,
+   "meses_vigencia": 8.0,
+   "n_antigos": 40,
+   "pct_pago_mediano": 1.0,
+   "pct_90": 0.925,
+   "alvo": 0
+  },
+  {
+   "sigla": "SEAG",
+   "tema": "Agricultura e estradas rurais",
+   "rapidos": {
+    "n": 17,
+    "mediana": 219000.0,
+    "p75": 597800.6,
+    "pct_90": 0.8823529411764706
+   },
+   "n": 44,
+   "municipios": 33,
+   "pactuado": 153046478.4,
+   "mediana": 597619.6499999999,
+   "p25": 80750.0,
+   "p75": 3663861.87,
+   "maximo": 30703838.17,
+   "meses_vigencia": 18.5,
+   "n_antigos": 36,
+   "pct_pago_mediano": 1.0,
+   "pct_90": 0.8055555555555556,
+   "alvo": 0
+  },
+  {
+   "sigla": "DER-ES",
+   "tema": "Vias e edificações (DER-ES)",
+   "rapidos": {
+    "n": 2,
+    "mediana": 1322873.94,
+    "p75": 1517560.98,
+    "pct_90": 1.0
+   },
+   "n": 8,
+   "municipios": 7,
+   "pactuado": 145980171.49,
+   "mediana": 2622282.7,
+   "p25": 1695907.005,
+   "p75": 18437744.695,
+   "maximo": 73261566.73,
+   "meses_vigencia": 30.0,
+   "n_antigos": 8,
+   "pct_pago_mediano": 0.9999999981759509,
+   "pct_90": 0.875,
+   "alvo": 0
+  },
+  {
+   "sigla": "SETUR",
+   "tema": "Turismo",
+   "rapidos": {
+    "n": 9,
+    "mediana": 261668.59,
+    "p75": 523425.76,
+    "pct_90": 1.0
+   },
+   "n": 16,
+   "municipios": 11,
+   "pactuado": 99526847.94,
+   "mediana": 452143.55000000005,
+   "p25": 205620.8125,
+   "p75": 5553009.9575,
+   "maximo": 34445061.97,
+   "meses_vigencia": 17.5,
+   "n_antigos": 12,
+   "pct_pago_mediano": 1.0,
+   "pct_90": 0.9166666666666666,
+   "alvo": 0
+  },
+  {
+   "sigla": "FEHIS",
+   "tema": "Habitação de interesse social",
+   "rapidos": {
+    "n": 0,
+    "mediana": null,
+    "p75": null,
+    "pct_90": null
+   },
+   "n": 34,
+   "municipios": 31,
+   "pactuado": 62054373.78999999,
+   "mediana": 2135000.0,
+   "p25": 764345.9425,
+   "p75": 2310000.0,
+   "maximo": 4200000.0,
+   "meses_vigencia": 39.5,
+   "n_antigos": 33,
+   "pct_pago_mediano": 0.7853764112554112,
+   "pct_90": 0.42424242424242425,
+   "alvo": 0
+  },
+  {
+   "sigla": "FES",
+   "tema": "Saúde",
+   "rapidos": {
+    "n": 54,
+    "mediana": 202656.66499999998,
+    "p75": 298392.4975,
+    "pct_90": 1.0
+   },
+   "n": 81,
+   "municipios": 45,
+   "pactuado": 48125154.01,
+   "mediana": 209518.0,
+   "p25": 117122.0,
+   "p75": 343000.0,
+   "maximo": 12436349.25,
+   "meses_vigencia": 12.0,
+   "n_antigos": 66,
+   "pct_pago_mediano": 1.0,
+   "pct_90": 1.0,
+   "alvo": 0
+  },
+  {
+   "sigla": "SECULT",
+   "tema": "Cultura",
+   "rapidos": {
+    "n": 9,
+    "mediana": 250000.0,
+    "p75": 463221.66000000003,
+    "pct_90": 0.7777777777777778
+   },
+   "n": 25,
+   "municipios": 17,
+   "pactuado": 23564529.11,
+   "mediana": 356168.55,
+   "p25": 46000.0,
+   "p75": 1122803.3,
+   "maximo": 4233327.57,
+   "meses_vigencia": 12.0,
+   "n_antigos": 16,
+   "pct_pago_mediano": 1.0,
+   "pct_90": 0.75,
+   "alvo": 0
+  },
+  {
+   "sigla": "SEAMA",
+   "tema": "Meio ambiente",
+   "rapidos": {
+    "n": 4,
+    "mediana": 44871.8,
+    "p75": 59743.6,
+    "pct_90": 0.5
+   },
+   "n": 28,
+   "municipios": 22,
+   "pactuado": 16533461.329999998,
+   "mediana": 84871.8,
+   "p25": 30000.0,
+   "p75": 607699.84,
+   "maximo": 5780167.21,
+   "meses_vigencia": 12.0,
+   "n_antigos": 7,
+   "pct_pago_mediano": 1.0,
+   "pct_90": 0.5714285714285714,
+   "alvo": 0
+  },
+  {
+   "sigla": "SETADES/FEAS",
+   "tema": "Assistência social",
+   "rapidos": {
+    "n": 4,
+    "mediana": 57353.645000000004,
+    "p75": 112523.33249999999,
+    "pct_90": 1.0
+   },
+   "n": 9,
+   "municipios": 9,
+   "pactuado": 1010266.3300000001,
+   "mediana": 90000.0,
+   "p25": 19707.29,
+   "p75": 150111.76,
+   "maximo": 420353.95,
+   "meses_vigencia": 12.0,
+   "n_antigos": 5,
+   "pct_pago_mediano": 1.0,
+   "pct_90": 1.0,
+   "alvo": 0
+  }
+ ],
+ "por_subtema": [
+  {
+   "subtema": "Drenagem",
+   "rapidos": {
+    "n": 9,
+    "mediana": 261290.91,
+    "p75": 1306224.36,
+    "pct_90": 0.4444444444444444
+   },
+   "n": 129,
+   "municipios": 45,
+   "pactuado": 833423522.3,
+   "mediana": 3605851.3000000003,
+   "p25": 1543888.81,
+   "p75": 6328868.33,
+   "maximo": 62911049.08,
+   "meses_vigencia": 29.0,
+   "n_antigos": 96,
+   "pct_pago_mediano": 0.8740369178882229,
+   "pct_90": 0.46875
+  },
+  {
+   "subtema": "Pavimentação",
+   "rapidos": {
+    "n": 9,
+    "mediana": 2437220.59,
+    "p75": 4106589.77,
+    "pct_90": 0.8888888888888888
+   },
+   "n": 68,
+   "municipios": 35,
+   "pactuado": 668001999.1,
+   "mediana": 4077763.95,
+   "p25": 1956893.585,
+   "p75": 8283665.13,
+   "maximo": 112560752.28,
+   "meses_vigencia": 24.0,
+   "n_antigos": 46,
+   "pct_pago_mediano": 0.9983645886065187,
+   "pct_90": 0.7391304347826086
+  },
+  {
+   "subtema": "Orla, praças e urbanização",
+   "rapidos": {
+    "n": 9,
+    "mediana": 2295426.61,
+    "p75": 2812181.81,
+    "pct_90": 0.7777777777777778
+   },
+   "n": 80,
+   "municipios": 45,
+   "pactuado": 501330681.79,
+   "mediana": 3258234.4299999997,
+   "p25": 1466892.175,
+   "p75": 7921732.075,
+   "maximo": 42370222.43,
+   "meses_vigencia": 24.0,
+   "n_antigos": 43,
+   "pct_pago_mediano": 0.8871905921953357,
+   "pct_90": 0.46511627906976744
+  },
+  {
+   "subtema": "Ciclovia, mobilidade e sinalização",
+   "rapidos": {
+    "n": 4,
+    "mediana": 525847.01,
+    "p75": 1139771.21,
+    "pct_90": 1.0
+   },
+   "n": 43,
+   "municipios": 29,
+   "pactuado": 347067819.63,
+   "mediana": 3533751.98,
+   "p25": 1237541.52,
+   "p75": 5400566.465,
+   "maximo": 67017353.47,
+   "meses_vigencia": 26.0,
+   "n_antigos": 27,
+   "pct_pago_mediano": 0.9892124970814608,
+   "pct_90": 0.6296296296296297
+  },
+  {
+   "subtema": "Outras obras urbanas",
+   "rapidos": {
+    "n": 19,
+    "mediana": 735000.0,
+    "p75": 922683.4199999999,
+    "pct_90": 0.8421052631578947
+   },
+   "n": 66,
+   "municipios": 39,
+   "pactuado": 247046325.82999998,
+   "mediana": 1404593.03,
+   "p25": 723750.0,
+   "p75": 4035655.815,
+   "maximo": 33840508.39,
+   "meses_vigencia": 21.0,
+   "n_antigos": 42,
+   "pct_pago_mediano": 0.9558008849668858,
+   "pct_90": 0.5476190476190477
+  },
+  {
+   "subtema": "Saneamento e esgoto",
+   "rapidos": {
+    "n": 2,
+    "mediana": 405709.615,
+    "p75": 593479.8075,
+    "pct_90": 1.0
+   },
+   "n": 17,
+   "municipios": 12,
+   "pactuado": 81016965.42999999,
+   "mediana": 1848539.68,
+   "p25": 848706.44,
+   "p75": 3575973.33,
+   "maximo": 39644655.5,
+   "meses_vigencia": 30.0,
+   "n_antigos": 10,
+   "pct_pago_mediano": 0.9999999972951622,
+   "pct_90": 0.8
+  },
+  {
+   "subtema": "Contenção de encostas e áreas de risco",
+   "rapidos": {
+    "n": 4,
+    "mediana": 3140660.815,
+    "p75": 6624345.234999999,
+    "pct_90": 0.75
+   },
+   "n": 11,
+   "municipios": 8,
+   "pactuado": 50130473.86,
+   "mediana": 3520013.91,
+   "p25": 1641833.66,
+   "p75": 7117368.84,
+   "maximo": 10934501.46,
+   "meses_vigencia": 23.0,
+   "n_antigos": 9,
+   "pct_pago_mediano": 0.8898903352476868,
+   "pct_90": 0.4444444444444444
+  }
+ ],
+ "maiores": [
+  {
+   "cod": 260457,
+   "municipio": "Cariacica",
+   "ano": 2026,
+   "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "valor": 112560752.28,
+   "pago": 3000000.0,
+   "situacao": "Vigente",
+   "inicio": "2026-07-02",
+   "fim": "2029-01-31",
+   "objeto": "Execução de Obras de Construção de Reservatório na Rodovia Leste-Oeste, no Município de Cariacica/ES",
+   "sigla": "SEDURB"
+  },
+  {
+   "cod": 250003,
+   "municipio": "Serra",
+   "ano": 2025,
+   "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "valor": 85372134.17,
+   "pago": 85372134.0,
+   "situacao": "Vigente",
+   "inicio": "2025-01-21",
+   "fim": "2027-09-30",
+   "objeto": "Execução de Obras e Serviços de Engenharia para Duplicação da Rodovia Audifax Barcelos, no Município da Serra/ES.Data do Registro",
+   "sigla": "SEDURB"
+  },
+  {
+   "cod": 230012,
+   "municipio": "Nova Venécia",
+   "ano": 2022,
+   "concedente": "Departamento de Edificações e de Rodovias do Estado do Espírito Santo",
+   "valor": 73261566.73,
+   "pago": 67093958.77,
+   "situacao": "Vigente",
+   "inicio": "2022-07-02",
+   "fim": "2026-12-31",
+   "objeto": "Iimplantação,reabilitação,urbanismo e Melhoria de Capacidade da Rod ES-137 (Rodovia do Café),trecho entre KM121 e Km 126 em Nova Venecia-ES",
+   "sigla": "DER-ES"
+  },
+  {
+   "cod": 220157,
+   "municipio": "Marataízes",
+   "ano": 2022,
+   "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "valor": 67017353.47,
+   "pago": 67017353.47,
+   "situacao": "Vigência encerrada",
+   "inicio": "2022-05-13",
+   "fim": "2025-12-31",
+   "objeto": "Execução das Obras de Implantação de Ciclovia e Calçada Cidadã, Praças, Pavimentação e Drenagem de Ruas para Urbanização e Paisagismo da Lagoa do Meio, no Município de Marataízes. Substituindo o Número Automático 220130",
+   "sigla": "SEDURB"
+  },
+  {
+   "cod": 210523,
+   "municipio": "Aracruz",
+   "ano": 2021,
+   "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "valor": 62911049.08,
+   "pago": 60286056.269999996,
+   "situacao": "Vigente",
+   "inicio": "2021-12-28",
+   "fim": "2027-03-29",
+   "objeto": "Macrodrenagem do Grande Bela Vista, Município de Aracruz",
+   "sigla": "SEDURB"
+  },
+  {
+   "cod": 220088,
+   "municipio": "Cachoeiro de Itapemirim",
+   "ano": 2022,
+   "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "valor": 61866556.47,
+   "pago": 61866556.47,
+   "situacao": "Vigente",
+   "inicio": "2022-04-23",
+   "fim": "2026-12-31",
+   "objeto": "Construção de Macrodrenagem de Vários Bairros Adjacentes À Rua José Félix Cheim (Linha Vermelha), no Município de Cachoeiro de Itapemirim",
+   "sigla": "SEDURB"
+  },
+  {
+   "cod": 230295,
+   "municipio": "Colatina",
+   "ano": 2023,
+   "concedente": "Departamento de Edificações e de Rodovias do Estado do Espírito Santo",
+   "valor": 57896621.89,
+   "pago": 432280.89,
+   "situacao": "Vigente",
+   "inicio": "2023-09-07",
+   "fim": "2026-12-31",
+   "objeto": "Repasse de Recursos Financeiros para Execução dos Serviços de Implantação e Revitalização de Acesso À Via Urbana da Sede do Município de Colatina/ES a Rodovia BR-259 – Km 44, com Extensão Total de 5,83 Km. Convênio Nº. 003/2023…",
+   "sigla": "DER-ES"
+  },
+  {
+   "cod": 250165,
+   "municipio": "Linhares",
+   "ano": 2025,
+   "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "valor": 52669790.55,
+   "pago": 30000000.0,
+   "situacao": "Vigente",
+   "inicio": "2025-05-31",
+   "fim": "2028-07-31",
+   "objeto": "Construção de Ponte Sob a Lagoa do Aviso, Interligando os Bairros Interlagos X Aviso, Incluindo a Avenida Padre Manoel da Nóbrega, Bem Como o Acesso a ES 248, no Município de Linhares/ES",
+   "sigla": "SEDURB"
+  },
+  {
+   "cod": 260452,
+   "municipio": "Serra",
+   "ano": 2026,
+   "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "valor": 49997694.18,
+   "pago": 49997694.18,
+   "situacao": "Vigente",
+   "inicio": "2026-07-02",
+   "fim": "2028-06-03",
+   "objeto": "Execução de Microrrevestimento Asfáltico de Diversas Vias dos Bairros Central Carapina, Colina de Laranjeiras, de Fátima e Solar do Porto no Município de Serra",
+   "sigla": "SEDURB"
+  },
+  {
+   "cod": 260224,
+   "municipio": "Cariacica",
+   "ano": 2026,
+   "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "valor": 49449306.65,
+   "pago": 7000000.0,
+   "situacao": "Vigente",
+   "inicio": "2026-05-15",
+   "fim": "2029-04-07",
+   "objeto": "Execução de Obras de Macrodrenagem Eimplantação de Binário na Rodovia Leste-Oeste, no Município de Cariacica/ES",
+   "sigla": "SEDURB"
+  },
+  {
+   "cod": 220024,
+   "municipio": "Serra",
+   "ano": 2022,
+   "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "valor": 42370222.43,
+   "pago": 42370222.43,
+   "situacao": "Vigência encerrada",
+   "inicio": "2022-03-05",
+   "fim": "2024-12-31",
+   "objeto": "Drenagem e Pavimentação de Várias Ruas do Bairro Parque das Gaivotas, Serra/ES",
+   "sigla": "SEDURB"
+  },
+  {
+   "cod": 250359,
+   "municipio": "Serra",
+   "ano": 2025,
+   "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "valor": 40778976.78,
+   "pago": 40778976.78,
+   "situacao": "Vigência encerrada",
+   "inicio": "2025-08-02",
+   "fim": "2026-08-01",
+   "objeto": "Execução de Serviços de Recapeamentoasfáltico de Vias Públicas do Município da Serra/ES",
+   "sigla": "SEDURB"
+  },
+  {
+   "cod": 240366,
+   "municipio": "Vila Velha",
+   "ano": 2024,
+   "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "valor": 39644655.5,
+   "pago": 22000000.0,
+   "situacao": "Vigente",
+   "inicio": "2024-07-06",
+   "fim": "2027-07-01",
+   "objeto": "Operação e Manutenção das Estações de Bombeamento de Água Pluvial (Ebaps), do Município de Vila Velha/ES",
+   "sigla": "SEDURB"
+  },
+  {
+   "cod": 240349,
+   "municipio": "Vila Velha",
+   "ano": 2024,
+   "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "valor": 37118130.05,
+   "pago": 29617271.0,
+   "situacao": "Vigente",
+   "inicio": "2024-07-05",
+   "fim": "2027-07-01",
+   "objeto": "Requalificação da Orla – Trecho 01 com Investimentos em Pavimentação, Drenagem e Urbanismo, com Implantação de Ciclovia, no Município de Vila Velha/ES",
+   "sigla": "SEDURB"
+  },
+  {
+   "cod": 260465,
+   "municipio": "Vila Velha",
+   "ano": 2026,
+   "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "valor": 35700856.76,
+   "pago": 3500000.0,
+   "situacao": "Vigente",
+   "inicio": "2026-07-02",
+   "fim": "2028-05-29",
+   "objeto": "Pavimentação, Drenagem e Urbanismo com Implantação de Ciclovia, no Trecho 02A, na Orla de Vila Velha/ES",
+   "sigla": "SEDURB"
+  },
+  {
+   "cod": 260239,
+   "municipio": "Baixo Guandu",
+   "ano": 2026,
+   "concedente": "Sec. Turismo",
+   "valor": 34445061.97,
+   "pago": 0.0,
+   "situacao": "Vigente",
+   "inicio": "2026-04-30",
+   "fim": "2028-07-31",
+   "objeto": "Projeto de Engenharia e Pavimentação e Implantação do Acesso a Rampa do Monjolo, no Município de Baixo Guandu/ES",
+   "sigla": "SETUR"
+  },
+  {
+   "cod": 260004,
+   "municipio": "Cariacica",
+   "ano": 2026,
+   "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "valor": 33840508.39,
+   "pago": 24000000.0,
+   "situacao": "Vigente",
+   "inicio": "2026-01-19",
+   "fim": "2028-12-31",
+   "objeto": "Implantação de Passagem de Nível na Avenida Mário Gurgel em Alto Lage, Município de Cariacica/ES",
+   "sigla": "SEDURB"
+  },
+  {
+   "cod": 260437,
+   "municipio": "Linhares",
+   "ano": 2026,
+   "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "valor": 33003040.35,
+   "pago": 6000000.0,
+   "situacao": "Vigente",
+   "inicio": "2026-07-02",
+   "fim": "2029-02-28",
+   "objeto": "Obra de Macrodrenagem no Bairro Interlagos, no Município de Linhares/ES, que Está Sendo Celebrado com Recursos Oriundos do Acordo Judicial para Reparação Integral e Definitiva Relativo ao Rompimento da Barragem de Fundão",
+   "sigla": "SEDURB"
+  }
+ ],
+ "precedentes": {
+  "drenagem_pavimentacao": {
+   "resumo": {
+    "rapidos": {
+     "n": 4,
+     "mediana": 735340.5549999999,
+     "p75": 1559181.4,
+     "pct_90": 1.0
+    },
+    "n": 67,
+    "municipios": 67,
+    "pactuado": 800381559.82,
+    "mediana": 7278775.78,
+    "p25": 3199176.2,
+    "p75": 12583676.725,
+    "maximo": 67017353.47,
+    "meses_vigencia": 26.0,
+    "n_antigos": 35,
+    "pct_pago_mediano": 0.9159216520527238,
+    "pct_90": 0.5428571428571428
+   },
+   "exemplos": [
+    {
+     "cod": 220157,
+     "municipio": "Marataízes",
+     "ano": 2022,
+     "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "valor": 67017353.47,
+     "pago": 67017353.47,
+     "situacao": "Vigência encerrada",
+     "inicio": "2022-05-13",
+     "fim": "2025-12-31",
+     "objeto": "Execução das Obras de Implantação de Ciclovia e Calçada Cidadã, Praças, Pavimentação e Drenagem de Ruas para Urbanização e Paisagismo da Lagoa do Meio, no Município de Marataízes. Substituindo o Número Automático 220130"
+    },
+    {
+     "cod": 210523,
+     "municipio": "Aracruz",
+     "ano": 2021,
+     "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "valor": 62911049.08,
+     "pago": 60286056.269999996,
+     "situacao": "Vigente",
+     "inicio": "2021-12-28",
+     "fim": "2027-03-29",
+     "objeto": "Macrodrenagem do Grande Bela Vista, Município de Aracruz"
+    },
+    {
+     "cod": 220088,
+     "municipio": "Cachoeiro de Itapemirim",
+     "ano": 2022,
+     "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "valor": 61866556.47,
+     "pago": 61866556.47,
+     "situacao": "Vigente",
+     "inicio": "2022-04-23",
+     "fim": "2026-12-31",
+     "objeto": "Construção de Macrodrenagem de Vários Bairros Adjacentes À Rua José Félix Cheim (Linha Vermelha), no Município de Cachoeiro de Itapemirim"
+    }
+   ]
+  },
+  "orla_urbanizacao": {
+   "resumo": {
+    "rapidos": {
+     "n": 6,
+     "mediana": 1760682.165,
+     "p75": 3714565.8425000003,
+     "pct_90": 0.8333333333333334
+    },
+    "n": 41,
+    "municipios": 41,
+    "pactuado": 358642535.37999994,
+    "mediana": 4084368.5300000003,
+    "p25": 1711989.94,
+    "p75": 9469375.0,
+    "maximo": 67017353.47,
+    "meses_vigencia": 24.0,
+    "n_antigos": 27,
+    "pct_pago_mediano": 0.8799400663338208,
+    "pct_90": 0.4444444444444444
+   },
+   "exemplos": [
+    {
+     "cod": 220157,
+     "municipio": "Marataízes",
+     "ano": 2022,
+     "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "valor": 67017353.47,
+     "pago": 67017353.47,
+     "situacao": "Vigência encerrada",
+     "inicio": "2022-05-13",
+     "fim": "2025-12-31",
+     "objeto": "Execução das Obras de Implantação de Ciclovia e Calçada Cidadã, Praças, Pavimentação e Drenagem de Ruas para Urbanização e Paisagismo da Lagoa do Meio, no Município de Marataízes. Substituindo o Número Automático 220130"
+    },
+    {
+     "cod": 240349,
+     "municipio": "Vila Velha",
+     "ano": 2024,
+     "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "valor": 37118130.05,
+     "pago": 29617271.0,
+     "situacao": "Vigente",
+     "inicio": "2024-07-05",
+     "fim": "2027-07-01",
+     "objeto": "Requalificação da Orla – Trecho 01 com Investimentos em Pavimentação, Drenagem e Urbanismo, com Implantação de Ciclovia, no Município de Vila Velha/ES"
+    },
+    {
+     "cod": 260044,
+     "municipio": "São Mateus",
+     "ano": 2026,
+     "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "valor": 26372817.82,
+     "pago": 3000000.0,
+     "situacao": "Vigente",
+     "inicio": "2026-03-06",
+     "fim": "2027-09-30",
+     "objeto": "Execução de Obras de Macrodrenagem e Urbanização no Bairro Vila Nova, no Município de São Mateus/ES, que Está Sendo Celebrado com Recursos Oriundos do Acordo Judicial para Reparação Integral e Definitiva Relativo ao Rompimento da…"
+    }
+   ]
+  },
+  "mobilidade": {
+   "resumo": {
+    "rapidos": {
+     "n": 0,
+     "mediana": null,
+     "p75": null,
+     "pct_90": null
+    },
+    "n": 7,
+    "municipios": 7,
+    "pactuado": 142753996.18,
+    "mediana": 12628014.12,
+    "p25": 4703007.71,
+    "p75": 25833187.244999997,
+    "maximo": 67017353.47,
+    "meses_vigencia": 35.0,
+    "n_antigos": 4,
+    "pct_pago_mediano": 0.8986894474215201,
+    "pct_90": 0.5
+   },
+   "exemplos": [
+    {
+     "cod": 220157,
+     "municipio": "Marataízes",
+     "ano": 2022,
+     "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "valor": 67017353.47,
+     "pago": 67017353.47,
+     "situacao": "Vigência encerrada",
+     "inicio": "2022-05-13",
+     "fim": "2025-12-31",
+     "objeto": "Execução das Obras de Implantação de Ciclovia e Calçada Cidadã, Praças, Pavimentação e Drenagem de Ruas para Urbanização e Paisagismo da Lagoa do Meio, no Município de Marataízes. Substituindo o Número Automático 220130"
+    },
+    {
+     "cod": 240349,
+     "municipio": "Vila Velha",
+     "ano": 2024,
+     "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "valor": 37118130.05,
+     "pago": 29617271.0,
+     "situacao": "Vigente",
+     "inicio": "2024-07-05",
+     "fim": "2027-07-01",
+     "objeto": "Requalificação da Orla – Trecho 01 com Investimentos em Pavimentação, Drenagem e Urbanismo, com Implantação de Ciclovia, no Município de Vila Velha/ES"
+    },
+    {
+     "cod": 220086,
+     "municipio": "Serra",
+     "ano": 2022,
+     "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "valor": 14548244.44,
+     "pago": 9912242.620000001,
+     "situacao": "Vigência encerrada",
+     "inicio": "2022-04-21",
+     "fim": "2026-03-30",
+     "objeto": "Construção de Ciclovia que Interliga o Bairro Serra Dourada II ao Terminal de Jacaraípe, no Município de Serra"
+    },
+    {
+     "cod": 260026,
+     "municipio": "Ponto Belo",
+     "ano": 2026,
+     "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "valor": 12628014.12,
+     "pago": 3000000.0,
+     "situacao": "Vigente",
+     "inicio": "2026-02-09",
+     "fim": "2028-12-31",
+     "objeto": "Implantação de Pavimentação, Drenagem, Calçadas, Ciclovia, Implantação de Rede de Energia, Água e Esgoto Sanitário no Loteamento Vila Esperança no Município de Ponto Belo/ES"
+    },
+    {
+     "cod": 260115,
+     "municipio": "Marilândia",
+     "ano": 2026,
+     "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "valor": 5309624.89,
+     "pago": 5309624.890000001,
+     "situacao": "Vigente",
+     "inicio": "2026-04-08",
+     "fim": "2028-02-04",
+     "objeto": "É Recapeamento Asfáltico em Diversa Ruas e na Ciclovia Municipal de Marilândia"
+    }
+   ]
+  },
+  "encostas": {
+   "resumo": {
+    "rapidos": {
+     "n": 5,
+     "mediana": 829597.37,
+     "p75": 1142322.29,
+     "pct_90": 0.8
+    },
+    "n": 13,
+    "municipios": 13,
+    "pactuado": 67339936.92,
+    "mediana": 2794223.38,
+    "p25": 1142322.29,
+    "p75": 8103416.05,
+    "maximo": 19466455.79,
+    "meses_vigencia": 24.0,
+    "n_antigos": 9,
+    "pct_pago_mediano": 1.0,
+    "pct_90": 0.7777777777777778
+   },
+   "exemplos": [
+    {
+     "cod": 260212,
+     "municipio": "Colatina",
+     "ano": 2026,
+     "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "valor": 19466455.79,
+     "pago": 6500000.0,
+     "situacao": "Vigente",
+     "inicio": "2026-05-12",
+     "fim": "2028-12-31",
+     "objeto": "Contenção de Encosta, Drenagem e Revitalização de Infraestrutura Urbana no Bairro Vista da Serra/ES, que Está Sendo Celebrado com Recursos Oriundos do Acordo Judicial para Reparação Integral e Definitiva Relativo ao Rompimento da…"
+    },
+    {
+     "cod": 260504,
+     "municipio": "Itaguaçu",
+     "ano": 2026,
+     "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "valor": 10934501.46,
+     "pago": 1000000.0,
+     "situacao": "Vigente",
+     "inicio": "2026-07-04",
+     "fim": "2028-06-30",
+     "objeto": "Pavimentação, Rede Elétrica, Drenagem, Rede de Água, Esgotamento Sanitário e Obras de Contenção do Loteamento Solar de Itaguaçu, em Itaguaçu"
+    },
+    {
+     "cod": 260108,
+     "municipio": "João Neiva",
+     "ano": 2026,
+     "concedente": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+     "valor": 8647834.66,
+     "pago": 2872611.55,
+     "situacao": "Vigente",
+     "inicio": "2026-04-07",
+     "fim": "2027-09-30",
+     "objeto": "Obra de Contenção de Talude com Sologrampeado, Drenagem e Recuperação da Área Localizada na Rua Maria B.Almeida e Rua Cesar Augusto Sarcinelli, no Município de João Neiva"
+    }
+   ]
+  },
+  "esporte": {
+   "resumo": {
+    "rapidos": {
+     "n": 38,
+     "mediana": 1089614.335,
+     "p75": 1883283.6124999998,
+     "pct_90": 0.7631578947368421
+    },
+    "n": 51,
+    "municipios": 51,
+    "pactuado": 77673213.0,
+    "mediana": 1268569.19,
+    "p25": 50000.0,
+    "p75": 1934404.455,
+    "maximo": 7204857.01,
+    "meses_vigencia": 12.0,
+    "n_antigos": 38,
+    "pct_pago_mediano": 1.0,
+    "pct_90": 0.7631578947368421
+   },
+   "exemplos": [
+    {
+     "cod": 250560,
+     "municipio": "Serra",
+     "ano": 2025,
+     "concedente": "Sec. Esportes e Lazer",
+     "valor": 7204857.01,
+     "pago": 4803238.01,
+     "situacao": "Vigência encerrada",
+     "inicio": "2025-10-24",
+     "fim": "2026-11-24",
+     "objeto": "Reforma da Praça com Implantação de Campo de Futebol no Bairro Maringá"
+    },
+    {
+     "cod": 230153,
+     "municipio": "Conceição da Barra",
+     "ano": 2023,
+     "concedente": "Sec. Esportes e Lazer",
+     "valor": 6469295.7,
+     "pago": 6469295.699999999,
+     "situacao": "Vigência encerrada",
+     "inicio": "2023-07-19",
+     "fim": "2024-05-15",
+     "objeto": "Reforma e Ampliação do Centro Esportivo e Cultural Dr Aloísio Feu Smiderle"
+    },
+    {
+     "cod": 260511,
+     "municipio": "Alto Rio Novo",
+     "ano": 2026,
+     "concedente": "Sec. Esportes e Lazer",
+     "valor": 6199551.56,
+     "pago": 612201.92,
+     "situacao": "Vigente",
+     "inicio": "2026-07-03",
+     "fim": "2027-10-31",
+     "objeto": "Reforma e Requalificação do Ginásio Poliesportivo Marcos Antônio Venturim Faria"
+    }
+   ]
+  },
+  "educacao": {
+   "resumo": {
+    "rapidos": {
+     "n": 1,
+     "mediana": 350000.0,
+     "p75": 350000.0,
+     "pct_90": 1.0
+    },
+    "n": 17,
+    "municipios": 17,
+    "pactuado": 40693348.89,
+    "mediana": 1084067.65,
+    "p25": 390042.72,
+    "p75": 1992320.31,
+    "maximo": 14541175.64,
+    "meses_vigencia": 18.0,
+    "n_antigos": 8,
+    "pct_pago_mediano": 1.0,
+    "pct_90": 0.875
+   },
+   "exemplos": [
+    {
+     "cod": 260455,
+     "municipio": "Cariacica",
+     "ano": 2026,
+     "concedente": "Sec. Educação",
+     "valor": 14541175.64,
+     "pago": 2384693.91,
+     "situacao": "Vigente",
+     "inicio": "2026-07-03",
+     "fim": "2027-12-31",
+     "objeto": "Execução da Construção da Quadra Poliesportiva, Reforma e Ampliação da EMEF “Rosa Maria Reis”, Situada na Avenida Virgílio Francisco Schwab, S/N, no Bairro Porto Belo I, no Município de Cariacica/ES"
+    },
+    {
+     "cod": 260210,
+     "municipio": "Muniz Freire",
+     "ano": 2026,
+     "concedente": "Sec. Educação",
+     "valor": 6125421.57,
+     "pago": 2450168.63,
+     "situacao": "Vigente",
+     "inicio": "2026-05-09",
+     "fim": "2028-05-31",
+     "objeto": "Construção de Uma Nova Escola na Zona Rural de Tombos, Município de Muniz Freire"
+    },
+    {
+     "cod": 220006,
+     "municipio": "Marechal Floriano",
+     "ano": 2022,
+     "concedente": "Sec. Educação",
+     "valor": 5085598.74,
+     "pago": 5085598.74,
+     "situacao": "Vigência encerrada",
+     "inicio": "2022-01-14",
+     "fim": "2023-12-10",
+     "objeto": "Conclusão da Construção da Escola Municipal de Ensino Fundamental “Mauro José Christo”, no Município de Marechal Floriano/ES, Localizada na Avenida Presidente Kennedy, S/N, Centro, Marechal Floriano/ES"
+    }
+   ]
+  },
+  "saude": {
+   "resumo": {
+    "rapidos": {
+     "n": 25,
+     "mediana": 277000.0,
+     "p75": 330000.0,
+     "pct_90": 1.0
+    },
+    "n": 38,
+    "municipios": 38,
+    "pactuado": 34170174.120000005,
+    "mediana": 281915.555,
+    "p25": 152250.0,
+    "p75": 395833.3325,
+    "maximo": 12436349.25,
+    "meses_vigencia": 12.0,
+    "n_antigos": 30,
+    "pct_pago_mediano": 1.0,
+    "pct_90": 1.0
+   },
+   "exemplos": [
+    {
+     "cod": 250861,
+     "municipio": "Itapemirim",
+     "ano": 2025,
+     "concedente": "Fundo Estadual de Saúde",
+     "valor": 12436349.25,
+     "pago": 12436349.25,
+     "situacao": "Vigente",
+     "inicio": "2025-12-30",
+     "fim": "2026-12-29",
+     "objeto": "Construção da Unidade de Pronto Atendimento – UPA Porte 1"
+    },
+    {
+     "cod": 260192,
+     "municipio": "Alfredo Chaves",
+     "ano": 2026,
+     "concedente": "Fundo Estadual de Saúde",
+     "valor": 11822067.73,
+     "pago": 2000000.0,
+     "situacao": "Vigente",
+     "inicio": "2026-05-04",
+     "fim": "2028-12-31",
+     "objeto": "Construção da Unidade de Pronto Atendimento do Município"
+    },
+    {
+     "cod": 230436,
+     "municipio": "Pedro Canário",
+     "ano": 2023,
+     "concedente": "Fundo Estadual de Saúde",
+     "valor": 634525.0,
+     "pago": 634525.0,
+     "situacao": "Vigência encerrada",
+     "inicio": "2023-12-01",
+     "fim": "2024-11-30",
+     "objeto": "Aquisição de 02 (Duas) Ambulâncias 0 Km"
+    }
+   ]
+  },
+  "turismo_cultura": {
+   "resumo": {
+    "rapidos": {
+     "n": 6,
+     "mediana": 409695.105,
+     "p75": 508374.735,
+     "pct_90": 0.6666666666666666
+    },
+    "n": 16,
+    "municipios": 16,
+    "pactuado": 24404291.82,
+    "mediana": 481610.83,
+    "p25": 192120.8125,
+    "p75": 1018791.9875,
+    "maximo": 11921120.3,
+    "meses_vigencia": 15.0,
+    "n_antigos": 10,
+    "pct_pago_mediano": 1.0,
+    "pct_90": 0.6
+   },
+   "exemplos": [
+    {
+     "cod": 250397,
+     "municipio": "Venda Nova do Imigrante",
+     "ano": 2025,
+     "concedente": "Sec. Turismo",
+     "valor": 11921120.3,
+     "pago": 4000000.0,
+     "situacao": "Vigente",
+     "inicio": "2025-08-19",
+     "fim": "2026-12-31",
+     "objeto": "Convênio Siga Nº 002/2025 Tem por Objeto a Reconstrução do Centro de Eventos Padre Cleto Caliman (Polentão), no Município de Venda Nova do Migrante/ES"
+    },
+    {
+     "cod": 230584,
+     "municipio": "Cachoeiro de Itapemirim",
+     "ano": 2023,
+     "concedente": "Sec. Cultura",
+     "valor": 3573360.76,
+     "pago": 2534956.0700000003,
+     "situacao": "Vigente",
+     "inicio": "2023-12-30",
+     "fim": "2027-06-30",
+     "objeto": "Realização da Obra de Reforma e Ampliação do Teatro Municipal Rubem Braga. Data do Registro:"
+    },
+    {
+     "cod": 240241,
+     "municipio": "São José do Calçado",
+     "ano": 2024,
+     "concedente": "Sec. Turismo",
+     "valor": 3430306.51,
+     "pago": 3430306.51,
+     "situacao": "Vigência encerrada",
+     "inicio": "2024-06-18",
+     "fim": "2026-10-01",
+     "objeto": "Construção de Galpão para Eventos, em Área Total de 1.500 M²"
+    }
+   ]
+  },
+  "habitacao": {
+   "resumo": {
+    "rapidos": {
+     "n": 0,
+     "mediana": null,
+     "p75": null,
+     "pct_90": null
+    },
+    "n": 31,
+    "municipios": 31,
+    "pactuado": 60010470.36,
+    "mediana": 2196785.86,
+    "p25": 1161918.345,
+    "p75": 2310000.0,
+    "maximo": 4200000.0,
+    "meses_vigencia": 39.0,
+    "n_antigos": 30,
+    "pct_pago_mediano": 0.8622492638176148,
+    "pct_90": 0.4666666666666667
+   },
+   "exemplos": [
+    {
+     "cod": 210531,
+     "municipio": "Montanha",
+     "ano": 2021,
+     "concedente": "Fundo Estadual de Habitação de Interesse Social",
+     "valor": 4200000.0,
+     "pago": 1400000.0,
+     "situacao": "Vigência encerrada",
+     "inicio": "2021-12-28",
+     "fim": "2023-12-31",
+     "objeto": "Construção de 60 Unidades Habitacionais no Município"
+    },
+    {
+     "cod": 220306,
+     "municipio": "Fundão",
+     "ano": 2022,
+     "concedente": "Fundo Estadual de Habitação de Interesse Social",
+     "valor": 3850000.0,
+     "pago": 3555183.72,
+     "situacao": "Vigente",
+     "inicio": "2022-07-02",
+     "fim": "2026-12-31",
+     "objeto": "Construção de 50 Unidades Habitacionais de Interesse Social no Loteamento Vista Linda, Localizado no Bairro Campestre 1, no Município de Fundão"
+    },
+    {
+     "cod": 240187,
+     "municipio": "Águia Branca",
+     "ano": 2024,
+     "concedente": "Fundo Estadual de Habitação de Interesse Social",
+     "valor": 3200000.0,
+     "pago": 3199988.7800000003,
+     "situacao": "Vigente",
+     "inicio": "2024-06-13",
+     "fim": "2027-06-30",
+     "objeto": "Construção de 32 Unidades Habitacionais de Interesse Social no Loteamento Mirante dos Pontões - Município de Águia Branca/ES"
+    }
+   ]
+  },
+  "der": {
+   "resumo": {
+    "rapidos": {
+     "n": 1,
+     "mediana": 1712248.02,
+     "p75": 1712248.02,
+     "pct_90": 1.0
+    },
+    "n": 6,
+    "municipios": 6,
+    "pactuado": 142543260.59000003,
+    "mediana": 4012969.995,
+    "p25": 1969474.605,
+    "p75": 44743662.825,
+    "maximo": 73261566.73,
+    "meses_vigencia": 30.0,
+    "n_antigos": 6,
+    "pct_pago_mediano": 0.999999998175951,
+    "pct_90": 0.8333333333333334
+   },
+   "exemplos": [
+    {
+     "cod": 230012,
+     "municipio": "Nova Venécia",
+     "ano": 2022,
+     "concedente": "Departamento de Edificações e de Rodovias do Estado do Espírito Santo",
+     "valor": 73261566.73,
+     "pago": 67093958.77,
+     "situacao": "Vigente",
+     "inicio": "2022-07-02",
+     "fim": "2026-12-31",
+     "objeto": "Iimplantação,reabilitação,urbanismo e Melhoria de Capacidade da Rod ES-137 (Rodovia do Café),trecho entre KM121 e Km 126 em Nova Venecia-ES"
+    },
+    {
+     "cod": 230295,
+     "municipio": "Colatina",
+     "ano": 2023,
+     "concedente": "Departamento de Edificações e de Rodovias do Estado do Espírito Santo",
+     "valor": 57896621.89,
+     "pago": 432280.89,
+     "situacao": "Vigente",
+     "inicio": "2023-09-07",
+     "fim": "2026-12-31",
+     "objeto": "Repasse de Recursos Financeiros para Execução dos Serviços de Implantação e Revitalização de Acesso À Via Urbana da Sede do Município de Colatina/ES a Rodovia BR-259 – Km 44, com Extensão Total de 5,83 Km. Convênio Nº. 003/2023…"
+    },
+    {
+     "cod": 240344,
+     "municipio": "São Roque do Canaã",
+     "ano": 2024,
+     "concedente": "Departamento de Edificações e de Rodovias do Estado do Espírito Santo",
+     "valor": 5284785.63,
+     "pago": 5284785.63,
+     "situacao": "Vigente",
+     "inicio": "2024-07-04",
+     "fim": "2026-12-31",
+     "objeto": "Convênio Nº 004/2024 Firmado entre DER-ES e o Município de São Roque do Canaã/ES para Execução de Obras e Serviços de Reforço na Estrutura, Reconstrução do Tabuleiro com Alargamento e Remodelamento da Ponte sobre o Rio Santa…"
+    }
+   ]
+  },
+  "situacao_rua": {
+   "exemplos": [
+    {
+     "convenente": "Associacao Albergue Martim Lutero",
+     "concedente": "Fundo Estadual de Assistência Social",
+     "valor": 490000.0,
+     "ano": 2026,
+     "emenda": false,
+     "objeto": "Termo de Fomento que entre Sicelebram o Estado do Espíritosanto, por Intermédio Dasecretaria de Trabalho,assistência e Desenvolvimentosocial e a Aaml - Associaçãoalbergue Martim Lutero, Tendopor…"
+    },
+    {
+     "convenente": "Associacao Albergue Martim Lutero",
+     "concedente": "Fundo Estadual de Assistência Social",
+     "valor": 100000.0,
+     "ano": 2026,
+     "emenda": false,
+     "objeto": "Cooperação Técnica e Financeira para Manutenção do Serviço de Acolhimento Institucional Provisório de Pessoas e de Seus Acompanhantes, que Estejam em Trânsito e Sem Condições de Autossustento Durante…"
+    },
+    {
+     "convenente": "Caritas Diocesana de Colatina",
+     "concedente": "Fundo Estadual de Assistência Social",
+     "valor": 14974.2,
+     "ano": 2025,
+     "emenda": true,
+     "objeto": "Cooperação Técnica e Financeira para a Continuidade do Serviço de Abrigo Institucional Provisório Exclusivamente para Homens em Situação de Rua, em Regime Ininterrupto (24H/Dia, Todos os Dias do…"
+    },
+    {
+     "convenente": "Agencia Adventista de Desenvolvimento e Recursos Assistenciais Sudeste Brasileira",
+     "concedente": "Fundo Estadual de Assistência Social",
+     "valor": 150000.0,
+     "ano": 2025,
+     "emenda": true,
+     "objeto": "Cooperação Técnica e Financeira para Continuidade da Oferta do Serviço de Acolhimento Institucional para Crianças e Adolescentes no Município de Vila Velha e Pessoas Adultas em Situação de Rua no…"
+    },
+    {
+     "convenente": "Associacao Albergue Martim Lutero",
+     "concedente": "Fundo Estadual de Assistência Social",
+     "valor": 170000.0,
+     "ano": 2025,
+     "emenda": true,
+     "objeto": "Cooperação Técnica e Financeira para Manutenção do Serviço de Acolhimento Institucional Provisório de Pessoas e de Seus Acompanhantes, que Estejam em Trânsito e Sem Condições de Autossustento Durante…"
+    },
+    {
+     "convenente": "Associacao Luterana de Assistencia Social (Alas)",
+     "concedente": "Fundo Estadual de Assistência Social",
+     "valor": 85000.0,
+     "ano": 2024,
+     "emenda": true,
+     "objeto": "Cooperação Técnica e Financeira para Continuidade do Serviço de Acolhimento Institucional Provisório de Pessoas e de Seus Acompanhantes, que Estejam em Trânsito e Sem Condições de Autossustento…"
+    },
+    {
+     "convenente": "Centro de Apoio Social Alianca",
+     "concedente": "Fundo Estadual de Assistência Social",
+     "valor": 199997.04,
+     "ano": 2024,
+     "emenda": false,
+     "objeto": "Termo de Fomento que entre Sicelebram o Estado do Espíritosanto, por Intermédio Dasecretaria de Trabalho,assistência e Desenvolvimentosocial e a Sociedade Brasileira Decultura Popular – Centro…"
+    },
+    {
+     "convenente": "Caritas Diocesana de Cachoeiro de Itapemirim",
+     "concedente": "Fundo Estadual de Assistência Social",
+     "valor": 50000.0,
+     "ano": 2024,
+     "emenda": true,
+     "objeto": "Cooperação Técnica e Financeira para Manutenção das Atividades do Serviço de Acolhimento Institucional para Pessoas em Situação de Rua e Vulnerabilidade Social, Ofertado pela Casa de Passagem “Santa…"
+    }
+   ],
+   "n": 22,
+   "repasses": [
+    {
+     "ano": 2025,
+     "municipio": "Cariacica",
+     "acao": "Ampliação e Adequação da Rede de Equipamentos de Assistência Social",
+     "natureza": "discricionária",
+     "valor": 600000.0,
+     "historico": "2023-9RJF1 - Município de Cariacica - Transferência de recursos para construção do CENTRO POP.2a parcela"
+    },
+    {
+     "ano": 2026,
+     "municipio": "Cariacica",
+     "acao": "Ampliação e Adequação da Rede de Equipamentos de Assistência Social",
+     "natureza": "discricionária",
+     "valor": 480000.0,
+     "historico": "PAGAMENTO - 2023-9RJF1 - Município de Cariacica - Transferência de recursos para construção do CENTRO POP. 3ª parcela "
+    },
+    {
+     "ano": 2020,
+     "municipio": "Vila Velha",
+     "acao": "Proteção Social",
+     "natureza": "regular",
+     "valor": 473388.5,
+     "historico": "pagamento PARA COBRIR DESPESAS COM REPASSE DE SUPORTE FINANCEIRO PELO FUNDO ESTADUAL DE ASSISTÊNCIA SOCIAL-FEAS, AO FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL-FMAS, DO…"
+    },
+    {
+     "ano": 2020,
+     "municipio": "Cachoeiro de Itapemirim",
+     "acao": "Proteção Social",
+     "natureza": "regular",
+     "valor": 376265.15,
+     "historico": "PAGAMENTO PARA COBRIR DESPESAS COM REPASSE DE SUPORTE FINANCEIRO PELO FUNDO ESTADUAL DE ASSISTÊNCIA SOCIAL-FEAS, AO FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL-FMAS, DO…"
+    },
+    {
+     "ano": 2020,
+     "municipio": "Cariacica",
+     "acao": "Proteção Social",
+     "natureza": "regular",
+     "valor": 360049.56,
+     "historico": "EMPENHO PARA COBRIR DESPESAS COM REPASSE DE SUPORTE FINANCEIRO PELO FUNDO ESTADUAL DE ASSISTÊNCIA SOCIAL-FEAS, AO FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL-FMAS, DO…"
+    },
+    {
+     "ano": 2022,
+     "municipio": "São Roque do Canaã",
+     "acao": "Ampliação e Adequação da Rede de Equipamentos de Assistência Social",
+     "natureza": "discricionária",
+     "valor": 344476.0,
+     "historico": "PAGAMENTO PARA COBRIR DESPESA COM Reforma e/ou Ampliação das unidades públicas do Centro de Referência de Assistência Social (CRAS), do Centro de Referência…"
+    },
+    {
+     "ano": 2020,
+     "municipio": "São Mateus",
+     "acao": "Proteção Social",
+     "natureza": "regular",
+     "valor": 315576.59,
+     "historico": "LIQUIDAÇÃO PARA COBRIR DESPESA COM REPASSE DE SUPORTE FINANCEIRO PELO FUNDO ESTADUAL DE ASSISTÊNCIA SOCIAL-FEAS, AO FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL-FMAS, DO…"
+    },
+    {
+     "ano": 2021,
+     "municipio": "Serra",
+     "acao": "Proteção Social",
+     "natureza": "regular",
+     "valor": 300000.0,
+     "historico": "liquidação PARA COBRIR DESPESAS COM COFINANCIAMENTO AO MUNICÍPIO DE SERRA RELATIVO AO ?PROJETO EMERGENCIAL PARA A POPULAÇÃO EM SITUAÇÃO DE RUA, NO CONTEXTO DA PANDEMIA…"
+    },
+    {
+     "ano": 2021,
+     "municipio": "Vila Velha",
+     "acao": "Proteção Social",
+     "natureza": "regular",
+     "valor": 300000.0,
+     "historico": "Liquidação para cobrir despesas para as ações do projeto emergencial para a população em situação de rua, no contexto da pandemia do novo Coronavírus, COVID-19?, no…"
+    },
+    {
+     "ano": 2021,
+     "municipio": "Vitória",
+     "acao": "Proteção Social",
+     "natureza": "regular",
+     "valor": 300000.0,
+     "historico": "Liquidação para cobrir despesas com Cofinanciamento ao município de VITÓRIA relativo ao ?Projeto Emergencial para a População em Situação de Rua, no contexto da pandemia…"
+    }
+   ]
+  },
+  "transito": {
+   "exemplos": [
+    {
+     "convenente": "Instituto Salomão Vix",
+     "concedente": "Departamento Estadual de Trânsito",
+     "valor": 1664727.9300000002,
+     "ano": 2025,
+     "emenda": true,
+     "objeto": "Projeto “Pela Direção Certa: Educação para o Trânsito no Ensino Medio” - Implementação de Ações Educativas para o Trânsito Voltadas para Um Total de 700 Estudantes do Ensino Médio de Escolas Estaduais"
+    },
+    {
+     "convenente": "Prefeitura Municipal da Serra",
+     "concedente": "Departamento Estadual de Transito (Ug Extinta)",
+     "valor": 4116148.98,
+     "ano": 2014,
+     "emenda": false,
+     "objeto": "Sinalização Horizontal, Vertical e Semafórica das Vias Municipais de Grande Circulação de Veículos, em Especial em Rotas de Transporte Coletivo"
+    }
+   ],
+   "n": 2
+  }
+ },
+ "programas_rep": [
+  {
+   "ug": "Fundo Estadual de Apoio ao Desenvolvimento Municipal",
+   "acao": "Apoio Financeiro aos Municípios",
+   "pago": 598325586.97,
+   "municipios": 72,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Fundo de Apoio à Educação Infantil e ao Ensino Fundamental",
+   "acao": "Cooperação Estado/Municípios na Implementação de Políticas de Educação - Ensino Fundamental",
+   "pago": 393371883.31,
+   "municipios": 76,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Fundo de Apoio à Educação Infantil e ao Ensino Fundamental",
+   "acao": "Cooperação Estado/Municípios na Implementação de Políticas de Educação - Ensino Infantil",
+   "pago": 311558084.90000004,
+   "municipios": 74,
+   "alvo": 2914856.0
+  },
+  {
+   "ug": "Sec. Educação",
+   "acao": "Cooperação Estado/Municípios na Implementação de Políticas de Educação - Ensino Fundamental",
+   "pago": 110263417.09,
+   "municipios": 64,
+   "alvo": 6741000.0
+  },
+  {
+   "ug": "Fundo Estadual de Assistência Social",
+   "acao": "Ampliação e Adequação da Rede de Equipamentos de Assistência Social",
+   "pago": 60761913.61,
+   "municipios": 70,
+   "alvo": 50000.0
+  },
+  {
+   "ug": "Fundo de Proteção e Defesa Civil do Estado",
+   "acao": "Atendimento À População Residente em Áreas de Risco",
+   "pago": 35577805.8,
+   "municipios": 24,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Fundo Estadual de Combate e Erradicação da Pobreza",
+   "acao": "Apoio a Entes e Instituições Parceiras na Promoção da Redução da Pobreza",
+   "pago": 19715523.65,
+   "municipios": 57,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Fundo Estadual de Saúde",
+   "acao": "Apoio e Execução de Projetos e Ações Integradas para Cumprimento do Acordo Judicial para Reparação Integral e Definitiva Relativa ao Rompimento da Barragem de Fundão - Mariana/MG",
+   "pago": 15265091.120000001,
+   "municipios": 10,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Fundo de Cultura do Estado do Espírito Santo",
+   "acao": "Financiamento e Incentivo ao Patrimônio Cultural",
+   "pago": 12653776.11,
+   "municipios": 15,
+   "alvo": 1952118.08
+  },
+  {
+   "ug": "Fundo Estadual do Meio Ambiente",
+   "acao": "Gestão da Fauna Silvestre e Controle e Bem-Estar de Animais Domésticos",
+   "pago": 6998904.460000001,
+   "municipios": 65,
+   "alvo": 237393.21
+  },
+  {
+   "ug": "Fundo de Cultura do Estado do Espírito Santo",
+   "acao": "Apoio, Financiamento e Incentivo À Produção Cultural",
+   "pago": 3735093.37,
+   "municipios": 29,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Fundo Estadual de Saúde",
+   "acao": "Apoio Financeiro Às Ações de Saúde com Entes e Instituições Parceiras",
+   "pago": 2466387.69,
+   "municipios": 1,
+   "alvo": 0.0
+  }
+ ],
+ "investimento_direto": [
+  {
+   "ug": "Departamento de Edificações e de Rodovias do Estado do Espírito Santo",
+   "acao": "Obras de Implantação, Pavimentação, Recuperação e Reabilitação  de Infraestruturas",
+   "pago": 1528012057.49,
+   "municipios": 59,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Departamento de Edificações e de Rodovias do Estado do Espírito Santo",
+   "acao": "Gestão e Financiamento de Obras e Infraestrutura Estratégica",
+   "pago": 630725597.4,
+   "municipios": 36,
+   "alvo": 685000.0
+  },
+  {
+   "ug": "Departamento de Edificações e de Rodovias do Estado do Espírito Santo",
+   "acao": "Construção do Complexo Regional de Saúde Norte",
+   "pago": 310269625.88,
+   "municipios": 1,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Departamento de Edificações e de Rodovias do Estado do Espírito Santo",
+   "acao": "Conclusão da Construção do Cais das Artes",
+   "pago": 137652425.89000002,
+   "municipios": 1,
+   "alvo": 137652425.89000002
+  },
+  {
+   "ug": "Departamento de Edificações e de Rodovias do Estado do Espírito Santo",
+   "acao": "Construção do Hospital Geral de Cariacica",
+   "pago": 125552406.19999999,
+   "municipios": 1,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "acao": "Planos, Projetos e Obras de Redução de Riscos e Intervenções em Áreas Inundáveis",
+   "pago": 101186525.71,
+   "municipios": 6,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Departamento de Edificações e de Rodovias do Estado do Espírito Santo",
+   "acao": "Apoio e Execução de Projetos e Ações Integradas para Cumprimento do Acordo Judicial para Reparação Integral e Definitiva Relativa ao Rompimento da Barragem de Fundão - Mariana/MG",
+   "pago": 71440707.24,
+   "municipios": 6,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Sec. Desenvolvimento",
+   "acao": "Implantação e Gestão de Polos Empresariais",
+   "pago": 53054950.0,
+   "municipios": 4,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Departamento de Edificações e de Rodovias do Estado do Espírito Santo",
+   "acao": "Ppa de Rap - Implantação, Pavimentação e Recuperação da Malha Rodoviária Estadual, Obras Especiais, Obras de Arte Especiais e Acessos a Vias Urbanas",
+   "pago": 40194293.849999994,
+   "municipios": 19,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Sec. Turismo",
+   "acao": "Modernização e Adequação da Infraestrutura Turística",
+   "pago": 37678466.37,
+   "municipios": 20,
+   "alvo": 1393837.35
+  },
+  {
+   "ug": "Sec. Saneamento, Habitação e Desenvolvimento Urbano",
+   "acao": "Implementação e Apoio À Construção e Adequação de Infraestrutura e Urbanização de Espaços Públicos",
+   "pago": 33193509.86,
+   "municipios": 7,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Fundo Estadual de Saúde",
+   "acao": "Construção do Complexo Regional de Saúde Norte",
+   "pago": 28031504.08,
+   "municipios": 1,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Departamento de Edificações e de Rodovias do Estado do Espírito Santo",
+   "acao": "Contenção e Recuperação da Zona Costeira e Encostas e Construção e Adequação de Equipamentos de Infraestrutura Hídrica",
+   "pago": 27089039.74,
+   "municipios": 13,
+   "alvo": 0.0
+  },
+  {
+   "ug": "Sec. Agricultura, Abastecimento, Aquicultura e Pesca",
+   "acao": "Apoio e Execução de Projetos e Ações Integradas para Cumprimento do Acordo Judicial para Reparação Integral e Definitiva Relativa ao Rompimento da Barragem de Fundão - Mariana/MG",
+   "pago": 23322236.29,
+   "municipios": 4,
+   "alvo": 0.0
+  }
+ ],
+ "convenios_do_alvo": [
+  {
+   "cod": 250381,
+   "municipio": "Vitória",
+   "ano": 2025,
+   "concedente": "Sec. Ciência, Tecnologia, Inovação e Educação Profissional",
+   "valor": 99997.47,
+   "pago": 99997.47,
+   "situacao": "Vigência encerrada",
+   "inicio": "2025-08-14",
+   "fim": "2026-08-01",
+   "objeto": "Repasse de Recursos Referente ao Projeto Premiado na Associação dos Municípios do Espírito Santo – Amunes, 2º Prêmio de Boas Práticas Senador Gerson Camata para Aquisição de Mobiliário e Equipamentos para o Aprimoramento do Plano…"
+  },
+  {
+   "cod": 250378,
+   "municipio": "Vitória",
+   "ano": 2025,
+   "concedente": "Sec. Ciência, Tecnologia, Inovação e Educação Profissional",
+   "valor": 83347.2,
+   "pago": 83347.2,
+   "situacao": "Vigência encerrada",
+   "inicio": "2025-08-01",
+   "fim": "2026-07-31",
+   "objeto": "Repasse de Recursos Referente ao Projeto Premiado na Associação dos Municípios do Espírito Santo – Amunes, Apresentado no Âmbito do Prêmio Boas Práticas 2023, Vencido pelo Município de Vitória. Aquisição e Modernização de…"
+  },
+  {
+   "cod": 250179,
+   "municipio": "Vitória",
+   "ano": 2025,
+   "concedente": "Sec. Ciência, Tecnologia, Inovação e Educação Profissional",
+   "valor": 49830.36,
+   "pago": 49830.36,
+   "situacao": "Vigência encerrada",
+   "inicio": "2025-05-05",
+   "fim": "2026-11-15",
+   "objeto": "A Aquisição de Equipamentos de Informática"
+  }
+ ],
+ "fundo_cidades": {
+  "total": 1076300940.0499997,
+  "municipios": 76,
+  "alvo": 200727.03,
+  "alvo_pc": 0.5769460468565417,
+  "por_ano": {
+   "2022": 192159178.07999998,
+   "2023": 285816175.0,
+   "2024": 222014851.6,
+   "2025": 156903558.35999998,
+   "2026": 219407177.01
+  },
+  "mediana_pc": 331.661214294856,
+  "posicao_menor": 3,
+  "pares": {
+   "Serra": {
+    "total": 126485513.42,
+    "pc": 230.62738456825804
+   },
+   "Vila Velha": {
+    "total": 102946490.77,
+    "pc": 207.08163009675536
+   },
+   "Cariacica": {
+    "total": 97047620.81,
+    "pc": 258.9428065499061
+   },
+   "Guarapari": {
+    "total": 5050118.22,
+    "pc": 38.71928957517117
+   },
+   "Viana": {
+    "total": 43305280.95,
+    "pc": 554.3714597521634
+   }
+  },
+  "sem_recurso": [
+   "Linhares",
+   "Presidente Kennedy"
+  ]
+ },
+ "cais_das_artes": {
+  "2024": 18965960.93,
+  "2025": 53741008.25,
+  "2026": 64945456.71
+ },
+ "cobertura_localizacao": {
+  "2021": 0.03,
+  "2022": 0.03,
+  "2023": 0.11,
+  "2024": 0.27,
+  "2025": 0.3,
+  "2026": 0.39
+ },
+ "taxa_execucao_2026": 1.082,
+ "n_convenios_catalogo": 922,
+ "pactuado_catalogo": 3713430993.11
+}
