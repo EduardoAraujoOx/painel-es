@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-26",
- "gerado_em": "2026-12-26T23:17:17Z",
+ "gerado_em": "2026-12-26T23:40:58Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 35,
+   "lidos": 34,
    "aceitos": 12,
    "possiveis": 0
   },
@@ -41,9 +41,9 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 2,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 11,
+   "lidos": 13,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -280,18 +280,33 @@
  ],
  "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 343,
+  "sem_contexto": 344,
   "possivel": 17,
   "veiculo_outra_praca": 9,
-  "sem_contexto_com_tema": 14,
-  "excluir": 16,
-  "outro_estado": 20,
+  "sem_contexto_com_tema": 15,
+  "excluir": 17,
+  "generico_sem_ancora": 1,
+  "outro_estado": 21,
   "exterior_sem_ancora": 4,
-  "veiculo_excluido": 6,
   "sigla_sem_ancora": 4,
+  "veiculo_excluido": 5,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "50a7ccc69ad9",
+   "titulo": "Governador eleito participa da tradicional Missa do Serrano nos festejos de São Benedito",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQejZNU011V0lDdkp2MnhvbFdEMTBfRUk2Yk5LY0dQQjh1R2tvWFJRcnc0NHNSMmx4NWtFSHkwX2VQTWdWS1M1LW9PYUtSYkgxbXdyS2NGME53TW5wOF9vV2pRRV9HQ3hzNl81UWM1RDBWWk82TEoxdjBzQnlJb1BEMW1vUDNQRFVwcUJFQ01nUHJwNXFaSWh0enZBVEZ5TkhtRnJvbFRCZHE3M2tyNElVMnpSYW9SLTZYQ0VXTVNIcHdQdnQ3Vmc?oc=5",
+   "data": "2026-12-26T23:17:11Z",
+   "coletado_em": "2026-12-26T23:40:58Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
   {
    "id": "65806a3ced9b",
    "titulo": "Falta d'água na Grande Vitória: Rio Jucu fica perto de limite e Cesan não descarta restrições no abastecimento",
