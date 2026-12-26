@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-26",
- "gerado_em": "2026-12-26T17:17:22Z",
+ "gerado_em": "2026-12-26T18:17:32Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 35,
-   "aceitos": 11,
+   "lidos": 34,
+   "aceitos": 12,
    "possiveis": 1
   },
   {
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 22,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 80,
+   "lidos": 79,
    "aceitos": 4,
    "possiveis": 8
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 24,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 20,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 2,
+   "lidos": 1,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 2
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,20 +279,46 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 345,
-  "possivel": 22,
+  "sem_contexto": 314,
+  "possivel": 20,
   "veiculo_outra_praca": 7,
   "sem_contexto_com_tema": 16,
   "excluir": 17,
   "outro_estado": 20,
   "exterior_sem_ancora": 4,
-  "veiculo_excluido": 5,
+  "veiculo_excluido": 4,
   "sigla_sem_ancora": 3,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "c898677a4bf6",
+   "titulo": "Apagão do Banestes chega ao quinto dia ainda sem prazo de solução",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/ta-no-lucro/apagao-do-banestes-chega-ao-quinto-dia-ainda-sem-prazo-de-solucao-1226",
+   "data": "2026-12-26T18:13:36Z",
+   "coletado_em": "2026-12-26T18:17:32Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "ca2f23b144ad",
+   "titulo": "Pazolini participa da Missa do Serrano na Serra",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iVmhiSWpWUFR0YnlQV191ODJ1Z2lyYXJOUlR0eXdsanN3RHhoQTZ0dTd2bjBBdXFoMFljZnM5ZUFXVXpYMFNTak1saUEySUd5SGxib01RVXVlcjRFVGJ6OTRGLW8yR2FlVGtZcEMza3JVWGsyWDhpVjdR?oc=5",
+   "data": "2026-12-26T17:29:11Z",
+   "coletado_em": "2026-12-26T18:17:32Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "6d4ab9047252",
    "titulo": "Pix do Banestes falhou e conta atrasou? Veja quem paga juros e multas",
