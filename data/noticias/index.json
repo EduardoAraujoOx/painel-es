@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-26",
- "gerado_em": "2026-12-26T13:17:24Z",
+ "gerado_em": "2026-12-26T14:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,16 +18,16 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 41,
-   "aceitos": 8,
-   "possiveis": 1
+   "lidos": 38,
+   "aceitos": 9,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -57,7 +57,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -66,15 +66,15 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 7,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 5,
+   "lidos": 8,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 83,
+   "lidos": 79,
    "aceitos": 3,
    "possiveis": 8
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
-   "aceitos": 1,
+   "lidos": 25,
+   "aceitos": 0,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 8,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 28,
    "aceitos": 0,
    "possiveis": 5
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 6,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Folha Vitória",
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 0
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -251,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -265,36 +264,62 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   }
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 347,
-  "possivel": 20,
-  "veiculo_outra_praca": 10,
-  "sem_contexto_com_tema": 18,
+  "sem_contexto": 366,
+  "possivel": 22,
+  "veiculo_outra_praca": 7,
+  "sem_contexto_com_tema": 19,
   "excluir": 18,
-  "outro_estado": 17,
+  "outro_estado": 19,
   "exterior_sem_ancora": 4,
-  "veiculo_excluido": 7,
+  "veiculo_excluido": 8,
   "sigla_sem_ancora": 5,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "b2e81dbe9e4b",
+   "titulo": "Pazolini participa de celebração de Natal na Igreja-Mãe das Assembleias de Deus do ES",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcjlqMWM0WnpHTEp0S01TZWs4bmx2S3J2bC1NZkRwajRGUFFyWlFrZ2VldTVlQklEc1RNOEdjZkdEOTFmamtXdFpna2VxSDJPbFhwTVJRdjhKX1ZiZzlfR2REWXlFTjR2Wk9HMllvRkdDZVBIbFctYTVkUURqYnRVbUhTN3MybndnM294LTdIOVR5YkhFRWNNblVNMEtoSVZpRmNUbTdnRmF2bXZWaUQxcQ?oc=5",
+   "data": "2026-12-26T13:45:23Z",
+   "coletado_em": "2026-12-26T14:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "404777db8a4f",
+   "titulo": "Roupa Nova anuncia aposentadoria dos palcos após quase 50 anos",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/hz/tv-e-famosos/roupa-nova-anuncia-aposentadoria-dos-palcos-apos-quase-50-anos-1226",
+   "data": "2026-12-26T13:41:57Z",
+   "coletado_em": "2026-12-26T14:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "a2b64766deeb",
    "titulo": "Banestes segue com falhas neste sábado e problema vai além do Pix",
@@ -2144,6 +2169,10 @@
     {
      "veiculo": "Pérola Capixaba",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMTlFQTczSWFHRVNOYUhqS2VWYlMzM0FxcGx0YU84MjJnZjg1WHlaMm9rT1h1dDBkTU0xN0FBY2g5SGY3YWwyWlVnMjRoUVpoakFnS1hyb3NzMlRGeE45N3FsUjlZNUtSTFE5Q1NyRUxsUldaMmF1eUF4NzlOM1VUZ0x6TUkzSFMzbVdFMFdyVFAwMG1LTEpkS2ZobFRsaGlkZUHSAaoBQVVfeXFMTjNfR0plcFB2MnoyV0xJZF96SmN5ZWd1a1l6eVhoeHpjZW1oZ1ppLTVtQl9Sa3k0MmhTLWtHMGQyVmZNZzRSNmdWTE5GdS0xSHQtXzctZW0tOWtJMV8ySXlRcUU4cGN5dGR6cDEzTkxMX1pVTWVPV1d5N19FVzljNXY5SEJaZGRJdmlxaC02c1dTZHVjVHpwc3NDcXpDWkd2Y2xVak9JWlRnQ1E?oc=5"
+    },
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdmE2aktKU2stZGNEWXFTZjdreGRlMHU4UExEeHY3cVJNaGtRdHZfWWpHWVFyeGpSVUF0Q1hZQTgxS255R19JNEZCbTFTZkVMalY4WS1RU1dJMnZ2UlBMaWhqUWFueE1tMFh4c2pzZk9SaWo4RDZzeVgyOW5VUUpwSVNTeFdBdFZIXzh1NFNLcjlicTMtelRKemRMZnZhdG56ZkQyZlpoSEs?oc=5"
     }
    ],
    "possivel": false,
