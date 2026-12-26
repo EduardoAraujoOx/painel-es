@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-26",
- "gerado_em": "2026-12-26T00:17:17Z",
+ "gerado_em": "2026-12-26T01:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 18,
-   "aceitos": 4,
+   "lidos": 17,
+   "aceitos": 5,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 56,
+   "lidos": 51,
    "aceitos": 11,
    "possiveis": 3
   },
@@ -51,7 +51,7 @@
    "ok": true,
    "lidos": 9,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 28,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 98,
-   "aceitos": 5,
-   "possiveis": 10
+   "lidos": 94,
+   "aceitos": 4,
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 40,
+   "lidos": 39,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 15,
+   "lidos": 14,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 45,
+   "lidos": 38,
    "aceitos": 0,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -251,7 +251,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 2,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "A Gazeta",
@@ -278,20 +278,34 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "possivel": 24,
-  "sem_contexto": 419,
-  "sem_contexto_com_tema": 27,
+  "possivel": 23,
+  "sem_contexto": 406,
+  "sem_contexto_com_tema": 24,
   "veiculo_excluido": 21,
   "caixa_alta": 2,
-  "outro_estado": 21,
-  "excluir": 21,
-  "veiculo_outra_praca": 11,
+  "outro_estado": 20,
+  "excluir": 19,
+  "veiculo_outra_praca": 9,
   "exterior_sem_ancora": 5,
-  "sigla_sem_ancora": 8
+  "sigla_sem_ancora": 7
  },
  "itens": [
+  {
+   "id": "730003cddcee",
+   "titulo": "Pazolini e Magno Malta, dois egos para um só governo",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UdlFhNDhyRkFLT1Q1VzBhZ01idEZFcmxGbVJLRGRXWmpSZkctc25wbGRva1o2VVFHa2JWZUlUS3BGb2NIWFd2MUExZHJxSkZDcW41enpBcFFuemZSOEtsT2dGaUdyaWRFWHRFU1BqV2FzbTRQcjE5R2NIcDNaMG8?oc=5",
+   "data": "2026-12-26T00:56:16Z",
+   "coletado_em": "2026-12-26T01:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "c6070e563ee1",
    "titulo": "Apagão no Banestes: falhas vão além do Pix e clientes relatam dificuldades para pagar contas",
