@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-26",
- "gerado_em": "2026-12-26T12:17:19Z",
+ "gerado_em": "2026-12-26T13:17:24Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,23 +17,23 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 13,
-   "aceitos": 4,
+   "lidos": 10,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 43,
-   "aceitos": 9,
+   "lidos": 41,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 7,
+   "lidos": 5,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 3,
+   "lidos": 2,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 27,
    "aceitos": 5,
    "possiveis": 2
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 82,
+   "lidos": 83,
    "aceitos": 3,
-   "possiveis": 9
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 32,
+   "lidos": 26,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 1,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -264,34 +265,48 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 386,
-  "possivel": 21,
+  "sem_contexto": 347,
+  "possivel": 20,
   "veiculo_outra_praca": 10,
   "sem_contexto_com_tema": 18,
+  "excluir": 18,
   "outro_estado": 17,
-  "excluir": 19,
   "exterior_sem_ancora": 4,
-  "veiculo_excluido": 8,
-  "sigla_sem_ancora": 6,
+  "veiculo_excluido": 7,
+  "sigla_sem_ancora": 5,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "a2b64766deeb",
+   "titulo": "Banestes segue com falhas neste sábado e problema vai além do Pix",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN0JrT2VxcmlVT1RudV9GS3JsT2JSSGZONXktTWMydFRMZUttMnFfS01sWC01dml2NnFKb3E4aFJGNlhBclR1X0M5ZV9uVnhZUEN2Rk5hSGI1MFJheFpGLWdVRzdlSkVPWDdtM3hBWjdUbTkxeWhSa1pvU3ZKYXNIZUFlTExmLUpRdGswUXlwZmJEUQ?oc=5",
+   "data": "2026-12-26T13:04:08Z",
+   "coletado_em": "2026-12-26T13:17:24Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "9d52b88b5bbc",
    "titulo": "Apagão no Banestes: falhas em serviços continuam neste sábado",
