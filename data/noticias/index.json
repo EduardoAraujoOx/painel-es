@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-26",
- "gerado_em": "2026-12-26T21:17:17Z",
+ "gerado_em": "2026-12-26T22:17:17Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -19,7 +19,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 4,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -27,7 +27,7 @@
    "ok": true,
    "lidos": 35,
    "aceitos": 12,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -73,9 +73,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 3,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 21,
+   "lidos": 20,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 75,
+   "lidos": 77,
    "aceitos": 1,
-   "possiveis": 8
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 20,
+   "lidos": 22,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 11,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 8,
    "possiveis": 2
   },
   {
@@ -242,7 +242,7 @@
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -278,20 +278,70 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
   "sem_contexto": 340,
-  "possivel": 20,
-  "veiculo_outra_praca": 7,
+  "possivel": 19,
+  "veiculo_outra_praca": 8,
   "sem_contexto_com_tema": 14,
   "excluir": 16,
-  "outro_estado": 16,
+  "outro_estado": 17,
   "exterior_sem_ancora": 4,
-  "veiculo_excluido": 5,
+  "veiculo_excluido": 6,
   "sigla_sem_ancora": 4,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "65806a3ced9b",
+   "titulo": "Falta d'água na Grande Vitória: Rio Jucu fica perto de limite e Cesan não descarta restrições no abastecimento",
+   "veiculo": "G1 Espírito Santo",
+   "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/26/falta-dagua-na-grande-vitoria-rio-jucu-fica-perto-de-limite-e-cesan-nao-descarta-restricoes-no-abastecimento.ghtml",
+   "data": "2026-12-26T22:11:17Z",
+   "coletado_em": "2026-12-26T22:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "f9fdd7db5b3a",
+   "titulo": "Apagão do Banestes: clientes prejudicados terão casos analisados individualmente, diz banco",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/economia/apagao-do-banestes-clientes-prejudicados-terao-casos-analisados-individualmente-diz-banco-1226",
+   "data": "2026-12-26T21:47:12Z",
+   "coletado_em": "2026-12-26T22:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "ff9e02a4d2cd",
+   "titulo": "Economia na venda de imóvel com reforma tributária",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wU0FseHZqQW11SUl1SnBWTlJEZV95eHJxbmVYR29BNWdCTEI4OGU4THJrakhFcnJ0Z3FfeTRWMmlQN2N1M0hxeUxQRGNQbGNWLXdUdkVzNlh4WjFKRUJKdmVxcHYzOFkySlpzYlNwZHNoeVJmR2otOFdxejRXdUk?oc=5",
+   "data": "2026-12-26T21:39:46Z",
+   "coletado_em": "2026-12-26T22:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "ec069fbf8e1d",
+   "titulo": "Falta d'água no ES: Rio Jucu fica perto de limite e Cesan não descarta adotar restrições",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/falta-dagua-no-es-rio-jucu-fica-perto-de-limite-e-cesan-nao-descarta-adotar-restricoes-1226",
+   "data": "2026-12-26T21:37:18Z",
+   "coletado_em": "2026-12-26T22:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "bb1d771dadf5",
    "titulo": "Assinatura digital gov.br: como gerar assinatura digital pelo portal do governo",
