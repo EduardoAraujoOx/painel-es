@@ -1,6 +1,6 @@
 {
- "ref": "2026-12-25",
- "gerado_em": "2026-12-25T23:17:17Z",
+ "ref": "2026-12-26",
+ "gerado_em": "2026-12-26T00:17:17Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 20,
+   "lidos": 18,
    "aceitos": 4,
    "possiveis": 3
   },
@@ -25,15 +25,15 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 55,
-   "aceitos": 10,
+   "lidos": 56,
+   "aceitos": 11,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 8,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 31,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 100,
+   "lidos": 98,
    "aceitos": 5,
    "possiveis": 10
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 39,
+   "lidos": 40,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 14,
+   "lidos": 15,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 49,
+   "lidos": 45,
    "aceitos": 0,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -218,8 +218,8 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
-   "possiveis": 1
+   "aceitos": 2,
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -278,20 +278,46 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "possivel": 25,
-  "sem_contexto": 428,
-  "sem_contexto_com_tema": 28,
-  "veiculo_excluido": 22,
+  "possivel": 24,
+  "sem_contexto": 419,
+  "sem_contexto_com_tema": 27,
+  "veiculo_excluido": 21,
   "caixa_alta": 2,
-  "outro_estado": 22,
+  "outro_estado": 21,
   "excluir": 21,
-  "veiculo_outra_praca": 10,
+  "veiculo_outra_praca": 11,
   "exterior_sem_ancora": 5,
-  "sigla_sem_ancora": 7
+  "sigla_sem_ancora": 8
  },
  "itens": [
+  {
+   "id": "c6070e563ee1",
+   "titulo": "Apagão no Banestes: falhas vão além do Pix e clientes relatam dificuldades para pagar contas",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/economia/apagao-no-banestes-falhas-vao-alem-do-pix-e-clientes-relatam-dificuldades-para-pagar-contas-1226",
+   "data": "2026-12-25T23:49:40Z",
+   "coletado_em": "2026-12-26T00:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "97c82bf6f34a",
+   "titulo": "Após suspensão em Vila Velha, Réveillon do Café de La Musique enfrenta impasse em Vitória",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/agenda-de-eventos/reveillon-cafe-de-la-musique-vitoria-sem-autorizacao/",
+   "data": "2026-12-25T23:19:24Z",
+   "coletado_em": "2026-12-26T00:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
   {
    "id": "b07637bc3f3d",
    "titulo": "IPVA 2027 já tem descontos definidos em alguns estados; veja quando compensa pagar à vista",
@@ -305,6 +331,18 @@
    "temas": [
     "financas"
    ]
+  },
+  {
+   "id": "d98b406e2ae6",
+   "titulo": "PM poderá autuar motoristas por infrações de trânsito no Piauí após acordo com Detran",
+   "veiculo": "Viagora",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY1VzRVdIQ2pBR3ltSW5uR0hQT2FHN0xwYjI5ZWJ0TjdhaGw1a0ZTYU5NTHNONk1USlhIZEI0Q0hadU1yYU5fdi1tZGw2MUZoUmxQN2ZoXzU1Zm44TXM3cWwtem1lQ3lhVTBKdVhKQnZRTUZFYXpkam95ZjZqTkM5UW9odTQwYWpsVDdZSDI4ZEUtdFROVTh2cTc1QjUzYzVXV0tKTjVudFdBaWVoZTVBblIwTUlqZWowdFlrbFd1SThjZC0yNHc0RXotZEpnOWVtcGZwMmpFQzdXRHJTUC1sTWxqa0dMN0nSAewBQVVfeXFMTnhQaWFhdVBSSVZWSGlSNzZZbzhSS1JNbV9MSFZZNVluVHJKSlhDSUltWGtwRzlFaXNkV2lqM3h3bC0yLXlPTUNrU0JMNnVMRTlMRTh5RnlBbmw3aU90b0RFUDdlbDVaUmtVdWpTcC1fdXNTVjEzbktReUVMQnVYMDNyS0c0WnU3OWpGNDZvdzg5U0tkSnlGd2pvOTVtendJc2RsV09qUFRUMHRDUkJ1SUxZRG1uMnhPNWpsMlA4N2kxUHRzaWJpOHBYcmNQVnI1dmk3OExuTERKYjdVeFVYakgxdVdBWVgzdE5JWnA?oc=5",
+   "data": "2026-12-25T21:20:00Z",
+   "coletado_em": "2026-12-26T00:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "f8134b44a905",
@@ -483,6 +521,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "5997ae7416c1",
+   "titulo": "Boas-novas para 2027: licitação do início da duplicação da BR 262 nas montanhas capixabas",
+   "veiculo": "Tribuna Norte Leste",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0hyZVNjWXp3U1BjVzZlYmgxQ3pNY25NbDVlcjJOZ1RTVlRfRjAxcmowNjN0ZjNMUFd6S2VKVkZ3TWpCWlNKWGE3LW5BMEFWbUR6NmJBVHpET3dNQjdqd2JWNmJZcU5UX3IwaXM5QXB6bHZYT1VVMXVLaUZmSHZPeHVlamJvSXk2ZVc5dzd0UlhXNmJNVnA4OHFQTDZtUTdsSUlDUVJ2MDJJWjdqaFpnaFBhM0hIVVZBSXluRFVDaw?oc=5",
+   "data": "2026-12-25T13:18:20Z",
+   "coletado_em": "2026-12-26T00:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
   },
   {
    "id": "9ee63d57ff1c",
