@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-26",
- "gerado_em": "2026-12-26T11:17:18Z",
+ "gerado_em": "2026-12-26T12:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 14,
+   "lidos": 13,
    "aceitos": 4,
    "possiveis": 2
   },
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 44,
+   "lidos": 43,
    "aceitos": 9,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 28,
+   "lidos": 30,
    "aceitos": 5,
    "possiveis": 2
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 81,
+   "lidos": 82,
    "aceitos": 3,
-   "possiveis": 8
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -280,8 +280,8 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 388,
-  "possivel": 20,
+  "sem_contexto": 386,
+  "possivel": 21,
   "veiculo_outra_praca": 10,
   "sem_contexto_com_tema": 18,
   "outro_estado": 17,
@@ -292,6 +292,32 @@
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "9d52b88b5bbc",
+   "titulo": "Apagão no Banestes: falhas em serviços continuam neste sábado",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/agora/apagao-no-banestes-falhas-em-servicos-continuam-neste-sabado-1226",
+   "data": "2026-12-26T11:35:47Z",
+   "coletado_em": "2026-12-26T12:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "8696a50fe265",
+   "titulo": "19 mil motoristas têm carteira suspensa este ano",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT1FaWGNiX1BaZjhxTGVwcTBHTlpJeTJyOWhNVWdfQVRBZThXMkczRzNVMFJSVjhRZ1EycDJqRG9mOFNLYjNvU2xTZ0NzTXhWYV9pbHI3TTdQVWJaRkhpWlNieTFLUnRhbHBZclgzOUktOThYNkhWMUZvRUVzeEpfaXd4TEg4VHJjWDNhNW82cHVvQQ?oc=5",
+   "data": "2026-12-26T11:31:02Z",
+   "coletado_em": "2026-12-26T12:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
   {
    "id": "244c35d2c547",
    "titulo": "Apagão do Banestes: não conseguiu pagar conta e boleto tem multa? Veja seus direitos",
