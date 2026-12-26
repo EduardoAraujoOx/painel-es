@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-26",
- "gerado_em": "2026-12-26T15:17:18Z",
+ "gerado_em": "2026-12-26T15:42:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 39,
-   "aceitos": 10,
+   "aceitos": 11,
    "possiveis": 1
   },
   {
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 80,
-   "aceitos": 3,
+   "lidos": 81,
+   "aceitos": 4,
    "possiveis": 8
   },
   {
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 25,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -280,11 +281,11 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 364,
+  "sem_contexto": 339,
   "possivel": 20,
-  "veiculo_outra_praca": 6,
-  "sem_contexto_com_tema": 20,
-  "excluir": 17,
+  "veiculo_outra_praca": 7,
+  "sem_contexto_com_tema": 18,
+  "excluir": 16,
   "outro_estado": 19,
   "exterior_sem_ancora": 4,
   "veiculo_excluido": 5,
@@ -292,6 +293,20 @@
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "5e2c6890034c",
+   "titulo": "Pazolini participa de Missa do Serrano nos festejos de São Benedito na Serra",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcXNHV25XRExFMXIzdGRzVVo4UmZkRW9MQkluWHlvNXFneEpjNFBkSWpKVHJhWFBrdXhYcXc3aGJGNGdOZk1palFSaFRIYk5rMm1EREM1MmxwT3dCY3Z4NEhWakZWQXdNZllpR3B6MnJUVnZrQkEwSXJJQmtiRFhQQnR0NVBMdkNTWVZqeWF0RmdjdS1fdHQzZ19QWXQwQWh4RTZzcjltRDJfWFZHRlp0UUticEtrdw?oc=5",
+   "data": "2026-12-26T15:20:19Z",
+   "coletado_em": "2026-12-26T15:42:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "d7467b53f046",
    "titulo": "Pazolini participa da tradicional Missa do Serrano nos festejos de São Benedito",
