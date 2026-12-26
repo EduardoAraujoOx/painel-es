@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-26",
- "gerado_em": "2026-12-26T15:42:18Z",
+ "gerado_em": "2026-12-26T16:17:21Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,14 +18,14 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 39,
+   "lidos": 38,
    "aceitos": 11,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 81,
+   "lidos": 79,
    "aceitos": 4,
    "possiveis": 8
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 24,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 3,
+   "possiveis": 0
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -279,20 +278,46 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 339,
+  "sem_contexto": 356,
   "possivel": 20,
   "veiculo_outra_praca": 7,
-  "sem_contexto_com_tema": 18,
+  "sem_contexto_com_tema": 17,
   "excluir": 16,
-  "outro_estado": 19,
+  "outro_estado": 22,
   "exterior_sem_ancora": 4,
   "veiculo_excluido": 5,
   "sigla_sem_ancora": 3,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "c54544ceaca0",
+   "titulo": "Pix do Banestes continua fora do ar e banco não informa prazo para normalização",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/pix-do-banestes-continua-fora-do-ar-e-banco-nao-informa-prazo-para-normalizacao/",
+   "data": "2026-12-26T16:01:02Z",
+   "coletado_em": "2026-12-26T16:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "83d7405914b3",
+   "titulo": "Pix do Banestes segue fora do ar e afeta servidores em todo o ES; veja o que diz o banco",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/pix-do-banestes-segue-fora-do-ar-e-afeta-servidores-em-todo-o-es-veja-o-que-diz-o-banco/",
+   "data": "2026-12-26T15:39:44Z",
+   "coletado_em": "2026-12-26T16:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "5e2c6890034c",
    "titulo": "Pazolini participa de Missa do Serrano nos festejos de São Benedito na Serra",
