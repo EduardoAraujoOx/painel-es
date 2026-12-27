@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-27",
- "gerado_em": "2026-12-27T22:17:18Z",
+ "gerado_em": "2026-12-27T23:17:32Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -26,8 +26,8 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 31,
-   "aceitos": 10,
-   "possiveis": 0
+   "aceitos": 9,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 4,
-   "aceitos": 3,
+   "lidos": 5,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 66,
-   "aceitos": 2,
+   "lidos": 65,
+   "aceitos": 3,
    "possiveis": 4
   },
   {
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 28,
+   "lidos": 29,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 14,
+   "lidos": 15,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 10,
+   "aceitos": 11,
    "possiveis": 4
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 5,
-   "possiveis": 2
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,20 +279,86 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 330,
+  "sem_contexto": 301,
+  "generico_sem_ancora": 2,
   "outro_estado": 27,
   "excluir": 16,
-  "generico_sem_ancora": 1,
   "exterior_sem_ancora": 2,
   "possivel": 12,
   "sem_contexto_com_tema": 17,
   "veiculo_excluido": 5,
   "veiculo_outra_praca": 2,
-  "sigla_sem_ancora": 1
+  "sigla_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "9bc84e2b8019",
+   "titulo": "Dívidas do MEI serão zeradas em 2027: veja quem tem direito ao benefício",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/dividas-do-mei-serao-zeradas-em-2027-veja-quem-tem-direito-ao-beneficio/",
+   "data": "2026-12-27T22:59:59Z",
+   "coletado_em": "2026-12-27T23:17:32Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "8f9b50257594",
+   "titulo": "Apagão no Banestes: clientes reclamam que serviços continuam indisponíveis",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/ta-no-lucro/apagao-no-banestes-clientes-reclamam-que-servicos-continuam-indisponiveis-1226",
+   "data": "2026-12-27T22:17:25Z",
+   "coletado_em": "2026-12-27T23:17:32Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "4565fed39ff4",
+   "titulo": "Banestes restabelece Pix após suspensão por atividades atípicas nos sistemas",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaHZjWS1ER2VMczk1cEVzVklxMDhSRmU4dnJyM25pSnk2dzBzQ3lxaHhRelBOSGNnS0VBU0JnM3JSN3lRMUN1WVZQOGdlOGhWdTFTdXpzcWRBMjJ0V0NjTDJWcW80bEpfd1VJU0gxTXg2TG9Zc3c0ZTUtUXAzMHVtSy1OQVFia3NIcFE5ajdJaHQ5N0FwaXhCVVpyaFg4MnpORnpWWnpGVmcxUzlZUFdaQ0tKc3Q3dw?oc=5",
+   "data": "2026-12-27T21:21:49Z",
+   "coletado_em": "2026-12-27T23:17:32Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "33a1ae5677df",
+   "titulo": "Detran investe mais de R$ 155 milhões para reforço na segurança viária",
+   "veiculo": "Olhar Direto",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVl9iamJrcDJES1RySXh2T3FOdFVOT3F5azRaZGZyeDdaMVdlYjlnX2NQLWNQOE1STE1HQnJOSThYM2ZxeTBMUTZWcnpJVzJrOWpHSkpXTWpUV2xubU55ZTJRazdwTXRxWnp6bTFtd0dmb01JTlQ2UVUyY3hoUkQza2lOUEVXMjJXRlNQVjFZVm1QbHVielRrbXFlT3NrTENfLTVQTHBnTVdRcnZoSlE?oc=5",
+   "data": "2026-12-27T20:30:00Z",
+   "coletado_em": "2026-12-27T23:17:32Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "cc5685d6c3ad",
+   "titulo": "IPVA Alagoas 2027: desconto de 5% na cota única até 29 de janeiro",
+   "veiculo": "Imprensa 24h",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0VpS2xzdWN6TElid1pQNVN1LTl0TkwtWG1HR1lrVXpYY2tRSnA0eUd1c2FrY2JnYVRYc0E0WTNmSWhfNi1pSDY1SUtMaWxLcTc1Z0dDVFlTYzRDcXJ2VHEwWmwxbWxSc1pqMXJXRXRlWEk4WWpoV2lfSU5oWUcydjJGOWo?oc=5",
+   "data": "2026-12-27T19:48:21Z",
+   "coletado_em": "2026-12-27T23:17:32Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "bb3864861454",
    "titulo": "Banestes investiga \"atividades atípicas\" nos sistemas do banco",
