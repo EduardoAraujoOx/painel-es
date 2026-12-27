@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-27",
- "gerado_em": "2026-12-27T11:17:19Z",
+ "gerado_em": "2026-12-27T12:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,7 +18,7 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 9,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -33,8 +33,8 @@
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 4,
-   "aceitos": 3,
+   "lidos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -81,15 +81,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 1,
-   "aceitos": 0,
+   "lidos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 19,
+   "lidos": 18,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 8,
+   "aceitos": 9,
    "possiveis": 2
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 2
   },
   {
@@ -278,13 +278,13 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "sem_contexto": 333,
+  "sem_contexto": 327,
   "excluir": 17,
+  "outro_estado": 21,
   "sem_contexto_com_tema": 15,
   "generico_sem_ancora": 1,
-  "outro_estado": 20,
   "possivel": 16,
   "exterior_sem_ancora": 4,
   "veiculo_excluido": 7,
@@ -292,6 +292,56 @@
   "sigla_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "3f3a03fd0800",
+   "titulo": "Após quase uma semana, Pix do Banestes volta a funcionar com limites temporários",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/apos-quase-uma-semana-pix-do-banestes-volta-a-funcionar-com-limites-temporarios/",
+   "data": "2026-12-27T12:12:56Z",
+   "coletado_em": "2026-12-27T12:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "e40927dab85c",
+   "titulo": "Sindicato reivindica ações contra calor extremo para servidores do Incaper",
+   "veiculo": "Século Diário",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0NVREJfRjhCSTVRcHVuX3lTblZhMkxIa3dnVGt4YkV0VDZoazN4S3dlUmxXM04zNlNRbWVxRnZtdmZzbFVIWTQ3NThwbURNSG1veG9oWmplc05OZXhJWU5xZW03VUFnY2haMDE3eGExc3ZjVDNVWV9KakxVYm1NU1A3ckVmcUw4SmpPYmVqNjlXZXhWVklIRFZFcFlTd0lCc1pQNWJka1ZzSWdicVdrUWtB?oc=5",
+   "data": "2026-12-27T12:00:00Z",
+   "coletado_em": "2026-12-27T12:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "81fddcf2213a",
+   "titulo": "Apagão no Banestes: o que se sabe e o que falta explicar sobre o problema",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/economia/apagao-no-banestes-o-que-se-sabe-e-o-que-falta-explicar-sobre-o-problema-1226",
+   "data": "2026-12-27T11:46:34Z",
+   "coletado_em": "2026-12-27T12:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "0fefaa304333",
+   "titulo": "Banestes segue instável e mantém limites reduzidos no Pix",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/banestes-segue-instavel-e-mantem-limites-reduzidos-no-pix/",
+   "data": "2026-12-27T11:45:05Z",
+   "coletado_em": "2026-12-27T12:17:16Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "d043e19da265",
    "titulo": "Apagão no Banestes: pix retorna com limite reduzido no sexto dia de problemas",
