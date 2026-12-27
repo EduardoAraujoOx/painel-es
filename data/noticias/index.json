@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-27",
- "gerado_em": "2026-12-27T19:17:15Z",
+ "gerado_em": "2026-12-27T20:17:37Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 32,
-   "aceitos": 11,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
@@ -89,17 +89,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 19,
-   "aceitos": 4,
+   "lidos": 20,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 71,
+   "lidos": 70,
    "aceitos": 2,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -129,15 +129,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 0,
-   "aceitos": 0,
+   "lidos": 1,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 24,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 18,
+   "lidos": 16,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 11,
+   "aceitos": 10,
    "possiveis": 4
   },
   {
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 5,
-   "possiveis": 2
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,17 +279,17 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 321,
-  "excluir": 17,
-  "outro_estado": 26,
+  "sem_contexto": 301,
+  "outro_estado": 25,
+  "excluir": 18,
   "generico_sem_ancora": 1,
   "exterior_sem_ancora": 3,
-  "possivel": 14,
-  "sem_contexto_com_tema": 16,
+  "possivel": 11,
+  "sem_contexto_com_tema": 15,
   "veiculo_excluido": 5,
-  "veiculo_outra_praca": 6,
+  "veiculo_outra_praca": 4,
   "sigla_sem_ancora": 3
  },
  "itens": [
@@ -446,7 +447,12 @@
    "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/apagao-no-banestes-chega-ao-6o-dia-pix-volta-a-funcionar-mas-com-limites-reduzidos-veja-direitos-dos-clientes.ghtml",
    "data": "2026-12-27T12:56:27Z",
    "coletado_em": "2026-12-27T19:17:15Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "G1",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMFZrTmpQZkxwa0psQmc3cERvQm41dmdiZXZvaVBkM0w1aTVXSlEyYUs3UXBIaXFSc1lKbnZkNi1lT3VlbGpoaHFwNkJDbUR4RFlCTy1uOG12cUpoMFZWVy10OFp4NWkwOS1DdkZfcmszdnZwVTBRN1BmMDBJbkhMVzFURnJmU1o3VHVMMWFnenZCM2R6SW5lQ3hTWEJOdGtmQTVSdi1obTloR3FoVFRqY05oaTFUSjNSV0ZqRWhobHQ1Tk9jVklQMkNPV1piTjVaSG5WMkNfNTJCRzlrVzZ2bUVUN2pTdXE5cE1rci1mTGE0V3k1YllXUGRtZWJEQ0pSWXlR0gGSAkFVX3lxTFBrTXEzdE1ELUZVOXc4RlA4YThRWDBySkRkTGVfZUdaVVZFNnYyeHZMV1ZIQ19JZHAxTkxMOHd3cE1KblVlbjlzSFN6M3FibUJTTzBiM1U2YktrWHpJbFNiMmI1Mnp1ak9MaG0zRnhsNFdQS0pfakNNdGRZRGFIazROVExPY0xFVktpS0ppNUpKUXBKd2JiRnR4ek5wSE12aU10eHlXY0htbWRQcmFKWE9kWG5mcDA3WHZBeTJ3YTJOVC1EaWJMLWtNREx6WFFtZzA2elcwb3B6UXE5RTZtak5PNjZ4VDM2OFVia0Nkb0F3YnQ5YjFBckowb19Ic2RucXBFcHZsdUwzRGFpQUw4bzUxY0E?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": []
@@ -470,6 +476,18 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdE5DZGtyczJkVjVfMTZLUG1QSXFFSDFJYnZaQlpQM2o0bF84YXRsNUdWQnRuaGlHSmFHUW55TU5BazE5UTdMV2NnbERDQndtMXVxWjhaajBHRm9jYkpfeWtYNTVTaTRJOHdLSGx5TXBLZ0tSc2VFejdTajdRLW5XeHk3aHpUcUJvUHRxaUZCQU05cWpEN1M3UTZidzVvdTBfbG9FM094OGVEN1Y2WGcydXBrdE5xTElNZHlZMlcwblVqUQ?oc=5",
    "data": "2026-12-27T12:55:52Z",
    "coletado_em": "2026-12-27T13:17:17Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "91aed8ffd363",
+   "titulo": "Pix do Banestes volta a funcionar com limites temporários",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUVB4MWQ2V0JmNjJqYjFsZ2dHcWc3cEVXbVZmM3FHTHMyenc4N1ZIUjU4VHdlOGljVGl3dV9abTQycVhXN2otMkdkQkRwQ3dtV0FhMlI4b3pEVElLZXBEb2FvcjY5S3c2WjNna3daOC1lZGo1a0E0ME5DbkMwLS1MUTBZLVVDaGM?oc=5",
+   "data": "2026-12-27T12:38:36Z",
+   "coletado_em": "2026-12-27T20:17:37Z",
    "outras": [],
    "possivel": false,
    "triagem": 9,
