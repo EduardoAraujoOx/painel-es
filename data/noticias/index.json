@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-27",
- "gerado_em": "2026-12-27T09:17:20Z",
+ "gerado_em": "2026-12-27T10:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,14 +18,14 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 9,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 34,
+   "lidos": 35,
    "aceitos": 11,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 21,
+   "lidos": 19,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 79,
+   "lidos": 77,
    "aceitos": 1,
    "possiveis": 9
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 18,
+   "lidos": 17,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 8,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
@@ -278,14 +278,14 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 340,
+  "sem_contexto": 337,
   "excluir": 17,
   "veiculo_outra_praca": 7,
   "sem_contexto_com_tema": 13,
   "generico_sem_ancora": 1,
-  "outro_estado": 20,
+  "outro_estado": 19,
   "possivel": 15,
   "exterior_sem_ancora": 4,
   "veiculo_excluido": 7,
@@ -602,6 +602,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "af5bdccd43d4",
+   "titulo": "Falhas no aplicativo do Banestes travam Pix, TED e saques no Espírito Santo",
+   "veiculo": "Mix Vale",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUZHUXN3WkZlbEF1TDlKb3VMT0hWWUFlYjBIamxrajZHZDBPc2Z0OGhOOFljU1BfeWYtZFRTZzR2WTlIZ0pfR2VRbm9ScUNQXzJNWk41NUdsaFJFMlZBMXVQc0ZNdTk4dk5sbHJHbkRjekZUR1hQbE9ZNWplcVEtaUo3Q2RlZW1ubWxNZUxZX3FyNGUtTldrcXlDYlJlRlZnZDJzV2NpaWNCbWI5OURYdFNONNIBuAFBVV95cUxPVC1pUzBYX1hGWWhaTERMcmYyZF9VVl83V004cHZZNFNqbnRVaC1ZdnVmSUk1Y1I0elBHT2hkV0Q4RHRQRHhCZW9uNkdZMUNOc2NQa2VIUHByaTNnUFJnQlVidHlvTU5BNGgtZFdyYVd6bXdWRnYtTnZQdW10S3FhTkVMcU9ITHhoa002UGEwY3B4elhMbDFpV2M0cWdfS05hWlZyQWJuSGRaZ2QtbDNrdnBoUDdvVFZE?oc=5",
+   "data": "2026-12-26T14:12:58Z",
+   "coletado_em": "2026-12-27T10:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "b2e81dbe9e4b",
