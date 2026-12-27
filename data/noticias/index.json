@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-27",
- "gerado_em": "2026-12-27T15:17:18Z",
+ "gerado_em": "2026-12-27T16:11:39Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 34,
+   "lidos": 31,
    "aceitos": 11,
    "possiveis": 0
   },
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -89,15 +89,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 20,
-   "aceitos": 5,
+   "lidos": 18,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 69,
+   "lidos": 71,
    "aceitos": 2,
    "possiveis": 6
   },
@@ -278,20 +278,34 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 327,
-  "outro_estado": 22,
-  "excluir": 18,
+  "sem_contexto": 321,
+  "excluir": 19,
+  "outro_estado": 24,
   "sem_contexto_com_tema": 18,
   "generico_sem_ancora": 1,
   "exterior_sem_ancora": 4,
   "possivel": 14,
   "veiculo_excluido": 5,
-  "veiculo_outra_praca": 5,
+  "veiculo_outra_praca": 6,
   "sigla_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "bcf7b540afa6",
+   "titulo": "Ferrari exclusiva de 1.200 cv chega ao país e pode gerar mais de R$ 1 milhão em IPVA por ano",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTXNxSlRCM1N5TFhidTFtYmxJWEt2VWoxekg2Y1Z2dFZTd3dCXy1nVnlNb0ZCUGVfQTNwY0p5M1NtZEFiNWxMa2c1Q3BGVzdrSTAxQlBFbkoyUl9NRnNNQlhqcVVYMktuajlkcS1ybWhPaUFmRUVJb0xsell4VkZnMUJZZ1JSd3VhTEx2MXdvZVZ5bGpBeEZ2VVZuMXlXdGxFVTJWaFFKWG1oeHd1UzRjSFd5d2lhVVBEazdCLW9NOHVnVGNoMUd0ZFVSSXA?oc=5",
+   "data": "2026-12-27T16:02:00Z",
+   "coletado_em": "2026-12-27T16:11:39Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "4882b6e272b3",
    "titulo": "Pazolini participa do Verão com Jesus, em Praia Grande",
