@@ -1,6 +1,6 @@
 {
- "ref": "2026-12-26",
- "gerado_em": "2026-12-26T23:40:58Z",
+ "ref": "2026-12-27",
+ "gerado_em": "2026-12-27T00:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 34,
+   "lidos": 35,
    "aceitos": 12,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 21,
+   "lidos": 24,
    "aceitos": 5,
    "possiveis": 1
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 2,
+   "lidos": 1,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -145,15 +145,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 19,
+   "lidos": 18,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -278,21 +278,33 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 344,
+  "sem_contexto": 347,
   "possivel": 17,
-  "veiculo_outra_praca": 9,
+  "veiculo_outra_praca": 8,
   "sem_contexto_com_tema": 15,
   "excluir": 17,
   "generico_sem_ancora": 1,
-  "outro_estado": 21,
+  "outro_estado": 20,
   "exterior_sem_ancora": 4,
-  "sigla_sem_ancora": 4,
   "veiculo_excluido": 5,
+  "sigla_sem_ancora": 3,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "bb88350e7bab",
+   "titulo": "Pix fora do ar: Banestes vai analisar casos de clientes prejudicados",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/pix-fora-do-ar-banestes-vai-analisar-casos-de-clientes-prejudicados/",
+   "data": "2026-12-27T00:11:27Z",
+   "coletado_em": "2026-12-27T00:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "50a7ccc69ad9",
    "titulo": "Governador eleito participa da tradicional Missa do Serrano nos festejos de São Benedito",
