@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-27",
- "gerado_em": "2026-12-27T20:40:37Z",
+ "gerado_em": "2026-12-27T21:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 31,
+   "lidos": 32,
    "aceitos": 10,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 71,
+   "lidos": 66,
    "aceitos": 2,
    "possiveis": 5
   },
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 5,
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -265,33 +264,31 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   }
  ],
  "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 304,
-  "excluir": 18,
+  "sem_contexto": 327,
+  "excluir": 17,
   "outro_estado": 25,
   "generico_sem_ancora": 1,
-  "exterior_sem_ancora": 3,
-  "possivel": 11,
-  "sem_contexto_com_tema": 15,
+  "exterior_sem_ancora": 2,
+  "possivel": 13,
+  "sem_contexto_com_tema": 16,
   "veiculo_excluido": 5,
-  "veiculo_outra_praca": 4,
+  "veiculo_outra_praca": 3,
   "sigla_sem_ancora": 2
  },
  "itens": [
