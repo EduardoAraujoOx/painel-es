@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-27",
- "gerado_em": "2026-12-27T00:17:20Z",
+ "gerado_em": "2026-12-27T01:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -89,15 +89,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 24,
-   "aceitos": 5,
+   "lidos": 28,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 79,
+   "lidos": 78,
    "aceitos": 1,
    "possiveis": 9
   },
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 1,
-   "aceitos": 1,
+   "lidos": 0,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 23,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 18,
+   "lidos": 19,
    "aceitos": 0,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -281,18 +281,30 @@
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
   "sem_contexto": 347,
-  "possivel": 17,
+  "possivel": 16,
+  "excluir": 18,
   "veiculo_outra_praca": 8,
   "sem_contexto_com_tema": 15,
-  "excluir": 17,
   "generico_sem_ancora": 1,
   "outro_estado": 20,
   "exterior_sem_ancora": 4,
-  "veiculo_excluido": 5,
-  "sigla_sem_ancora": 3,
+  "veiculo_excluido": 6,
+  "sigla_sem_ancora": 2,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "0a2a0fa99058",
+   "titulo": "Adolescentes quebram alojamentos e ameaçam agente no Iases de Cachoeiro",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMzNFR1hFTVM4SDVuNmFiM1puODZlVzNObmlJaFdVRkJFMS1OcTZkQ3BmbE5YTG5WU3pKS3NJT2VtOE9WR2gya21SQzEwd1BtNVJkTmgzTUJiMDB6ZUNYN2JiVFAza1VHdnEzTklVS180Qy16dUlra25GYUk5WTVVc2Q1dkIwTExtUGRlTG1XejZURGItTDY3U2d3?oc=5",
+   "data": "2026-12-27T00:45:46Z",
+   "coletado_em": "2026-12-27T01:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "bb88350e7bab",
    "titulo": "Pix fora do ar: Banestes vai analisar casos de clientes prejudicados",
