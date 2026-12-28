@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-28",
- "gerado_em": "2026-12-28T20:01:50Z",
+ "gerado_em": "2026-12-28T20:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -34,7 +34,7 @@
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 8,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 86,
+   "lidos": 87,
    "aceitos": 3,
    "possiveis": 4
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 5,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 12,
+   "aceitos": 13,
    "possiveis": 2
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -279,21 +278,45 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 397,
+  "sem_contexto": 417,
   "oficial_divulgacao": 1,
-  "possivel": 18,
-  "excluir": 15,
-  "outro_estado": 33,
+  "possivel": 20,
+  "excluir": 17,
+  "outro_estado": 31,
   "generico_sem_ancora": 3,
-  "exterior_sem_ancora": 26,
+  "exterior_sem_ancora": 27,
   "veiculo_excluido": 16,
-  "sem_contexto_com_tema": 25,
+  "sem_contexto_com_tema": 26,
   "veiculo_outra_praca": 10,
   "sigla_sem_ancora": 6
  },
  "itens": [
+  {
+   "id": "d82b0d864cc5",
+   "titulo": "Após susto com conta vazia, professora recupera R$ 150 mil retirados do Banestes",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/apos-susto-com-conta-vazia-professora-recupera-r-150-mil-retirados-do-banestes-1226",
+   "data": "2026-12-28T20:16:18Z",
+   "coletado_em": "2026-12-28T20:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "f854084eb711",
+   "titulo": "Sem água em Cariacica, prefeitura dá prazo de 24 horas para Cesan normalizar serviço",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/sem-agua-em-cariacica-prefeitura-da-prazo-de-24-horas-para-cesan-normalizar-servico/",
+   "data": "2026-12-28T20:06:42Z",
+   "coletado_em": "2026-12-28T20:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "963d8c5a7c57",
    "titulo": "Após ser confundido por criminosos, jovem é agredido e baleado em terminal do Transcol",
