@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-28",
- "gerado_em": "2026-12-28T20:17:18Z",
+ "gerado_em": "2026-12-28T21:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,15 +25,15 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 31,
+   "lidos": 33,
    "aceitos": 4,
-   "possiveis": 4
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 8,
+   "lidos": 10,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 87,
+   "lidos": 89,
    "aceitos": 3,
    "possiveis": 4
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 4,
+   "lidos": 6,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 65,
+   "lidos": 60,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 46,
+   "lidos": 44,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 19,
+   "lidos": 20,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 34,
    "aceitos": 0,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 14,
+   "lidos": 13,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 13,
+   "aceitos": 11,
    "possiveis": 2
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 2,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -280,19 +280,82 @@
  ],
  "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 417,
+  "sem_contexto": 421,
   "oficial_divulgacao": 1,
-  "possivel": 20,
-  "excluir": 17,
+  "oficial_sem_tema": 3,
+  "possivel": 17,
   "outro_estado": 31,
+  "excluir": 18,
   "generico_sem_ancora": 3,
-  "exterior_sem_ancora": 27,
-  "veiculo_excluido": 16,
-  "sem_contexto_com_tema": 26,
+  "exterior_sem_ancora": 28,
+  "veiculo_excluido": 17,
+  "sem_contexto_com_tema": 24,
   "veiculo_outra_praca": 10,
-  "sigla_sem_ancora": 6
+  "sigla_sem_ancora": 5
  },
  "itens": [
+  {
+   "id": "7d38c62eb5a3",
+   "titulo": "Governo abre nesta segunda-feira (28) concurso com salário inicial de R$ 17.726,42 para brasileiros formados em qualquer faculdade",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOX2E0MUhyZmxoNER0TV9id2JubDl2RkNLOFNXVTczaVdoaldZdm5BN1h6OHAzdkxpN1ZKTWJFM0IyUnpwOUxoWTVraWdKTGo5Tk44ZDlWQWVPdW43Z2tvYUxoZWgtS1R1aDR6emRiRThPN28tdDhmdFBNSUl4eHpWU2VBVm1PRGZqODdSY19kZ2wyaVZZbXRXRVBRaUJMMVhuRHdIamItS01vYmpvcThmczZDZGtXX1h3eVpQdjBTQVJxMW53dzVaZkhfUDBPNEpqUmsyS01DOVVaYnhPb1FfZVZmMWJaMlYxZUdUZlo1dzZkMHBTS3VIamxXUQ?oc=5",
+   "data": "2026-12-28T20:49:52Z",
+   "coletado_em": "2026-12-28T21:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "c09af59e89a7",
+   "titulo": "Ticumbi de São Benedito dá início às celebrações nesta quarta-feira (30)",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1Qwa1lGbFgxZTloMi1NNlo5V3QybVpYQjRubTV6RTZqcFdCSGdTaHc2d1lnZWdmdUZwdXc0Y0hXYnZYa05GaDN5ejdWaXV3TDV3M2tQX3BWR3NZdmdEZFo0bF9WZExRVU9vTXRmeVZ6WkVqWG5VOVZ6TjNsQTVEMXQza2hXanlwUnQ5aFRNUGxKVWdTUVBZ?oc=5",
+   "data": "2026-12-28T20:39:00Z",
+   "coletado_em": "2026-12-28T21:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "ece19e014059",
+   "titulo": "Linha 503 do Transcol não passa mais no Terminal de Vila Velha; veja o que muda",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/transito/linha-503-do-transcol-nao-passa-mais-no-terminal-de-vila-velha-veja-o-que-muda/",
+   "data": "2026-12-28T20:37:11Z",
+   "coletado_em": "2026-12-28T21:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "fd8fe468b97e",
+   "titulo": "Espírito Santo lança primeiro Radar Agtech estadual do Brasil e mapeia 66 startups do agronegócio",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdk02OGZKa3gtSHlDS2dXdWtEWk1pN0I2NHg5R3VEWnh1YW9yN0l1MmQtZjAwTVMyajhaTzdyYWx4S0lMa3BKS1NwYk5pa2pKTDAyR1gwZDd3VXhQMzBCNS1tUm5USkdSdFdEazdqN1JYS1RVNnZwZjY2X2NLWGN3Y0ZWY1FmZTc0RUdlcnNMenhFWFNhSGE5MGRmN3lyUlZjUTI4M3J4Z2RiNnhxbk11aXVsQkZmdjdPSWdJ?oc=5",
+   "data": "2026-12-28T20:28:00Z",
+   "coletado_em": "2026-12-28T21:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "9eeaf5842ee3",
+   "titulo": "Corda no pescoço: famílias capixabas gastam mais de 50% da renda com dívidas",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/corda-no-pescoco-familias-capixabas-gastam-mais-de-50-da-renda-com-dividas/",
+   "data": "2026-12-28T20:24:22Z",
+   "coletado_em": "2026-12-28T21:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "d82b0d864cc5",
    "titulo": "Após susto com conta vazia, professora recupera R$ 150 mil retirados do Banestes",
