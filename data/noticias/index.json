@@ -1,6 +1,6 @@
 {
- "ref": "2026-12-27",
- "gerado_em": "2026-12-27T23:17:32Z",
+ "ref": "2026-12-28",
+ "gerado_em": "2026-12-28T00:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 31,
-   "aceitos": 9,
+   "lidos": 30,
+   "aceitos": 10,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 19,
+   "lidos": 18,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 28,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 15,
+   "lidos": 17,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 11,
+   "aceitos": 10,
    "possiveis": 4
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 5,
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -279,20 +278,34 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 301,
+  "sem_contexto": 323,
   "generico_sem_ancora": 2,
-  "outro_estado": 27,
-  "excluir": 16,
+  "outro_estado": 28,
+  "excluir": 15,
   "exterior_sem_ancora": 2,
-  "possivel": 12,
-  "sem_contexto_com_tema": 17,
+  "possivel": 14,
+  "sem_contexto_com_tema": 16,
   "veiculo_excluido": 5,
-  "veiculo_outra_praca": 2,
+  "veiculo_outra_praca": 3,
   "sigla_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "5fb1a46b16f6",
+   "titulo": "A pedido de Ferraço, Pazolini recebe homenagem na Serra",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcXJ5bUxRZG84RzlUVE5HN3IzRHRMUkItdS15N040c2w2NDFZV181ckVVcUdNTW5Hdl9LNHlGLXFIV0tWMG9acFp4VUpHX2hHZ2dCTXJoa29uQ0ZzXzVMNE5xRW1Wd04wckkxb3BhcnI3NDJWczRHWExXOUk1YWs2LW54QmFwRGh5VWxMWFI5ZnNfQQ?oc=5",
+   "data": "2026-12-28T00:01:55Z",
+   "coletado_em": "2026-12-28T00:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "9bc84e2b8019",
    "titulo": "Dívidas do MEI serão zeradas em 2027: veja quem tem direito ao benefício",
