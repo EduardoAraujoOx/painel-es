@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-28",
- "gerado_em": "2026-12-28T19:17:17Z",
+ "gerado_em": "2026-12-28T20:01:50Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,17 +25,17 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 33,
-   "aceitos": 6,
+   "lidos": 31,
+   "aceitos": 4,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 6,
+   "lidos": 8,
    "aceitos": 1,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -73,15 +73,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 7,
+   "lidos": 9,
    "aceitos": 2,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 18,
+   "lidos": 19,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 89,
+   "lidos": 86,
    "aceitos": 3,
    "possiveis": 4
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 65,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 19,
+   "lidos": 20,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 33,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -218,8 +218,8 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
-   "possiveis": 1
+   "aceitos": 2,
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 2,
-   "possiveis": 2
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,21 +279,45 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 411,
+  "sem_contexto": 397,
   "oficial_divulgacao": 1,
-  "possivel": 19,
-  "excluir": 17,
+  "possivel": 18,
+  "excluir": 15,
+  "outro_estado": 33,
   "generico_sem_ancora": 3,
-  "outro_estado": 32,
   "exterior_sem_ancora": 26,
   "veiculo_excluido": 16,
-  "sem_contexto_com_tema": 26,
-  "veiculo_outra_praca": 9,
+  "sem_contexto_com_tema": 25,
+  "veiculo_outra_praca": 10,
   "sigla_sem_ancora": 6
  },
  "itens": [
+  {
+   "id": "963d8c5a7c57",
+   "titulo": "Após ser confundido por criminosos, jovem é agredido e baleado em terminal do Transcol",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/policia/apos-ser-confundido-por-criminosos-jovem-e-agredido-e-baleado-em-terminal-do-transcol/",
+   "data": "2026-12-28T19:48:11Z",
+   "coletado_em": "2026-12-28T20:01:50Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "05fa804215bf",
+   "titulo": "Nexus: terceiro governo Lula chega à reta final com 49% de aprovação e 47% de desaprovação",
+   "veiculo": "Vitória News",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGdxaW1GSGtlMkRLU1BSSUZoeTFFRk9zd3NTSTZJem05dnBMbmlSYW9Ka0dLWmRtU2lFY0N2MXpLWTkzQmZCVlBzd3VkbTFUQUJIdGljMFRpb2dMYkdLdTFadk8yVHczc0IyWXhQTlhNX0hPaWE2V1FOOXhGNnBuVGdZYk9xb1ZTMDBSS1lpczFXRGJ6YXN6bUdISTZSWHJ2MV9tS2JuMXhPT05sRmRSaHdLdkE?oc=5",
+   "data": "2026-12-28T19:16:00Z",
+   "coletado_em": "2026-12-28T20:01:50Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "5c1e8952f033",
    "titulo": "Banestes investiga “atividades atípicas” no sistema do banco após problemas no Pix",
