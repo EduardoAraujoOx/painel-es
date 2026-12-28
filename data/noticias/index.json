@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-28",
- "gerado_em": "2026-12-28T01:17:32Z",
+ "gerado_em": "2026-12-28T08:08:06Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,7 +18,7 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 29,
-   "aceitos": 9,
+   "aceitos": 10,
    "possiveis": 1
   },
   {
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 4,
+   "lidos": 6,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 4,
-   "aceitos": 1,
+   "lidos": 5,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 65,
+   "lidos": 62,
    "aceitos": 3,
    "possiveis": 4
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 27,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 8,
+   "lidos": 9,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 16,
+   "lidos": 19,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -162,15 +162,15 @@
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 0,
-   "aceitos": 0,
+   "lidos": 1,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 10,
+   "aceitos": 12,
    "possiveis": 4
   },
   {
@@ -243,7 +243,7 @@
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -251,7 +251,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 0,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -259,40 +259,98 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 0,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 0,
+   "erro": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "sem_contexto": 299,
+  "sem_contexto": 301,
   "generico_sem_ancora": 2,
+  "outro_estado": 25,
   "excluir": 15,
-  "outro_estado": 26,
   "exterior_sem_ancora": 2,
   "possivel": 12,
-  "sem_contexto_com_tema": 17,
   "veiculo_excluido": 5,
-  "veiculo_outra_praca": 2,
+  "sem_contexto_com_tema": 15,
+  "veiculo_outra_praca": 3,
   "sigla_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "362aab9b4b8c",
+   "titulo": "Por ação da Prefeitura de Vitória, Câmara agora precisa cortar 108 comissionados",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/vitor-vogas/por-acao-da-prefeitura-de-vitoria-camara-agora-precisa-cortar-108-comissionados-1226",
+   "data": "2026-12-28T08:00:00Z",
+   "coletado_em": "2026-12-28T08:08:06Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "26d1e5d5d69a",
+   "titulo": "E os debates? Uma reflexão urgente sobre nossa Assembleia Legislativa",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/vitor-vogas/e-os-debates-uma-reflexao-urgente-sobre-nossa-assembleia-legislativa-1226",
+   "data": "2026-12-28T07:00:00Z",
+   "coletado_em": "2026-12-28T08:08:06Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "bf9e11bc6621",
+   "titulo": "Pazolini tem três compromissos espirituais horas antes de tomar posse",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/leonel-ximenes/pazolini-tem-tres-compromissos-espirituais-horas-antes-de-tomar-posse-1226",
+   "data": "2026-12-28T06:15:00Z",
+   "coletado_em": "2026-12-28T08:08:06Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "29a27a0a8e23",
+   "titulo": "Jaguaré é o 15 º município do ES em participação no ICMS do Estado",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGZnY1ZrY0dRaTZDRThqeWp2WW14TGxvUzRnN1RiMkU1a285WkxtRTM3WHQ1QVpQYkplNncyNFJnZEl6eDc4eTJqYVotUURNd0pGZDBuUURndHF5bkV3bFR5Y2lxRm1YNDhxeGNEWjJ0amxFalBSR1Q1QjB1ZS1lUTVMeDMyQnlZUFJEbHRoSkd2X3kxSVowd2lVbmRYeGx5TEljWA?oc=5",
+   "data": "2026-12-28T03:28:00Z",
+   "coletado_em": "2026-12-28T08:08:06Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "5fb1a46b16f6",
    "titulo": "A pedido de Ferraço, Pazolini recebe homenagem na Serra",
