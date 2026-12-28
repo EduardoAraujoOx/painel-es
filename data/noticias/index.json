@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-28",
- "gerado_em": "2026-12-28T16:17:18Z",
+ "gerado_em": "2026-12-28T17:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,15 +18,15 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 9,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 30,
-   "aceitos": 7,
+   "lidos": 31,
+   "aceitos": 6,
    "possiveis": 2
   },
   {
@@ -34,7 +34,7 @@
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 6,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -89,17 +89,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 18,
-   "aceitos": 4,
+   "lidos": 17,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 80,
+   "lidos": 85,
    "aceitos": 3,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 56,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 43,
+   "lidos": 46,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 17,
+   "lidos": 19,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 29,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 11,
+   "lidos": 12,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 12,
+   "aceitos": 13,
    "possiveis": 4
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -278,21 +278,47 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 384,
+  "sem_contexto": 405,
   "oficial_divulgacao": 1,
-  "possivel": 12,
+  "possivel": 13,
   "excluir": 15,
   "generico_sem_ancora": 2,
   "outro_estado": 34,
-  "exterior_sem_ancora": 22,
-  "veiculo_excluido": 13,
-  "sem_contexto_com_tema": 24,
-  "veiculo_outra_praca": 10,
-  "sigla_sem_ancora": 4
+  "exterior_sem_ancora": 23,
+  "veiculo_excluido": 14,
+  "sem_contexto_com_tema": 25,
+  "veiculo_outra_praca": 11,
+  "sigla_sem_ancora": 5
  },
  "itens": [
+  {
+   "id": "e4e89f962e72",
+   "titulo": "Falha no Pix obriga cliente do Banestes a pegar dinheiro emprestado para voltar ao ES",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/ta-no-lucro/falha-no-pix-obriga-cliente-do-banestes-a-pegar-dinheiro-emprestado-para-voltar-ao-es-1226",
+   "data": "2026-12-28T16:51:12Z",
+   "coletado_em": "2026-12-28T17:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "fc642ed67ca8",
+   "titulo": "Equilíbrio das contas públicas e ajuste fiscal",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTDlBNEVsV0pQQzllU0hwWnA0S29kU1lJbmJsOUhPemV6Rmg2RDZxS0Zub1hWb3dsS3RnbVFORGpwZ2lxY2FiVDdlY2oyQlpDMm50dy0yY1RYOXloMzhhUGVaM3hQZHdwZzFwTm5QVC1DZDhlZ3hKQzA4UGN1ano5bzA1NGVkdk9yNmdLQXVvZnBGSUR6anBiSUlR?oc=5",
+   "data": "2026-12-28T16:44:56Z",
+   "coletado_em": "2026-12-28T17:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "c7f1baae03d7",
    "titulo": "Secretário de Cariacica reage a delegado após vídeo sobre contratos públicos",
@@ -332,6 +358,18 @@
    "temas": [
     "financas"
    ]
+  },
+  {
+   "id": "fbd8cb2f0c61",
+   "titulo": "Alerta sobre golpes envolvendo mensagens falsas que utilizam o nome do Detran",
+   "veiculo": "www.jornalcruzeiro.com.br",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcm12MlNyT2RveGhLZ2tUcVM4aFJKOExYVkhJMHZ4eFlhaU9LZ09CaUlhelNSYy1VeVNidzlhSFQ2MERMZG9JSk1wTzNPbXNQOVhGSTBGbVRseDd6V2NkbVBFcVZtTjBoVU9pQjFuLXd1MFg4NjhmbFphTDg3aUJrY3dCRERHTllNTTVDTjJNazN3MG1WYlNUbktwZTFESE9DOEZEdGRHNHJtWWVIdS1UVjd1YnBZWkJYQ25JX2VQWVVsS2tUQnp1T1ZtLUF5cm1YX0tTaQ?oc=5",
+   "data": "2026-12-28T15:30:00Z",
+   "coletado_em": "2026-12-28T17:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "73158f5599b1",
