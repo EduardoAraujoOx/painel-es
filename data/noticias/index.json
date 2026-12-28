@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-28",
- "gerado_em": "2026-12-28T10:17:18Z",
+ "gerado_em": "2026-12-28T11:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 29,
+   "lidos": 30,
    "aceitos": 10,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 63,
+   "lidos": 65,
    "aceitos": 3,
    "possiveis": 4
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 12,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 3,
+   "possiveis": 0
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -281,13 +280,13 @@
  ],
  "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 305,
+  "sem_contexto": 334,
   "generico_sem_ancora": 2,
-  "outro_estado": 24,
-  "excluir": 15,
-  "exterior_sem_ancora": 3,
-  "possivel": 10,
-  "sem_contexto_com_tema": 17,
+  "outro_estado": 23,
+  "excluir": 14,
+  "exterior_sem_ancora": 6,
+  "possivel": 9,
+  "sem_contexto_com_tema": 18,
   "veiculo_excluido": 3,
   "veiculo_outra_praca": 3,
   "sigla_sem_ancora": 2
