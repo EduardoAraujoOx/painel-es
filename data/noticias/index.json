@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-28",
- "gerado_em": "2026-12-28T22:17:16Z",
+ "gerado_em": "2026-12-28T23:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 36,
+   "lidos": 40,
    "aceitos": 9,
    "possiveis": 4
   },
@@ -41,9 +41,9 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
+   "lidos": 7,
    "aceitos": 7,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 22,
+   "lidos": 24,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 89,
+   "lidos": 88,
    "aceitos": 4,
    "possiveis": 3
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 49,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 22,
+   "lidos": 20,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 38,
    "aceitos": 1,
    "possiveis": 4
   },
@@ -278,22 +278,46 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 9,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 428,
-  "oficial_sem_tema": 2,
-  "outro_estado": 33,
+  "sem_contexto": 421,
+  "oficial_sem_tema": 3,
   "oficial_divulgacao": 1,
-  "excluir": 18,
-  "generico_sem_ancora": 3,
+  "outro_estado": 32,
+  "excluir": 20,
   "possivel": 14,
-  "exterior_sem_ancora": 29,
-  "veiculo_excluido": 18,
-  "sem_contexto_com_tema": 23,
+  "exterior_sem_ancora": 32,
+  "veiculo_excluido": 19,
+  "sem_contexto_com_tema": 24,
   "sigla_sem_ancora": 8,
-  "veiculo_outra_praca": 10
+  "veiculo_outra_praca": 9,
+  "generico_sem_ancora": 1
  },
  "itens": [
+  {
+   "id": "818147db762f",
+   "titulo": "Cariacica dá prazo de 24h para Cesan retomar abastecimento de água em bairros",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/cariacica-da-prazo-de-24h-para-cesan-retomar-abastecimento-de-agua-em-bairros-1226",
+   "data": "2026-12-28T23:09:18Z",
+   "coletado_em": "2026-12-28T23:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "d9acbc604005",
+   "titulo": "Hospital Veterinário Estadual é inaugurado em Cariacica; veja como será atendimento",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/hospital-veterinario-estadual-e-inaugurado-em-cariacica-veja-como-sera-atendimento-1226",
+   "data": "2026-12-28T22:38:28Z",
+   "coletado_em": "2026-12-28T23:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "3509b9fb0fd2",
    "titulo": "Pazolini anuncia Thiago Waltz Alves para a Seger no ES",
