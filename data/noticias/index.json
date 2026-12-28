@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-28",
- "gerado_em": "2026-12-28T12:17:20Z",
+ "gerado_em": "2026-12-28T13:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -25,15 +25,15 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 29,
-   "aceitos": 10,
+   "lidos": 30,
+   "aceitos": 9,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 6,
+   "lidos": 5,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -41,8 +41,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 5,
+   "lidos": 5,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 17,
+   "lidos": 18,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 68,
+   "lidos": 74,
    "aceitos": 3,
    "possiveis": 3
   },
@@ -129,15 +129,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 16,
    "aceitos": 1,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 27,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 16,
+   "lidos": 18,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 13,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Folha Vitória",
@@ -280,18 +280,33 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 334,
+  "sem_contexto": 343,
+  "oficial_divulgacao": 1,
   "generico_sem_ancora": 2,
+  "excluir": 15,
   "outro_estado": 21,
-  "excluir": 13,
-  "sem_contexto_com_tema": 19,
-  "exterior_sem_ancora": 10,
-  "possivel": 7,
-  "veiculo_outra_praca": 4,
-  "veiculo_excluido": 3,
+  "sem_contexto_com_tema": 20,
+  "exterior_sem_ancora": 14,
+  "possivel": 9,
+  "veiculo_excluido": 6,
+  "veiculo_outra_praca": 5,
   "sigla_sem_ancora": 2
  },
  "itens": [
+  {
+   "id": "440c04aaa4b9",
+   "titulo": "Pazolini tem três compromissos religiosos horas antes de tomar posse",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQzN4WHBGb2U3MDh0NnlOR1dTUDFWcjZHVVFJSTU2cUlqbGFWd0xTRnI0YWFuRlNZN0ZINmhsZTZhLXBLNEJyS1J6QXQ2V3VOX1oyX2NBcm1qeDZET3BiWVhzX1luODhqN2RFaEFxMkRsOHFxeHVEbjgzek9DN2FVMGZLS0tXelZWR05YNTd2d09MSmcwWUtfSGk4azd5X0lfWnUycUxhbw?oc=5",
+   "data": "2026-12-28T12:31:00Z",
+   "coletado_em": "2026-12-28T13:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "dbbd31ce0faf",
    "titulo": "Apagão de serviços no Banestes: saiba quais provas guardar para pedir ressarcimento",
@@ -303,6 +318,32 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "b6ad5cb77d3b",
+   "titulo": "Governo Lula condena ataque a Cuba e Rússia fala em 'agressão não provocada'; veja reação internacional",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/mundo/governo-lula-condena-ataque-a-cuba-e-russia-fala-em-agressao-nao-provocada-veja-reacao-internacional-1226",
+   "data": "2026-12-28T12:00:08Z",
+   "coletado_em": "2026-12-28T13:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "f50543a4af42",
+   "titulo": "Servidor da Prefeitura de Vila Pavão morre afogado em cachoeira",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSHpxZWxBd2pMc1NCajU4blYtaHl5LU1sWnhvQW4xTFVvTHp3MVNydl9PVl9ta21rQmRxekRsbGRBTkpwNFJYcE40ZkQwWHNkcFZKejh5UmxKWVVPMlpoVFVONDZwbWo5b0RYeFVTdGdKOWtBUi13dF9kRFJRVHlUUEFmc2hmaE9ETnlvNTVGZDJiWW8ybWx0TGNQZGFObXEzSEgweExNQ1JaSzNDaEVzNkpTLWh6elEzSkZhRTBQVVVaLTJjdm96cnpTTDVObm1mSkV2UDJjbGHSAecBQVVfeXFMUFlYOGFmVnhiVmN3MkljNEc3S05FZ251NTJ6ZUphNHlKT3VsdWd5NnNmNGR4cTBLMXIyYWl3bEd4Q1pHTGlGR01jZEVtY2RLb1lsUUE4OENodlZUZEJGMXlaRDladU5rSEtLODBGN1M1OHhVU3pMV2xPalpqd0tkZHUyZmV5RkZIekpqYkEtOGp3QmxJdTRDUEFYU09qMDZZRzVXZlI0TzBLOEc2MWYtX051allQbm5YVTIyek9ycFpxMGFUMnBrSExyZ0RGYVl3TkdVYThFeV9FOGo2SEFQbWV0YzYzU3k0?oc=5",
+   "data": "2026-12-28T11:44:05Z",
+   "coletado_em": "2026-12-28T13:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
   },
   {
    "id": "362aab9b4b8c",
