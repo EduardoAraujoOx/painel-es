@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-28",
- "gerado_em": "2026-12-28T15:17:19Z",
+ "gerado_em": "2026-12-28T16:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,7 +18,7 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 9,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -26,8 +26,8 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 30,
-   "aceitos": 8,
-   "possiveis": 1
+   "aceitos": 7,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 4,
+   "lidos": 3,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -73,8 +73,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 1,
+   "lidos": 6,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 17,
+   "lidos": 18,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 76,
+   "lidos": 80,
    "aceitos": 3,
    "possiveis": 3
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 36,
+   "lidos": 44,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 39,
+   "lidos": 43,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 0,
+   "lidos": 11,
+   "aceitos": 1,
    "possiveis": 2
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 11,
+   "aceitos": 12,
    "possiveis": 4
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -278,21 +278,85 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 368,
+  "sem_contexto": 384,
   "oficial_divulgacao": 1,
-  "generico_sem_ancora": 2,
+  "possivel": 12,
   "excluir": 15,
-  "outro_estado": 32,
-  "exterior_sem_ancora": 23,
-  "veiculo_excluido": 15,
-  "sem_contexto_com_tema": 23,
-  "possivel": 10,
-  "veiculo_outra_praca": 9,
+  "generico_sem_ancora": 2,
+  "outro_estado": 34,
+  "exterior_sem_ancora": 22,
+  "veiculo_excluido": 13,
+  "sem_contexto_com_tema": 24,
+  "veiculo_outra_praca": 10,
   "sigla_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "c7f1baae03d7",
+   "titulo": "Secretário de Cariacica reage a delegado após vídeo sobre contratos públicos",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/secretario-cariacica-contratos-publicos/",
+   "data": "2026-12-28T16:14:40Z",
+   "coletado_em": "2026-12-28T16:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "5dc8f9b62d43",
+   "titulo": "Veja quem é o novo secretário da Fazenda de Vitória",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/leticia-goncalves/veja-quem-e-o-novo-secretario-da-fazenda-de-vitoria-1226",
+   "data": "2026-12-28T15:50:56Z",
+   "coletado_em": "2026-12-28T16:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "879e8dd8a897",
+   "titulo": "Reforma tributária e gestão financeira em Vitória",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZDdXVU12dm1GbGRTWU1JdGRrVGJHOGtkd29nUzJqZDdmSjB3RERGazNUTE1Sb3BiQXF1NlhvWllCeVptbTZBbWxXSmE2WExJdkFOeTdBQlhuQmZHQUhPS1Vod2dmTXRscU5pc2s4R01hUHZpUWFPUEUyYWxXTllMTA?oc=5",
+   "data": "2026-12-28T15:40:56Z",
+   "coletado_em": "2026-12-28T16:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "73158f5599b1",
+   "titulo": "Governo lança plataforma para fortalecer inovação no agronegócio capixaba",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd253eHQ5SENwS0VaaVFVZHkyN1UzUlRndzd6NlRtV3JEMmRUMDBHUGJyQXAyR3pweTl5TmFyZ0pzUU9OWFJlR2xBdTBjWDl1TWJHd0FiTTNZZDlRdlMtWDdwUzdjMUVJTzR4aXpDVXZfM01UM0UzNFpuZDJwQTEzc3k1YW8wZktLTlpNWmpFSW10NnVXd0hkRVpuRHduTWlxSVZLUEdBc2lzaEI1Vm9sMGxR?oc=5",
+   "data": "2026-12-28T15:25:54Z",
+   "coletado_em": "2026-12-28T16:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "6f196aa43f2a",
+   "titulo": "Situação crítica do Rio Jucu já provoca falta de água e Cesan não descarta restrição",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/situacao-critica-do-rio-jucu-ja-provoca-falta-de-agua-e-cesan-nao-descarta-restricao-1226",
+   "data": "2026-12-28T15:18:09Z",
+   "coletado_em": "2026-12-28T16:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "659c74e89e99",
    "titulo": "Auditor do Estado assumirá secretaria de Fazenda em Vitória, anuncia prefeita",
