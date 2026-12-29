@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-29",
- "gerado_em": "2026-12-29T16:17:20Z",
+ "gerado_em": "2026-12-29T17:16:56Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,15 +25,15 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 43,
-   "aceitos": 13,
+   "lidos": 42,
+   "aceitos": 12,
    "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 13,
+   "lidos": 14,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -67,7 +67,7 @@
    "ok": true,
    "lidos": 9,
    "aceitos": 5,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -89,15 +89,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 63,
    "aceitos": 3,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 98,
+   "lidos": 100,
    "aceitos": 5,
    "possiveis": 5
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 16,
+   "lidos": 15,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 50,
+   "lidos": 48,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 57,
    "aceitos": 1,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 22,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 58,
    "aceitos": 1,
    "possiveis": 12
   },
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 3,
    "possiveis": 3
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 7,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Folha Vitória",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
+   "ok": false,
+   "lidos": 0,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -280,20 +281,72 @@
  ],
  "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 491,
-  "excluir": 25,
+  "sem_contexto": 470,
+  "excluir": 22,
   "oficial_sem_tema": 4,
   "oficial_divulgacao": 1,
-  "outro_estado": 30,
+  "outro_estado": 27,
   "generico_sem_ancora": 4,
-  "exterior_sem_ancora": 33,
-  "possivel": 21,
-  "sem_contexto_com_tema": 23,
-  "veiculo_excluido": 30,
-  "sigla_sem_ancora": 16,
-  "veiculo_outra_praca": 19
+  "exterior_sem_ancora": 30,
+  "possivel": 19,
+  "veiculo_excluido": 29,
+  "sem_contexto_com_tema": 21,
+  "sigla_sem_ancora": 17,
+  "veiculo_outra_praca": 20
  },
  "itens": [
+  {
+   "id": "ac7409afa55c",
+   "titulo": "Detran leva orientações sobre segurança no trânsito a seis municípios paraenses",
+   "veiculo": "Bacana News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMDZGV1ltNXdlUkt4dldvRGVDQ2dfVE9HT3dDMlpacnk2QVl0UllYdE9INWMxNVh1NVdLSjQxd2dhWklhdjJxeVBRWmc4UGVZcDZycERfbWtrRF9TN2pGbFMxemp3d1M5SnZrTGtWMGNZTEN4bGxHSk5pajRkemstM1JZUmlkMkwzN3VFZV9xMjdha1N5SHp6UjNqVGVRSks3NEJEOGp2YXlLUQ?oc=5",
+   "data": "2026-12-29T17:14:08Z",
+   "coletado_em": "2026-12-29T17:16:56Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "dc5ea13ecdd0",
+   "titulo": "Vila Velha define calendário de pagamento do IPTU 2027 com reajuste; confira datas",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/economia/vila-velha-define-calendario-de-pagamento-do-iptu-2027-com-reajuste-confira-datas-1226",
+   "data": "2026-12-29T17:11:49Z",
+   "coletado_em": "2026-12-29T17:16:56Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "d4b6a75f5391",
+   "titulo": "Sefaz divulga datas do IPVA 2027 no Acre: veja como pagar em até 5x ou garantir abatimento de 10%",
+   "veiculo": "Ecos da Notícia",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRk9ZT3g4QjRvRjZoUHg3WENYMWJ6OHdXYjRwVzlET0VtS3JucklxaE9vYjAwM0ZiVENnTU1SbXN4bFcyd1VSTC1Wam8zZFBQaWFmLUJVWm5GRVRtcFdqZmdvcXBiS2gzaDF5N1NDN2wwdHNBeU8yLUIzMWlPeDk1QUdtQVI0QUppb21aaWwxOW5RYzdIXzlMYTI3dVhuUExVU0w3dHIzWXR4UUpCbDdsU0oydHl0VlpmZTJtVTBBellIV0FwUXBORFF3?oc=5",
+   "data": "2026-12-29T16:33:38Z",
+   "coletado_em": "2026-12-29T17:16:56Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "a1f75ad30d52",
+   "titulo": "Cachoeiro: serviços do Estado fecham no Ano Novo",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tWV9HNE85cDM5dnIwNF9tMmNsMHZOTFpMZ09VRGtER1lrLWVERFlOdmZqX3N4b0dGaXBYaE5VcnNaYjU4bHY4RWFYdE8wNmlHbWs0UXVqNUFDdG91VmtwelpKbE9DR25RT2YyYzFhVVg0YVJMX3BHRmdR?oc=5",
+   "data": "2026-12-29T16:32:50Z",
+   "coletado_em": "2026-12-29T17:16:56Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "806112d9d992",
    "titulo": "Detran antecipa fiscalização da Lei Seca em 22 municípios durante o Ano Novo",
@@ -357,6 +410,18 @@
    "temas": [
     "contratos"
    ]
+  },
+  {
+   "id": "97867f91dfa3",
+   "titulo": "Mais de 500 veículos estão disponíveis no leilão do Detran",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUGkxNURFY1c2bjljMzJDNkIwWG5LS19aODJwMF9aZTFzaTBJaFZ0ZllTN3VMWmxqWW9tdTh6bEdpWURzb2pnTXdrQUhmbUw4WWdaVThRU0RYaTVrVXN0emV6UTYwLWNBTGZfTU42TjVJalU0RXRZZDhXdW1nU3QwbUtSaFdER1ZybXpCeFhJdTh1MV9WWUt0NlA2dXQ2QTNaV0JkNUsxdHhmaElkQWVpYzdJTVZPNW02THpsWGIxZHdXWEJTam1CYzBYeGVaNF9aS1HSAeABQVVfeXFMTktKZ01mQUpwMzFrbWVPT2Z0NldDM2ZXSzhCVlBfalJFNml3bFRoOVhINjJsQTVMVzdZT3FGZEZ5Y3RJTmRkdHQweElTS1pxcWJ1OTBFaXNmVDhMMTh3NXVZTXdnLVZnbzdMcFFvNWcyU3pxVHhMQ05xb0cxUVhhQTlLQmZaNDRzMHNZbDlacW8tZ2J5N3ZnZHJabHRnZ1Naa19iVUxfZzJtM2ttLXBCS3pKRjlPUjY1VDNaMHdjNUg5THNvWGwtVDYtWUJ1X0VXdGNEVGtXa2c3S2x2ekU5MFI?oc=5",
+   "data": "2026-12-29T13:14:46Z",
+   "coletado_em": "2026-12-29T17:16:56Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "f2ff04b18b5c",
