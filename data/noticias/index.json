@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-29",
- "gerado_em": "2026-12-29T09:17:21Z",
+ "gerado_em": "2026-12-29T10:20:43Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 2,
+   "lidos": 11,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 40,
-   "aceitos": 9,
-   "possiveis": 6
+   "lidos": 39,
+   "aceitos": 8,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 11,
+   "lidos": 12,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 43,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 92,
-   "aceitos": 5,
+   "lidos": 93,
+   "aceitos": 6,
    "possiveis": 4
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 47,
+   "lidos": 51,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 51,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 18,
+   "lidos": 20,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Sim Notícias",
@@ -278,22 +278,46 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 445,
-  "oficial_sem_tema": 4,
+  "sem_contexto": 457,
+  "oficial_sem_tema": 3,
   "oficial_divulgacao": 1,
-  "outro_estado": 33,
-  "possivel": 15,
+  "outro_estado": 34,
+  "possivel": 16,
   "sem_contexto_com_tema": 27,
   "generico_sem_ancora": 4,
   "exterior_sem_ancora": 39,
-  "excluir": 18,
+  "excluir": 19,
   "sigla_sem_ancora": 12,
-  "veiculo_excluido": 27,
+  "veiculo_excluido": 26,
   "veiculo_outra_praca": 10
  },
  "itens": [
+  {
+   "id": "f27447752d31",
+   "titulo": "Lucas Casagrande: de vereador a deputado federal em 15 dias",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/politica/lucas-casagrande-de-vereador-a-deputado-federal-em-15-dias/",
+   "data": "2026-12-29T10:00:04Z",
+   "coletado_em": "2026-12-29T10:20:43Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "b1722bfcc4d0",
+   "titulo": "Rodízio de água na Grande Vitória pode ser adotado pela Cesan",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1WU5xazlwNk5MWndrWE5LelNXQkZJMjZJTGcwX3dDZGZ2X0F4Y0puQk14RVRHQk1UQk53NF9tYjJ1UnI1UzRzVzQxNmx5V3ltcGR5Z3o5UXA5SWlaMDRsVU04N29aNVZqTDNLS01BR09xMkV0UnN3MjBB?oc=5",
+   "data": "2026-12-29T09:56:53Z",
+   "coletado_em": "2026-12-29T10:20:43Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "42e346b8c302",
    "titulo": "“Nova Malta” no tabuleiro para secretariado do governo do Estado?",
