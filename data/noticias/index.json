@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-29",
- "gerado_em": "2026-12-29T12:17:35Z",
+ "gerado_em": "2026-12-29T13:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 3,
+   "lidos": 13,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 39,
-   "aceitos": 8,
+   "lidos": 43,
+   "aceitos": 11,
    "possiveis": 5
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 47,
+   "lidos": 50,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -98,7 +98,7 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 5
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 21,
+   "lidos": 17,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -129,15 +129,15 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 71,
-   "aceitos": 2,
+   "lidos": 73,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 55,
    "aceitos": 0,
    "possiveis": 4
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 20,
+   "lidos": 22,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 58,
    "aceitos": 1,
-   "possiveis": 9
+   "possiveis": 11
   },
   {
    "fonte": "Google Notícias",
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 18,
-   "aceitos": 2,
+   "lidos": 19,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 9,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 3
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -265,38 +264,88 @@
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/politica/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 1,
+   "possiveis": 2
   },
   {
    "fonte": "Sim Notícias",
    "consulta": "https://simnoticias.com.br/vinicius-baptista/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+   "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 464,
-  "oficial_sem_tema": 3,
+  "sem_contexto": 500,
+  "oficial_sem_tema": 4,
   "oficial_divulgacao": 1,
-  "outro_estado": 35,
-  "possivel": 15,
-  "sem_contexto_com_tema": 27,
+  "outro_estado": 32,
+  "sem_contexto_com_tema": 28,
   "generico_sem_ancora": 4,
   "exterior_sem_ancora": 37,
-  "excluir": 17,
-  "sigla_sem_ancora": 13,
-  "veiculo_outra_praca": 12,
+  "excluir": 21,
+  "possivel": 19,
+  "sigla_sem_ancora": 15,
+  "veiculo_outra_praca": 15,
   "veiculo_excluido": 27
  },
  "itens": [
+  {
+   "id": "f2ff04b18b5c",
+   "titulo": "Lorenzo Pazolini e Eliane Leal serão empossados pela Assembleia em 6 de janeiro",
+   "veiculo": "Jornal do ES",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMDhlN1Z6UDJKYi1Nb19YYlhCUl8wa2F5VmJkWG5jamdwMUhrcXBUNUFYV0RfU01YdmxDWmllNmpPVll1R1dGc1JQZElDaVl0ZnNJalFiV2xONW9wcF9CRkNwRVhSNGdCa0tCeDB5endlcXpUbmdiUnFpMUhWWFkxMnE5d0NDRlNnV3NCZC1uX2l6Rmhmcy0yVGVmOW5JRXdic2ppSWRSb1M2dw?oc=5",
+   "data": "2026-12-29T13:11:27Z",
+   "coletado_em": "2026-12-29T13:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "272de39c9078",
+   "titulo": "Pix sem autorização no Banestes: clientes relatam perdas no ES",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUHFWeVJrYUJST2h6VzZMamt5a01RanFOODhKRUMtV2RwM2N3empLZ2s3WTRXT3h0OTdOTWJtdUFFLW5vS19SODhfNkxDb3RNaFdrdmZJXzhUVF9INE5YeFFLWFdVcHZPdUVMODFoZ19qZmN6SGwxTW5ZWTF1YTZYZFVKTW41MFBlMU5FcA?oc=5",
+   "data": "2026-12-29T12:43:03Z",
+   "coletado_em": "2026-12-29T13:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "3591e40cfdbd",
+   "titulo": "Prefeito de Alegre aponta três grandes desafios para a gestão Pazolini",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNWs5ck9MLTA2N0I2UjdkRVJUeEJvT2hSVzhtOEJsTld1RTkwbjNRUVFzcGcyUkQwVUtIVHRiUHoxYVFJdF83QWhhZS1BbXYtWjg1N0tOYmRidFl2Mkd1cjc2SkhCSUFaTlpmQ2ZVVngtVm5tQktPZ0tzNzNYQVlCeEZ3SlZoVEkzNHcxZnFCbHB6TGpRN0JYY3U5M1ZHV09heUVjY090SQ?oc=5",
+   "data": "2026-12-29T12:34:00Z",
+   "coletado_em": "2026-12-29T13:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "4a87f4953faa",
+   "titulo": "PARANÁ: Sergio Moro anuncia mais 12 nomes para o governo, incluindo presidentes do Detran, DER, Adapar e IDR",
+   "veiculo": "Coluna News",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY1dpMm9ITVJoTklZb3gteEZsTHQ1R0xvRmN0THo1cllNY0ZfMDE4U1BNdnprekcxTDJzcXpzV1dXTThPNzFTSXRrTTVUc0JwblMzZTF6c1JnWmxmTUhQSk9wR2ZPdkJQZ3hlTmdBbTA2VHRySWhLcDdMc09POFhTbzA3aUxGa3R4MkF6UzFUMFFJRkhjemVvcXB1RklibEdyMDlfUnAwWHJHZG1PRHFTTThiMS1Xc1hMY09EamhEOGxHS3BkQ3hZTkxDaHNnZU5nUXNOTVI3Q3N5UQ?oc=5",
+   "data": "2026-12-29T12:30:00Z",
+   "coletado_em": "2026-12-29T13:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "9d7ec58ea22d",
    "titulo": "Inteligência artificial reforça a segurança de vistorias de veículos no Detran",
