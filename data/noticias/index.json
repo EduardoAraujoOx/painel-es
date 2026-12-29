@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-29",
- "gerado_em": "2026-12-29T20:17:17Z",
+ "gerado_em": "2026-12-29T21:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,9 +17,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 12,
-   "aceitos": 6,
-   "possiveis": 0
+   "lidos": 14,
+   "aceitos": 5,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 18,
+   "lidos": 22,
    "aceitos": 2,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -90,7 +90,7 @@
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 65,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 3
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 14,
+   "lidos": 16,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 33,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -139,7 +139,7 @@
    "ok": true,
    "lidos": 56,
    "aceitos": 1,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 59,
    "aceitos": 1,
-   "possiveis": 13
+   "possiveis": 12
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 4,
-   "aceitos": 3,
+   "lidos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -194,8 +194,8 @@
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
    "lidos": 21,
-   "aceitos": 3,
-   "possiveis": 4
+   "aceitos": 4,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 2
   },
   {
@@ -218,8 +218,8 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
-   "possiveis": 0
+   "aceitos": 0,
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -227,14 +227,14 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -280,20 +280,120 @@
  ],
  "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "sem_contexto": 485,
+  "sigla_sem_ancora": 21,
+  "sem_contexto": 483,
+  "possivel": 26,
   "oficial_sem_tema": 5,
   "oficial_divulgacao": 1,
-  "outro_estado": 26,
+  "outro_estado": 28,
   "generico_sem_ancora": 4,
   "exterior_sem_ancora": 30,
-  "possivel": 27,
-  "sem_contexto_com_tema": 22,
-  "veiculo_excluido": 31,
-  "excluir": 23,
-  "sigla_sem_ancora": 18,
-  "veiculo_outra_praca": 21
+  "sem_contexto_com_tema": 24,
+  "veiculo_excluido": 29,
+  "excluir": 24,
+  "veiculo_outra_praca": 19
  },
  "itens": [
+  {
+   "id": "18a623454a93",
+   "titulo": "Banestes recebe prazo de 48 horas para explicar apagão do Pix ao MPES",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/ta-no-lucro/banestes-recebe-prazo-de-48-horas-para-explicar-apagao-do-pix-ao-mpes-1226",
+   "data": "2026-12-29T20:43:49Z",
+   "coletado_em": "2026-12-29T21:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "9bfbc06eb8a2",
+   "titulo": "Gestão fiscal em Vitória vai mirar na inovação e equilíbrio",
+   "veiculo": "ES Brasil",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1adjZGTEpkOU9xclVLaFdSYU84MnFweTU3TFhDaFRDajluSGxHSFBIR3JBTjRvazJyM3JUTFZLUFBMTEY0U1RmODA5ckRLWDgzUFZjNnZZQVM5U3BPaWI1Q2NyQzIwWF83SDhuUm5YY0F3VjB5QTY5RFFYSQ?oc=5",
+   "data": "2026-12-29T20:41:26Z",
+   "coletado_em": "2026-12-29T21:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "18de455c3581",
+   "titulo": "Sesa informa o que vai funcionar durante feriado de Ano Novo",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbmgyLVNpaFZ1ek1NZy1MVmtrWE9uc1FNT2N2ZEVHNk5PSUpHRm1mems0Q2hSVUthYjJkbGdlbjh5X1RUV05xcVJvOFozeGNZZ1RlOEJBUGJfRi1kS2FkeDJMeUtSNE93d2FCczZUeFloR3hwdmZ4cm40dWxXU1RqTjlraE5WYmNCd0xqRjgyZDVRQklBMVlZZkcxcFlnQURQYzFxMEJn?oc=5",
+   "data": "2026-12-29T20:37:11Z",
+   "coletado_em": "2026-12-29T21:17:20Z",
+   "outras": [
+    {
+     "veiculo": "ES 24 Horas",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSU5ZUVVjZGM5SFVnQVVYTGM3bDJWVW5RMmdpUlhsWHhzTGVKZnBQbE5zZkR6bFVrSEdFNm5KSmtZLWs4dC1pNlVoaU1Sekl1N2E4SV9NdGVyWmp0UjlBV0hBb3Q1eTZMcFdEVU5HZDZ2TVZsSnFCNTFocGctWXVydHByc2I1eVpyQmNOOGJLQTh3RWpXeDlCTTd5ZGJ4NjByVk5uSnBR?oc=5"
+    }
+   ],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "c0e17f8dd82b",
+   "titulo": "Lavanderia hospitalar vence novo contrato milionário no Espírito Santo",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/licitacao-inova-lavanderia-hospitalar/",
+   "data": "2026-12-29T20:35:59Z",
+   "coletado_em": "2026-12-29T21:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "0aa22a80c325",
+   "titulo": "Lavanderia hospitalar vence licitação de R$ 26,8 mi",
+   "veiculo": "ES Hoje",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaXYxZWhFNHpqT1Bjd210UVVmREZLaE9raVI3VnNiTGRFRl9YUFdNLTU2VDJ0cFVaUkpZU25YZUlzeDg1SzNHY25vcFVFVS0zT0JXNDJhM05aaGpDTkdRbnhDYXJXOXlubmNaRldTeG85UWpWVEVVejZ2dGxMWkRDZkpXVQ?oc=5",
+   "data": "2026-12-29T20:35:59Z",
+   "coletado_em": "2026-12-29T21:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "ef904f111dc0",
+   "titulo": "Ataque a Cuba ameaça todos, diz Assembleia Internacional dos Povos",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/mundo/ataque-a-cuba-ameaca-todos-diz-assembleia-internacional-dos-povos/",
+   "data": "2026-12-29T20:30:41Z",
+   "coletado_em": "2026-12-29T21:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "1c89f93b97d1",
+   "titulo": "Assembleia prepara cerimônia de posse de Pazolini e Eliane Leal no dia 6 de janeiro",
+   "veiculo": "Dia a Dia ES",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeDZoZnllZWdzZUR5cjd0NUh3U1ZlRWo5am4xN280bU1sZHNwdno5bjBsNXZncE10UlQ5a2t4eUtzVGFhcFlxajRWZmFOZU1pTlRvYTc5aHVNZk9tSmtEcFFCTElZSTVQekRSQ0NyR2NVLW5HczgxVlZ6UE01cmh3YkRnSFEwTVo0RXFMQ01QZk9BQWlqYjRVTEhDamxQeUZZWGVyOGtudGtsTFpTSlE?oc=5",
+   "data": "2026-12-29T20:18:50Z",
+   "coletado_em": "2026-12-29T21:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
   {
    "id": "ac2175e37d56",
    "titulo": "Sesport divulga cartilha para orientar a tramitação de parcerias com entidades esportivas",
@@ -515,6 +615,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "f355853878ba",
+   "titulo": "Sefaz divulga calendário do IPVA 2027 com desconto de até 5% e parcelamento em 8 vezes",
+   "veiculo": "O Livre",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0FUbS03OXlxd3Y0TFNmcUF3Z0hVVUtXaFFYMnRsS18zbWlWSnFSblMxVktWNmxxbkdid2g2NGtmaG5hd3NEMFlPLXpSN29scWVaRFVoMk5ScWZYU1dKTFNGUGRsb2twOEwzZVhuYzEyRFZnR1J1alFkT0UwSnZmT0o4bnFSS3lnX0FVOWt3RXVZUEN5Rm9hS25ySkdRNlpUZDY3d2dQWVhIZGVs?oc=5",
+   "data": "2026-12-29T15:00:00Z",
+   "coletado_em": "2026-12-29T21:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "ad3fa1467879",
@@ -967,7 +1081,12 @@
    "url": "https://eshoje.com.br/politica/2026/12/pazolini-anuncia-secretario-de-estado-de-gestao-e-recursos-humanos/",
    "data": "2026-12-28T21:24:40Z",
    "coletado_em": "2026-12-28T22:17:16Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Prensa Mercosur",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGU4djlvWU4wNXg0emNqeEZIWE5yZWN3YTB4MlMyajN3c19pRU1qU1hWNl8xSE12T21ZNTNWWGZyVnZ0OThqRkNZMUlqOHZwYTQtRllWT3hXTHRyQnRERzZfb21GbjhCdFY3OFNuNDQwMEo3dkJ4N3VoN210aHRiV0lzbUFudGliOXI3eFpMM1Z6WWVqRlEwQXMwSTJmUmcxbmJKQkxZMng?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
