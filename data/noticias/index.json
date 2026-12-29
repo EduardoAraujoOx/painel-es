@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-29",
- "gerado_em": "2026-12-29T02:58:14Z",
+ "gerado_em": "2026-12-29T09:17:21Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -25,24 +25,24 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 36,
+   "lidos": 40,
    "aceitos": 9,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
-   "possiveis": 1
+   "aceitos": 5,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 7,
+   "lidos": 8,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -50,7 +50,7 @@
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
    "lidos": 11,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -65,8 +65,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 2,
+   "lidos": 5,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -74,14 +74,14 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
-   "possiveis": 1
+   "aceitos": 3,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 31,
+   "lidos": 37,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -97,8 +97,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 87,
-   "aceitos": 4,
+   "lidos": 92,
+   "aceitos": 5,
    "possiveis": 4
   },
   {
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 11,
+   "lidos": 21,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 47,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 49,
+   "lidos": 52,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 45,
+   "lidos": 52,
    "aceitos": 1,
-   "possiveis": 4
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 1,
+   "lidos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -242,7 +242,7 @@
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -278,22 +278,63 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 420,
+  "sem_contexto": 445,
   "oficial_sem_tema": 4,
-  "outro_estado": 32,
   "oficial_divulgacao": 1,
-  "possivel": 16,
-  "excluir": 21,
-  "exterior_sem_ancora": 35,
+  "outro_estado": 33,
+  "possivel": 15,
   "sem_contexto_com_tema": 27,
-  "sigla_sem_ancora": 8,
-  "veiculo_excluido": 22,
-  "veiculo_outra_praca": 10,
-  "generico_sem_ancora": 1
+  "generico_sem_ancora": 4,
+  "exterior_sem_ancora": 39,
+  "excluir": 18,
+  "sigla_sem_ancora": 12,
+  "veiculo_excluido": 27,
+  "veiculo_outra_praca": 10
  },
  "itens": [
+  {
+   "id": "42e346b8c302",
+   "titulo": "“Nova Malta” no tabuleiro para secretariado do governo do Estado?",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnF5ck1id0lyUW1CQVdnX3Q0N3dJaDlBZnVLbUVzQnpwNGJaR3RXeFZwNVNtaVdOZkFGd29UOXBWNE16R09odE1XZ0NGQ09saU9IVTQybkR5NnhfN0c3bXl3Z2R4UFJmYklGMEtOa1RYY2U3YlIyOTFsSmw4U3FoNXJSZU56NWNfYVdvSDFfTEk5VVA5ZmZGeEZEVGt5d1VZUEtkeV9YdEJ0SlpKY29IQURCNzdDQQ?oc=5",
+   "data": "2026-12-29T09:00:00Z",
+   "coletado_em": "2026-12-29T09:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
+  {
+   "id": "0c970c10578a",
+   "titulo": "Como Pazolini enfrentará a superlotação nos presídios do ES",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/colunas/vitor-vogas/como-pazolini-enfrentara-a-superlotacao-nos-presidios-do-es-1226",
+   "data": "2026-12-29T07:00:00Z",
+   "coletado_em": "2026-12-29T09:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "d8e11c860bda",
+   "titulo": "ES Hoje 29/12: Flag Football conquista novos adeptos no Estado",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/edicao-digital/2026/12/es-hoje-29-12-flag-football-conquista-novos-adeptos-no-estado/",
+   "data": "2026-12-29T03:00:27Z",
+   "coletado_em": "2026-12-29T09:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "efe775a136b9",
    "titulo": "Em 180 dias, Governo Federal recolherá dinheiro do Bolsa Família de beneficiários que não seguirem esse procedimento",
@@ -325,6 +366,18 @@
    "url": "https://www.agazeta.com.br/es/cotidiano/hospital-veterinario-estadual-e-inaugurado-em-cariacica-veja-como-sera-atendimento-1226",
    "data": "2026-12-28T22:38:28Z",
    "coletado_em": "2026-12-28T23:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "eb47ec98311a",
+   "titulo": "Detran antecipa fiscalização da Lei Seca em 22 municípios para o feriado de Ano Novo",
+   "veiculo": "Portal RDN",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbFhHREw2NUZTelViOVBmanU4cGZfMC1Qek50Zk9CZGhWWUNPcHhaSWVja212Q285bktVQXNCaFB2QVAtekUwamU3cWFzM3VSbXdvcm43VUZGb2hONGMtRWlhcjZ6MWdKR1g4QWN6VW5zWS1fVEM0YTVBWmtSdVU4RkV0bEtfT2U5WjNSNE1EZzhlR05kczFnbldOczFxMWx1dDZYR0U5R3Nja0hXdjN5OFkxckM3NmlGX0FsR1ln?oc=5",
+   "data": "2026-12-28T22:21:49Z",
+   "coletado_em": "2026-12-29T09:17:21Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
@@ -429,7 +482,12 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcjFmdE9NWVMyekw2c0djaGY5YWhEdHF2Z2NONXJHaERFNHctWDVrc0l4UTVTUVZtQWFxcEx1M204enQ3QkR1eFBrdHNsblpLRU1Vd0l5ZlFhazVxbXptNmlBazJPSTFYbTdTcnotcks1UXpWYmVHcXJVWEFNTl9qckdoN3ViZ09fM0NtZldLd3VYa1pJMHhjSlZaSV9CTktZY05Xdi1CQVp3cFktcjFyNHQ2OU9UQQ?oc=5",
    "data": "2026-12-28T21:20:28Z",
    "coletado_em": "2026-12-28T22:17:16Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "G1",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPbENsN2RKVTFpYktJejg3UEpFeGw1VjVQWDhSOEJ2dWpqZFVac05nSU1fQjFjeklfU3M0WEJaYmJTN0E2WmJtdFlsRGgyOTRoOHZydUhDdWt4U2ZYOUNuWU9TZEE3UFZrUTdmMVJpQ0dDMkpCMEEyLTdPMFRCMjR4NmdFUXZKelNIajc3ZERuYmt2bUNIV1R6dUEzTDF2VEhkekwzMlpFaTdsUUoybUJ2MGpvNUFKbWNDVl9uNzB2SGYxZjQ2UmNsWHYyZnktOUVuZlB2S1lLWm5WX01tM2NuQWt4dEUxalNlaXdDdXQ4cmh4N2Y4aF9XaXZJcjRWWGNX0gGPAkFVX3lxTE0xVUU2b0F1Mmpkbk1xaTEzdHdLMHU0ZUhnUlhLYjBqdE9uZDBMZUxHRHV4TEpYSTBnNEVZU093ZktlVG16TG9sVEZhU1NGSUluTDlheVZlZGg1cThBbEkzV0tfZVdsSFgxNnVTbjRKOW1SZzNFdjRXZjBfOFRyMExjcDFTWjF4WXVkZXE1NDNFVmh5ZEQ2QndaMW1MUkgyZ1hsVF9QZmtNOThGbkRZbzdTTXRxcU04dEFPQlppdUZhT0NwcUJrcEZFVTNHMzk2N1lCX3NsZWtTbVJqNjVlTVdEUHZpUm9UclNMUkl6QW11aTRycUZTWEN1SEtjSDdraGJYX3hLa2ZQck5aQmtsN28?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -538,7 +596,12 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdk02OGZKa3gtSHlDS2dXdWtEWk1pN0I2NHg5R3VEWnh1YW9yN0l1MmQtZjAwTVMyajhaTzdyYWx4S0lMa3BKS1NwYk5pa2pKTDAyR1gwZDd3VXhQMzBCNS1tUm5USkdSdFdEazdqN1JYS1RVNnZwZjY2X2NLWGN3Y0ZWY1FmZTc0RUdlcnNMenhFWFNhSGE5MGRmN3lyUlZjUTI4M3J4Z2RiNnhxbk11aXVsQkZmdjdPSWdJ?oc=5",
    "data": "2026-12-28T20:28:00Z",
    "coletado_em": "2026-12-28T21:17:18Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Arena de Notícias",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY0lfZW1nVDNEVUZSdi0tQVlSRHI0cnQtT2hpWHJSNE9JejBfNmVkeVgzM1BJeXN3aU10SEdLSHBCd2t4eC1FR3EtdXdCV2lERnIySVJXakpVM0pwdGZsVktuclJzNUh2SmVGamJrRE55eHZsVWVBUS1hR1lFOUlCRGR1eXh6cnVCTHQyVkUzUXlUWUVDMVZ6bmo3SDliZ0lwZGV3cjJ0YWpwdnc0QzItSnpKOWxuYzZxR1IxMURWNEZBbUFlb0dpUHVycXhjcEhEcGg0OTZwZDd5U28?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": []
@@ -566,6 +629,18 @@
    "coletado_em": "2026-12-28T20:17:18Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "1f9976a53947",
+   "titulo": "Leilão de veículos: visitas no pátio do Detran seguem até 8 de janeiro",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNmQwcDJYS3pTN2tnOHNKRlNkMWJoYzNET1ppWko1aXFUek1xSlM1akhmN0g0d0EzNEZBbzAyOHpaZExUUVoyQnVKaUN2M0JETjcwV3QyUnc0RndLRGNzYko2NDI0S09TTjhIRm5wdEtrdDNCRXU4U0FKRG56VkNQYmFiQkczclIwTHREQzVNX1M0b1plSm1RbHRNM2dSTzcyS1YzWWFTQnEzamZSMlZPRUdHZ0NFcW80Tko2WndrdVJlZUhKWDBaYVNuSzNZOTFsN0VocFBFQ2g2amlQVEk2YWppU2I3VHPSAfYBQVVfeXFMTXJUOU1RX3RsVEVEeTZmM0tPVnQzNmJKREc2Z2Y5RWlvRVdyVnpXcFhzRGNmN3llTlBrUTRWNjlSbFF6eFJidU5hdHg2b3dSWUt2U2lzOFY2Mi1LY2pmNGNnb0tEa0FaM21ZWkxyamlqUFl0c1NkWVp3NzRvbTV5UDdDRkFJVHhWXzBDXzBtbjl1NVEyanZrUm1yRnpNemhPZV85QTFqcm85cjlMaHJ5VDBuOUpIUUUtaU1ZMWFLemZkVHYxR0hIYTNNOExKZUl2N2xOQnJFNUgzbzdzTnVMLTJlME9IQWtpaWJVWjBHTVZQZ2dpbzZn?oc=5",
+   "data": "2026-12-28T20:10:09Z",
+   "coletado_em": "2026-12-29T09:17:21Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": []
   },
@@ -614,6 +689,18 @@
    "coletado_em": "2026-12-28T19:17:17Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "aef7994e980d",
+   "titulo": "Detran registra 1.436 irregularidades no trânsito de Manaus durante o Natal",
+   "veiculo": "Portal Remador",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONElCaVo3T2xpcFJ0M1Mzc0pjdkxtZi1ONmJwaWJCTzFJVHlnb3NlRGFfNkJobUJpZ2FWMHJTa2Y3TFR6aldVNXBwcmh5N2hjMW4zZG9ybTRoYVFFSXNPY2VyNVRxLWxuQVphVGV3R0ltOGV4YXpDb2p4ajVybk1iOUFnYWhaN3Jld1dTblBscUMxa3FkTFpieVlIZU9nV1A0?oc=5",
+   "data": "2026-12-28T19:07:54Z",
+   "coletado_em": "2026-12-29T09:17:21Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": []
   },
@@ -842,6 +929,20 @@
    "temas": []
   },
   {
+   "id": "3a572ca9c217",
+   "titulo": "Aracaju abre pregão de R$ 3,35 milhões para locação de impressoras e scanners da Educação; propostas até 6 de janeiro de 2027",
+   "veiculo": "Imprensa 24h",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3p1dTBjdlpRWXhGeURzQk1rY2RwYVFFbUloa2p6N0FDckRkMzMxQ1J6UVVMUFpaNjhuM2MtbEpmMjFZam1HWlZqT2FPTlp2eklBcGZWVnE0cmZGMjFJUU02QmFqWlZmeWZMVEh6eVNWR2xuajdLekxqMEtjOU5DNnFiQlZ5ek14Z3hfR3FTMl8?oc=5",
+   "data": "2026-12-28T15:22:33Z",
+   "coletado_em": "2026-12-29T09:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
    "id": "6f196aa43f2a",
    "titulo": "Situação crítica do Rio Jucu já provoca falta de água e Cesan não descarta restrição",
    "veiculo": "A Gazeta",
@@ -854,12 +955,38 @@
    "temas": []
   },
   {
+   "id": "f184e1f513b0",
+   "titulo": "Governo do Tocantins inicia em janeiro ciclo de avaliação de desempenho dos servidores estaduais",
+   "veiculo": "Arena de Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMTdoMU02cXBiM2FIblhReGJfS05VS0NJbWpPaFM1MjcwT3ZzRzRtVG9MYU1OVGdIUDRRWEJOTXk2LU5IMEFSOXNRTkZEcEx5SHVEVzB0NkllaS1MUXozbmp6cFhVMndOSXMyN2g1aGYyNG5YYm1xS0VGN1oxMVRreGpuNVlhSm5GRjJDejljSWZxNTB6MTEybkMtR05yR25TMzI5LTJuZnpjdkltREpLTlR1YUFmZmw3elBNek5yWjhmYUFXZTFUZXFja3hCbl92QVRjeUpjMExUQQ?oc=5",
+   "data": "2026-12-28T15:04:06Z",
+   "coletado_em": "2026-12-29T09:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
    "id": "659c74e89e99",
    "titulo": "Auditor do Estado assumirá secretaria de Fazenda em Vitória, anuncia prefeita",
    "veiculo": "ES Hoje",
    "url": "https://eshoje.com.br/politica/2026/12/auditor-do-estado-assumira-secretaria-de-fazenda-em-vitoria-anuncia-prefeita/",
    "data": "2026-12-28T15:01:24Z",
    "coletado_em": "2026-12-28T15:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "ac5737f0b2e0",
+   "titulo": "Estado investe na instalação de bibliotecas e a rede estadual já conta com 721 nas escolas",
+   "veiculo": "Arena de Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORURndHl5TGpqRFdrWEtMb3ZvTzVJWWRhNkpYclp3WGRRUkRFRUx6aTJxaFBXdlV5bVdpUXNzNnlhNGxEVTNkZmRsQXFHUHV6cUdLV2pieWJlNXgyd1oxUkJqY29pX29CRUNFX1RpOHJaMnNxel9UNmxsakM3ay05YUoxRkNWeDlZTTdGd3Bqc3R5WGp5em9pbFhyN2VNLVFuUkhHNkt1VTVjRWdPZUFLMl9WVWFlbnRYaExKWkliS2l5TmowcjZWRnVicmF2RlFiTGc?oc=5",
+   "data": "2026-12-28T14:48:19Z",
+   "coletado_em": "2026-12-29T09:17:21Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
@@ -931,6 +1058,18 @@
     "financas",
     "contratos"
    ]
+  },
+  {
+   "id": "053afdda2d0f",
+   "titulo": "Rocha anuncia afastamento da política; Jean Oliveira garante liminar para assumir mandato; e Léo deve indicar nomes para Detran e Sedec",
+   "veiculo": "Rondonoticias",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNc0pSZng1b3ZZSEg5VjdZcTdKMEZ3RW1fcnUwMU9MS25QeUQta29uNWVQaHhRTElzb2JRaUVQcmZXS3UzcHVmYjhRQ1VPV0hUSG1pZXhEVklEZnd3dlBJRXdGcW5mQzVfbERHeDFZcDdEZHh0bXdFWU1EWnI1aUQxZXBqTDRqT2tZRGFYalM0aG9lUDdIRDU4NW1hU1ZTLXRiU1JQLTZLejUwMUhTYzVSR05ZdFlMa0NOWVJ0NzFNd1EyeE9EcWZtNnhNN05qTFVqWC1QSVRCSHBmYXljTm5kV2lURUVHYjItYzBoeVhqMWlwcEZrTFo4a3dMbHVqS3pDRFQtNVZ2eXJ5NlpwRU5KM3cyMU1VQQ?oc=5",
+   "data": "2026-12-28T12:33:39Z",
+   "coletado_em": "2026-12-29T09:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "440c04aaa4b9",

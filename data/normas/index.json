@@ -1,16 +1,20 @@
 {
- "ref": "2026-12-28",
- "gerado_em": "2026-12-28T17:17:48Z",
+ "ref": "2026-12-29",
+ "gerado_em": "2026-12-29T09:17:59Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-11-05",
  "baseline": false,
  "contagem": {
-  "decreto": 33,
+  "decreto": 36,
   "transicao": 1,
   "fiscal": 20,
   "lei": 30
  },
- "novos": [],
+ "novos": [
+  "2092871",
+  "2092872",
+  "2092873"
+ ],
  "edicoes_lidas": [
   11522,
   11524,
@@ -108,7 +112,8 @@
   11764,
   11765,
   11770,
-  11771
+  11771,
+  11776
  ],
  "ignoradas": [
   "2040862",
@@ -137,6 +142,48 @@
   "2084322"
  ],
  "itens": [
+  {
+   "id": "2092873",
+   "edicao": 11776,
+   "data": "2026-12-29",
+   "tipo": "decreto",
+   "temas": [
+    "outro"
+   ],
+   "titulo": "DECRETO Nº 6550-R - Transferência e Tranformação - VG - SCV - SETADES - DETRAN_v3 - DIO",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Dispõe sobre a transferência e transformação de cargos de provimento em comissão, sem elevação da despesa fixada.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2092873/11776",
+   "visto_em": "2026-12-29T09:17:59Z"
+  },
+  {
+   "id": "2092872",
+   "edicao": 11776,
+   "data": "2026-12-29",
+   "tipo": "decreto",
+   "temas": [
+    "cargos"
+   ],
+   "titulo": "DECRETO Nº 6549-R - Transformação de cargos SEFAZ - 2026-QFB7D - DIO",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Dispõe sobre a transformação de cargos de provimento em comissão e funções gratificadas, no âmbito da Secretaria de Estado da Fazenda - SEFAZ, sem elevação da despesa fixada.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2092872/11776",
+   "visto_em": "2026-12-29T09:17:59Z"
+  },
+  {
+   "id": "2092871",
+   "edicao": 11776,
+   "data": "2026-12-29",
+   "tipo": "decreto",
+   "temas": [
+    "cargos"
+   ],
+   "titulo": "DECRETO Nº 6548-R - Transformação de cargos CBMES - 14.12.2026 - 2026-Z7KHZ7 - DIO",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Dispõe sobre a transformação de cargos de provimento em comissão e funções gratificadas, no âmbito do Corpo de Bombeiros Militar do Estado do Espírito Santo - CBMES, sem elevação da despesa fixada.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2092871/11776",
+   "visto_em": "2026-12-29T09:17:59Z"
+  },
   {
    "id": "2087630",
    "edicao": 11754,
