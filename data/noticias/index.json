@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-29",
- "gerado_em": "2026-12-29T17:16:56Z",
+ "gerado_em": "2026-12-29T18:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 4,
    "possiveis": 0
   },
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 42,
-   "aceitos": 12,
+   "lidos": 41,
+   "aceitos": 13,
    "possiveis": 5
   },
   {
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 7,
+   "lidos": 7,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 14,
+   "lidos": 13,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 63,
-   "aceitos": 3,
+   "lidos": 69,
+   "aceitos": 4,
    "possiveis": 2
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 15,
+   "lidos": 14,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 48,
+   "lidos": 44,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -139,13 +139,13 @@
    "ok": true,
    "lidos": 57,
    "aceitos": 1,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 22,
+   "lidos": 23,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 59,
    "aceitos": 1,
    "possiveis": 12
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 6,
    "possiveis": 2
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -227,16 +227,15 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
+   "ok": true,
+   "lidos": 30,
    "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -279,22 +278,48 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 0,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 470,
-  "excluir": 22,
+  "sem_contexto": 492,
   "oficial_sem_tema": 4,
   "oficial_divulgacao": 1,
-  "outro_estado": 27,
+  "outro_estado": 25,
   "generico_sem_ancora": 4,
-  "exterior_sem_ancora": 30,
-  "possivel": 19,
-  "veiculo_excluido": 29,
+  "exterior_sem_ancora": 34,
+  "possivel": 23,
+  "veiculo_excluido": 31,
   "sem_contexto_com_tema": 21,
+  "excluir": 23,
   "sigla_sem_ancora": 17,
   "veiculo_outra_praca": 20
  },
  "itens": [
+  {
+   "id": "7b26c903ea41",
+   "titulo": "São Cristóvão convoca psicóloga aprovada em concurso para entregar documentos em 4 de janeiro de 2027",
+   "veiculo": "Imprensa 24h",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU2ctZUZJc050bmZJTHhTZHpKcVh0bkszUWVqM0tQRVo2VFNmTTZvUWw3elY2NHNRdVRMYjdOLTdtS1NWWnlJRndJZTRqUEFjZDJEaDZIbFFyS3M1eXVBUXhSc2tBOUJnM1VRRTVfSUh5MzVWc1ZJSW8xcHdfMC1OaGl0OG5FY0VkOVVXYXF2ZlZDZC1LQW5XTEZB?oc=5",
+   "data": "2026-12-29T18:10:47Z",
+   "coletado_em": "2026-12-29T18:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "0e56d9016717",
+   "titulo": "Deputada eleita Anielle Franco denuncia ameaça de morte à PF",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/deputada-eleita-anielle-franco-denuncia-ameaca-de-morte-a-pf/",
+   "data": "2026-12-29T17:42:50Z",
+   "coletado_em": "2026-12-29T18:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "ac7409afa55c",
    "titulo": "Detran leva orientações sobre segurança no trânsito a seis municípios paraenses",
@@ -382,6 +407,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "40a4ecc9d522",
+   "titulo": "Passou no concurso e não foi chamado: aprovados do TRE-ES cobram nomeação",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTjZOX0dHYkdQS3FSQWcxUGhmY0FPdGxFR1lON0R2UndsLXA2STJnSUI0clc2N01XN3pfWGZEVUtHaHJDU2N6N21raTdaSUM4aXRRcjNvUi1lV212dWl1Q2pUTXpKZFdGRDNBWkNCb2U5cnVfbXJxS0diWW4teUVGeEZ2dDA4VmY1SjlMeFVNV1g0cjh6RW9IWTFwTQ?oc=5",
+   "data": "2026-12-29T13:57:30Z",
+   "coletado_em": "2026-12-29T18:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
   },
   {
    "id": "2091744f1e5c",
