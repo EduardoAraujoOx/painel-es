@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-29",
- "gerado_em": "2026-12-29T18:17:18Z",
+ "gerado_em": "2026-12-29T19:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,16 +18,16 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 12,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 41,
+   "lidos": 42,
    "aceitos": 13,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 6,
+   "lidos": 8,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 13,
+   "lidos": 15,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -67,7 +67,7 @@
    "ok": true,
    "lidos": 9,
    "aceitos": 5,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 69,
+   "lidos": 67,
    "aceitos": 4,
    "possiveis": 2
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 37,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 56,
    "aceitos": 1,
    "possiveis": 6
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 24,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 59,
    "aceitos": 1,
-   "possiveis": 12
+   "possiveis": 13
   },
   {
    "fonte": "Google Notícias",
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 19,
+   "lidos": 20,
    "aceitos": 3,
    "possiveis": 3
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 2
   },
   {
@@ -280,20 +280,46 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 492,
-  "oficial_sem_tema": 4,
+  "sem_contexto": 482,
+  "excluir": 23,
+  "oficial_sem_tema": 5,
   "oficial_divulgacao": 1,
   "outro_estado": 25,
   "generico_sem_ancora": 4,
-  "exterior_sem_ancora": 34,
-  "possivel": 23,
-  "veiculo_excluido": 31,
-  "sem_contexto_com_tema": 21,
-  "excluir": 23,
-  "sigla_sem_ancora": 17,
-  "veiculo_outra_praca": 20
+  "exterior_sem_ancora": 35,
+  "possivel": 24,
+  "veiculo_excluido": 30,
+  "sem_contexto_com_tema": 22,
+  "sigla_sem_ancora": 18,
+  "veiculo_outra_praca": 21
  },
  "itens": [
+  {
+   "id": "4e7e28c3a149",
+   "titulo": "Motoristas pagam multa de R$ 293,47 e tomam sete pontos na CNH após nova atualização do DETRAN",
+   "veiculo": "Serra Noticiário",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajZwZG1KWTNGT01NcnVxSTdYbEpSbExuNF8yT0xmRmFJdzVYWmpFY3NxRXNtUGpuN0FBM05DTUNJZ3U2Tm9xenJFZUd4NENKZnpjTExEVF9wM2N3c1RveG9QLU9JYjNxYUhUYmw4T2lPZHFEbDhJQUVIa09WcjRpSFptc194LV9sRjZXS3FYazRhOU5PV0tzR0RMSkVjYlNBMmxYYWllcXVZVGdyNFNJTEtEcVVvclNmQTcwMFNaQlRKdw?oc=5",
+   "data": "2026-12-29T19:06:00Z",
+   "coletado_em": "2026-12-29T19:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "212ceab56f8b",
+   "titulo": "Agro capixaba espera mais apoio e investimentos no governo Pazolini",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcXZ0Q2Y3SWk3S0RsbUNKT0dxam9Wbll2UFF2SVA1MmloM1dzWlRfMGl4RlVDNFpjdmJMWVpzSHU4YXhPdWprbHJJTEdKT0FtcnA0YTRBb2VmSl92bE9YMlYtMUExQUhhYTd2MXAyNnVYR1RJbjVwQkN3dDQ0SnVMY3dYc2xZRXdCbDZFR0wxS0FKS0JlSmxMZVRCWEl2Q3lxVkU4?oc=5",
+   "data": "2026-12-29T18:30:00Z",
+   "coletado_em": "2026-12-29T19:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "7b26c903ea41",
    "titulo": "São Cristóvão convoca psicóloga aprovada em concurso para entregar documentos em 4 de janeiro de 2027",
@@ -489,6 +515,18 @@
    "temas": [
     "contratos"
    ]
+  },
+  {
+   "id": "f914e1c4ca62",
+   "titulo": "Saúde aciona pela primeira vez estágio de mobilização nível 1 para calor extremo no Estado",
+   "veiculo": "Governo ES",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzF0OTdyVjdfZzhTY2RsQzJZdjEtWHA5NEN4UEVSbWdveVN3ZVpxWWxhMUtRN1k1WUF1cWRtZjFNUDlRMDgtdmRuRGduZUwwTjRwRkpGNDc0VDJzeXZkeWh6TDE1VmJRNkZUd00yR0paOVZETkFnb1R4ZHJpZUN5QXZyTVctRm5VVnJXbjktVzVDOTRtTHhJcEdKUjFzYkVNbVJpcy1tRTRGakl6eEZ2Tk1n?oc=5",
+   "data": "2026-12-29T13:05:00Z",
+   "coletado_em": "2026-12-29T19:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "272de39c9078",
