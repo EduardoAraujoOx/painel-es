@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-29",
- "gerado_em": "2026-12-29T13:17:19Z",
+ "gerado_em": "2026-12-29T14:17:17Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 43,
-   "aceitos": 11,
+   "lidos": 42,
+   "aceitos": 12,
    "possiveis": 5
   },
   {
@@ -41,16 +41,16 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 9,
-   "possiveis": 0
+   "lidos": 8,
+   "aceitos": 7,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
    "lidos": 12,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -65,23 +65,23 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 4,
-   "possiveis": 0
+   "lidos": 9,
+   "aceitos": 5,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 50,
+   "lidos": 51,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -97,9 +97,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 100,
+   "lidos": 99,
    "aceitos": 5,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 17,
-   "aceitos": 0,
+   "lidos": 19,
+   "aceitos": 1,
    "possiveis": 4
   },
   {
@@ -129,8 +129,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 73,
-   "aceitos": 1,
+   "lidos": 68,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -138,8 +138,8 @@
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 55,
-   "aceitos": 0,
-   "possiveis": 4
+   "aceitos": 1,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 61,
    "aceitos": 1,
-   "possiveis": 11
+   "possiveis": 12
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 2,
+   "lidos": 4,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 19,
+   "lidos": 20,
    "aceitos": 3,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -278,22 +278,50 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 0,
  "descartes_na_coleta": {
-  "sem_contexto": 500,
+  "sem_contexto": 492,
+  "excluir": 25,
   "oficial_sem_tema": 4,
   "oficial_divulgacao": 1,
-  "outro_estado": 32,
-  "sem_contexto_com_tema": 28,
+  "outro_estado": 33,
   "generico_sem_ancora": 4,
   "exterior_sem_ancora": 37,
-  "excluir": 21,
-  "possivel": 19,
-  "sigla_sem_ancora": 15,
-  "veiculo_outra_praca": 15,
-  "veiculo_excluido": 27
+  "possivel": 24,
+  "sem_contexto_com_tema": 25,
+  "sigla_sem_ancora": 16,
+  "veiculo_outra_praca": 17,
+  "veiculo_excluido": 26
  },
  "itens": [
+  {
+   "id": "2091744f1e5c",
+   "titulo": "Concurso do Banco Central tem 150 vagas e salários de até R$ 20 mil",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40aWZaT0ZmYS1nTVVoS0NDYi1YWC1iM0dvdEQtWGtoOUEwYlZ1SG1qcGdHQ2VOdTJpUVlET244LTdhMmZHVGRGZGU3SEhaZ0JwYUZqNWk3RTJYQ3NDVEhXMDdubWRaNFFXTC0yTEFHUVJHZw?oc=5",
+   "data": "2026-12-29T13:28:10Z",
+   "coletado_em": "2026-12-29T14:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "8a6340e35ab7",
+   "titulo": "Sejus encerra afastamento de policial penal que atirou contra homem em situação de rua, mas Justiça mantém suspensão",
+   "veiculo": "Olhar Direto",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNejRXWS1LTGRfdUFIR2gxRVFFZlFEamV6YndEM1ZUc1BUbU1uQU9nWXlzN2NQbzBFbWkyd1MySjJfS215S2NVNEJLaHByUGlUU3B0NXV5bXFicXZlaU5IQkxMbHNJYkZmSWpGQ1dFOEp0cHJDWVJPVTVSV0tnbTVObzJiSEpLQXhJT2hwcTZieEZ0eXpzakJxUzRGOEVrcmdzeFdHTE90M3hJbmlnQWhsQlpnNTQ1T3RaSVpEQXl6WWY2U21MeTN0ZHo0Wkd0WlpqWjVTNGQ4OUl3MlBDQml2aGN6QnI1Tms1MG1z?oc=5",
+   "data": "2026-12-29T13:19:00Z",
+   "coletado_em": "2026-12-29T14:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
   {
    "id": "f2ff04b18b5c",
    "titulo": "Lorenzo Pazolini e Eliane Leal serão empossados pela Assembleia em 6 de janeiro",
@@ -306,6 +334,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "b45321c0de7f",
+   "titulo": "INSS chega a 741 mil concessões por mês após diminuir tempo de análise de benefícios",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQVAwdnFsenRUdFJxOWRzRkd4S1lCZzlwS2tpT1ctZjdLbmRmNEFYSjVSMGJibHpqR1ptWTZ2S1NSMHhvSjdSSXdUQTJtaElnSHpnUUhVNld2Mm1CaFM3NFZQaVd3WFNMb3ZGcm1hMHc1R0tXR09SYkJYN1RjSUU4QzBWczBMOTRHb2hJcUlPYkp3Wjc5VlQ4VkxmdGZ3SFVnZEF1ZHlrX2hCWWNRZk93bWVwWjViN1RDSy1wNllLemdYVjg?oc=5",
+   "data": "2026-12-29T13:08:00Z",
+   "coletado_em": "2026-12-29T14:17:17Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
    ]
   },
   {
@@ -684,7 +726,12 @@
    "url": "https://www.folhavitoria.com.br/politica/pazolini-anuncia-thiago-waltz-como-secretario-de-gestao-e-recursos-humanos/",
    "data": "2026-12-28T21:19:11Z",
    "coletado_em": "2026-12-28T22:17:16Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUkhUZlV3RGlOd0c4ZVpzN2M3V1dmVGdrOEE3bDh0NExHWjlJRktSWXhGYV9GYllFbVZzZkR4bXctYVNWV3FFV0FNX3F1b0M4Y25NdUVjQk5xZ1gtcGpCeVdjYkNwdGxXWlR3V1dSYnVKS3ZOWjVKdnB2RnJjVEFtUFRWT0psRGh0b1lXeDlYLXphRjhJWTFKOUxyRC1rRXB6Tm14VmRfV1ZzSFRsOHN3?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -954,7 +1001,12 @@
    "url": "https://www.folhavitoria.com.br/politica/prefeitura-de-vitoria-anuncia-economista-como-novo-secretario-de-fazenda/",
    "data": "2026-12-28T18:01:49Z",
    "coletado_em": "2026-12-28T18:17:19Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLUhKWXRublpsUS1zamsxWkhmWGtWT3d1RlZGVHlaT3VmZFZTQlZKNVVWakl6QTkydXFmU0ZxeW9qblY4ZWQwbzhNeXhFV3Zod3pVcUlOMkJRXzBUODkwcUlRUFU5ZVI4WEFMMzRjc1hIZy1sTDdEVVJHYkxWYjYtNVJqYzJ2RHRHTDJpZXNnTWNuUkdaZHZhcTdmMUdHdWtlalJRWllWX1NvWGxW?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": []
@@ -3520,7 +3572,12 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYV9SQ29GSGgzQUx1clZHcE1mOU5NanFRQk5jU3RuWGhMZzhiNTFIV2haam8xRWlPQWxZVUpXb1AwSGxxclplV1dKY0FYZC1pbWt0aF9Ed0Q3QXN5WVNxejBQc0NwaHdjWXBYeWlfWjdDQXkxNmpuTkd3eFp0ckc0YlBkTWZ5REJPNk5vaG84RQ?oc=5",
    "data": "2026-12-23T18:33:40Z",
    "coletado_em": "2026-12-23T19:17:17Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Jornal Espírito Santo Notícias",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTWNEVUh3TVYzaFdZaHd5WmRCclRfMnJQbl9uZ2dQdGdtUXhkaHpWTU1sdlcwNW56WXBEOHdzYW0yOTlZVkJsZ29NaWpNU1V3cE9MTmZ1TDMtTmhNTVZKTkpNZkY0RHdVQUlJRU0zdGVVQ2FDbzNOS1BnTWRheFRiVGdudC1hdnNnb3J4V252c0VYdzJFYS1xM2Y4d3B4YllMLWtjZEJwRQ?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
