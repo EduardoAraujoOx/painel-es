@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-30",
- "gerado_em": "2026-12-30T13:17:19Z",
+ "gerado_em": "2026-12-30T14:17:21Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 15,
-   "aceitos": 6,
+   "lidos": 17,
+   "aceitos": 8,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 46,
-   "aceitos": 15,
+   "lidos": 48,
+   "aceitos": 18,
    "possiveis": 6
   },
   {
@@ -34,23 +34,23 @@
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 9,
+   "lidos": 8,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 16,
-   "aceitos": 1,
+   "lidos": 22,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -66,7 +66,7 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 2
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 79,
+   "lidos": 81,
    "aceitos": 8,
    "possiveis": 4
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 56,
    "aceitos": 1,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 35,
+   "lidos": 34,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -155,14 +155,14 @@
    "ok": true,
    "lidos": 64,
    "aceitos": 3,
-   "possiveis": 14
+   "possiveis": 15
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Bandes OR Banestes OR Cesan OR Prodest OR Sedh OR Sesm OR Setades) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 6,
-   "aceitos": 5,
+   "lidos": 8,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
@@ -194,7 +194,7 @@
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
    "lidos": 24,
-   "aceitos": 6,
+   "aceitos": 7,
    "possiveis": 3
   },
   {
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 4,
-   "possiveis": 1
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -278,21 +278,115 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 6,
  "descartes_na_coleta": {
   "oficial_sem_tema": 6,
-  "possivel": 34,
-  "sem_contexto": 470,
-  "outro_estado": 26,
+  "possivel": 36,
+  "sem_contexto": 476,
+  "outro_estado": 23,
   "generico_sem_ancora": 4,
-  "exterior_sem_ancora": 23,
-  "sem_contexto_com_tema": 19,
-  "veiculo_excluido": 39,
+  "exterior_sem_ancora": 14,
+  "veiculo_excluido": 35,
+  "sem_contexto_com_tema": 21,
   "excluir": 35,
   "sigla_sem_ancora": 21,
-  "veiculo_outra_praca": 17
+  "veiculo_outra_praca": 20
  },
  "itens": [
+  {
+   "id": "fea48740172e",
+   "titulo": "Governo Pazolini herdará 24 editais de cultura não lançados",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/cultura-editais-parados/",
+   "data": "2026-12-30T13:42:33Z",
+   "coletado_em": "2026-12-30T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "8dfb98324792",
+   "titulo": "IPTU da Serra terá reajuste de 5,08% e desconto de 10% à vista em 2027",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/economia/iptu-da-serra-tera-reajuste-de-5-08-e-desconto-de-10-a-vista-em-1226",
+   "data": "2026-12-30T13:42:11Z",
+   "coletado_em": "2026-12-30T14:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "99a8136b5361",
+   "titulo": "Moradores ainda relatam falta de água; presidente da Cesan prevê melhora no abastecimento",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/moradores-ainda-relatam-falta-de-agua-presidente-da-cesan-preve-melhora-no-abastecimento-1226",
+   "data": "2026-12-30T13:34:55Z",
+   "coletado_em": "2026-12-30T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "fa36f645b2d2",
+   "titulo": "Pazolini ainda tem dez secretarias sem titulares no governo do ES",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmJfWlc0c2lBdGl1djdEQkpiMDF4QVdvMXZ5TWFZaWQ2d2FiWmZpbWpjUzRhZUlDc0ZSb2dJQm5ac2pQbGdNU19QajNXbWhuaGJPNEJaZ0I5dWFlX1czcGZoWXU5X25mMm1oaEE1eU5FS25DN2VodDJyby1NX19DRmphcmJlR1FKalh3N2VnUi11X0lVUFNUNXpoM1RVTGpWSFhF?oc=5",
+   "data": "2026-12-30T13:31:00Z",
+   "coletado_em": "2026-12-30T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "3ede5d499636",
+   "titulo": "Multa diária e indenização de R$ 1 milhão: os detalhes da ação do MPES contra a Cesan por falta d’água",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/multa-diaria-e-indenizacao-de-r-1-milhao-os-detalhes-da-acao-do-mpes-contra-a-cesan-por-falta-dagua/",
+   "data": "2026-12-30T13:25:56Z",
+   "coletado_em": "2026-12-30T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "392494444fdf",
+   "titulo": "Grupo Perim amplia presença no Sul do Estado e abre unidade no Caparaó",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/conteudo-de-marca/grupo-perim-amplia-presenca-no-sul-do-estado-e-abre-unidade-no-caparao-1226",
+   "data": "2026-12-30T13:25:47Z",
+   "coletado_em": "2026-12-30T14:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "c451841afee5",
+   "titulo": "Barra de São Francisco recebe caminhão compactador de lixo destinado pelo Governo do Estado",
+   "veiculo": "Gazeta do Norte",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWHdOSFQ2MVB5aGNNajlaRy1pQ0pYSjJnSDZrV3dNcy1yNkpScnNDNG1STEYxQUJoZUV4aXhZNlVROTM5QS1JOGdvZ3dINHpIRmE0NENmNUVkaWJaM1Bjcm9ocnNmWTdsTm5ZRGw2Uzk3dzdzbWszMThyUFBSYkMtWE40R3FFdVNrMGxOeWJZUEc0WDU4UVE1bjk3ZWd0SmdVa3BJQ2dBVllpMjFjcGV1Sm1ENDFQVk1mMEE?oc=5",
+   "data": "2026-12-30T13:15:37Z",
+   "coletado_em": "2026-12-30T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "4489bc6ce450",
    "titulo": "A uma semana da posse, Pazolini ainda tem 10 secretarias sem titular",
@@ -328,7 +422,12 @@
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY1IzbnphWTZtNXR6S01hMWROUDdtdXVqb3hZaFRSUmVIVEhOaGxjcFJ5bUtRX2t5V0ZaekNpMVctLTlia3BxLU1JdVdCWFFmU2RWUkVWMG9GUk5KcEJzMUgzQXQwN1IxVTQwVW1sd2xOUjFPZ3FRdXNyZGhnV1phWTF5RmZka2xvbEh6bmJEaWgtQURISXdEbC1FRGtwTXRQNEZLLXhyQzk3SWhiUklobkRnVkJzcTgzMjFjNndBSWVoZTZvOHdQT3dodkE3UQ?oc=5",
    "data": "2026-12-30T12:27:00Z",
    "coletado_em": "2026-12-30T13:17:19Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Melhor Notícia",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOFJNWU02cU1pSVc5a2Vzazhnbkk0bkh5M1B3dGhGVDFJWU9QRGg2dnBPUHVJOGs2ZE10dVlMOW10Mjh5Qzh5bHBvaFhxRnFUblQzRVNJSUdXaW5wRGlNUmYzdHY2SWowNnlSZmExVlozb0s5Y0JBTEZGWW5XdWxaOFNmMnZSUVJRaEJQVGhiTWRMVUcybk9hVm9qQlExczVGekk1dUI1dmpuaXFzWW1ZRFlmZWVQT2pfYjVlOEMwc1k4S3VBb05SYU1R?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": []
@@ -466,6 +565,21 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "abb08a3352a3",
+   "titulo": "Transição no Espírito Santo: Pazolini define secretariado com vagas em aberto",
+   "veiculo": "Pérola Capixaba",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOFluR2JhaWdYOWE1WHJmQkllekZvRnJtWUx4QjRsZFJTcDFoNzZSOGdRNE9ob3dpUng4MHlpUnVwN2FqSVdBcDAyaXhmYnlmYVV4R1FFNVNqRkFNdllhcktPeWZUYzIycjJHUHVKV0tvTXBOVjE2c2M4RmVfSGtfbjdjc2l2TVFEOG5XMnlWRWhabmV6Rnc4ZGNjeUpQemVCRkZVM3VhVTVhOFpmMFlDU1NFV0xISXNlRFHSAcIBQVVfeXFMTTVIekdfLTI4QzhRQmFTYl9Cc1F4S0sxLVZydGE3bVM4ZHZpcm13Z0tSanpRN2F0d0xYU0RTbjJTQ0M0ZFA1Snp5OHlmbWVEVkZob3VYU2loMUt1cjlLenE5alNRalU1bXpCejc0S0UxZ2w3OXRQTXgxSXktbEdOWGhTUDJIaF90b0pzRWxCc3NjV1V6Vk10NWdmaHJzaURoTW5Ibk5FT2NFdE9NT3MzZTRrVVcweF9IZFhHT1VTOTlCSEE?oc=5",
+   "data": "2026-12-30T09:27:35Z",
+   "coletado_em": "2026-12-30T14:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
   },
   {
    "id": "6ce49263f679",
@@ -1171,6 +1285,18 @@
    "temas": [
     "pessoal"
    ]
+  },
+  {
+   "id": "d83e362f663a",
+   "titulo": "Sob comando da Segurança, secretário anuncia mudanças no Detran e quer ampliar ações",
+   "veiculo": "CidadeVerde.com",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRnNiTnZvb2tDeEJZZW5mcW5yb0stbmxwZnhIOWVTbGpMV09TMFB3UndycHpuTm1ua1RnUy1CRW52SzlkWENBZ3JqU3lhWEt5VGYxZ0hyNTVMVkxxV0ppNWp1emNnRmtESTN3ZG9sY1lNZlFLVFhoc0FLQXNlUmxUSGJHUnZFYlBBWUF2MmhwcDRjVzlJa1FNYmNGUzFUeGdjNjgtelpqSjRvM0RsUEZfQzl0MG12dXFyd3NDTg?oc=5",
+   "data": "2026-12-29T16:35:00Z",
+   "coletado_em": "2026-12-30T14:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "d4b6a75f5391",
