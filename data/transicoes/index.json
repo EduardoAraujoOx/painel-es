@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-29T21:18:03Z",
- "ref": "2026-12-29",
+ "gerado_em": "2026-12-30T11:25:01Z",
+ "ref": "2026-12-30",
  "desde": "2026-10-04",
  "estados": [
   {
@@ -8,14 +8,14 @@
    "nome": "Alagoas",
    "eleito": "JHC",
    "partido": "PSDB",
-   "total": 285
+   "total": 287
   },
   {
    "uf": "AP",
    "nome": "Amapá",
    "eleito": "Dr. Furlan",
    "partido": "PSD",
-   "total": 85
+   "total": 86
   },
   {
    "uf": "AM",
@@ -29,14 +29,14 @@
    "nome": "Maranhão",
    "eleito": "Eduardo Braide",
    "partido": "PSD",
-   "total": 258
+   "total": 263
   },
   {
    "uf": "MG",
    "nome": "Minas Gerais",
    "eleito": "Cleitinho Azevedo",
    "partido": "Republicanos",
-   "total": 818
+   "total": 820
   },
   {
    "uf": "PA",
@@ -50,35 +50,35 @@
    "nome": "Paraná",
    "eleito": "Sergio Moro",
    "partido": "PL",
-   "total": 656
+   "total": 664
   },
   {
    "uf": "RJ",
    "nome": "Rio de Janeiro",
    "eleito": "Douglas Ruas",
    "partido": "PL",
-   "total": 480
+   "total": 482
   },
   {
    "uf": "RN",
    "nome": "Rio Grande do Norte",
    "eleito": "Cadu Xavier",
    "partido": "PT",
-   "total": 396
+   "total": 401
   },
   {
    "uf": "RS",
    "nome": "Rio Grande do Sul",
    "eleito": "Luciano Zucco",
    "partido": "PL",
-   "total": 608
+   "total": 612
   },
   {
    "uf": "RO",
    "nome": "Rondônia",
    "eleito": "Marcos Rogério",
    "partido": "PL",
-   "total": 258
+   "total": 261
   },
   {
    "uf": "RR",
@@ -92,7 +92,7 @@
    "nome": "Tocantins",
    "eleito": "Vicentinho Júnior",
    "partido": "PSDB",
-   "total": 369
+   "total": 373
   }
  ],
  "temas": {
@@ -106,11 +106,379 @@
   "fndr": "FNDR e reforma tributária"
  },
  "contagem": {
-  "total": 4830,
-  "medidas": 1598,
-  "equipe": 3232
+  "total": 4866,
+  "medidas": 1614,
+  "equipe": 3252
  },
  "itens": [
+  {
+   "id": "05de53e79a53",
+   "titulo": "Relatório oficial aponta ausência de equipe de JHC em reuniões de transição",
+   "veiculo": "Jornal Extra Alagoas",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRDdRLW12eElKOHpGSGNZZkZFell5S19rUWZYT3lBckJpNzd2TmNaM0g3MDBHYU1KN3RqaTU2V3JkTkItcGdTOVRaRkRvVmlpd2dWMU9CVmhFVlJ2LTZYSFI5VEprVG50dkJwcmo4aFluZEMxcm9mRmozWmRXYUw1SFMtekl0VUU0cFpiTWVXVjRsNU5sT01MaG5qS3ZJdGE5VWptcFBWZ0Z0R3RRWE81alphMkh3NFNBN3BsZUR6OEJHdjFHYnNxajJiRmptbHJC?oc=5",
+   "data": "2026-12-30T09:04:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "AL"
+   ],
+   "temas": [
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "7c21d21942fe",
+   "titulo": "Sergio Moro anuncia 12 nomes para oito órgãos do governo do Paraná; veja escolhidos",
+   "veiculo": "aRede",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNGZ3MTJTVWo1SFlrXy1Nd2RPZXRWb1NXRzFkZnl1Z3lLWFJqRGZtLUtyZTR0ZUlhYmpfWXBRTGFRMDZuOFpqTUk3TkxacGFXZWcxeURQTVNUVHVHdGtjaHhERTBQYmh5dEJ6LWZzdDBVdEJ0TUxXSEd4NWZBMlZpOHBybHdWX0JlTGVON2xyaDE1anlVc083VFdNNlFuZmRjVVJ4b1R5NFlTeHFqMXhDSGdlY1pLVXB2U2hvLVRqNWgtMnJuMVBRYQ?oc=5",
+   "data": "2026-12-30T08:45:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "PR"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "28fb32505f90",
+   "titulo": "Transição projeta ganho fiscal de R$ 1 bilhão no RN em 2027 com plano de ajuste das contas",
+   "veiculo": "Agora RN",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vSE5LN2IyMnltTG9jN1JWY1VQb2xiMU5MeDNOM3g0UTFHZFZ1bVEyNkZKZmdFZldlYUJVS3VvZDFXOS1ONXB6MHJOelBaTUJGWEs4cFh1SzZoN3dnd2tDSEJqckNwWTBtZEkteDZxeHM?oc=5",
+   "data": "2026-12-30T08:30:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "RN"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "da358e7cea1e",
+   "titulo": "Dívida de MG: em que pé está e quais são os desafios de Cleitinho",
+   "veiculo": "Metrópoles",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3ludmNfeER2UlhrSmE4UzQ0OHFjMjBCQVcySURnSHdrZjFidzRoVmpDaXo1VWtuX3BsQkE3NlRsRVh0eHU1ZlN0M3FuQVZMX3JXWkN5ZUJHeFVKZExTWmZIUGh2UndmbC1hN2ZvZlpXYllmbGNZUUowUlAzRTV2Rm5zbDZSR213YXpPWm9kZno1T1ZzUTY5c1pxcWhrellFZF92eUxwYw?oc=5",
+   "data": "2026-12-30T05:00:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "MG"
+   ],
+   "temas": [
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "40ebdd48b0bf",
+   "titulo": "Relatório da transição no RN projeta rombo de R$ 1,2 bilhão para 2027",
+   "veiculo": "O Cafezinho",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaHphLS1tWk1HNXU2eGROM3BaTlFmU1lLbXUzbUduYndweVFKYTNPNlVpVDhtc2hQQVV2YzZGUjVtSHdNQjdnaFpfOWowWksxYTZUVFhmeUdaNnZIejY0MHp4THo2UHdoX2p1ajRzbTJmSVBQUWhMUGtEeDNyOU5xY0gzWERnTlJTMk5HalFoTXhBMGxTRkdDLTNBVWNaZWpFTjZNTTRiblI3UdIBrwFBVV95cUxNUk5WdlRDM2FNYUZ3bjV5WHNGemFWTWM2UldfQUV5N0haUXpnOGdTTDJkWUswR0pYMkxWc3o2aU9HSzdjU09hZm5yVmVZOHFxRVJjcEpYVlRud2psam8tUzlJalBwMGQzUjExUmpHN3dPcnVRVVlXVDd6SDN0bDNOaFJkQkpreWU2TU9kVGtoZGdXdVlGVFhtR3E2aldnQUR2ODFCdjFlOXdMNUdpQkJB?oc=5",
+   "data": "2026-12-30T05:00:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "RN"
+   ],
+   "temas": [
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "e6e8f6b3aa37",
+   "titulo": "Sergio Moro anuncia mais 12 nomes para compor o governo do Paraná em 2027",
+   "veiculo": "colmeia.am.br",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRG9vbk9QLThrZU1qS1JXdWlkSjhKNE5nQmFFbmtwZm55aG9ROEZMRnZkcFZTdW5mS1Q4ZXJ4blVqTGtYQkp6U0dJUVVNcWpsUFFnMDhuRGhqUms4a2haWkFKY2d4eFFSdmlqMFpPb25OVVRFV0JBdlBKd0ctcjhDZHFDMGRNVW9pNmVibE1qTmZHYVN0ODc5aVJnMjk?oc=5",
+   "data": "2026-12-30T03:08:02Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "PR"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "ec94559c9453",
+   "titulo": "Previdência exigiu R$ 2,8 bilhões do Tesouro do RN em 2025 e pressiona financiamento dos serviços públicos; veja as medidas já levantadas pelo governo para enfrentar o problema",
+   "veiculo": "O Potiguar",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPSER5NXBZWVZzdnV5MURlcjNuVlNRWEQ2YzVMaE1Rb3dlSlFBeFVNRDdPZWNfdk4zSzhJNnV4R0FGMVc1VHBZTmlrdjV1M2NBaGVWMnpaYlpDa1FLelZDd0RsUjB1cXh1bzlzVEJub2lxR0pWc1pXZHoyeVRBYmtzdERBOEg1QlRZQjZpZ1VDd3pCODlTY1ZIVnNYRklrNHUwaEF3LVpTNjhKbjhrQl9DY3ZjQkRFWmRGYTFKMFhaZFFrSTdYTU1wd3RCQ2VVdkRWRm1FUkFUTjByd0lMZmVBamRwdXRwTmpDWlZoZnRTY3ktOEpRemZycEh3cEUyYkNSUVN6MmpJWlEwMXdmb0xfeDIyM0tiUzljQk9GVjVFYUl2aWRVRjI0c09n?oc=5",
+   "data": "2026-12-30T02:52:49Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "RN"
+   ],
+   "temas": [
+    "economia",
+    "previdencia"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "b1ec7b66380b",
+   "titulo": "Zucco anuncia cinco secretários e desenha governo para enfrentar ajuste fiscal, desafios climáticos e pressão por resultados no RS – Radio Liberdade",
+   "veiculo": "www.rdliberdade.com.br",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdzEwUmtXcXhBU092aU1FQUdRQ0xUTHJQMVN6MElzbVBxVXUtZ3FOcDk4eGQyWmhKR0N2TXRtejFyNlF4d2ZIWTdSbFRYRVpfNXhjR1BTaGhxOVpYNGRhY2ZPSEJOb2xlUVpaX1paUXhFNlFqYVFyN1RvNGlqLXNCcXB0bUZIOFZzeHdvd1g1Yk5yRkwzZEFyT3N1bHBJN191d0xZR1paUFVoeC1tazA5NFVDcTBJbWNfb1hteFVVMkhMS2oyOWYxY09Mdzc3RVBtaVpFQXBlbVhCMXZVNFg2M1RxalpyMjdkcGNoaFBPcGZ0MFk?oc=5",
+   "data": "2026-12-30T02:29:21Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "RS"
+   ],
+   "temas": [
+    "gastos"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "f801bdbdba61",
+   "titulo": "Novo governo herdará 344 obras e investimentos de R$ 8,65 bi em Alagoas",
+   "veiculo": "Gazeta de Alagoas",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDJzdG52bWhtMkx1NkRyLWdUd09CM3JmY3lPSGh4bTdTWTQtY3hZMFRPYjBDQUUtTzdfbDJjczlELU9rUjZYcG1ST1piLXhUMHM2RHl0Y2cycDNPNGFnZE8tamlVSmJSMHBCOEFmSDZIbi1uakJ5ZzF0OGU5cWtJUUU0RXctSzZkWlFyNHFMNE80eThFY292cVd3ZnBBd2lzUDZNQUpYbjJ5Y1g1cncxZmJJZlZFYTJ2SDhocdIBxAFBVV95cUxOVW56bDJ0dEdIWV92Y01mZDk0bUk4S0tBRHB2M1htOUd6NGo5anlRVGtVelpWbDdQaXpYQ1ZpZ25QdVgyOS02cDdNMVV4WDBGWk9ocGxNUEs3VnFBcjdfVS1zSFNPQzhWWXhJMEN3ZHdvaUE3SWRWUHFmb0t2RzRQUFFoU2RPajc1MmcwbEhsTXNyYnV0ZGF0ODU4OVdDY0dxMElkbEFXaGJ5ZzVmR3YtekU1d2oxdGFPT01WWkR1QnNSWFdC?oc=5",
+   "data": "2026-12-30T01:57:44Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "AL"
+   ],
+   "temas": [
+    "economia"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "1ce68974665c",
+   "titulo": "Braide anuncia mais duas mulheres com perfil técnico para sua equipe de governo",
+   "veiculo": "Blogsoestado",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGRGTGlRMTBta2piVkd6eU5nYV9CVWtrNXNndjRxVUFKc2I0cU1Pc0xkdnRNbGYtZWV4TTNvSy1QNXEybkhkdXpJZmNVNUExWFgzVVB4Ykt5bFpnZkVUOF9iTkhZdzVXT0pZa05KdmhUT0gxbklCeUQ0NlVZMElnbkUxTzRyaXRiVldweHJtbUp5VTJFX1N2U3FwVEdlZkF1cnlvVG9rTFlmUG80WnA3SDlYTFdrbUdNVm45S05R?oc=5",
+   "data": "2026-12-30T01:48:37Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "MA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "f1f9b7ad0acf",
+   "titulo": "Cleitinho anuncia secretariado de Minas, mas mantém indefinições em estatais e órgãos estaduais",
+   "veiculo": "BH 24 Horas",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYlJzeW14Zk9tdjBBSHNpV1pvUWhuU0dvSTFMTExwaE1fU1pzOUk0V2RRbW9XbUhPSGsyY1NHcW5HeEcxYlFVaG84UGRSUWJncmRkaTJ1elpXY1RPalpGcVdwQzBjU0pPRDllOFEwY0swdFBMQ2pmeDdVWEdObkVWWHhQNk96dUNVUFlKNmxzNW85dHEzbUhqaU9xY2p3NlM0eUFEeXBweUlrTWwtV3RpWTdad21ZdUN4VGtxVjVsZzNsdVdiWm9BTDJkZWVldw?oc=5",
+   "data": "2026-12-30T00:35:48Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "MG"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "df79ba2fd7ea",
+   "titulo": "SEMA E FUMPAC – Braide anuncia mais duas mulheres para composição da sua equipe de governo",
+   "veiculo": "Blog do Walkir Marinho",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdFI0NERRMGVZLWU5VWJINzNMeDc2WlNjV2ZYY09vNUNnUy15ZkU5N3d3Z2sxc0M2UXVUR1RkYTlYUTU3dUxUWjNSX2w3d184WHVXVlU2U2tjR3NiZUYzcEJPc0NINW9jdXM4LUI1dXdXaVNLQURuLWFxd0lYWHlRLVc5R0hKZFg0X2VweHphUVNNUVR4SUlhRDE5eXNpM3NnWnlYQXMzZGtlT1JTdmIzb0VyY3dqWm1TM3F6LTc5c3Rhczg?oc=5",
+   "data": "2026-12-30T00:29:50Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "MA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "81c047cbc1d9",
+   "titulo": "Governador eleito Eduardo Braide anuncia mais dois nomes para o governo",
+   "veiculo": "Jornal Imperatriz",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM29lck84VFczRlc3WC1WTU9rODh6Y2dQZzZmdE15QVlsS1N6d1IzZks3NnRvWDVCbzZJdkliRzBzU1FILWZJN1JwVjFiMEJlMTZjMzQwcno1ZnFUb01fOEpoTHU2X1NfRENxdFNyYXBRYVY4LTFDRFd6UG5tWGJLZGgxRE41UnVtV1B4VmgxeUxJbWJ0U010SzFIdkVmQ0hWaG1MajlhVHI1SWFEcEJjbUxRREtxZw?oc=5",
+   "data": "2026-12-30T00:29:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "MA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "5dde068e707d",
+   "titulo": "Braide anuncia mais dois nomes da equipe de governo do Maranhão; veja quem são",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPakdWTkh2UjRnSC0zSXg3RjFpa09FbXVOcDBEckh5RWxqLTQzTDFzUFpuV1dwby1TclJoTHl6a2tfQ2xwUmJkVHhjLUZPMS10Y0dpRHl5S1BvSGc2RmxKeUNnZnktNUt3VU15NXhtXzhITE1DS2RuZFVqN1pCb2dHYkYwQWhNUEZiWGp3a0pCaldYb2RaUWV0RUc1UW9DdDMwSEx6NmVhcEtqeHBBRktBdGtyUXBGNVFvM1Zlam03eDlFaDloaW51MVpDLTJLanRY0gHfAUFVX3lxTE9XR0IzQzRtdVhGT0FWR1ZwRGR4ZGtBMGlJR1BtR3dNaTdYeEhyWjhjTktVY1FOa0hHeVY1UHREN0xXaGJmZWMyTlFrYWF5Z1JNaEpNS3R6c08td3lBOTUtNlJxVDJsenJ1VVU5NE1aR0M5aGc1WllwMkpvUmhxdi15bEZYQ3BJY1RlWG5nVzEyWGVoTThSSHRZZ01UU2JidFNXWTZENUdKTmJ1Wi1qMmpaZ0NuNllmNGVLU2t2cjJaSW5KamNfZHBNMnVvVzAxNFNFeTdWVTcteWxKeVVFM0E?oc=5",
+   "data": "2026-12-30T00:05:01Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "MA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "32bea99d5077",
+   "titulo": "Futuras secretárias de Cadu Xavier divergem sobre revisão de benefícios fiscais no RN",
+   "veiculo": "Blog do BG",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzRZYUNKSGFXZERzbW1Wa2RpZ1pxTW1UYTJPUFR4alBMazlxSXA1dFpUSmxVUkt3NEVNbGxWc293emxNQTU4YzBhMGVSdlY4SlVQX3dzVmUxTTVNNEkxMFZ1bDVtcHNRS0MzVEo4clBOWGtpb0pTaWlfRHJXckFKaHFlUUFXbWFkRENnb3dTR0xzRk4zMFRHNVIzazhqLTUwRGJRSE1EdmFmZnJ2VE0zdnRwOEQ?oc=5",
+   "data": "2026-12-29T23:50:18Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "RN"
+   ],
+   "temas": [
+    "economia"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "e9ef313198a8",
+   "titulo": "Clécio Luís nomeia 335 servidores da Educação na reta final do governo",
+   "veiculo": "NCNews",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wVU1tOTV5aVkwMDBuN0lLZndEdWR1VnpZWkM3Vm5DVTNJSFd3YWd1dHFVMXpoSE02aUc1ZWpwOGhkQ2FrNW5aMllTYk9pRTZhODBYU2JoMFB0NVJwcGUyQzBPMGRzMXZySDhicnZ1UXlMeVBfRm5ncTlGa0NnZw?oc=5",
+   "data": "2026-12-29T23:40:24Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "AP"
+   ],
+   "temas": [
+    "pessoal"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "b7266b65a7ea",
+   "titulo": "Douglas Ruas escolhe auditora do Rioprevidência para comandar a Controladoria-Geral do Estado",
+   "veiculo": "Agenda do Poder",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTmp5al9qTXdnblM3RGszOFhVWDRFcEVqRlZqM2VCcWZONnE2UlJCWjRLajJNMGdRZFU3dGlZZHQybDJwc2FGWDFSNlV6bmdsMWd6b0VwYW1wbzd0ZWpNVTNOLUg1OXJiOXRudVNaUmpNN3lkZHZRNzNqQ2hYOFdDYWozbVo2MThGcGkxVm1rVDBOUllKTERXdHRxWVFrR2dKOUZRc0M1LWNYSHU2YTNsNEhwNFdjdWZwZXFfSGZGb0E?oc=5",
+   "data": "2026-12-29T22:09:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "RJ"
+   ],
+   "temas": [
+    "previdencia"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "e5df13a05be0",
+   "titulo": "Marcos Rogério pode assumir Rondônia sem orçamento de R$ 20,4 bilhões aprovado",
+   "veiculo": "NCNews",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fSWs0LW5JYmZKUGJNZUItSi0yeTVVSHBNZWlwbTdoUGZvWTZqTV9scEVCcHpCZktfeXcyTGV0cy0yZ3ZScDFBdGhkQ2FoUDFKeHVWX2U0VkRGeUNLbUFYS183eEtscnNmUXMyd0F0WE9jSHgwYzhlWThoRi0?oc=5",
+   "data": "2026-12-29T22:02:41Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "RO"
+   ],
+   "temas": [
+    "economia"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "afc1aca26530",
+   "titulo": "Cadu Xavier afasta aumento de impostos e foca em investimentos no RN",
+   "veiculo": "Diário Político",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS000WWxqUlRDZlJGM0ZqdGh5dmhHVVBTN01DQ25RV3NBWjhRZm5XVHQxcmVxbHNSZ2UwcDM4a3p3bHhXRFh4UkJaRUJZMnU0SzJmZFNnNG8tZ0xLRGx5akt5bXdvNlJIaVBLRnVmS29MY3BhbUZpWTBJM1hvZTRFVXZuU28wRmVjMTdnX3NXZDlybl9YZ0tXMzZRMUgxZ1VDV04xMWxxdWp6cFY3Q1owcThPMA?oc=5",
+   "data": "2026-12-29T21:14:07Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "RN"
+   ],
+   "temas": [
+    "economia"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "e282c83ceff9",
+   "titulo": "Assembleia cancela votação e novo governo de RO pode iniciar sem orçamento - Portal da Cidade - São Miguel do Guaporé / RO",
+   "veiculo": "Portal da Cidade - São Miguel do Guaporé / RO",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTnZQOE9SZVFSZW90YnBXNm41ZlZXR3FuUzVtdC11a2dDTkNYVDdKelhKTnVvaEhwcm8yM1N3VldoRVVuLWFXb0FVYllPSjMya0Z5U2FxeHowQldUSlFXZURuaDdSZnhWR1d4UU9VaDlndVhNUXFJMHh5TF9Ea0dmTjlIdlQ2aC1aV1F4VUJDSGRiN2Q4Wno3NGxNWjZsc3p0Y2tWdEljNnYyN2FJdzhOaFRScnczSlI2V3F1RnY1RW5OSWFVMlkw?oc=5",
+   "data": "2026-12-29T21:12:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "RO"
+   ],
+   "temas": [
+    "economia"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "b95c3d3a1cb6",
+   "titulo": "Sérgio Moro anuncia novos nomes para oito órgãos do Governo do Paraná",
+   "veiculo": "Catve",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vSnhMREZpcXF2OWZma0dVUUhXR1lPdTlpRmxIU0NrMWZNTzFaX09rcXAtel95RTVTR3pnMFpFNldTUkUwSmEtbnBuWQ?oc=5",
+   "data": "2026-12-29T20:59:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [
+    {
+     "veiculo": "Aqui Agora",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNGo2SlhqcVJZMmZIUGlZS3I2ZzN6NkdldnlPVGlCTngzVnNCZ1oxaDFKV1ZLY0NRcWxsejhMN0ZzMXhUdXNGRllzZk1NdVRYejVmZEduUU1ibFkzSUhpUHZKOWN0NmwzYVJLSUd0Z0YtWjdIRW0xMkItTHA3V1NpMlRQOGJFLVVSX2dLeHMwZ0M5dXNIUUt5ZW9rV1otUXVPYVFfcThzMWUtYTcxdWRVSFBYTWxJZw?oc=5"
+    }
+   ],
+   "ufs": [
+    "PR"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "d41191af2e45",
+   "titulo": "Rossano Maranhão é indicado para presidir o Banco do Brasil",
+   "veiculo": "jornaldearuja.com",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcmVfVzZ4ZUZNcW9FUi1xczJLM0F2bUpQVWNZZVdOYUpHdDZXS0oxUTJIRFdyWF9CVm5JSGRhZm1takVIWlJURHJfelNYZi1uRGkzVWJpcnRBUjFHREZJQnhtSHhpcEYzTU5MejJ0QWJvNzJZS29XenFlLUxpZzZlSW5kZ1FINEJuNldXbVNkSQ?oc=5",
+   "data": "2026-12-29T20:38:32Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "MA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "2cb248275731",
+   "titulo": "Confira quem são os novos 12 nomes escolhidos por Moro para o governo do Paraná",
+   "veiculo": "Não viu?",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnFROXcyTjNTOGFaeEdSUF9ZbXllMEdoTXR1SFZVQmNYWm12NXFuekgwRkxoSnp3bUYyLXcwQks5dFVVNkptelJ1cnZMWnU4ZzJVbUowTGdIMGQ5cHpSMklFU3NIZVd0Tlo1dUlBenVBRzVac0l0ODRwN3Z1bmxNTExSemU1RXF2WHN4bXdWVFJXUTlVYXlQZ09kRWYtcktpaUlLekVXYjRyd9IBrwFBVV95cUxQUnp2MDZPNzBVUE94MmVMVUpldVJvRU9oNWliMENhM1RrUXhZZWQwVWpqMXdCbTJtWU15V2Zka2Jyb3JvQXpXX2tyLUhVU0ZSWlFhM3FDOGhYX0RZaTRqdWlNU2VZaDNQaG9xUDk2Y3d1cjRQNWszdjRZZGdEN2xXRzVISmRjXzd5Mk1CdUdGOThBQVpEMjBkeEpSRWFCMGtDejB5SXpLY29uUlctQ3NB?oc=5",
+   "data": "2026-12-29T20:21:59Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "PR"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "81bd3d43b581",
+   "titulo": "Filas, hospitais e servidores sobrecarregados: os desafios que Vicentinho Júnior deve enfrentar na saúde do Tocantins",
+   "veiculo": "NCNews",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GYVZCblNVLXlPOUp2aFEzU2JoT1ZXSnV3REZ2RTlQVHVJVlVVaEVIUl8wZlBXd1E4aGkxV0tmbnl1ZnllZ0tWYjE5aEJNSjNzTWREZW5JWkUyU08zZkVYWE5zazlmcFVORjhZOGM0UElXQWJZUWNF?oc=5",
+   "data": "2026-12-29T19:49:45Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "TO"
+   ],
+   "temas": [
+    "pessoal"
+   ],
+   "categoria": "medida"
+  },
   {
    "id": "c4876058877e",
    "titulo": "Amazonas: passivo de R$ 14 bilhões e os desafios de Omar Aziz",
@@ -383,7 +751,12 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ3VpRFJ1S25GRmhWWkxpTUJQcEV5UzV0ZDlTc0xNa2NWOWNfbDRHOUV4ckdSdEVPZjFvR1hmakRzd2xxX1NjZ3Z3dkVPOFpEeUlyelpxMlZRbl9Za0c0amZudDQ5VXFxS2U4ZlhLM29CLUFUVFpIVWZrRG51NGNCZFJFZ2pXOEdWbENLTkFRM3pjRlFQVUpybXlkc0VLUV9pQ2lqZVlHUzl5aWNJcTY4YlNNYjE5UnBhZFJReUhxZXBRMmPSAcsBQVVfeXFMT1ZMQk95SS1xMDNrZDdxa2p0dERzT1NfS2t3M05MNlVqczFWQ0xWUnhCVjVpNjZkbmtJdkJxeDF2elFwVjRHWE9EVGE3RWcxZl94VlB4c3pHTTdycF9LZ3hKcWVuaHB3LTNsSklwdlNGVGw1UWI5YUxmZGljU2Y1eEdFOXpVOTkxRG9HZjZYV2NSVl9qUVBHaGVwTUJGMW5HV0xKdmhCbTlmZ3QzMHhFNU1qWm91S05Sd0MzWEpFQ2w3ZklKazBRTXAza00?oc=5",
    "data": "2026-12-29T13:00:00Z",
    "coletado_em": "2026-12-29T15:18:00Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Política Alagoana",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWktnQUt3RnhIM3NMUXBueDVYSkw3aVBSdm84c3NxdEdYMmlRMFNQemphSDNjbGN2Nkk2YVhUc0x2dUw0ZmFfV2sxVnZmakRPYVVqTlJvM3MtekJkcVBxZjdlTk9GQTB6UnlUaVNSWWYzTm5pREtWSFpVbENBa01pa19XUm1EbUNWUjR1ZHhzVjBMTlREN2VmQUcxaTJrcmlUYUxPVGVjcmlZY2M?oc=5"
+    }
+   ],
    "ufs": [
     "AL"
    ],
@@ -483,6 +856,20 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXJFLUZZekhRQ3gxME91SFQ2Wnk4Vms4WFFyU055LUt2Vmo3VHg1LTNoeXZaYUdqRng4STFmWGNURURFa056ZS1CYmJMTVJzMURTRUlzMWd4XzhVekdXUTQ0MUVRWkRDRlY0dXhvM0pyWFd0MjdvVi1vZUZBTkhoVXZzVlNXdzdaQk5TT3RKN0ZjNHBEZkR6VTVhdC13UQ?oc=5",
    "data": "2026-12-29T12:18:37Z",
    "coletado_em": "2026-12-29T15:18:00Z",
+   "outras": [],
+   "ufs": [
+    "PR"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "675c665fcf33",
+   "titulo": "Moro anuncia mais 12 nomes para Detran, Portos, DER e outros órgãos do Paraná",
+   "veiculo": "Folha de Curitiba",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zNVVRNUloanl3ZDhpdkJiODhYbEFHODh3V19XQTNwLWt1am8yelR2Q0ctNFRQbjdJQVlneVM0b29idFB2d0xCOEZWd05VY0Y4blhUdERiY0pWYWZVSUNubUZjanBvVXlyQWtaaGZQTm0?oc=5",
+   "data": "2026-12-29T12:06:51Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
    "outras": [],
    "ufs": [
     "PR"
@@ -2799,6 +3186,20 @@
    "categoria": "equipe"
   },
   {
+   "id": "259098ad8591",
+   "titulo": "Qual será o papel do ex-chefe de gabinete de Tarcísio de Freitas no governo Zucco",
+   "veiculo": "GZH",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWk1ycGlqMlZKX3IwMEI2UEpLQUg2UmMwV0tNSXdIVFpJbmhIQjYtYlJkVmRBM2VYemltSmZGVE5EN0RuaTdpY1JQZ2JiYktKWG9mQkdibG4xZDJLLTVJbTRtR29KOTk4ZFg1amJhWHdWdGFGLTRlc3VrR29Yb3RUNUlsQ0FOU1otMGtxZHJjTTdCZnM2OFV0di1fTE5FT0M0RFRlczZSbUR1Tnh2R0FtcEdGNjlfbjV3Vkl1MUF1WTNKWm9fQm1BWUZlNVplWHJoaHdpbHU5WTVTek1OTlR3dFZ3cTZPakRrN09acXRiYjVNM2FVcDRpZi1Lbml4SDVZckNVbmk4ZTA1enRoSGdOYk1VRkpLNnUwQ2c?oc=5",
+   "data": "2026-12-24T08:28:22Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "RS"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
    "id": "4d91b54f38a2",
    "titulo": "Os detalhes do acordo de Cleitinho com o governo Lula por redução bilionária da dívida de Minas",
    "veiculo": "O Fator",
@@ -3886,6 +4287,20 @@
    "categoria": "equipe"
   },
   {
+   "id": "e028132229c8",
+   "titulo": "Marcos Rogério escolhe Marco Aurélio Vasques como secretário de Saúde de Rondônia",
+   "veiculo": "Jornal Rondônia",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeDZEZ3VkX3NtdkxwVjRTOXJuSzdwRVVWNGZNR0NmQWFkNTRaMk1kbHpSb0djTWdvWm5fSTBBSmpEcTdjRDc3NEdvbXJLRWw4TnhGWTdrMjZwVkYxcWw2ZTJ6blRfMHpGZHp3S1pOQmNOWW1FWUQwVTQ0SV80RnM1RDFkVlhpeEtOX0tYTVJkb2NNUWNkTlJ3VEE4OFcxN1NNMjBlZk52NVBlOENQVHgtSFdZRWppbm1wZ3FRcUhBUXNhcjNKTnc?oc=5",
+   "data": "2026-12-22T16:50:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "RO"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
    "id": "b50c14a42f30",
    "titulo": "Marcos Rogério anuncia os primeiros sete nomes do secretariado do Governo de Rondônia",
    "veiculo": "Portalrondonia.com",
@@ -4820,6 +5235,14 @@
     {
      "veiculo": "Tefé News",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ0Q4MkJXa2RFVlhFOFRZSndYMktsRXF2VFVwNmVfeU90NHVEY0ZaVWhkQ0hHRHZVZUFDVEVMb1gwN04xUmxfTHQtaFJlTWhFTzhvUWFoQ3VIMXJaUmVmX2gzVmFQdGxmcXl4a2tTdDljeXJtZEc4QXZNRGd2RU1wQ0MzUkpnbzFOVDY5ZVhwQkdfNUM0b0hDVDcwS2FLejVFc3M2Q2E4STZjS0ttMEZ0VTNSdnpieHhQc2c?oc=5"
+    },
+    {
+     "veiculo": "Amazônia Sem Fronteira",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT1U1MmxwT1VQSU1BQkd2NXlrNWVuX0lIelI5a242WEtxVkhjOUNwQVZscjZOdFdzUlhFcjkwazJlUDFtdTZFQkh1SzlVSlc0QUJITDQ4Sjhsck01TkhGLVBQR3RfYXpuMU9ZNWRHSnpHYUYwNlBkX1BzaEQtOEtfb1RGcl9WcWlHREFJOUh6clR5SkdxR1NkVTBGMnpnZ1JpOWN2dDdJdnZkT2kySUpEOTYyd3NhUkVhWHRoaWM4bw?oc=5"
+    },
+    {
+     "veiculo": "Portal Regional AM",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMmR6amJ0cVlhbXNqU3ZKSUUwRDBmT3Q1cjFYZG9YQWlEYlVIaFFGcnI5VWVtWV9pNnE1SEdITnhvUlpUTXItY0hNSS1mSkdVZ0ptTmxsT1VZRklObkJ1NzZ3UGZvZ3FYT053dDNqSkZFeGZFZ2FEWWNNWWVyeUxiU2o5ZG5sTkFrNGdZVV9rQWRMNG1adHZyVFlCWGxRZU45VkFnMUk1SVZHWk1JNUpJRmdGb0lQeEdld3c?oc=5"
     }
    ],
    "ufs": [
@@ -8984,6 +9407,22 @@
    ],
    "temas": [],
    "categoria": "equipe"
+  },
+  {
+   "id": "c6c7e6c27edb",
+   "titulo": "Governo Zucco aposta em financiamentos internacionais para bancar obras de infraestrutura",
+   "veiculo": "GZH",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPSlRpcGtFX2t6LU56T0Zjal9KT3BXYlFrcUFjdWVmeHoxT3ppTU9oUEVTbG81TDdyZk9nSHJVUUFoSTFvREpyLVlUY1F6VVRUZnJfZHA1a1FhUDNQZ3g5bVRZR0tGelJZWWgzZW02S2t2Q283YkFZRy1mV044N3FIMUxtUnJaemRjdk1iMWNZM1ZLUXdlMm5Ca0RkWXNBdVVCR3JhQ0ZuV20zQjBWZWlsajE0U1JUNHp4YjlQLUp5c3NRdzN4MExPakFCbnRCRkNhZk9kS0xWN1AxWDhDQUd5RHA2dlhwM1BOelRQeGw0VDYtZGhLOGhWNmd4eU1SRFh6RlFvMFZteUQzc1FvX1BDaXRpUDBrRVdPdkMyVGktdnk2eUMt?oc=5",
+   "data": "2026-12-18T08:00:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "RS"
+   ],
+   "temas": [
+    "economia"
+   ],
+   "categoria": "medida"
   },
   {
    "id": "377e5266abd3",
@@ -13667,6 +14106,20 @@
    "categoria": "medida"
   },
   {
+   "id": "1d4a6aa79cfb",
+   "titulo": "Moro defende perfil técnico de indicações políticas para o secretariado do Paraná",
+   "veiculo": "CBN Curitiba",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUzJtcUpMTnpwb3NES25acDJsYjBubDlSeTY0Y3c5emh3MzVhQW9aVkQ3UDNNSUhJZFN4UENIQTRCM3hUNHh5VHg0akN0R2VnVVcxRXgwR2NuZC1oN1RCQ2VxZ3RKUXFJMjd0SGhQN1J2MldOYlBBa3kycGx3LURvbkF4Z3R0MEZENmdvMVVzVzZOVzZwZFF4UGZqd2g0MGZtTzZHekZyQ2djWXJfN2ZVZW0xdG9ZUHRqREE?oc=5",
+   "data": "2026-12-14T08:00:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "PR"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
    "id": "40a87bc557b0",
    "titulo": "Revisão de contratos, suspensão de obras e economia de R$ 1 milhão por dia: Zucco prepara medidas para a largada do governo",
    "veiculo": "GZH",
@@ -15844,6 +16297,10 @@
     {
      "veiculo": "Jornal Folha do Aço",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVmJjTFo3TXZ4Yy0zM0F5aFVYdFNaZ1ZsOGV3c0VSWVRvSDl2c2hjX3Jla2k5ZlBuWFRvWXZZWU5KUklSM2hMazlQckRwREp4VFpNakxCNlBYRWd3Rm1mRG50RURPWTZyWUhTM1c2VXNxSGZ0em9lVmpVX0doQXBlbnlGWUVyZVZKaEk0YU1tb0VrUXd3ZjQ0Mm1ZRzMxcDBqbjk2d3VZd3haMFRoRWE0?oc=5"
+    },
+    {
+     "veiculo": "Ultima Hora Online",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNzd5aDQ3ZmJ0Ty1HWUo1bkRDak1WSFFQdnN3c1RnSnJHS3hWMzBHbFZDejl0Tzg4VkxFMGpzc2VaX0g4M0VTbWw4VDIzblRkMm5haXVEalJPUzFEQm1YQ1hmR2F2ZFRRZHJiRHRpbHJCM2thSTVJSGRoY3Q4STVKYWxxVmtyVFpXeXE1Q0NnNU04LWhROGFScDR0eVQ4MlluUjdqY0RJT1lSRDFFRk1vNG0yYWFvX0U?oc=5"
     }
    ],
    "ufs": [
@@ -16898,6 +17355,22 @@
    "categoria": "equipe"
   },
   {
+   "id": "f9a490f16d27",
+   "titulo": "Futuro secretário do governo Zucco, Claudio Branchieri, fala sobre redução de concursos públicos",
+   "veiculo": "GZH",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSFhveGFNbjB4ZmVFaGxjdFRvRDlxZ1VhWTB2R3N1M09wYjFuWHNsUHozTUVPU1VTU1MtcGlzWFVRTnA3WkUtQm5fRmtWbk52bHI2ZzBIUHhaWTlUNklULXRNUGRtOGZBc0c3WHhVSjhFckQ1VzVqc2dfQUx0cEJxejhFbmNwNmE5czZISF9icmpPVWZuT0dsSzdfVnVCR1ZlSjA3dndwYzEyenR3TG0ydTBHb1UtQjcxdEVLYkNfbmZDZFE2bVlRTFpOY1BBTFVZMjUxdXAyajVRZkxMTk53UTRxX0E5b0FUNXRweGMyTlowVGlpTkE?oc=5",
+   "data": "2026-12-10T08:00:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "RS"
+   ],
+   "temas": [
+    "pessoal"
+   ],
+   "categoria": "medida"
+  },
+  {
    "id": "de3a11336abc",
    "titulo": "Douglas Ruas anuncia novos secretários para o governo do RJ",
    "veiculo": "G1",
@@ -16932,6 +17405,20 @@
    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOREU4dlJtUXJNSk16eGZWal9ORTdWbk9NU3B1S3NxdzJYY2VHSDAxTF9HQ3U2ZGxYYkdFbk9lWld2aWtkUFRRZmZqU25Zb0htMUxYWUl5ZFV4Y1B6djlFUHNLLXRfMF9DN0I3N2xIb0hiWkcwTHB5UXMzYzdudWxTeTQ0WHpsczB0b3FXa2JTbEtId2hPWTRZMUlnclF1UTdjTjZMemtTWHRMZjFiemVUcUdfaF9xUy1ocjg5Uk1NOGsyY1RESlo1YV90S0VRRzhoWnlPcVNQZ3pGM1VFVndXdzF3a2lDVnQ5Qm8ybU5nMWZoU2ZLZHkzaXBUSm9fVnhKcFpxUDFjZHJQbFFxREFsN3BnelpEQQ?oc=5",
    "data": "2026-12-10T08:00:00Z",
    "coletado_em": "2026-12-27T21:17:44Z",
+   "outras": [],
+   "ufs": [
+    "TO"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "5f7061fec653",
+   "titulo": "Juarez Moreira é escolhido por Vicentinho Júnior para Secretaria Executiva da Juventude do Tocantins",
+   "veiculo": "RR10 NOTÍCIAS |",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaEk1TWZycXBvYkQzYWE4RVl4b0pUOFFfNjAxMVRuRkpkbnNLemFXV3UzdFEwZE1ZcUZXRmtrdVItcjhfdTZyc0Nqb3FUVFhkT04zQWhnR3pYWHkyVlpJVGNtQTlDYTVMNFVKVnhJZDNQVHFmZ1JfUFVqZnVpSXpVbFRCeEt2ZGpNcHNWb3BiRllNTUhWUU5zeng3ekhxUWFZRU9GYkJpNTY3Yk9rQWNmcGtpR0dmQzhlbllwQk01VmNrVVZhcGZFOQ?oc=5",
+   "data": "2026-12-10T08:00:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
    "outras": [],
    "ufs": [
     "TO"
@@ -18883,7 +19370,12 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGhMblR3VlJkQ205SGdrMlNYRXUwNm4xN2xpczlmOTNmSExCVXpSenctaExRY0FCSEVPSjZIYVFRd0xmeXUwNmhpcTFmYUpjNlo1YXBNampyRmd2RlFFQ3RuV2lzRjAyLWtsYldKLWluRkdQcm9peGVWRE9XZ21MbWZOQ0lJMktReElERWRvbFRLem9GeG1YbUZ4N0pfUU9aNHRnV1dTR21SN0hG?oc=5",
    "data": "2026-12-09T12:10:58Z",
    "coletado_em": "2026-12-10T11:17:47Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "RomaNews.com.br",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRmVhRjB2X3BCUTk1YkFmSEtqbU93U0VUaFBVRXBFVE55ZVdrUTg5cjZwQnpIZ3NWcUdEdmI4bEtGZHJ2ZjQ0TkxIdWNIYW5uZ01JRnBFNVYxODFSLXlRS3pTN2JuUEVrSVVNRU1GMG83ZmxSSnFzQU5RUDNScm8tWUxvOE5fTUpKQjczSTE5T1FPLWVqWExkdGlpaTFsQjRGd01WTWlHOGQyNGFDRkg5b3BheVB4V0hCQXdyOTdiM0s3WUxaQ2c?oc=5"
+    }
+   ],
    "ufs": [
     "PA"
    ],
@@ -21700,6 +22192,22 @@
    ],
    "temas": [],
    "categoria": "equipe"
+  },
+  {
+   "id": "b3dcb906d9f6",
+   "titulo": "Reforma administrativa de Moro reduz secretarias no Paraná mas mantém comissionados",
+   "veiculo": "Gazeta do Povo",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbkNkOXhua1JYOFZCS0F5OV80eS14T0tCMEpUZVJfNTFmcmNyRnRKUFd6TGxpTm9iNlVZTUV4bkh2Q0E4Tk9yNUx4M2UyZG5ENWlGVGY2SjduYVBQRklLbVFKUVJRNndsRlhIdDN3Y0ZOMFBsY3RmNXhEQk1oQzVKLS1pVURCRUZpMU1hSnlqdFExVnNPeFUxSWxfbzQtYU43b21jaS1ZanJWc2s1TVEtRmExR3g5OUE?oc=5",
+   "data": "2026-12-07T08:00:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "PR"
+   ],
+   "temas": [
+    "estrutura"
+   ],
+   "categoria": "medida"
   },
   {
    "id": "7829c277dbcc",
@@ -28790,6 +29298,20 @@
    "outras": [],
    "ufs": [
     "MG"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "11acc537b528",
+   "titulo": "Moro pode unir Cultura, Esporte e Turismo em uma única secretaria no Paraná",
+   "veiculo": "Não viu?",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcXg3eHdyU0lKNjB5X0JkMEFhYnNnMEVRR3I2UzZtc1Y5b25IT09nNDU3V2lyU1c2QTBtdGNsdFlkNWpOQ0REX2JMSXFockZ0ZU5GNUk1REhTT09IakJMaWkteEJLMmRvblNIcjBZbE0zSU8weDd0QmpoMzRzODdMOTNmZUxrRlBoRGVqR09DYlhNX2JOQ3dLUzIySEpBakU0SDFJ0gGoAUFVX3lxTE0zOGk5MGU0bDA0bEtGZXpRUFV1NkZrZUZydTJrNlk4YW1yYnhxakc1ZElQSEN4LUVZM1dhUDlxMUFURHhwLURQTFA3V1N5azBoTFhGOXZiTHF4WXIxVGJRaWRVeXdiSWhpQWpZOUxRZWFrODZFcl9seWlYaS16RThFakc4US1qZTN5U08xbUtrcmZVTWEtWkVJanNjeGlJSTVmS1l0TTFxcg?oc=5",
+   "data": "2026-11-30T08:00:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "PR"
    ],
    "temas": [],
    "categoria": "equipe"
@@ -43860,6 +44382,20 @@
    "categoria": "medida"
   },
   {
+   "id": "fe5845bae983",
+   "titulo": "Quem é Anderfábio Santos, novo secretário estadual de Educação do RJ",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdS11S19YVEhvUGl0Y1pMSEM4VmJMcENJbVNmbWwwOWZxOERCQkNZSTlPZ0hIQk13OG9NZ2VtVER6eUhEUHlYeFVha1NDSjlIWVZMUzZnLUI4NkF2dU5VdGtOeXNGbUpBcUQ5T19NZDNVSkFkM3FwZzdGT0QwcG1jejZiTXhwektya2ZpSDlyVlBRbWlNVm9ZeDFpV2lleGxSa1ZxVE5VQ2VNckVabWY4QS1MZkVWNE1NdG1ZWXIxbDhnUzN4V0V0MlJSd9IB2gFBVV95cUxPWFlTR09uSnJSWVNRZ2pHYTc0cXFRbVBYV05YZkdNcWc3TTRhN3VsUGZpRHV4ZjZneHFhM0NZNjZmTHN1Q2RhakQyYXNiQ0I5bFJGTFhudWI3RVp0Z1ZMWnhac2h1TER3ZDZHdkFuVkxSRmc5dVU1VVFLRXYxeTBZNHhZRlBFSGkwUmhyZEZNd0haUThybkptTXk0Mk1lRTN6dk9WeW9GWUpaajFhTFg3YVpvWV93RmxDcFlKeGFZUmNsdWZvaTc2REJ4NDRfTjBFNlFoSm9WSWdQQQ?oc=5",
+   "data": "2026-11-16T08:00:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "RJ"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
    "id": "f00c726bb402",
    "titulo": "'O Rio precisa estar aberto a ouvir modelos que funcionaram', diz Ruas sobre escolha de secretário de Educação do Paraná",
    "veiculo": "O GLOBO",
@@ -53637,6 +54173,20 @@
    "categoria": "equipe"
   },
   {
+   "id": "27c109ee7cdb",
+   "titulo": "Governo do Tocantins publica decreto que disciplina transição governamental",
+   "veiculo": "Governo do Tocantins",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeG12NXUwRS1Da2hrRS1mZVNOUUU5TEg2VFJvYTgzSi1DOUNvc2prX1RLSE8tTmI1UDdneHFBY1EtcElPdUV3aEhtVDBmT1NHZEtjYUxaTGFXMnZ1N2dQcXEzLWh6SEtxMDBEZV9VQ3FhdXR3TjRWbUJSLURwT2JJZzRocVExTU1ROTk2a25xbThfUmluS1dhcjA3b2NHSGNONmltaEdBcTJ5ZUNNWmJoTmtrUFhNMXRFY0ZCVE5EWUR6Yjg?oc=5",
+   "data": "2026-11-04T08:00:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "TO"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
    "id": "2438bfa55e79",
    "titulo": "Governo do Amazonas cria comissão de transição; Alessandra Campêlo vai coordenar",
    "veiculo": "Portal Tucumã",
@@ -55540,6 +56090,20 @@
    "outras": [],
    "ufs": [
     "AL"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "9d4d7afae4f9",
+   "titulo": "Júnior Geo vai ser o secretário da Setas no governo de Vicentinho; Gyl garante: “Ninguém vai ficar desassistido neste Estado”",
+   "veiculo": "Gazeta do Cerrado",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbnVDeE5YZnpXaWVZbzM3Z3phdlJnaTVpcFZNb1U2c1RlVzRVOWwyRVM0YTRzU3JhOGVwck9jWHFtOThwdmlnMnBqWlYyR3hnc0JvXzJqT0NMb2sxUk5TQ1RYV2hKT1NBaDV3LTVPLVJFNnk0Z215enN2cDhwclVZRFVhU0Z4SUZCaVVRWDZHVUVWRGhxVE1VWl9tNEpiXy1maXFyRks4LWNIVDhpLXF1ckNDb3QtbmpNdFYtVHQtanUweUxGNXc2aWRldC1YV2J3bkh1dE9WU2IzTVhDSzl3UFkxQlp2Ty1HNWhIcFc2ZVAtajc1TWc?oc=5",
+   "data": "2026-11-03T08:00:00Z",
+   "coletado_em": "2026-12-30T11:25:01Z",
+   "outras": [],
+   "ufs": [
+    "TO"
    ],
    "temas": [],
    "categoria": "equipe"
