@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-30",
- "gerado_em": "2026-12-30T09:17:21Z",
+ "gerado_em": "2026-12-30T10:17:18Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 5,
+   "lidos": 13,
+   "aceitos": 4,
    "possiveis": 3
   },
   {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 44,
-   "aceitos": 15,
+   "aceitos": 14,
    "possiveis": 6
   },
   {
@@ -34,7 +34,7 @@
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 81,
+   "lidos": 79,
    "aceitos": 7,
    "possiveis": 4
   },
@@ -98,7 +98,7 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 9
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 16,
+   "lidos": 15,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -129,23 +129,23 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 0,
+   "lidos": 12,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 53,
    "aceitos": 0,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 32,
    "aceitos": 0,
    "possiveis": 1
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 63,
    "aceitos": 3,
-   "possiveis": 14
+   "possiveis": 15
   },
   {
    "fonte": "Google Notícias",
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -242,7 +242,7 @@
    "consulta": "https://g1.globo.com/rss/g1/es/espirito-santo/",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -278,7 +278,7 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "oficial_sem_tema": 6,
   "possivel": 33,
@@ -286,14 +286,40 @@
   "oficial_divulgacao": 1,
   "outro_estado": 24,
   "generico_sem_ancora": 4,
-  "exterior_sem_ancora": 30,
-  "sem_contexto_com_tema": 26,
+  "exterior_sem_ancora": 29,
+  "sem_contexto_com_tema": 25,
   "veiculo_excluido": 37,
   "excluir": 27,
-  "sigla_sem_ancora": 20,
+  "sigla_sem_ancora": 22,
   "veiculo_outra_praca": 17
  },
  "itens": [
+  {
+   "id": "4045df870004",
+   "titulo": "Falta d'água: Ministério Público do ES pede caminhões-pipa gratuitos e indenização de R$ 1 milhão contra Cesan",
+   "veiculo": "G1 Espírito Santo",
+   "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/30/falta-dagua-ministerio-publico-do-es-pede-caminhoes-pipa-gratuitos-e-indenizacao-de-r-1-milhao-contra-cesan.ghtml",
+   "data": "2026-12-30T10:01:30Z",
+   "coletado_em": "2026-12-30T10:17:18Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "ab81fc608dd2",
+   "titulo": "Multas de trânsito vão ser emitidas por app a partir de 1º de janeiro de 2027, avisa Detran",
+   "veiculo": "Blog do Elimar Cortes",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUk1VY2xyWWJNTjVKYXNxNGpnZFRCZ3lQNUlnekJNRjhvcGwtSzhBZUZEMGZBMXhxalktREljUlM1NlBsMV9pUHI5VEpWLV8tX3VTdjJUMXgteU5LNlFmT2lVM2RSYmNRS0NHQUlYTHVEMHF3QXFjVFh0UXJ2dTZIMjRoQ3dEQjcwalpmNi1xQVFkT2xHVGRyQnJWZUtKSkFoWW9zaEY2ckx0LVBYYlA2aXpUZ0dfUVJtc1BWUlotN2NsLXFlSWtiMQ?oc=5",
+   "data": "2026-12-30T10:00:23Z",
+   "coletado_em": "2026-12-30T10:17:18Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "6ce49263f679",
    "titulo": "A uma semana da posse, Pazolini tem 10 cadeiras vagas no 1º escalão e 4 partidos na fila",
@@ -315,6 +341,20 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb1JDOGV1dVQ0eUtsMlgtQUdzSGNxU3psQ0dEMG5CX3Q0d05YVmlDTzJubEFYald2VTJmZWR2SGRWbDhSRE41akVfejN4UjlmazdqOU5jX2R5amNlbkh6TG1WMmk2Y0JBMXZ1aDFBSlNBOC03M0tQd2xDZW1leEFybU9NT1IyUGdIaDF1cXd6c2FJN3MwaU9aUktGSGVOZ0NQc2JORFEzYXl0NkdtNTc3ZXN2QVI0c1VJdnB4UDhiVk5OQk5BZTZnaA?oc=5",
    "data": "2026-12-30T09:00:00Z",
    "coletado_em": "2026-12-30T09:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "0196a9982a91",
+   "titulo": "Pazolini quer integrar guardas municipais ao Ciodes na Grande Vitória",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdTFDYlhGZThGdDBGdDd3U1RhcTA5U2VfdTFwaE9HbmNVaHhpN2tGYl9LRHJUZFE1WV9HaEZzZVlKamdTRy1VUUo1VGRRU3AyRGpaZndnNjJSM3NIRVNLT1hVYkFuNWVpR2JtOHJNSVdpNUoyUDBiclFld0RoNTJ0UDZfU3FYbjBDOE5aYTdSUmQ2RjNpX3k4OUlBdklBcmVIcFF6Y2M2X1h0OHR2SEE?oc=5",
+   "data": "2026-12-30T09:00:00Z",
+   "coletado_em": "2026-12-30T10:17:18Z",
    "outras": [],
    "possivel": false,
    "triagem": 9,
