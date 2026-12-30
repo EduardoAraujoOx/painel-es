@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-30",
- "gerado_em": "2026-12-30T03:32:41Z",
+ "gerado_em": "2026-12-30T21:17:50Z",
  "desde": "2026-10-04",
  "primeiro_levantamento": "2026-11-05",
  "baseline": false,
@@ -8,9 +8,11 @@
   "decreto": 36,
   "transicao": 1,
   "fiscal": 20,
-  "lei": 30
+  "lei": 31
  },
- "novos": [],
+ "novos": [
+  "2095207"
+ ],
  "edicoes_lidas": [
   11522,
   11524,
@@ -111,7 +113,8 @@
   11771,
   11776,
   11779,
-  11783
+  11783,
+  11784
  ],
  "ignoradas": [
   "2040862",
@@ -141,6 +144,20 @@
   "2094248"
  ],
  "itens": [
+  {
+   "id": "2095207",
+   "edicao": 11784,
+   "data": "2026-12-30",
+   "tipo": "lei",
+   "temas": [
+    "outro"
+   ],
+   "titulo": "LEI COMPLEMENTAR Nº 1.164",
+   "orgao": "Governadoria do Estado",
+   "ementa": "Altera a redação do caput e do § 3º do art. 10 da Lei Complementar nº 1.078, de 29 de abril de 2024.",
+   "url": "https://ioes.dio.es.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/2095207/11784",
+   "visto_em": "2026-12-30T21:17:50Z"
+  },
   {
    "id": "2092873",
    "edicao": 11776,

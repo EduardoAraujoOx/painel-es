@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-30",
- "gerado_em": "2026-12-30T20:17:19Z",
+ "gerado_em": "2026-12-30T21:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,32 +17,32 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 21,
-   "aceitos": 9,
+   "lidos": 22,
+   "aceitos": 10,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 34,
-   "aceitos": 11,
-   "possiveis": 6
+   "lidos": 37,
+   "aceitos": 16,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 8,
+   "lidos": 9,
+   "aceitos": 7,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 8,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -73,9 +73,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 2,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 82,
+   "lidos": 80,
    "aceitos": 10,
    "possiveis": 3
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 8,
-   "possiveis": 9
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 13,
+   "lidos": 9,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 63,
+   "lidos": 61,
    "aceitos": 2,
-   "possiveis": 7
+   "possiveis": 8
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 32,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -154,8 +154,8 @@
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 57,
-   "aceitos": 3,
-   "possiveis": 12
+   "aceitos": 4,
+   "possiveis": 10
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 8,
+   "lidos": 10,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -218,23 +218,23 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
-   "possiveis": 0
+   "aceitos": 2,
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
-   "possiveis": 1
+   "aceitos": 3,
+   "possiveis": 0
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -278,21 +278,73 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "oficial_sem_tema": 6,
+  "oficial_sem_tema": 5,
   "possivel": 35,
-  "sem_contexto": 483,
-  "sem_contexto_com_tema": 19,
-  "veiculo_excluido": 41,
-  "generico_sem_ancora": 4,
-  "outro_estado": 21,
+  "sem_contexto": 472,
+  "veiculo_outra_praca": 20,
+  "veiculo_excluido": 45,
+  "generico_sem_ancora": 5,
+  "sem_contexto_com_tema": 18,
+  "outro_estado": 17,
   "exterior_sem_ancora": 10,
-  "excluir": 28,
-  "sigla_sem_ancora": 21,
-  "veiculo_outra_praca": 19
+  "excluir": 29,
+  "sigla_sem_ancora": 20
  },
  "itens": [
+  {
+   "id": "febd14d74491",
+   "titulo": "A dificuldade de alinhar os astros entre Pazolini e Marcelo Santos",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/bastidores-da-politica/2026/12/pazolini-marcelo-santos/",
+   "data": "2026-12-30T21:14:13Z",
+   "coletado_em": "2026-12-30T21:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "8aa1f4b9608f",
+   "titulo": "Passagem do Transcol vai subir para R$ 5,40 em janeiro de 2027",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/espirito-santo/2026/12/passagem-do-transcol/",
+   "data": "2026-12-30T20:57:21Z",
+   "coletado_em": "2026-12-30T21:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "0b3c6e8494a6",
+   "titulo": "Instabilidade no Banestes gera reclamações de clientes antes do Réveillon",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/instabilidade-no-banestes-gera-reclamacoes-de-clientes-antes-do-reveillon/",
+   "data": "2026-12-30T20:56:37Z",
+   "coletado_em": "2026-12-30T21:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "3b5a9f74c941",
+   "titulo": "LCI e LCA passam a pagar Imposto de Renda de 5% em 2027; veja o que muda",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/lci-e-lca-passam-a-pagar-imposto-de-renda-de-5-em-2027-veja-o-que-muda/",
+   "data": "2026-12-30T20:44:19Z",
+   "coletado_em": "2026-12-30T21:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "255556f308b0",
    "titulo": "Banestes responde ao Ministério Público e admite 'atividades atípicas' nos sistemas",
@@ -328,7 +380,12 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUkxUUEpDekZaZW0yeGZjTFAtOGtOd3NTNzlWeVVWVlpicVBvaGVQUEhHUTVRTjQzWTFRLThUWGJTS2lTOGIxaUROZ1FESzdON1dLclY5SjZLSjY3WXBtaV9oUG80amRMMVBOd09jdWRTZk9vekVQenpNclNJNFdZckk2Q0pITUF6UjBPLWRjbkxyWlc4Y3R5ajlWYmNRWU9oRF9IMEU2SFFzYXFSNHpXOWpNWWE2UU5TOWlSZ1dMQjB2S0FHUlNjcldKQTkwTE1VZGdIUFhlOA?oc=5",
    "data": "2026-12-30T19:21:22Z",
    "coletado_em": "2026-12-30T20:17:19Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "folhadesabara.com.br",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb0VpazNJRm40bmZzdVdQUi0wNXN3a29uSFgteGJPTkpjMENXek1TMGlFQ09nNk9LUllvMDFSZFJ6UmliVzdQdUtkMnp3UG11Z2ZaaldCcVNoRUxVbDRSQTNvdkR5MUFveGNhY29XY3gwMGtRa2thM2gxR3BNV1RLaHFfNGo0YjdoZlo3eDljQjVlV3oxclZGVzA3bDdhVXFla0pMWDNmWFBLVWF0T1BiUUxBQ3JSclRtd09QV2FheDJOcWNxRDRMM0FPWmZISkdwb1NPbDN0RQ?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": [
@@ -344,6 +401,18 @@
    "coletado_em": "2026-12-30T19:17:20Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "fc8b6380b2a5",
+   "titulo": "Sedu e Ifes iniciam período de matrículas para cursos técnicos em janeiro",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0lpcGppWmd6YWplY2NTTVBrbnQ4WFVpZnMyRjF1SmllUlM1d2Z3UkVSSnFObk5iMURiSzkxWUNPdlJxQzIxY2RlekF1UlRad05HTHFmc3Z6S2Jvd2lvQlRIT1IzS0JnajZ4MHlDMWQ3aHhmdFVQMDlPQlo4ejB4ZXA2MEJISW9rU0FZTmI5dFpyTFBIYnVEQnAzeHNscjlsa3NSTGtyeVpCbHpWX3FIcWg4Vk1pVEE?oc=5",
+   "data": "2026-12-30T18:59:14Z",
+   "coletado_em": "2026-12-30T21:17:19Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": []
   },
