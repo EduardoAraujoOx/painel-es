@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-30",
- "gerado_em": "2026-12-30T12:17:18Z",
+ "gerado_em": "2026-12-30T13:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 13,
-   "aceitos": 4,
+   "lidos": 15,
+   "aceitos": 6,
    "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 45,
+   "lidos": 46,
    "aceitos": 15,
    "possiveis": 6
   },
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 8,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 18,
+   "lidos": 16,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -90,7 +90,7 @@
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 79,
-   "aceitos": 7,
+   "aceitos": 8,
    "possiveis": 4
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 11,
+   "lidos": 10,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 55,
    "aceitos": 1,
    "possiveis": 7
   },
@@ -145,9 +145,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 34,
+   "lidos": 35,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 64,
    "aceitos": 3,
-   "possiveis": 15
+   "possiveis": 14
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 5,
-   "aceitos": 4,
+   "lidos": 6,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 23,
-   "aceitos": 5,
+   "lidos": 24,
+   "aceitos": 6,
    "possiveis": 3
   },
   {
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 4,
+   "aceitos": 2,
    "possiveis": 2
   },
   {
@@ -278,22 +278,61 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
   "oficial_sem_tema": 6,
   "possivel": 34,
-  "sem_contexto": 466,
-  "oficial_divulgacao": 1,
-  "outro_estado": 23,
+  "sem_contexto": 470,
+  "outro_estado": 26,
   "generico_sem_ancora": 4,
-  "exterior_sem_ancora": 26,
-  "sem_contexto_com_tema": 24,
+  "exterior_sem_ancora": 23,
+  "sem_contexto_com_tema": 19,
   "veiculo_excluido": 39,
-  "excluir": 29,
+  "excluir": 35,
   "sigla_sem_ancora": 21,
-  "veiculo_outra_praca": 18
+  "veiculo_outra_praca": 17
  },
  "itens": [
+  {
+   "id": "4489bc6ce450",
+   "titulo": "A uma semana da posse, Pazolini ainda tem 10 secretarias sem titular",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRVptUXZUMjkxdzMzY2tfN19uLXUyQmZXT2YxZW1pczhvNVlnU1JoUzFnelFySlZmNWhRRGFOdDF1dExUbEd2aGFGTmxWQkt5eVZaWU5OSW1PbDA5bERUZEtiUHpXZ3hVTXRGWVVnY1lGZkJvTnNfNmhvN205dmdSY29pM2J4QnJBbWJhV2ZCTEFPRVEx?oc=5",
+   "data": "2026-12-30T12:37:40Z",
+   "coletado_em": "2026-12-30T13:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "504a5fa0166c",
+   "titulo": "O que o prefeito de Piúma espera do governo de Lorenzo Pazolini?",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObFpzaUhsemhPdWVZUFNxQUVUcS1wSnpZQ0kxU2dEWlVIQzZaMTc3Qkc3X2lZcVRSR3dZaVZVV3A4ZHExR0gyUEFKcV9BQm5IQXBpeDlsNzU5cjhpc3ZYejhiTVRxQkVWeG1zYmYtVnZtRWlGdW5QTlRtd0dPWkZ5MjRLc3dxbG1Jc3prZk9VSmFQZ2ZIVTczQzU3LTVRQQ?oc=5",
+   "data": "2026-12-30T12:30:00Z",
+   "coletado_em": "2026-12-30T13:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "94b4558687ff",
+   "titulo": "Secult lança edital de R$ 4,25 milhões para fomentar o audiovisual alagoano",
+   "veiculo": "Tribuna do Sertão",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY1IzbnphWTZtNXR6S01hMWROUDdtdXVqb3hZaFRSUmVIVEhOaGxjcFJ5bUtRX2t5V0ZaekNpMVctLTlia3BxLU1JdVdCWFFmU2RWUkVWMG9GUk5KcEJzMUgzQXQwN1IxVTQwVW1sd2xOUjFPZ3FRdXNyZGhnV1phWTF5RmZka2xvbEh6bmJEaWgtQURISXdEbC1FRGtwTXRQNEZLLXhyQzk3SWhiUklobkRnVkJzcTgzMjFjNndBSWVoZTZvOHdQT3dodkE3UQ?oc=5",
+   "data": "2026-12-30T12:27:00Z",
+   "coletado_em": "2026-12-30T13:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "f63ba664595a",
    "titulo": "Lorenzo Pazolini cobra explicações do Banestes e exige respostas até 31 de dezembro",
@@ -307,6 +346,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "c1affc68702c",
+   "titulo": "Concurso Polícia Científica ES: comissão formada; 280 vagas!",
+   "veiculo": "Magistrar",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnb1NLeVU2V2xkNzkxWXFLcVlVVG4zWUMtRWphZUc1UGVNU0ZyWVdNSFBUN3VOdGgzYXoyWlZaY1B4UHY4Z0NxUkQyQUFuYTdfczhhckNzOWo1a1pJbnJuVnY5Q1hzTkE3T0NpQnctTmh4Xzk5U2c?oc=5",
+   "data": "2026-12-30T11:50:35Z",
+   "coletado_em": "2026-12-30T13:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "777443a29aea",
@@ -806,6 +857,20 @@
    "url": "https://eshoje.com.br/politica/2026/12/licitacao-inova-lavanderia-hospitalar/",
    "data": "2026-12-29T20:35:59Z",
    "coletado_em": "2026-12-29T21:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "5dc619081e1d",
+   "titulo": "Lavanderia hospitalar vence novo contrato milionário no Espírito Santo; mas não leva!",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/licitacao-inova-lavanderia-hospitalar/",
+   "data": "2026-12-29T20:35:59Z",
+   "coletado_em": "2026-12-30T13:17:19Z",
    "outras": [],
    "possivel": false,
    "triagem": 9,
