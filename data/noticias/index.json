@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-30",
- "gerado_em": "2026-12-30T18:17:19Z",
+ "gerado_em": "2026-12-30T19:17:20Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,39 +18,39 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 21,
-   "aceitos": 10,
+   "aceitos": 9,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 40,
-   "aceitos": 13,
-   "possiveis": 4
+   "lidos": 39,
+   "aceitos": 11,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 7,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 8,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 23,
-   "aceitos": 2,
+   "lidos": 24,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 80,
+   "lidos": 81,
    "aceitos": 9,
    "possiveis": 3
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 8,
-   "possiveis": 8
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -115,7 +115,7 @@
    "ok": true,
    "lidos": 13,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 17,
+   "lidos": 22,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
+   "lidos": 61,
    "aceitos": 2,
    "possiveis": 6
   },
@@ -145,16 +145,16 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 30,
+   "lidos": 37,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 64,
-   "aceitos": 4,
+   "lidos": 60,
+   "aceitos": 3,
    "possiveis": 12
   },
   {
@@ -169,8 +169,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 0,
-   "aceitos": 0,
+   "lidos": 1,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 22,
+   "lidos": 23,
    "aceitos": 6,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 6,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Folha Vitória",
@@ -266,7 +266,7 @@
    "consulta": "https://simnoticias.com.br/politica/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -278,21 +278,85 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 5,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "oficial_sem_tema": 4,
-  "possivel": 34,
-  "sem_contexto": 476,
-  "outro_estado": 21,
-  "sem_contexto_com_tema": 25,
-  "veiculo_excluido": 46,
-  "generico_sem_ancora": 3,
-  "exterior_sem_ancora": 13,
-  "excluir": 29,
-  "sigla_sem_ancora": 20,
-  "veiculo_outra_praca": 17
+  "possivel": 37,
+  "sem_contexto": 490,
+  "generico_sem_ancora": 4,
+  "outro_estado": 18,
+  "sem_contexto_com_tema": 23,
+  "veiculo_excluido": 47,
+  "exterior_sem_ancora": 12,
+  "excluir": 28,
+  "sigla_sem_ancora": 21,
+  "veiculo_outra_praca": 18
  },
  "itens": [
+  {
+   "id": "6043aa542c05",
+   "titulo": "IPAJM (ES) abre concurso com salário de R$ 8.151,60 para nível superior",
+   "veiculo": "Meu Preparatório",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSENWOXptbmJFTlpNMExvaGsxeEllUzczclVpaUdmdlVMLS1EaHVjSklKTl9UdVlydDZtcU5NQnI1dXZ4RndPWGh6VUVJS01zaTd3dHMzMXd0dFRDVWJ6WUswV2VqTV9sMGh4V0FzRU85NHVvb3pQVzRWdEZoVWl1RzZGZnhmUEFnN3FiUS11Nkp5X1pySnNHTHk1SQ?oc=5",
+   "data": "2026-12-30T19:05:46Z",
+   "coletado_em": "2026-12-30T19:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "5480af320369",
+   "titulo": "Governo seleciona 33 aeroportos para fomentar turismo no país; 2 estão no ES. Saiba quais",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/governo-seleciona-33-aeroportos-para-fomentar-turismo-no-pais-2-estao-no-es-saiba-quais-1226",
+   "data": "2026-12-30T18:48:14Z",
+   "coletado_em": "2026-12-30T19:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "2fef51fa4dc0",
+   "titulo": "Reforma tributária: emissão de nota por autônomos",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMWVGU25BcFVtem56SFVVNnlXOHQweU9wMUtoU2JxTGJmeFNLRzNIcXUyaDlGakpoc1lheEV6MTlKN3ZmcDIxUllwek1UNUtzX2ZXX0NKdnJrVTI4WDN5eWZpZjVselUwd0hZWDhMNTRCMGhtcUxOV2ZyNnJEQlI0M01QTTlKekE?oc=5",
+   "data": "2026-12-30T18:30:54Z",
+   "coletado_em": "2026-12-30T19:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "c990cda804d5",
+   "titulo": "Henrique Tavares aponta desafios econômicos e regionais para o governo Pazolini",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSlIxeVJCTlNBckh2bmQ2TV9OaVYtSnZkRklfVkZpbDZrdnJVbHNwYkRpeVdjcW90Y3E4MUNqMW9neUtsMHpieTFRZWg3clhxWHlVNTdSQ2lmbG04RVQ1MDR6TE1nSHZUQUtuLS1nbXZaMjQ3M3U0SEY2S2tIbEN0U1VGcl90aHUxZGpBdVdIQXVkdTVDUWtCYkZZbmVCcC1vMkF5U040cHhhMUlsVGNlbXJzbw?oc=5",
+   "data": "2026-12-30T18:30:00Z",
+   "coletado_em": "2026-12-30T19:17:20Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "13c90d0f0d81",
+   "titulo": "Sedurb e UGPE destacam entregas nas áreas de habitação, mobilidade, saneamento, saúde e esporte, em 2026",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYWpJbDZRa3ZyTW5RQkNnT0pJT3NmQ01zQ1hSSjN2Q2JhcFRnTXRoUW1IbnRVQnpMc1BHOXBlZ3VkZHlRazFrZVFZOFIzeFhVWkdYOTVaajg4QXlNX1pCVHRYYW5wdmY5U2lLSjdjSzNxUUtIV183cmxFWS0wUnRxTWpHWTk5WnMwT0JBbkgwX0lGTnRMa0pDYkJsYjl3SWx0a2dtQklheXBwRTB2SFE1VGNTdUh2WTFCdF80dXctNHBTMEd0ckt2aVB0Ykp6ZkFTOXdJT0J4MnRoLUk?oc=5",
+   "data": "2026-12-30T18:26:12Z",
+   "coletado_em": "2026-12-30T19:17:20Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "325d9412c660",
    "titulo": "Presidente do Partido Novo vai comandar o Ipem-ES",
@@ -312,7 +376,12 @@
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd01jT0Roc080THppZUVVd2ZUNlNDNklDUllPaWtrblJZRHNOeHk2Q2RsZHJqSHczcGpPQVBIdEFWelhKMkRlc3NENWV4LW96TU9wUXRnY2xrU2h0ZlpuRWYybDhPZ29wU0RFS2JmajZfYU81QzhQSTBUUDVlUHpUaGhmRXU2TU9PZFNOTkh0Sm5CbUhsN0psaE15UnlZc3p5XzcteWxSTWVlM1g4MUZkeHI4SHczbU5OLUlxcWxFU3Z2ckkwMDJXc3JrUFo1ZEJkRm5wZERCMzhyVGZ0SzhXdw?oc=5",
    "data": "2026-12-30T18:10:07Z",
    "coletado_em": "2026-12-30T18:17:19Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "SiteBarra",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaFZtUEdUN0QzdEowa2JpYkJETXVsa05UaWRfd0ZmcTVhTUgzQ29QaGRfNXpMVGhvY2RjZWozZTFaVDI5NHgtSzNfZFlZTXNRMjFjeEJKTkhybDVTVTJ5NUtJYjVxOUhWcUc2bzlNOHBCMkk4WkExazJLTnRQZHNDUWRTdjB2V251b2hpajg5OVAxVFFEUGJuS29MakJpTVZwOHdGLU9YZ240aUg3UnVtbWlENUlNOUpwZ3JMSXNvQWZVeEJURERWWDdvOTlmRkd5a2ZBV21B?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
@@ -370,6 +439,20 @@
    "coletado_em": "2026-12-30T17:01:02Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "52e57ce0ffb5",
+   "titulo": "Governo do Estado entrega 56ª creche, em Goianésia do Pará, ampliando acesso à educação infantil",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQXFoUnoyaEFmamR3VjBaM01mT0Jyd2txbGU4YXFiN2k4b2lFRUJkN0UxWGUzZWVJRk82aFRISnhHSGtrcTR1aFRpTkR4MW1abjZFUXZEdmQ4NGlUVDdJTWFCUDN0ZEM5VWdZcXZudjgwbFJLbkU3TjQ4QW5IMHNvZ0pvOEsySHJhRzMyZExYY21UeDdpTEJ5NGhucTJveTZXeVpYX3JFYzZHendUdVRGelJmT2puakVIbFgwNHhCRHJUVF9Qem14QzJLSW1MUW8xMmRr?oc=5",
+   "data": "2026-12-30T16:58:15Z",
+   "coletado_em": "2026-12-30T19:17:20Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": [
     "governador"
