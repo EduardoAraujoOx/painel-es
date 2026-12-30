@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-30",
- "gerado_em": "2026-12-30T16:35:46Z",
+ "gerado_em": "2026-12-30T17:01:02Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -18,40 +18,40 @@
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
    "lidos": 21,
-   "aceitos": 9,
-   "possiveis": 5
+   "aceitos": 11,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 44,
+   "lidos": 40,
    "aceitos": 15,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
    "lidos": 10,
-   "aceitos": 6,
-   "possiveis": 2
+   "aceitos": 7,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 8,
+   "lidos": 7,
+   "aceitos": 7,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 25,
-   "aceitos": 3,
-   "possiveis": 3
+   "lidos": 23,
+   "aceitos": 2,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 2,
    "possiveis": 4
   },
@@ -89,17 +89,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 80,
+   "lidos": 78,
    "aceitos": 8,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
-   "possiveis": 10
+   "aceitos": 8,
+   "possiveis": 9
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 12,
+   "lidos": 11,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -147,15 +147,15 @@
    "ok": true,
    "lidos": 31,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 65,
+   "lidos": 66,
    "aceitos": 3,
-   "possiveis": 13
+   "possiveis": 12
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 6,
+   "lidos": 9,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 3
   },
   {
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 4,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -250,7 +250,7 @@
    "consulta": "https://www.agazeta.com.br/es/politica/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -278,21 +278,68 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 6,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
   "oficial_sem_tema": 4,
-  "possivel": 38,
-  "sem_contexto": 475,
-  "generico_sem_ancora": 6,
-  "sem_contexto_com_tema": 26,
-  "veiculo_excluido": 41,
-  "outro_estado": 26,
+  "possivel": 35,
+  "sem_contexto": 466,
+  "sem_contexto_com_tema": 28,
+  "veiculo_excluido": 45,
+  "generico_sem_ancora": 2,
+  "outro_estado": 24,
   "exterior_sem_ancora": 13,
-  "excluir": 29,
+  "excluir": 28,
   "sigla_sem_ancora": 21,
   "veiculo_outra_praca": 20
  },
  "itens": [
+  {
+   "id": "808a8b3d7874",
+   "titulo": "Pazolini anuncia empresário como diretor-presidente do Ipem",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/pazolini-anuncia-empresario-como-diretor-presidente-do-ipem-1226",
+   "data": "2026-12-30T17:00:28Z",
+   "coletado_em": "2026-12-30T17:01:02Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "7701a07a5498",
+   "titulo": "Saiba quem é Iuri Veras Aguiar, escolhido por Pazolini para comandar o Ipem-ES",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1RjQ2RoMmtMOV8zVEtPOU1oU1JGZjd5MjJlWGFQNW0tMmRhdVBVR01TLWx6cHFkbC04d3IwenltUU5zRVNkUjZUSFN2VDBVTzVoemhZdmQyRzlSRUdhR0ZTV3Ezb3RaaktISWF2ZGw2OThxOWVNbXRUdEtsaVJVZEZGaHExSGxPaW1YVV93QVUweU9HaWp6S041VnFYaC1Ob0RrekxTY1hna0J1d2oteTFtcnJHb2s?oc=5",
+   "data": "2026-12-30T16:50:39Z",
+   "coletado_em": "2026-12-30T17:01:02Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "82e2f00f863c",
+   "titulo": "Pazolini anuncia Iuri Veras Aguiar como diretor-presidente do Ipem-ES",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNckkxb0Q4bEtEbFI1Zjlnd3RmVGRCa1l4di1ORjNUSHUzSzNHZlNkUXppYUtaNUxOSUIwUW9fNFZyY1pjMjcxNUlHQndObzNvc0JOdTNjdmZBTmRiNm9RVnh6dFFZajY5dWdKQnRNcDVCbC1MZnd2U25iMkRydWIxS0hoSnd0bTBKNGN2dmt1TVFpSWFSRnJwQXUzb0pubGRYLWpib0R3?oc=5",
+   "data": "2026-12-30T16:33:27Z",
+   "coletado_em": "2026-12-30T17:01:02Z",
+   "outras": [
+    {
+     "veiculo": "TC Online",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSEtDV3U2Sk9ZZ2toQUh4bUpKOURfb2ZsZzdHTTdGb1lOcUV6aEpfbG1QMG5SOVNMTktVdV9qLWIweEs4RlFyQXVsQzVkR3JyblZYY2FXOHE2QWt3T3kyMlNNX2JzRXZnWTRGb0FYaWM4ekIxSFNuc1k2SUtGSTVJeWNQbHAwaEo4TVFpQU9ScHBPTVNLQmVhSmNB?oc=5"
+    }
+   ],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "9c5f1b1142e4",
    "titulo": "Pazolini anuncia Iuri Aguiar, presidente do Novo, como diretor-presidente do Ipem-ES",
@@ -305,6 +352,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "3083e39336cd",
+   "titulo": "Governo do Paraná adere a licitação do Espírito Santo para monitorar escolas por R$ 87 milhões",
+   "veiculo": "O GLOBO",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcXFfRDR3c2dPOUdSQXgzSXMzLVdiZlRqT19QM2d0X0lyQ3FkWktNSFJIbkg3YWs0Z25QU1dabnFRUnZ4Ump3YmhUdFMxSlBMaTlqMVJUSlZMUDZzQlBFbjlQSm44NlRfRFdtR1lnTTNPYy12Z1BOaExVX01Eb3NEcnhPRy1DcEdWblg0MDI2ZDZuRDNHS25tNDYyV2R5S3UzamJ6aWpNU3ZDNDFNMEVOTHJyUzBycnVEYmJ1MzY2ZDJhRENoMUVfRzhzbjVzeFRxdnVBbU5sb1EtNHRZUE9Ob0ZiSjg1TTdRN1F6UNIB-wFBVV95cUxOa2R1cDBSUHlUQTdQOHFRcTRNNkpTOTRCZzNieFR0RHpNaWRiMEVFcVN1UW1YWjNBRlB2TTBGUmlKcXZXSVlEakoxV20yUXZHVHFCSThrZkNTRUpJN2VKTjRUNjE5OFM3RTFqS3ZiX2NXYXQycHdDWVc2dTQxNGFmVDNVREJjbFUzOHVZdXdZX1pydW1vZG1SRUloZjE2VnBRUUJjYkJKMG8xb0ZNaC1YaWZoRDF3WGJRTHVSQWRuZG1sUTB5a1RqUC1PRUtmbllIbzhyem9uZXdYVDlmNnJFZGhDUGtxVnQwWHBRZ1lwMHVQemo5ME1HeWxVYw?oc=5",
+   "data": "2026-12-30T16:25:00Z",
+   "coletado_em": "2026-12-30T17:01:02Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos"
    ]
   },
   {
@@ -344,6 +405,18 @@
    "coletado_em": "2026-12-30T16:35:46Z",
    "outras": [],
    "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "aad4aabb3544",
+   "titulo": "Secult lança edital de R$ 4,25 milhões para financiar 67 projetos em Alagoas",
+   "veiculo": "7Segundos",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaG1yZUtzQ3Z4bmotS1JuNDhldjdEZkcxSC1tOHVMbnJscC1pelhSVHc0MngtV1ROV21fUUMtTFZDTlFBV0M1MzJabHpfckF2Qm9yajZCMkI5dS1lM0k4dUR2Z0RjRGVZT0lfV2NPa0ZJdmF2WC1pcmw2SUlnbVhDY2w0RV9haW9tYW1YWDkyam5PdGpUNzZTc1UyZS1tN2thaklkcnNSSGpuWjZfRHdoeW9NZ1BJWDdPR016OGszY2NIRXZpQXRpenI0RlVfRHNnNGlv?oc=5",
+   "data": "2026-12-30T16:01:00Z",
+   "coletado_em": "2026-12-30T17:01:02Z",
+   "outras": [],
+   "possivel": true,
    "triagem": 9,
    "temas": []
   },
@@ -886,7 +959,12 @@
    "url": "https://www.folhavitoria.com.br/economia/falhas-no-pix-do-banestes-equipe-de-pazolini-pede-respostas-ate-dia-31/",
    "data": "2026-12-30T01:46:39Z",
    "coletado_em": "2026-12-30T03:31:58Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "portal jornal do norte",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNckNibzlicXphNVdaaV92NDJNUW1jbXFraDhMYktuSHE2TUdMZ0p0X1B4ekNTQUhvVXBWLXhMUm40bVRfNWNoYk1kai01QmZjMWdyeDFfZ2FHQ3VQTnc4dlBzSFg5R2h0U05pR3J2VlNCTUh5NTdxZzJXalZMWWlmYzhHUXpxMTl3MzBxNTl3bUtWSzl0YUhCMlNKSFhSaGFUei1tYURRX3FRZw?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
