@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-30",
- "gerado_em": "2026-12-30T01:17:19Z",
+ "gerado_em": "2026-12-30T03:31:58Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 13,
+   "lidos": 14,
    "aceitos": 5,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 41,
-   "aceitos": 12,
+   "aceitos": 13,
    "possiveis": 5
   },
   {
@@ -66,7 +66,7 @@
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
    "lidos": 7,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -89,9 +89,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 69,
-   "aceitos": 3,
-   "possiveis": 3
+   "lidos": 72,
+   "aceitos": 4,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 19,
+   "lidos": 25,
    "aceitos": 1,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -129,23 +129,23 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 23,
-   "aceitos": 1,
+   "lidos": 21,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 53,
    "aceitos": 0,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 32,
+   "lidos": 33,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 60,
    "aceitos": 1,
-   "possiveis": 12
+   "possiveis": 13
   },
   {
    "fonte": "Google Notícias",
@@ -218,8 +218,8 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
-   "possiveis": 1
+   "aceitos": 1,
+   "possiveis": 0
   },
   {
    "fonte": "Folha Vitória",
@@ -278,22 +278,75 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 480,
-  "possivel": 27,
-  "sigla_sem_ancora": 21,
-  "oficial_sem_tema": 4,
-  "oficial_divulgacao": 1,
-  "outro_estado": 28,
-  "generico_sem_ancora": 5,
+  "oficial_sem_tema": 5,
+  "possivel": 28,
+  "sem_contexto": 484,
+  "outro_estado": 24,
+  "generico_sem_ancora": 6,
   "exterior_sem_ancora": 30,
-  "sem_contexto_com_tema": 29,
-  "veiculo_excluido": 32,
-  "excluir": 27,
+  "sem_contexto_com_tema": 28,
+  "veiculo_excluido": 34,
+  "excluir": 28,
+  "sigla_sem_ancora": 20,
   "veiculo_outra_praca": 19
  },
  "itens": [
+  {
+   "id": "b44461b08675",
+   "titulo": "Estacionamento rotativo em Cachoeiro terá cobrança suspensa a partir de 1º de janeiro",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUVZWUW5LUHJ4NUxRdUI2aXNTUzhQR2d6cE45eDFjcm9jVDVORzE2VUJhNFNiWHNPeVF1QS1xNUo0LUVsVGp5Ty1QNUxaSDA4ODZzN2JfcDgzM1RwU3Zrd2F3Y3hOZ3hDRko4WWY1eERxU21jQUNYMDcyUHB3YlpWMlhGd0dNMG5XS2g4RHV4Skt2dTl5cWNkRUNIYk9zeHh3YTFfdXNjOVhfR053?oc=5",
+   "data": "2026-12-30T02:04:57Z",
+   "coletado_em": "2026-12-30T03:31:58Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "d4da8f9ff059",
+   "titulo": "Falhas no Pix do Banestes: equipe de Pazolini pede respostas até dia 31",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/falhas-no-pix-do-banestes-equipe-de-pazolini-pede-respostas-ate-dia-31/",
+   "data": "2026-12-30T01:46:39Z",
+   "coletado_em": "2026-12-30T03:31:58Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "9da7dbec8bdc",
+   "titulo": "Pazolini promete pente-fino na Cesan após crise da água e desafia nova direção a explicar desigualdade no abastecimento",
+   "veiculo": "Grafitti News",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNb0VuVkUtdE5XdWk0dkJ4ZmJtWlNmc0FyeEhpWlZPSE01NEk0TGJZTExQUlZ6TUhyRi1LQlA1ZDUtYnJFQ3U5ZmIwLXFpWWtlTEVxTkI0RktNbnVLYTBlZUF1OVA1dTY0QXZCRHlpNjRwZC1IQlNBTWZFWUNYdmI0QzQ0aWVsT0g4Z0V6NlpReHFSVi0wMW1VMVFhU0dlUXEtQzRVbTJPcllfNkJEZGFBRjlzODBEY1RJa3kyS3hFalZ1RmZ1bHY1aGs5RnpQLWQwQUdjMGd3RWxlUGpvUmJSTkt3?oc=5",
+   "data": "2026-12-30T01:04:00Z",
+   "coletado_em": "2026-12-30T03:31:58Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "ff073042612b",
+   "titulo": "De Colatina (ES) para o primeiro escalão do governo federal: Lula escolhe Jack Rocha para o Ministério da Igualdade Racial",
+   "veiculo": "Grafitti News",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNblJVMWRnREdTb2I4QXdEMTY0TlJ6NHFmc2tDcFJhOExKSlVkMzk4YXNlOXdnSmI5S05zZGliYlV1blVJSlQxRWlyalVmdmI0WUpKV3FtVzJaVXdBSGFNb2hsb2prdVh0OEx4bUdkSG5WRWZhb2RrQTlUTVBmelpXcHpLMTdVX25Rck1sWVR3WHZXcVdGTmZKM1pqSFVGRDBXaHNXNjNjZkRHM1NZZmlLeVdkOER3dFd5dWlfSF80Y3pfcldoWW5FME5PZFBNZUM4U2dGUFpZYTRDeTZCYk9KM0hB?oc=5",
+   "data": "2026-12-30T01:03:00Z",
+   "coletado_em": "2026-12-30T03:31:58Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "eb265269a2f2",
    "titulo": "Ufes abre concurso público com 25 vagas para professores; salário chega a R$ 13,7 mil",
@@ -405,6 +458,20 @@
    ]
   },
   {
+   "id": "59ba0825aee7",
+   "titulo": "MPES aciona Cesan por falta de água na Grande Vitória",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOHFGczd2VFRla0pLdHlwT2RucjdqbS1KTF9DYzlnMHdqR0l3b3ROcXFvMWQzMDVSRy0yYllZSVJsZ1dmVWVCVGtKc2NDVVdPbXI3UTBEMXlXUWRmRWUyZWhCV0VtUTQzY3FWeHpTT3NlQXN2MHIydGNHNDhuWXpDT05B?oc=5",
+   "data": "2026-12-29T21:14:28Z",
+   "coletado_em": "2026-12-30T03:31:58Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
    "id": "7301b37bf7fe",
    "titulo": "MPES aciona Justiça e pede R$ 1 milhão à Cesan por falta de água na Grande Vitória",
    "veiculo": "Tribuna Online",
@@ -416,6 +483,20 @@
    "triagem": 9,
    "temas": [
     "controle"
+   ]
+  },
+  {
+   "id": "4615a2e0c669",
+   "titulo": "Juiz nega absolvição de ex-servidores acusados de fraudar sistema do Detran",
+   "veiculo": "Repórter MT",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTE1jQ1BMT2tLZ1pzV2FuOWkwYXRmcllmZFROVmFjbWpaeVFGNnhfZmMxYkxRMkNoaVV0UkVlclpzYkJ1SElyVFVQaDNGanZOZzZiMHZlNEZsbE5mRHVZWE4ybkQ5Tk52c2RaaklPdEFGZEpHTFpmbnd6WDI2bnhVV0MxbVptbk5wSWhLTGJ0T2xFRTBjQWNlcW5iNGVrcWVwblZ1eUYxcGlxSFVvdFphQlJSNEU?oc=5",
+   "data": "2026-12-29T20:44:00Z",
+   "coletado_em": "2026-12-30T03:31:58Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
    ]
   },
   {
@@ -755,6 +836,18 @@
    "temas": []
   },
   {
+   "id": "372d716e3105",
+   "titulo": "SEC realiza, de 11 a 19 de janeiro, a matrícula na rede estadual de ensino totalmente online pela plataforma ba.gov.br",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTVdKYVMtUlUtVWdfX3JwTTJjNGRpMFlCcHk1bXJQc0llZThxU2lzOWpzajcyT3RNWmF1WFJ5YVRNVEEtQjVCT1VRZzRBdVZmSkhnWGtMdTVQQUlZeVl4M0dyazQ2b3AwalA2TnhVbzdIRXhCTnE0Nk1peFRZS0JoYkZmQzJwM01xTFdHcU5Hdjd0UEg3RzhGV0k2dml4LTFHN2dlNXpyRXJoejd1RER3REJWWGpWeVc4TTlyVlMxZ3dXWkpNenJQRGZEOHhPTGRXb3c4cGFYbmtaYUZ4Q3U4Yno3SUJkMkY2YnFaZVpPXzc?oc=5",
+   "data": "2026-12-29T16:24:17Z",
+   "coletado_em": "2026-12-30T03:31:58Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "d4661530b502",
    "titulo": "Detran inicia ações educativas em seis municípios",
    "veiculo": "vamos adiante",
@@ -842,6 +935,20 @@
    "triagem": 9,
    "temas": [
     "pessoal"
+   ]
+  },
+  {
+   "id": "f3d81aed8d7d",
+   "titulo": "Sefaz lança cartilha sobre CNPJ para produtores rurais pessoas físicas",
+   "veiculo": "MT Agora",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUmFvQ1hnTXR1MWtTcUozVFJWSjcxaFZDV0tLRVNFOWM2NVVWM3BSaTJFWmI5blFHaVdfQWtvREFjNi1QYXFLWGFnZExKakdXZUhLUVFTX3pmYkFZRTVvc1Y1WngyYnBWRXpzcDhoLXEwOHZFdExGV3kyYk5UaVpPcVE1aWJhLXJkOXF0dEhNbnZPOF9Ob1FaM09xRWFldHdGV2xJX25UbjBBN3VL?oc=5",
+   "data": "2026-12-29T13:27:04Z",
+   "coletado_em": "2026-12-30T03:31:58Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
    ]
   },
   {
