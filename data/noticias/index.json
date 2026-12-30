@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-30",
- "gerado_em": "2026-12-30T00:17:21Z",
+ "gerado_em": "2026-12-30T01:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -41,17 +41,17 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 7,
+   "lidos": 9,
+   "aceitos": 8,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 19,
+   "lidos": 21,
    "aceitos": 1,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 15,
+   "lidos": 19,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 23,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 58,
    "aceitos": 0,
    "possiveis": 7
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 32,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 60,
    "aceitos": 1,
    "possiveis": 12
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -280,20 +280,48 @@
  ],
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "oficial_sem_tema": 5,
-  "sem_contexto": 477,
-  "possivel": 26,
+  "sem_contexto": 480,
+  "possivel": 27,
+  "sigla_sem_ancora": 21,
+  "oficial_sem_tema": 4,
   "oficial_divulgacao": 1,
-  "outro_estado": 27,
-  "generico_sem_ancora": 4,
+  "outro_estado": 28,
+  "generico_sem_ancora": 5,
   "exterior_sem_ancora": 30,
-  "sem_contexto_com_tema": 28,
-  "veiculo_excluido": 30,
+  "sem_contexto_com_tema": 29,
+  "veiculo_excluido": 32,
   "excluir": 27,
-  "sigla_sem_ancora": 19,
   "veiculo_outra_praca": 19
  },
  "itens": [
+  {
+   "id": "eb265269a2f2",
+   "titulo": "Ufes abre concurso público com 25 vagas para professores; salário chega a R$ 13,7 mil",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/trabalho/concursos/ufes-abre-concurso-publico-com-25-vagas-para-professores-salario-chega-a-r-137-mil/",
+   "data": "2026-12-30T00:27:41Z",
+   "coletado_em": "2026-12-30T01:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "4fafcfcc2474",
+   "titulo": "Equipe de transição quer esclarecimento sobre falhas no Pix do Banestes",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/transicao-pix-do-banestes/",
+   "data": "2026-12-30T00:22:40Z",
+   "coletado_em": "2026-12-30T01:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
   {
    "id": "6f6bbd27b85e",
    "titulo": "Equipe de Pazolini quer respostas sobre apagão do Banestes até dia 31",
@@ -433,6 +461,14 @@
     {
      "veiculo": "Governo ES",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbl91MjBXWW5rN3VjQzZTWkwyZDV4ekFHUGx6RDJmeFhTYWt5WG9pUkhLX05sdl9hZEFuam5NbXBnSGxXbHhUVkM0UXdTMVVsRVZJeDRjY21CQXM3VGxyUjVVZnFHSHdrX2xNb0xBNENuUVJ0d19nYVJ0cDhrc0dBc3dkQ3Zqa0hVdUE?oc=5"
+    },
+    {
+     "veiculo": "SiteBarra",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVzBLdFJONF95V2xsdmpLZEc5YmxQa3RnQ3ZKZ3E3X2V1cWs3ajl6UVZHSWNXNmR0RUZuLWlOd04zZmpKc3RNQU9yS3FyMUZ1bG5PVGJPZG5sMm5VU1VvUDRUWEJpSmhOQUxObmY2MVZYVVU2dWl2V1ZPQWU3bFRQOEJ5MzBxRlVoUXN4WTI2bVhsX2c?oc=5"
+    },
+    {
+     "veiculo": "Agora ES",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaklPSkN5Nmc3YTBfNDU2bWNBQXh6RDJkWmkzRWh1NTc3cDQ3WnhwTUtGX0JPeExJakRmb1lhNWZPX2pqMVkzSnE1Ry1xbWlNTXZsUGc3NXBkSGNwRGdta01Rb3pfVnJpQ0tnUEtJcl8zRW1xSzJlaEFVelpkdDFhMFBmMnJodVYzQ1pkc1VzZVpvRVNVOGVoa2N2WmZpQQ?oc=5"
     }
    ],
    "possivel": true,
@@ -493,6 +529,18 @@
     "transicao",
     "governador"
    ]
+  },
+  {
+   "id": "69592ec6fcb1",
+   "titulo": "Secretaria de Estado da Saúde libera mais 200 frascos de vacina contra a mpox para a capital paulista",
+   "veiculo": "vamos adiante",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTmEtVGg4Yjk5VXdPQ1FENk9UQWctRk5VZloycTJHNE95QjdRUkZ6THBzSUhqNjdKUjZJMFljTWtnYjRhU2VGMGFIdlVBbGJRc2RJdzlKNG9lS2R6NHJJeXE0RUY2Z1duc0w3dzZRQlNtbUdZbnQ5Z0w4a1NvWWVqanItT2trYjRYV0ZVa1Z5X0IxalVaR2N5UTZVNlZZN2V1eGdYeVo5UXduRkxVcjNaWGVzUTlxUmdaVUxELWgwMGdMdk1SVEFuYjVBdllzQ0lJS2JXMlZSdFF0eVg0?oc=5",
+   "data": "2026-12-29T20:15:13Z",
+   "coletado_em": "2026-12-30T01:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "ac2175e37d56",
