@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-30",
- "gerado_em": "2026-12-30T22:47:11Z",
+ "gerado_em": "2026-12-30T23:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 36,
-   "aceitos": 15,
+   "lidos": 38,
+   "aceitos": 16,
    "possiveis": 6
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 21,
+   "lidos": 20,
    "aceitos": 4,
    "possiveis": 3
   },
@@ -73,9 +73,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 2,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -89,9 +89,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 79,
-   "aceitos": 9,
-   "possiveis": 3
+   "lidos": 81,
+   "aceitos": 10,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 33,
+   "lidos": 35,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -178,7 +178,7 @@
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 9,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 3
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 6,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -279,14 +278,14 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
   "oficial_sem_tema": 5,
-  "possivel": 32,
-  "sem_contexto": 444,
-  "sem_contexto_com_tema": 19,
+  "possivel": 35,
+  "sem_contexto": 466,
+  "sem_contexto_com_tema": 18,
   "sigla_sem_ancora": 16,
-  "veiculo_outra_praca": 19,
+  "veiculo_outra_praca": 20,
   "veiculo_excluido": 44,
   "generico_sem_ancora": 3,
   "outro_estado": 20,
@@ -294,6 +293,56 @@
   "excluir": 27
  },
  "itens": [
+  {
+   "id": "de45caf34bac",
+   "titulo": "Órgãos estaduais fecham no Ano-Novo; veja o que funciona em Cachoeiro",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd0ZIR3lJNW05bm52NW1kUV90UGZ1VTFCcDJQdUZ3U0hzc04zbXlSZUFyWWRDaDlsQUoxZTZGVTZockdZZkRqbkFnMkFpN0h3QjdfLXFmTTJhd3EzQllCeXRyU1Vkb1hwSEZoNHlHaWxQLWJZS29RWkdZNGdqRjFsZVVBb21aTnVLS2RhcjdnQ1Q5NEg5UUE?oc=5",
+   "data": "2026-12-30T23:06:12Z",
+   "coletado_em": "2026-12-30T23:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "de70b5ba4d3c",
+   "titulo": "Matrículas dos cursos técnicos Sedu e Ifes começam em janeiro no ES",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iWUZTWFpJYmI5MEpCN3oxV3RQV2lQV2FDTFhuT1hkV21rODNTeW5XVWE5d1Axbzg1NmVqLWF0UUxtOTVnQzZwMm1yNC1fdU1KSXllUGhCbTE5T2Q3YkFRYjM1ME5WLWdGYmE4WDVaS1VCRmRlVDE1anFR?oc=5",
+   "data": "2026-12-30T23:06:10Z",
+   "coletado_em": "2026-12-30T23:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "0d75460299f9",
+   "titulo": "Viana vai à Justiça contra Cesan por falta d’água e pede multa diária de R$ 50 mil",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/cotidiano/viana-vai-a-justica-contra-cesan-por-falta-dagua-e-pede-multa-diaria-de-r-50-mil/",
+   "data": "2026-12-30T22:52:36Z",
+   "coletado_em": "2026-12-30T23:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "97d946e6e15c",
+   "titulo": "Depois de MPES e Cariacica, Viana cobra Cesan por falta d'água",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/depois-de-mpes-e-cariacica-viana-cobra-cesan-por-falta-dagua-1226",
+   "data": "2026-12-30T22:48:15Z",
+   "coletado_em": "2026-12-30T23:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
   {
    "id": "c40dcd11a719",
    "titulo": "IPAJM abre concurso com salário de R$ 8,1 mil no ES; veja como se inscrever",
