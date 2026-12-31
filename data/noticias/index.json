@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-31",
- "gerado_em": "2026-12-31T20:17:15Z",
+ "gerado_em": "2026-12-31T21:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,23 +17,23 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 31,
+   "lidos": 30,
    "aceitos": 17,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 41,
-   "aceitos": 19,
-   "possiveis": 5
+   "lidos": 42,
+   "aceitos": 20,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 27,
+   "lidos": 28,
    "aceitos": 6,
    "possiveis": 5
   },
@@ -73,8 +73,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 3,
+   "lidos": 10,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -89,17 +89,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 68,
-   "aceitos": 9,
-   "possiveis": 5
+   "lidos": 64,
+   "aceitos": 8,
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 11,
-   "possiveis": 6
+   "aceitos": 10,
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 78,
+   "lidos": 77,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 55,
    "aceitos": 3,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 21,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 50,
    "aceitos": 8,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 11,
+   "lidos": 10,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 17,
-   "aceitos": 7,
+   "lidos": 14,
+   "aceitos": 6,
    "possiveis": 2
   },
   {
@@ -280,19 +280,45 @@
  ],
  "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "oficial_sem_tema": 4,
-  "sem_contexto": 508,
-  "possivel": 32,
-  "excluir": 28,
+  "sem_contexto": 503,
+  "possivel": 31,
+  "sigla_sem_ancora": 7,
+  "oficial_sem_tema": 2,
+  "excluir": 29,
   "veiculo_excluido": 42,
   "sem_contexto_com_tema": 17,
   "generico_sem_ancora": 6,
-  "exterior_sem_ancora": 4,
+  "exterior_sem_ancora": 5,
   "outro_estado": 22,
-  "veiculo_outra_praca": 14,
-  "sigla_sem_ancora": 8
+  "veiculo_outra_praca": 12
  },
  "itens": [
+  {
+   "id": "7c703dd1339a",
+   "titulo": "Ex-secretário do ES será braço direito de Alckmin no Ministério da Segurança Pública",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQl90M0RNUmI1Y1dId0F1d0pJbU5wd0NjbjlYV3FBUl91cjU1c240SVFQVGtOWDlOeWNMT2VYT2gtUGM2VlhocU9lNGN4WHZGd3Z2SEpJU3JKSk9yZ1dHdHBVbHY0bmh6ckxfckk4QXgyajNzTnh4b0F6eW5yVVNpVzVaOTBIYjFmRW02b0xzd3BibjZyMGozOGozUkdxeURzZXhYRkpRNmJZWGVVcTRvZ2JLREpWT1BSelBCbk8xeXk?oc=5",
+   "data": "2026-12-31T20:46:17Z",
+   "coletado_em": "2026-12-31T21:17:14Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "ed9c474736f3",
+   "titulo": "Pazolini acomoda PL de Magno Malta com duas secretarias e distribui espaços entre aliados no governo; 19 nomes são apresentados",
+   "veiculo": "Jornal Espírito Santo Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUzhwakFXbXY3MFR2ZTNTV3FLZmpqMjVha0RUa3ZtcEVpMXFXMmpYS0JXencwdkNMNDZzOWlTTWZ5WDg3dUFuVFkwVWJuWWhQdFVlOVR3RnA3eWY5aktfWkNFdG9PeFFsT0E5UWtTWHI3c0lqZjdOU0hLSjUyTHBjWUc4SFVmV2NFWDRzbmxEVVliU08zNmw2YURad2FoMmhjaU5GeVliZk0wbU1zVy11aVFBQW45LUlwZjlQX0t6b052dDNuUHlUNEVWTXJQUmc1LUlwX3BLaVpvVzhzY1kzMnhZdVVuWXFxUl9XNGZZUTlMS240RlBF?oc=5",
+   "data": "2026-12-31T20:29:33Z",
+   "coletado_em": "2026-12-31T21:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "0ee7a689eedb",
    "titulo": "Governo reduz desconto do imposto e gasolina pode subir já no Ano-Novo",
@@ -359,6 +385,21 @@
    "triagem": 9,
    "temas": [
     "financas"
+   ]
+  },
+  {
+   "id": "8edb08ea6e5c",
+   "titulo": "Pazolini anuncia Karla Malta e Lícia Caliman no secretariado",
+   "veiculo": "ES Brasil",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb0MyRWxiZ3NTVzFkdHI3MEtfOExzcnp3WEcxbk5UUlRlRkJMcDVjVFJxaXNmb2xFeWx6NmQ0UjY5eE5ZSTNrVlZ6cE9ZQnY5dDRGbGhMWlVCa0QwWmI1MzBRbWRoa0dXeVIzbkN6WWhZcHRZQzk3THQ4SmFkRVRIVA?oc=5",
+   "data": "2026-12-31T18:56:16Z",
+   "coletado_em": "2026-12-31T21:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
    ]
   },
   {
@@ -1816,6 +1857,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "f7c6506d97f0",
+   "titulo": "Ales destaca agricultura familiar, proteção à infância e transparência no balanço de 2026",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOGo1c0VoTV9xUW9BQk9MWlFybjdneTFTc2ptbmxZRlNFWjl3UEphSGFRMTMwRXhqb05xS2M4TjdkV2JzdXZsMjl2U2F5b2pkZUtlQVRqU3VGWERkaFlELVl4Z1hCUENvY084bnNOMi1GVVRyWEVYU0w3SXdQd0VPeV9xRkVkV3hrSVhDX3dWdTA4VlBFaFp6cWUzaVRnbUVBZlNrU3JuSFhoNU0ycFNGM1hXa0EwMERob2s3VUlLbTNXMTlqcVE?oc=5",
+   "data": "2026-12-30T15:01:07Z",
+   "coletado_em": "2026-12-31T21:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
   },
   {
    "id": "f36266ed56d6",
