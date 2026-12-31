@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-31",
- "gerado_em": "2026-12-31T19:17:38Z",
+ "gerado_em": "2026-12-31T20:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 29,
-   "aceitos": 16,
+   "lidos": 31,
+   "aceitos": 17,
    "possiveis": 4
   },
   {
@@ -33,24 +33,24 @@
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 4,
+   "lidos": 10,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 11,
-   "aceitos": 11,
+   "lidos": 10,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 26,
-   "aceitos": 4,
+   "lidos": 27,
+   "aceitos": 6,
    "possiveis": 5
   },
   {
@@ -65,17 +65,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 3,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -89,17 +89,17 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 69,
-   "aceitos": 10,
-   "possiveis": 4
+   "lidos": 68,
+   "aceitos": 9,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 10,
-   "possiveis": 7
+   "aceitos": 11,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 77,
+   "lidos": 78,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -137,8 +137,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
-   "aceitos": 2,
+   "lidos": 57,
+   "aceitos": 3,
    "possiveis": 2
   },
   {
@@ -154,7 +154,7 @@
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 50,
-   "aceitos": 9,
+   "aceitos": 8,
    "possiveis": 5
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 18,
+   "lidos": 17,
    "aceitos": 7,
    "possiveis": 2
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 5
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 4,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -279,21 +278,61 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 9,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
   "oficial_sem_tema": 4,
-  "sem_contexto": 482,
-  "possivel": 34,
-  "excluir": 27,
-  "veiculo_excluido": 43,
-  "sem_contexto_com_tema": 18,
-  "generico_sem_ancora": 5,
+  "sem_contexto": 508,
+  "possivel": 32,
+  "excluir": 28,
+  "veiculo_excluido": 42,
+  "sem_contexto_com_tema": 17,
+  "generico_sem_ancora": 6,
   "exterior_sem_ancora": 4,
   "outro_estado": 22,
-  "veiculo_outra_praca": 13,
+  "veiculo_outra_praca": 14,
   "sigla_sem_ancora": 8
  },
  "itens": [
+  {
+   "id": "0ee7a689eedb",
+   "titulo": "Governo reduz desconto do imposto e gasolina pode subir já no Ano-Novo",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVklqbU92aXczNk5McUZiTjlLVmdlNkczSldILXJlRFp5WHB3RzhJd3dVWUNHMkJMTkQ5NHBTOHRlS3ZQUUxNT1paOXBneERCeHhXV1BvaUdPN0dEaGNWQUtOQTUwOFJ6UmMwSS12UHZveldXTnV5VXhwUlM3YzAyZkw2ZVVHOGxiRS1aMzFHME1kWDd1djUzRQ?oc=5",
+   "data": "2026-12-31T20:14:56Z",
+   "coletado_em": "2026-12-31T20:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "128f0d8ac351",
+   "titulo": "Vídeo cita possibilidade de nova greve no Transcol, mas sindicato nega mobilização",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/espirito-santo/2026/12/greve-no-transcol-sindicato/",
+   "data": "2026-12-31T19:21:32Z",
+   "coletado_em": "2026-12-31T20:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "817edb55636b",
+   "titulo": "Pazolini anunciou 21 nomes até agora para compor Governo do Espírito Santo",
+   "veiculo": "A Notícia do Caparaó",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2diWkprSlAwcXRmeFlXM0JxTkVlRlE1ZXlSdGFPdDJNXy0xR2NGb2hSSWN2SzFxamZXME5uZXQ5aXhjeTh2M0ZHeEhPR2h6SUNhUW1lNnA5OEVNME5IRUhSWEQ5UE5jTUVnVDFKeGFGTGRHaFdrQjBEN3plc21rM1doYzQ4LXBnOFhYcDNJaEVTTVZ6clJtSzN0dFlYdXozY2c?oc=5",
+   "data": "2026-12-31T19:11:46Z",
+   "coletado_em": "2026-12-31T20:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "f32e202476fe",
    "titulo": "O que Pazolini diz sobre manter o Estado Presente? Veja planos para a segurança",
@@ -306,6 +345,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "373b819dfb2b",
+   "titulo": "MME fortalece ações de prevenção e reparação através do Novo Acordo do Rio Doce",
+   "veiculo": "folhaestado.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWUJvRXBLN0l6bjdSRHlMVzZ5S2dtbmltLTQwZ2NMaWJnQXp3RjBrZWVvZVNoTXJveE42dUJ5X0xVLV9ENXlIZ25kV2VZZ1BhWU1VaFpmUk1tdi1UMWd3TGR5MURRM0xkcnFYcHhIOWNtYTB3YU9STHBkZk1Kbmo5Ym5nXzcxNkotNkJfS1ZJTUpmLUNyNjhMWkhEWVh3SXRIMW10bmZzdXMxVnc?oc=5",
+   "data": "2026-12-31T19:00:00Z",
+   "coletado_em": "2026-12-31T20:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
    ]
   },
   {
@@ -364,6 +417,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "0f7e18692358",
+   "titulo": "Alckmin anuncia coordenador de programa contra violência no ES como secretário-executivo na Segurança",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/alckmin-anuncia-duboc/",
+   "data": "2026-12-31T18:36:39Z",
+   "coletado_em": "2026-12-31T20:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "33881b9f952f",
@@ -472,6 +537,20 @@
    "temas": [
     "governador",
     "financas"
+   ]
+  },
+  {
+   "id": "e772b7ca893f",
+   "titulo": "Pazolini anuncia Karla Malta para comandar Secretaria de Ciência e Tecnologia",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjdWaFlPdmF2TVY3NEcxZExRY3ZUeFBLNC16R0xLbUFZZUp3akprMEVpNGlTZ0dEUHNtaVlLWUlXWTl2U3BZT0ZjaW1VYXNsakkyMFU2VVotQ1VpRm05Ri1DQVh2cWtjVkk3bTEwQnMzanFYX0tJWGtKRS1NcWdBYjE0bXZ1U3NMblo3dGE5MDNRTjJMMHdkV2tzZFQxUEVyN2dtQ0JKU2FzamJON2xRbkQzNDJHNF82d0NmYjY5d3BaYm9wNUE?oc=5",
+   "data": "2026-12-31T18:07:20Z",
+   "coletado_em": "2026-12-31T20:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
    ]
   },
   {
