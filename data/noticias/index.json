@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-31",
- "gerado_em": "2026-12-31T01:17:17Z",
+ "gerado_em": "2026-12-31T03:42:26Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 42,
-   "aceitos": 17,
+   "aceitos": 19,
    "possiveis": 7
   },
   {
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 10,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 17,
+   "lidos": 22,
    "aceitos": 4,
    "possiveis": 5
   },
@@ -57,8 +57,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 0,
-   "aceitos": 0,
+   "lidos": 1,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 81,
+   "lidos": 80,
    "aceitos": 10,
    "possiveis": 4
   },
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 11,
+   "lidos": 13,
    "aceitos": 1,
-   "possiveis": 3
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -129,23 +129,23 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 28,
-   "aceitos": 2,
+   "lidos": 37,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
+   "lidos": 62,
    "aceitos": 2,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 35,
+   "lidos": 32,
    "aceitos": 0,
    "possiveis": 3
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 50,
+   "lidos": 49,
    "aceitos": 5,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 6,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -278,21 +278,35 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
   "oficial_sem_tema": 5,
   "possivel": 38,
-  "sem_contexto": 467,
-  "sigla_sem_ancora": 16,
+  "sem_contexto": 475,
+  "sigla_sem_ancora": 15,
   "sem_contexto_com_tema": 17,
-  "veiculo_outra_praca": 21,
-  "generico_sem_ancora": 4,
-  "outro_estado": 20,
+  "generico_sem_ancora": 6,
+  "veiculo_excluido": 47,
+  "outro_estado": 22,
   "exterior_sem_ancora": 9,
-  "excluir": 26,
-  "veiculo_excluido": 42
+  "excluir": 28,
+  "veiculo_outra_praca": 16
  },
  "itens": [
+  {
+   "id": "1047aeef16e4",
+   "titulo": "Governo do ES inaugura Complexo de Saúde Norte de R$ 367 milhões em São Mateus",
+   "veiculo": "Tribuna Norte Leste",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ3JaY1ZKeTAtOHNyemRBVkdnZWp1YzhRYlB3T25QVDhxamFLZjY3ZHhUTVZGS3IyZkpEVEtsWkVwR21Ea2U3U0NXQmtLQmdtZkRnRVMwNlAwZ1QxOGVCb2h6R2s2R0ZBRU1pVFRtWHR6NUllZm9zRDJNa0FwVjJMQXNIRU1wQTNITEI3Vm9UM0NUd3M2dnkyd1BPSGhfVGVnNXlYODlNUi05RlNUYzVYTA?oc=5",
+   "data": "2026-12-31T03:22:50Z",
+   "coletado_em": "2026-12-31T03:42:26Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "de45caf34bac",
    "titulo": "Órgãos estaduais fecham no Ano-Novo; veja o que funciona em Cachoeiro",
@@ -514,6 +528,18 @@
    ]
   },
   {
+   "id": "ffc81258ca12",
+   "titulo": "Transcol pode exigir quase R$ 1 bilhão em 2027",
+   "veiculo": "ES Hoje",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ka0FTSXI1THczcFctWDBTcGp3NHpPUkk1ek5BVnB6OXYyMXVDbHB3M2x0WXUyQTAwWnZiZ3NyXzNQR0cxak02LXA4anZqYjVqc2pKd0ZYdDVmeGg0V3FzNUt4b0FSYkliQXNWaWFYcThtZw?oc=5",
+   "data": "2026-12-30T19:44:56Z",
+   "coletado_em": "2026-12-31T03:42:26Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
    "id": "261a2e5d8b50",
    "titulo": "Transcol pode exigir R$1 bi; Orçamento prevê R$389,6 mi",
    "veiculo": "ES Hoje",
@@ -542,6 +568,10 @@
     {
      "veiculo": "Inteligência Brasil Imprensa",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaktLczQ4UGhVcXpuYkY4OXE2UG1WUC1JbVlGRFpIRTlKN2tEOU81LTh0cG5CazZiUlFUalE5ODRYQmwyTXhJTkp6SFRnYWdHWnpSWV9yNGNKWVgyb0VBQ0RSSzIzclE0NEtIaE5qV0pUbm1SZnJGcEJwTmZqQm0weEJyLXhoS2FBWHVtSFJCN09TeHdnSGluMzFHNmNhcFljZEFCRWZPSjRZVzFDT05oRS0wQW9RU2ZmRmcyXzBheG90dzFoUG9nVE9SSQ?oc=5"
+    },
+    {
+     "veiculo": "Arena de Notícias",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNlBCNEFQOUVnTlRTT3hwUEczMy1nUktNeDdxdlp4QzB2R21ORGtSdmhQdThudWlrM25SdXNJNFlIWnNMbHNYQ2F4NTRlaE1XaHJVM1hVcnVQV3FCN3E3MHo0V3FJclZUZGljUWliMWFFS2JydFpMdEVoa3ZoazJBczFwM3pjeGJvY2JqaEZuaURFUnRHcFF2bzJLMTlDX3JmZjlpVkppaUhkVzlDbkhYTVNqS0ZJbkptQ1hHbjR4ZjdfZVQzN0Q0LTNWQ242X3A2cW11bEwxN2ZUcU0?oc=5"
     }
    ],
    "possivel": true,
@@ -993,12 +1023,30 @@
     {
      "veiculo": "Rio Verde News",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObUgtS0k0RmZQQXQ1a1d2TTFVTjNuRm9pcHFxNTMyT0pJZ0U4bE1PekZIN2lTZEw5ZGFGaHcyYzBNeWUxeVJYb2h2bHFTY2MyMlVuek1tODVCUVp6UWxsTzl5emk3Q0JoZzVaQlY0S3l4ZmpmSUhPbWxoSmM5WEROOUdoZVQtVkxDNWJhZmJZeXQ3b0xoenA4bzBETGpuSm9sT0w1dF9Cd0FhYVBrQjJQLUFXSXZyRHJxU1dlaWh3OFVENUx0NlF1MDBJZEpPVXFnUDBhNDJyWFhnR0NoQ1E?oc=5"
+    },
+    {
+     "veiculo": "Arena de Notícias",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSmcwSE9kRnROb0dIZUtBYWhUaXFCQXEwQ3Rhd2l6cWl2bkpscWxhZHVDelFiUVBXcXZmcFY4Yi1SUFFWOEhiTzYtSUUya2U1RDVXaVlwQ2FSUXpDVGU0T0ZYcDFPVUs2aHJfUVE3Zzc2aG5RaFlmeVRyM0pkM25IeTBsWWFlUU1jLXA4eDdjUjdvQ2ZtT05pSHN5WHUtUUQ1QUctQjJ1Tk5NZDI0bUNySnJZb1hUNmRZYmRTTl9FUGx1enRWTHllVHJ2VHFYOTFZZVRPclF6MzI3MW9oUGhnZi1n?oc=5"
     }
    ],
    "possivel": false,
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "cb21cc801bd5",
+   "titulo": "Equipe de transição pede ao Banestes esclarecimentos sobre falhas nos serviços bancários",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWnRaTVY5dUI5WGZyQTh3WFRtZWJHQUNnVEViNGVlakJFdGhqZ0UxZmREN1VmOUFIdDluaVB4ZktuRUtOY0V5V3ZWYUpYOVFCVU5idW1GNFk5MnV4U3BJNTlkQ0tkZGZ1SDRDZk82UnVoZXNMcVFpN1lXQnZrZ0NMUGZ2VnYybERtTHdxdTJIVG00eWtWRXNUdTkwN2FFak42UWtpQk11QlVVbWJlU3VYRFVZOA?oc=5",
+   "data": "2026-12-30T14:29:20Z",
+   "coletado_em": "2026-12-31T03:42:26Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
    ]
   },
   {
