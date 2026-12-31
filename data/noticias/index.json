@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-31",
- "gerado_em": "2026-12-31T18:17:15Z",
+ "gerado_em": "2026-12-31T19:17:38Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,25 +17,25 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 27,
-   "aceitos": 14,
+   "lidos": 29,
+   "aceitos": 16,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 43,
-   "aceitos": 20,
-   "possiveis": 6
+   "lidos": 41,
+   "aceitos": 19,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 3,
-   "possiveis": 2
+   "lidos": 9,
+   "aceitos": 4,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -57,7 +57,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -74,8 +74,8 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
-   "possiveis": 3
+   "aceitos": 3,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 67,
-   "aceitos": 9,
+   "lidos": 69,
+   "aceitos": 10,
    "possiveis": 4
   },
   {
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 10,
-   "possiveis": 8
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 74,
+   "lidos": 77,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 56,
+   "lidos": 55,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 23,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 10,
+   "lidos": 11,
+   "aceitos": 11,
    "possiveis": 0
   },
   {
@@ -210,15 +210,15 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
-   "possiveis": 2
+   "aceitos": 5,
+   "possiveis": 5
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -226,16 +226,17 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
-   "possiveis": 0
+   "aceitos": 5,
+   "possiveis": 1
   },
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 4,
-   "possiveis": 0
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -251,7 +252,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 2,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "A Gazeta",
@@ -278,21 +279,158 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 8,
+ "novos_na_coleta": 9,
  "descartes_na_coleta": {
   "oficial_sem_tema": 4,
-  "sem_contexto": 508,
-  "possivel": 33,
-  "excluir": 28,
-  "sigla_sem_ancora": 9,
-  "veiculo_excluido": 45,
-  "sem_contexto_com_tema": 17,
+  "sem_contexto": 482,
+  "possivel": 34,
+  "excluir": 27,
+  "veiculo_excluido": 43,
+  "sem_contexto_com_tema": 18,
   "generico_sem_ancora": 5,
+  "exterior_sem_ancora": 4,
   "outro_estado": 22,
-  "exterior_sem_ancora": 5,
-  "veiculo_outra_praca": 13
+  "veiculo_outra_praca": 13,
+  "sigla_sem_ancora": 8
  },
  "itens": [
+  {
+   "id": "f32e202476fe",
+   "titulo": "O que Pazolini diz sobre manter o Estado Presente? Veja planos para a segurança",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/o-que-pazolini-diz-sobre-manter-o-estado-presente-veja-planos-para-a-seguranca/",
+   "data": "2026-12-31T19:00:00Z",
+   "coletado_em": "2026-12-31T19:17:38Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "23cdb9054f8c",
+   "titulo": "Secretariado de Pazolini: Karla Malta e Lícia Caliman",
+   "veiculo": "ES Brasil",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb0MyRWxiZ3NTVzFkdHI3MEtfOExzcnp3WEcxbk5UUlRlRkJMcDVjVFJxaXNmb2xFeWx6NmQ0UjY5eE5ZSTNrVlZ6cE9ZQnY5dDRGbGhMWlVCa0QwWmI1MzBRbWRoa0dXeVIzbkN6WWhZcHRZQzk3THQ4SmFkRVRIVA?oc=5",
+   "data": "2026-12-31T18:56:16Z",
+   "coletado_em": "2026-12-31T19:17:38Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
+  {
+   "id": "11c531cd5f98",
+   "titulo": "Filha de Magno Malta é anunciada como secretária no governo Pazolini",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/filha-de-magno-malta-e-anunciada-como-secretaria-no-governo-pazolini/",
+   "data": "2026-12-31T18:55:36Z",
+   "coletado_em": "2026-12-31T19:17:38Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "5116f7caf3a5",
+   "titulo": "Santos vai manter contrato de Diógenes ativo até o fim com pagamentos à família",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/santos-vai-manter-contrato-de-diogenes-ativo-ate-o-fim-com-pagamentos-a-familia-1226",
+   "data": "2026-12-31T18:44:25Z",
+   "coletado_em": "2026-12-31T19:17:38Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
+  {
+   "id": "ae08796e7972",
+   "titulo": "Pazolini anuncia Lícia Caliman como secretária de Turismo do ES",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOEJKM1pSS3JESVN2RGFyYnU0U2p0R2FUZEVkbEhqQkFLdFpfUTg4UGl3aU1PS2MxX3JsS3MyOW0tREd0R3IwZGwyVUwxd2c5bC1ocXR3LTEzZGlxQ21idWpjb0VOYlpXdWRoQ1d4WHdaa25ISG9UMFJRV1VvQ2xzaTI5Mm8ySDRCbVJFVUFMaw?oc=5",
+   "data": "2026-12-31T18:39:49Z",
+   "coletado_em": "2026-12-31T19:17:38Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "33881b9f952f",
+   "titulo": "Alckmin anuncia secretário do ES como o número 2 da Segurança Pública",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/alckmin-anuncia-secretario-do-es-como-o-numero-2-da-seguranca-publica-1226",
+   "data": "2026-12-31T18:35:37Z",
+   "coletado_em": "2026-12-31T19:17:38Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "be4c66994630",
+   "titulo": "Duboc vai assumir Secretaria-Executiva do Ministério da Segurança Pública",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/duboc-vai-assumir-secretaria-executiva-no-ministerio-da-seguranca-publica/",
+   "data": "2026-12-31T18:34:57Z",
+   "coletado_em": "2026-12-31T19:17:38Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "da443e261ecd",
+   "titulo": "Pazolini anuncia Karla Malta para a Secretaria de Ciência e Tecnologia",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaXYxMzA1Z29UV1hxUFl6QmZuNjVFR2hQczN6cF9Cc1pjdlQ1Mkx4NGM3amdKQ1RtV2k0dEZBdHZYbE9UX3Z2LUQ1X1UtRWVFWkU3Yk5BYnBiekdxa2tBc0F4UlBCcHF3bWJnSUg2YTVTSENxcGhwUzZ1V1NwRGVobTJheTNEblJqOGZnX2E4dTZ4bGVUdmVocEFodw?oc=5",
+   "data": "2026-12-31T18:30:52Z",
+   "coletado_em": "2026-12-31T19:17:38Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "0e72977ec108",
+   "titulo": "Governo Pazolini: superintendente do Hifa defende fortalecimento dos hospitais filantrópicos",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTkx6TVZLSnYwRFMxek5KcVdwQTVlbkdjN04tRGhVZk1fcjVHTm9fZi04MEp2SnFjU3cyWFVodHJFYzlFTWg3MHNmcjlqcTRONkxMYkRqdi0yV3VwOTcxU0pxeF83NFo2TDZLbk54aFNBcjc5YXpQcnpNYWQ4b3Ztdnl2dzVwOVRCdlJoNERabzhUaGQ2Tkxnc0RUQjA4QmY0OHgzT043RVpfUHZrcXlORWhiOGVldHM2STRDTkYtUi1iNlU?oc=5",
+   "data": "2026-12-31T18:30:00Z",
+   "coletado_em": "2026-12-31T19:17:38Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "3674559e0896",
+   "titulo": "Contratos que atravessam governos: estabilidade regulatória na infraestrutura",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/artigos/contratos-que-atravessam-governos-estabilidade-regulatoria-na-infraestrutura-1226",
+   "data": "2026-12-31T18:26:47Z",
+   "coletado_em": "2026-12-31T19:17:38Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "contratos"
+   ]
+  },
   {
    "id": "44e58b52253a",
    "titulo": "Filha de Magno Malta vai assumir secretaria de Pazolini",
@@ -385,6 +523,20 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOUVnUE5ZbWRuUzVtQzJKU0FtSzZjS1huei1aZmN3c0Q1NjM4cnVOeHdmRk54WmpIcm9SSHFzaWZEZDJRMG9yc3RPLXhrUzRHeUhIekl3S2VDZFM2bU1UT3VJQ2NVUmoyMHdhel90RmNybTFCQjFYMGdJb1A1V2xSWnhDUDZmU0sxcEsxQldfbl9HNi10YXBEZU8tRS1LaHM?oc=5",
    "data": "2026-12-31T17:31:54Z",
    "coletado_em": "2026-12-31T18:17:15Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "d7aa3f78b44b",
+   "titulo": "Pazolini anuncia mais duas secretárias para o governo do ES",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/politica/pazolini-anuncia-licia-nascimento-caliman-como-secretaria-de-turismo-1226",
+   "data": "2026-12-31T17:22:30Z",
+   "coletado_em": "2026-12-31T19:17:38Z",
    "outras": [],
    "possivel": false,
    "triagem": 9,
@@ -1876,6 +2028,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "a27a37519b1c",
+   "titulo": "Equipe de transição envia ofício ao Banestes solicitando esclarecimentos sobre falhas nos serviços bancários",
+   "veiculo": "rede noticia es",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSnJ5TkIxVnpCM1ctR0sxRXNmRkFMd25VN3hUQlhkbkRfTWp2X190bzhoZ291eEFXZV9GQ1d3UFlzN3Y0bzFiZEUwaDZRQmVpWkhobDYxN1J1U05VRlExM3ZKQ2dFZDgwaUlaajQ1NUZXb2E3WjFFQ29IWXVQTVVXVjc5YUQ4TFNaRm0zVjcwRWR2eDJBc2NlSHo0Q2tjYkRjVDNFRENKTWtaVGZ6NDE5MFdaQ1pRaW1kUzE3MEQxZ0JzRDItWGNOaEd6b2M?oc=5",
+   "data": "2026-12-30T11:32:36Z",
+   "coletado_em": "2026-12-31T19:17:38Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
   },
   {
    "id": "777443a29aea",
