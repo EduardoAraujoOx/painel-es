@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-31",
- "gerado_em": "2026-12-31T21:17:14Z",
+ "gerado_em": "2026-12-31T22:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,23 +17,23 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 30,
+   "lidos": 29,
    "aceitos": 17,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 42,
-   "aceitos": 20,
-   "possiveis": 4
+   "lidos": 40,
+   "aceitos": 19,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 28,
+   "lidos": 27,
    "aceitos": 6,
    "possiveis": 5
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 10,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 7,
-   "aceitos": 0,
+   "lidos": 8,
+   "aceitos": 1,
    "possiveis": 2
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 77,
+   "lidos": 73,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
-   "aceitos": 3,
+   "lidos": 54,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 21,
+   "lidos": 24,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 9,
+   "lidos": 9,
+   "aceitos": 8,
    "possiveis": 0
   },
   {
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
+   "aceitos": 6,
    "possiveis": 1
   },
   {
@@ -278,21 +278,35 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
-  "sem_contexto": 503,
+  "sem_contexto": 500,
   "possivel": 31,
-  "sigla_sem_ancora": 7,
   "oficial_sem_tema": 2,
-  "excluir": 29,
   "veiculo_excluido": 42,
-  "sem_contexto_com_tema": 17,
+  "sem_contexto_com_tema": 16,
   "generico_sem_ancora": 6,
+  "excluir": 28,
   "exterior_sem_ancora": 5,
-  "outro_estado": 22,
-  "veiculo_outra_praca": 12
+  "outro_estado": 21,
+  "veiculo_outra_praca": 13,
+  "sigla_sem_ancora": 6
  },
  "itens": [
+  {
+   "id": "a4a339b55c37",
+   "titulo": "Pazolini vai anunciar todos os secretários antes da posse",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/pazolini-vai-anunciar-todos-os-secretarios-antes-da-posse/",
+   "data": "2026-12-31T22:00:00Z",
+   "coletado_em": "2026-12-31T22:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "7c703dd1339a",
    "titulo": "Ex-secretário do ES será braço direito de Alckmin no Ministério da Segurança Pública",
@@ -466,7 +480,12 @@
    "url": "https://eshoje.com.br/politica/2026/12/alckmin-anuncia-duboc/",
    "data": "2026-12-31T18:36:39Z",
    "coletado_em": "2026-12-31T20:17:15Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Santa Portal",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaUIyeVV6R2wzWFJMb2JGS0RnMVJpY0ZSNlFWa1REaVQ0YUFOdUM5UHRjSEpIekVhdllSSWpsT21zSzhtNV81RkNrTE9URVNTTFZwMUplaGxyUGpZeHE3WS1QcWctZ2lfQ3NLOS05aUpkekxoVThHYVplX2c5Tmd2SjhQM0RiWTltTHd6SDV5VXJEbFdUVmpieXZURkZnOVJZSkxtZ1ZiTER0TWcyMnp3dTdib0pQbWxkVG4wZTNOZmthZGJ4aFd2N2JPOHV1dVJ4?oc=5"
+    }
+   ],
    "possivel": true,
    "triagem": 9,
    "temas": []
@@ -790,6 +809,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "6d61d097382c",
+   "titulo": "Falta d'água: Cesan entrega relatório, mas MPES cobra informações complementares",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/cesan-tem-ate-esta-quinta-31-para-detalhar-abastecimento-e-entrega-de-agua-ao-mpes-1226",
+   "data": "2026-12-31T15:57:13Z",
+   "coletado_em": "2026-12-31T22:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
   },
   {
    "id": "41a6c1fcaa03",
