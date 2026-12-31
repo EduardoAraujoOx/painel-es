@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-31",
- "gerado_em": "2026-12-31T13:17:29Z",
+ "gerado_em": "2026-12-31T14:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 42,
-   "aceitos": 22,
+   "lidos": 41,
+   "aceitos": 20,
    "possiveis": 6
   },
   {
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 10,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 23,
+   "lidos": 21,
    "aceitos": 4,
    "possiveis": 4
   },
@@ -89,16 +89,16 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 77,
+   "lidos": 79,
    "aceitos": 9,
-   "possiveis": 4
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 8,
+   "aceitos": 9,
    "possiveis": 7
   },
   {
@@ -114,7 +114,7 @@
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
    "lidos": 11,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 3
   },
   {
@@ -129,23 +129,23 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 51,
-   "aceitos": 1,
+   "lidos": 52,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 57,
    "aceitos": 3,
-   "possiveis": 6
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 27,
+   "lidos": 24,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -154,8 +154,8 @@
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 51,
-   "aceitos": 8,
-   "possiveis": 5
+   "aceitos": 9,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 10,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
@@ -193,9 +193,9 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 18,
+   "lidos": 16,
    "aceitos": 5,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -210,8 +210,8 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
-   "possiveis": 3
+   "aceitos": 5,
+   "possiveis": 4
   },
   {
    "fonte": "Folha Vitória",
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 4,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -279,21 +278,97 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 6,
  "descartes_na_coleta": {
   "oficial_sem_tema": 4,
-  "sem_contexto": 484,
-  "possivel": 35,
+  "sem_contexto": 503,
+  "possivel": 37,
   "excluir": 29,
-  "sigla_sem_ancora": 13,
-  "veiculo_excluido": 41,
-  "sem_contexto_com_tema": 13,
+  "sigla_sem_ancora": 12,
+  "veiculo_excluido": 38,
+  "sem_contexto_com_tema": 15,
   "generico_sem_ancora": 4,
-  "outro_estado": 21,
-  "exterior_sem_ancora": 4,
-  "veiculo_outra_praca": 16
+  "outro_estado": 19,
+  "exterior_sem_ancora": 5,
+  "veiculo_outra_praca": 15
  },
  "itens": [
+  {
+   "id": "a165e6021f4b",
+   "titulo": "Apagão do Pix: Banestes admite falhas técnicas, mas não explica causas ao MPES",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/economia/apagao-do-pix-banestes-admite-falhas-tecnicas-mas-nao-explica-causas-ao-mpes-1226",
+   "data": "2026-12-31T13:59:31Z",
+   "coletado_em": "2026-12-31T14:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "b88249686603",
+   "titulo": "IPAJM abre concurso com salários de R$ 8,1 mil; veja vagas",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/oportunidade/2026/12/ipajm-abre-concurso-vagas/",
+   "data": "2026-12-31T13:46:48Z",
+   "coletado_em": "2026-12-31T14:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "bb6c545b9659",
+   "titulo": "Detran suspende atendimento presencial em Marabá até 12 de janeiro",
+   "veiculo": "Portal Debate",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTTlhbDJkcnhqeWxvU2k1bTU2STNWM0pUTGZhVktPTnotNWZnNi10Q19oVkNOZ0JobzRYa2tQdl96cDVqaHpmU2VWSHJIVjFpUzRyaGtnVkQ1b2d3RWZzaDNvRW5CNUdrckVtbjk5Y29IYU53eFdENEFRM1g3TnJSZksxb29VQlYyWU05OEk4WVJ4VEoycmVLU1N5X2I?oc=5",
+   "data": "2026-12-31T13:44:03Z",
+   "coletado_em": "2026-12-31T14:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "d37d6f8639c3",
+   "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro com custo de R$ 1,8 bi",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-1-8-bi-1226",
+   "data": "2026-12-31T13:35:46Z",
+   "coletado_em": "2026-12-31T14:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "02d483e4608f",
+   "titulo": "Transcol para as praias ganha reforço no verão",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYYkx1eHVLdTV4QUFXaVMxSC1idFBJS3pUUDNIejgtTmpaMTdsSFNwWHVUUDNKREhkQlJZSkJmSDFaRm1QMno5ejJyOWt4STBGRWxrZHhfcjBWWkxCRW1pblMtVy1venBaR2Z3d2dWaGtsSHZQb1VvVzVqMA?oc=5",
+   "data": "2026-12-31T13:29:49Z",
+   "coletado_em": "2026-12-31T14:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
+  {
+   "id": "9125080fae65",
+   "titulo": "Governo cassa aposentadoria de Silvinei Vasques, ex-diretor da PRF condenado na trama golpista",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd05LdGRJODRjdmlyYlB0RWtnWGZBRlppTV9IWUhjS19TTGlWajkyR3ZqeC04d2Qzb005RXpVUWpSUnBobGVvdjdFM2FsUWREN0hKb2RhVXZCbmFxV3hhM3BtQmhBMGxFNE9XbVBneEh6Y2oyVDFZSU9uY2haZWRkRUI2MU1fUk1UTlhSLVA3eTBhVTdtYnVCMUJWRHJVQlNSNHppNndzMlA2UGk3aGxHWkhNSEp1NDA?oc=5",
+   "data": "2026-12-31T13:28:25Z",
+   "coletado_em": "2026-12-31T14:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "8b25bfabc699",
    "titulo": "Expectativas para últimas indicações de Lorenzo Pazolini",
@@ -338,6 +413,20 @@
    ]
   },
   {
+   "id": "c63f34c3bf00",
+   "titulo": "Prazo vence hoje: equipe de Pazolini quer saber quanto custará a crise do Banestes e quem pagará os prejuízos",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/crise-do-banestes-custos/",
+   "data": "2026-12-31T12:20:08Z",
+   "coletado_em": "2026-12-31T14:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
    "id": "6588bda1003b",
    "titulo": "Crise do Banestes: transição de Pazolini cobra custos",
    "veiculo": "ES Hoje",
@@ -359,7 +448,12 @@
    "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/31/falta-dagua-viana-aciona-justica-contra-cesan-apos-registros-de-desabastecimento.ghtml",
    "data": "2026-12-31T12:09:37Z",
    "coletado_em": "2026-12-31T12:17:19Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "G1",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY1lUYzBIY1FZa3d1QjV2aXJsckhla2lwbXpaSHNRYks5eVptNWNyNXRwVzB2aEFpc3NsSmlReFZGZFRjRl9RMmMxU1FHV2Q2R19fb2I0UHl6UTFuNy0xMmt0UG5zQlljNjR5QXBCOVFOdFEyNzBUaVNLUDRHdWZiWEo3ZjVjM2M0YlhvMHFGMmJ4bHVYX1F1VEVGQ1hhMkZzaGc0dDlsdEVpZUxTYkU1S3NpUEU2dkFCQWlaWjVFd1phaG4tOTVfUm96dkZJdkh6UEZ0MWowb1prQk9P0gHrAUFVX3lxTE1QQmhUMWxsZlNFY1lsWVd6TENhcjNMNlZVM0U0TFB3dkR6NXRXeGNjMUNwd0Z5RjFodEFhdEF3T3Z6THVjNkxyTEFsclRhMUVtR1lfczdicGFjcHBpeTdkMWhuanNhQlZIQ05LSS10M2dlNnFLdXlQYTlzSXp5ZU56WGNCUEpST090UW9EUnZjWDFHRDJHRWVxTW9CM2RkQk1iX2lqaEJqLUV4X2ljVm10aHpHUG5GWnZlVnl4eF9JNks4ZTl5RjZXclpycmRuU0ZqZG5faUd2bkZzOTZfN0JRdTdYV2xTV0p2cTg?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": []
@@ -389,6 +483,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "edeb3cb30511",
+   "titulo": "Empresário capixaba: como planejar 2027 com novos impostos",
+   "veiculo": "Folha Vitória",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JNW41b1N4OVJhLWRUdkpxNmJQRDV6OEloUTYzbG5CREhqVUdzVnNUV3l0UnVMSm9qZzFaQVB3REgwbVJhVDJKRGhIUFJWdndsd2NFMFExaUtHM2JYRDhEZjIzVzdqa2h2UGNuNHFRSW4?oc=5",
+   "data": "2026-12-31T10:00:00Z",
+   "coletado_em": "2026-12-31T14:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
   },
   {
    "id": "db9a886ac756",
