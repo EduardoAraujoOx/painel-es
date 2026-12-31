@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-31",
- "gerado_em": "2026-12-31T22:17:13Z",
+ "gerado_em": "2026-12-31T22:41:00Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 29,
+   "lidos": 31,
    "aceitos": 17,
    "possiveis": 2
   },
@@ -27,7 +27,7 @@
    "ok": true,
    "lidos": 40,
    "aceitos": 19,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -74,7 +74,7 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 64,
+   "lidos": 63,
    "aceitos": 8,
    "possiveis": 4
   },
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 10,
-   "possiveis": 6
+   "aceitos": 11,
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 73,
+   "lidos": 78,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 56,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 26,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -258,7 +258,7 @@
    "consulta": "https://www.agazeta.com.br/colunas/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 1,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -278,18 +278,18 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 500,
-  "possivel": 31,
+  "sem_contexto": 512,
+  "possivel": 29,
   "oficial_sem_tema": 2,
-  "veiculo_excluido": 42,
-  "sem_contexto_com_tema": 16,
+  "veiculo_excluido": 44,
+  "sem_contexto_com_tema": 15,
   "generico_sem_ancora": 6,
   "excluir": 28,
-  "exterior_sem_ancora": 5,
-  "outro_estado": 21,
-  "veiculo_outra_praca": 13,
+  "exterior_sem_ancora": 4,
+  "outro_estado": 22,
+  "veiculo_outra_praca": 12,
   "sigla_sem_ancora": 6
  },
  "itens": [
@@ -1938,6 +1938,20 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "bc07581f970e",
+   "titulo": "MPES cobra respostas do Banestes sobre falhas em serviços financeiros",
+   "veiculo": "Diário do Estado",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU3duWjJSMVM2aFo3TlBrUmx1VEVQWTdvUkpNS2ItZkZ5VXFUYmFzbVJPeWFtZ2tQcmZ3ZVJES3FkMlJHRkR3bFlTVWtRWnNuUG5xaHdNekQyV2hqajRuYmcyQWxDcC15S1pLaXNoNzJQbV85VDNpNHlVNm1YcnEzNWFTSkIwRno5bHNuZXQzXzl4RFZNSkNZNHQzNGc5NlRpckFJWQ?oc=5",
+   "data": "2026-12-30T14:45:27Z",
+   "coletado_em": "2026-12-31T22:41:00Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
    ]
   },
   {
