@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-31",
- "gerado_em": "2026-12-31T10:17:20Z",
+ "gerado_em": "2026-12-31T11:17:19Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 22,
+   "lidos": 23,
    "aceitos": 11,
    "possiveis": 4
   },
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 43,
+   "lidos": 44,
    "aceitos": 23,
    "possiveis": 7
   },
@@ -35,7 +35,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 3,
-   "possiveis": 3
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -74,7 +74,7 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 4
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 53,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -139,7 +139,7 @@
    "ok": true,
    "lidos": 60,
    "aceitos": 3,
-   "possiveis": 7
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -147,14 +147,14 @@
    "ok": true,
    "lidos": 26,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 50,
-   "aceitos": 7,
+   "aceitos": 8,
    "possiveis": 6
   },
   {
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 9,
+   "lidos": 10,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
@@ -193,7 +193,7 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 22,
+   "lidos": 20,
    "aceitos": 6,
    "possiveis": 3
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 3
   },
   {
@@ -281,18 +281,32 @@
  "novos_na_coleta": 3,
  "descartes_na_coleta": {
   "oficial_sem_tema": 5,
-  "possivel": 38,
-  "sem_contexto": 506,
-  "sigla_sem_ancora": 17,
-  "sem_contexto_com_tema": 16,
-  "veiculo_excluido": 36,
+  "sem_contexto": 507,
+  "possivel": 36,
+  "excluir": 32,
+  "sigla_sem_ancora": 15,
+  "sem_contexto_com_tema": 13,
+  "veiculo_excluido": 37,
   "generico_sem_ancora": 4,
   "outro_estado": 20,
-  "exterior_sem_ancora": 7,
-  "excluir": 29,
-  "veiculo_outra_praca": 18
+  "exterior_sem_ancora": 6,
+  "veiculo_outra_praca": 19
  },
  "itens": [
+  {
+   "id": "42eb0ce067f3",
+   "titulo": "Novo teto, perdão de dívidas e Pix: veja o que pode mudar para o MEI em 2027",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/economia/2026/12/mei-em-2027-mudancas-teto/",
+   "data": "2026-12-31T10:55:08Z",
+   "coletado_em": "2026-12-31T11:17:19Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "94ac00e8cebf",
    "titulo": "IPAJM abre concurso com cinco vagas e salário de R$ 8,1 mil no ES",
@@ -564,6 +578,20 @@
    ]
   },
   {
+   "id": "c03115f9e965",
+   "titulo": "Henrique Tavares destaca desafios econômicos para o governo Pazolini",
+   "veiculo": "Pérola Capixaba",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmlNVlJiUW54X2oyVjRSVVRfeGNYUUJrb3AzUENXWElSdjhoODV6ZmpJVm1sSmRQSDBtQjVNQlZBZUFKTnJ3NHBubVZBRW1vMFE1TU8yTWNwcXU2a0U5d3QxMVl1UFhhUmg2NFgwNlRBSmRPOHdDSUc3eEV0MlhjeE5kRjBjTHBOQ2FrZWhxYU1RZER4S1kzRDlPRFFPREwwVVdDb1ZoWFdaX0VZdGo40gG3AUFVX3lxTFBuR09Jb1JLT3JWT2I2UEJFQXdMR3BpYm5sY3pHN2FQcFItOUtkU1RyamFCWWxldXNWLXpWUW5BdjJzVjN2LUY3T2ZwczJhME42TEMzaHZ6VDd2VERQRnFtWk9pODFjUFkzNFdiZktnQ1R5UGpBTWZ5Z3dxaWZUNEI1YzJ1Vzd5SnVmaEJuLVhaNkYta2dCRnItR1ozaGFqSkZQVm45eXpQMjZuWWQ0bm93c3A0YXB4Zw?oc=5",
+   "data": "2026-12-30T20:18:08Z",
+   "coletado_em": "2026-12-31T11:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
    "id": "255556f308b0",
    "titulo": "Banestes responde ao Ministério Público e admite 'atividades atípicas' nos sistemas",
    "veiculo": "Folha do ES",
@@ -723,6 +751,20 @@
    "possivel": true,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "3a9588d6cc24",
+   "titulo": "Pazolini anuncia Iuri Veras Aguiar para presidir o Ipem-ES",
+   "veiculo": "diaadiaes.com.br",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWw1SU1oZS02STFSV1YxdndsVmY3c2NqZE1HU0FySHMya2l0cnhIeTFBclgzRnJkeUJhTGgzUEg2MXNMRzh5Z1R2alI4a0VhNEdLQmY1RUNIUllpeUkzUUVrT2E2Q1FUSk9DUldPWi1MZlRzX0RpaEZ4ME1tSVB0YnFYVWZmalVpaTM1TkNVdmY0Tmd3M09OdkwwWQ?oc=5",
+   "data": "2026-12-30T18:18:31Z",
+   "coletado_em": "2026-12-31T11:17:19Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
   },
   {
    "id": "316a1efd686d",
