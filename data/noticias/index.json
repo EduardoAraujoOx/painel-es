@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-31",
- "gerado_em": "2026-12-31T16:17:28Z",
+ "gerado_em": "2026-12-31T17:13:23Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 22,
-   "aceitos": 11,
+   "lidos": 26,
+   "aceitos": 14,
    "possiveis": 4
   },
   {
@@ -26,7 +26,7 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 41,
-   "aceitos": 21,
+   "aceitos": 19,
    "possiveis": 6
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 22,
+   "lidos": 23,
    "aceitos": 4,
    "possiveis": 4
   },
@@ -89,9 +89,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 76,
+   "lidos": 75,
    "aceitos": 9,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -129,8 +129,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 63,
-   "aceitos": 2,
+   "lidos": 71,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -139,7 +139,7 @@
    "ok": true,
    "lidos": 59,
    "aceitos": 3,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 51,
+   "lidos": 50,
    "aceitos": 9,
    "possiveis": 5
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 10,
+   "lidos": 11,
+   "aceitos": 11,
    "possiveis": 0
   },
   {
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 4,
+   "possiveis": 0
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -267,7 +266,7 @@
    "consulta": "https://simnoticias.com.br/politica/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -279,21 +278,108 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 8,
  "descartes_na_coleta": {
   "oficial_sem_tema": 4,
-  "sem_contexto": 479,
-  "possivel": 35,
-  "excluir": 27,
-  "sigla_sem_ancora": 10,
-  "veiculo_excluido": 45,
-  "sem_contexto_com_tema": 16,
+  "sem_contexto": 514,
+  "possivel": 33,
+  "excluir": 29,
+  "sigla_sem_ancora": 9,
+  "veiculo_excluido": 46,
+  "sem_contexto_com_tema": 17,
   "generico_sem_ancora": 4,
   "outro_estado": 22,
   "exterior_sem_ancora": 6,
-  "veiculo_outra_praca": 16
+  "veiculo_outra_praca": 15
  },
  "itens": [
+  {
+   "id": "db5b18ae1957",
+   "titulo": "Falhas no Pix: Banestes admite problemas, mas não explica causas ao MPES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/falhas-no-pix-banestes-admite-problemas-mas-nao-explica-causas-ao-mpes/",
+   "data": "2026-12-31T17:03:11Z",
+   "coletado_em": "2026-12-31T17:13:23Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
+  {
+   "id": "0b08d42ca69b",
+   "titulo": "Secretária de Venda Nova assume Turismo na gestão de Pazolini",
+   "veiculo": "Sim Notícias",
+   "url": "https://simnoticias.com.br/politica/secretaria-de-venda-nova-assume-turismo-na-gestao-de-pazolini/",
+   "data": "2026-12-31T16:47:50Z",
+   "coletado_em": "2026-12-31T17:13:23Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "05bae829e178",
+   "titulo": "Pazolini anuncia Lícia Nascimento Caliman como secretária de Estado do Turismo",
+   "veiculo": "Conexão Safra",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZW9aTnZqVVZmcGxmWHdJR2F2SFZ3Z1RrN1RLcWdUMTJTZkFjYjhnRmROR1VtUzVCRFJweGo1VUduakt6R3B0VGlBdHhhaEFncFNnamR5bWRlN2Rhdm1jQkRzLVUzU1VJSlloNXBXZGMtd1h6akhsTVF4QW1iYzZldzFtMFRNM0dNVzQ0R3RYQ0RhLTF1ZFgzS1lGcUpfYjVEem4tRXpWWFRjYnNXY1E1cjYtOA?oc=5",
+   "data": "2026-12-31T16:44:59Z",
+   "coletado_em": "2026-12-31T17:13:23Z",
+   "outras": [
+    {
+     "veiculo": "TC Online",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1ZmVHRZc1FQNWFEdTd5eGhvWWljMVhER2NiMTBLcHdyWmtOR2xKdS1tQkNveUd2czJDaU0ybUVRUGxneTl0ZFhuOFdnTWNoWXpSVFR0NHlyTXpXdm4wYmFRREpXVjJuRUk3N002bWppXzRrcTZHaTQ4WktHUU4xRkxhWnJNZUZlRjVLclAtV1BJNmpPVlh6Yzl0T1VNUnI2SzJ2bUJ3?oc=5"
+    }
+   ],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "fbc4c6be1e00",
+   "titulo": "Pazolini escolhe Lícia Caliman para comandar o Turismo do Espírito Santo em 2027",
+   "veiculo": "Montanhas Capixabas",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOEphaFpvNWR2NmcyeEpHbkhSS2Fpb1lmSmdBMWlad2l3WV9zZW5tZ0laY0hWVTRLWW10N1A3X1l3bzh4c0V1NVlUdm1mcXd4M0xGb1d5LVpXbEJPNFhjeUVrRHl3SkZiX0c4bkRSZ21KcGp1V1NnNFdUYXN1d1MzdG1yZENTODk0aDEwOEluTlY2dTBnUVdIazZBSlZBSDdEWjJWekNYWmcya2dxb0VPQVJIMXkwOTJHLWVZ?oc=5",
+   "data": "2026-12-31T16:36:55Z",
+   "coletado_em": "2026-12-31T17:13:23Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "4399a716ab09",
+   "titulo": "Pazolini aceita indicação do trade turístico e confirma Lícia Caliman na Setur",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2026/12/pazolini-trade-setur/",
+   "data": "2026-12-31T16:28:14Z",
+   "coletado_em": "2026-12-31T17:13:23Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "6485e128443c",
+   "titulo": "Turismo no Espírito Santo: Lícia Caliman assume Setur",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mS3d4eEpLQ3ZwZ0JBVFRMLXBYdkxHVVBkcVdIRldMRjI2dERibjZVc21UYWM3aVNXRERseTY4UXFtMXhUWnhFVVlIQlRrZ0hGRnB0cnZEeTJRUDNzdEM0UmRsT0RfclgzeXBrMXI2WWxpd2ZxN0ZkVEFn?oc=5",
+   "data": "2026-12-31T16:18:22Z",
+   "coletado_em": "2026-12-31T17:13:23Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "41a6c1fcaa03",
    "titulo": "Cesan tem até esta quinta (31) para detalhar abastecimento e entrega de água ao MPES",
@@ -306,6 +392,20 @@
    "triagem": 9,
    "temas": [
     "controle"
+   ]
+  },
+  {
+   "id": "6b7c19749566",
+   "titulo": "Lícia Caliman deve ser anunciada secretária de Turismo no Governo Pazolini",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/bastidores-da-politica/2026/12/licia-caliman-turismo-pazolini/",
+   "data": "2026-12-31T15:11:04Z",
+   "coletado_em": "2026-12-31T17:13:23Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
    ]
   },
   {
@@ -1727,7 +1827,12 @@
    "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/30/falta-dagua-ministerio-publico-do-es-pede-caminhoes-pipa-gratuitos-e-indenizacao-de-r-1-milhao-contra-cesan.ghtml",
    "data": "2026-12-30T10:01:30Z",
    "coletado_em": "2026-12-30T10:17:18Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "G1",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVkRTZVFrYXBDRERFUmZacVlWUFZlbjBuX0FkdmlGcnJMRFRkQ3N6TnoxRmlUQVJWVzZjZ3RkY2ZNV19NODd5SG5RbnFVdnJLeldyN0xXeGstRjJrY19ySzI0ZlU3Z3dwU0dQWEh1S0tGMWtmanZ3LTgwQWZscHZiX05KMkFYZFFGaGdsNnRmX1ZLV3RheGRMMkFRMlhremw3M2NiRUkxLXZPV2FQaDZfT3lsdUljcWo4MmszUjAwTExhMTFYX2hlZUo2SUZYMjZ2SHJzZEhWZ2JfZjNjWVJQeE9hQ0lWNlJhd2hpbUZUdmhPclpvdVg4TVByWlJwNnRf0gGPAkFVX3lxTFAteks2bElZY2c2UjFINGlzMVRqV1hGaFZQcVhRMWtiQjByZl9vYXRENVFuaHNhbWplYkl5Z3k4Z0FSYkxFZzcybGduRVl5alBETEdRZzU1OUZvWktYeHFpdUlkc1hLMG1wRW5XY3Znbmptd0JkNnVjclpLYmQxYzdqRlY2eG8wTEtDOURMR3dZTlVPWFg3QWIzRVNqMDNBZW9FVEJfX1ZyS05kWDVfMUl4aWRtM0x4ZUVKaHJFZ0E2dVByMWdUSHlBZENDWFVTaTIwbGEyWmYtY09XTTgzY3JVVkdCanR2UXNNY281blJPWG5RbUFzUHhOeTFKbjhrNzRwMDNlcHhiaGZBbmVWQnM?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
