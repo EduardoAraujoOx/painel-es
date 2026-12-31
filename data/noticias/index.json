@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-31",
- "gerado_em": "2026-12-31T12:17:19Z",
+ "gerado_em": "2026-12-31T13:17:29Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 23,
+   "lidos": 22,
    "aceitos": 11,
    "possiveis": 4
   },
@@ -25,9 +25,9 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 43,
-   "aceitos": 21,
-   "possiveis": 7
+   "lidos": 42,
+   "aceitos": 22,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -41,15 +41,15 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 9,
+   "lidos": 10,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 22,
+   "lidos": 23,
    "aceitos": 4,
    "possiveis": 4
   },
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 1,
    "possiveis": 4
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 82,
+   "lidos": 77,
    "aceitos": 9,
    "possiveis": 4
   },
@@ -98,7 +98,7 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 7,
+   "aceitos": 8,
    "possiveis": 7
   },
   {
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 10,
+   "lidos": 11,
    "aceitos": 1,
    "possiveis": 3
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 54,
+   "lidos": 51,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 27,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 51,
    "aceitos": 8,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 20,
-   "aceitos": 6,
+   "lidos": 18,
+   "aceitos": 5,
    "possiveis": 3
   },
   {
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 3,
-   "possiveis": 1
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,21 +279,79 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "oficial_sem_tema": 5,
-  "sem_contexto": 516,
-  "possivel": 36,
-  "excluir": 32,
-  "sigla_sem_ancora": 14,
-  "sem_contexto_com_tema": 15,
+  "oficial_sem_tema": 4,
+  "sem_contexto": 484,
+  "possivel": 35,
+  "excluir": 29,
+  "sigla_sem_ancora": 13,
+  "veiculo_excluido": 41,
+  "sem_contexto_com_tema": 13,
   "generico_sem_ancora": 4,
-  "veiculo_excluido": 37,
-  "outro_estado": 19,
-  "exterior_sem_ancora": 6,
-  "veiculo_outra_praca": 18
+  "outro_estado": 21,
+  "exterior_sem_ancora": 4,
+  "veiculo_outra_praca": 16
  },
  "itens": [
+  {
+   "id": "8b25bfabc699",
+   "titulo": "Expectativas para últimas indicações de Lorenzo Pazolini",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN1g2QXVkWEhWUjIwcUFWOTJHVGhucGR4bjJPR01VRVd1cVo3a09MYi04Y1Y3YjRNVlliQkNBbEZtRmtXcnFLSWMybzNYY0VWWFE1UzVid0tJcXRQZENuWVA4OVppbTZsVEQzdmxHRHJHRlpuSmxFbzRQOUdHdGc5dURueDY0UExYdUh5ejlzN1lMSWNsOUEyb3ZIMVBwR2txT2JuNXdHaldtcHdzSWc?oc=5",
+   "data": "2026-12-31T13:08:10Z",
+   "coletado_em": "2026-12-31T13:17:29Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "e10e4a19c34b",
+   "titulo": "Concurso público nacional unificado no Mapa tem 62 nomeados",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPXy1YT0lBc2NPekJ5VjFQelJtYTA4NDlJSjdvQVRSaFV5c0VZS3pxSGMyWVdrOWhzT3p3UXRRbGpOalhOYTc3VDVyVmp6VV94RE9wSUZiVUs1c0V6RldBRUUtLWpFOHIxQ0JlRC1UUl9wQzVtNXFnNmJnNEVMSnZkOTFLNW55dw?oc=5",
+   "data": "2026-12-31T12:37:42Z",
+   "coletado_em": "2026-12-31T13:17:29Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
+  {
+   "id": "fd23d5b9cbe0",
+   "titulo": "Novo Governo do ES: Prefeito de Iconha defende união acima das diferenças partidárias",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQmFRemlvbEs3VGNseDlCRFJJRWVYSDdpcVNNd0NmdmNBeEdudnR0ZVgxMThMZW1kemI0TXN0STJTTmRsX2xvX2tKMGhGMkNfdnZlWnk1NXdPX1phOFc2R0xRYWUtRWVhUWR6eV8tZFRqSnhtSWNEUUlZZlFOaU5ELXZlRnEtQTMwTE90b1lBMldfamM2aHJ6WDY1VnhaUkhOZWZ5NFRiblBaaG0tTEtQRFNYV2ktczJiR3c?oc=5",
+   "data": "2026-12-31T12:30:00Z",
+   "coletado_em": "2026-12-31T13:17:29Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
+  {
+   "id": "6588bda1003b",
+   "titulo": "Crise do Banestes: transição de Pazolini cobra custos",
+   "veiculo": "ES Hoje",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQZklkbHRyblZ4dGR4YVh1Y1h0TGw0M1NKT2ZiWnZ3NFNRRjRtWVJKZjQ0UjZoaGlhZEhiS1JYaDRpTEowekZtc2JtU2dUM3dxOFBPbFFaVE1kUGRaazVVV0dmZTNrNm9pWEFCTzVfNGNyQQ?oc=5",
+   "data": "2026-12-31T12:20:08Z",
+   "coletado_em": "2026-12-31T13:17:29Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
   {
    "id": "321edb90ff1f",
    "titulo": "Falta d'água: Viana aciona Justiça contra Cesan após quase 500 registros de desabastecimento",
