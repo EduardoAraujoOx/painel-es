@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-31",
- "gerado_em": "2026-12-31T14:17:19Z",
+ "gerado_em": "2026-12-31T15:17:21Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,17 +25,17 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 41,
-   "aceitos": 20,
+   "lidos": 43,
+   "aceitos": 22,
    "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 3,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 21,
+   "lidos": 19,
    "aceitos": 4,
    "possiveis": 4
   },
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 1,
    "possiveis": 4
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 79,
+   "lidos": 76,
    "aceitos": 9,
    "possiveis": 5
   },
@@ -113,9 +113,9 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 11,
+   "lidos": 8,
    "aceitos": 0,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 58,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 57,
+   "lidos": 60,
    "aceitos": 3,
    "possiveis": 4
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 26,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -177,8 +177,8 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini (emendas OR \"cargos comissionados\" OR \"reforma administrativa\" OR auditoria OR \"ajuste fiscal\" OR secretarias OR concurso)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 9,
+   "lidos": 10,
+   "aceitos": 10,
    "possiveis": 0
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "lidos": 10,
    "aceitos": 0,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Folha Vitória",
@@ -232,10 +232,11 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": true,
-   "lidos": 30,
-   "aceitos": 4,
-   "possiveis": 1
+   "ok": false,
+   "lidos": 0,
+   "aceitos": 0,
+   "possiveis": 0,
+   "erro": "HTTP Error 415: Unsupported Media Type"
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,21 +279,50 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 6,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
   "oficial_sem_tema": 4,
-  "sem_contexto": 503,
-  "possivel": 37,
+  "sem_contexto": 476,
+  "possivel": 36,
   "excluir": 29,
-  "sigla_sem_ancora": 12,
-  "veiculo_excluido": 38,
-  "sem_contexto_com_tema": 15,
+  "sigla_sem_ancora": 11,
+  "sem_contexto_com_tema": 16,
   "generico_sem_ancora": 4,
-  "outro_estado": 19,
-  "exterior_sem_ancora": 5,
-  "veiculo_outra_praca": 15
+  "outro_estado": 21,
+  "exterior_sem_ancora": 6,
+  "veiculo_excluido": 39,
+  "veiculo_outra_praca": 16
  },
  "itens": [
+  {
+   "id": "2fd17c709c9c",
+   "titulo": "Licia Caliman no Turimmos do Governo Pazolini",
+   "veiculo": "ES Hoje",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX0YtdENaWUt3aTdDaUVGa21WZlFCcUlMSE1lcGJiQlNUSnN5aHZzN1FjOFBBUnZHOUlrZjFHN2V1b2xET2tINzVtY3pMaU1SUnpNeDN5VzY1blUzQU9wZzVZNXI0amM0M1BfdkR1emduZHpWUE51cG5rWGoxZm41T2hJRVZnV3F5VmNqd0I2RFN2VVdocGlueQ?oc=5",
+   "data": "2026-12-31T15:11:04Z",
+   "coletado_em": "2026-12-31T15:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "c453396aa751",
+   "titulo": "Em presença inédita, governador eleito Lorenzo Pazolini participa da centenária festa de Timbuí",
+   "veiculo": "Serra Noticiário",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMnUwOWdNMk9NaXM0Mzg4U2RjQ2xEaXFFNjZuREViWEJZc0EzRHkwWjRid1hMWlRLWEVieHprVDN4STh2QkFfUTVxdE9xNFNocUdxREs1UUZUVjdDMXlXeUtTOWEwb2dJRTVIRXVOeHNuY09SXzgyMEdfYzNNZG8xOFdrR1h6Ymo5Z3MzYVpEQTVCZHU2TlVfSmdaanFSbGo3ZkpobkNoYXp2LXBMQ0dsaHQ4cklEdWhSWTRJRkhUc3VJRkN3?oc=5",
+   "data": "2026-12-31T14:43:00Z",
+   "coletado_em": "2026-12-31T15:17:21Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao",
+    "governador"
+   ]
+  },
   {
    "id": "a165e6021f4b",
    "titulo": "Apagão do Pix: Banestes admite falhas técnicas, mas não explica causas ao MPES",
@@ -367,6 +397,20 @@
    "triagem": 9,
    "temas": [
     "pessoal"
+   ]
+  },
+  {
+   "id": "79be341764be",
+   "titulo": "Governo federal prorroga isenção de impostos na gasolina até 31 de janeiro, mas desconto diminui",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/economia/governo-federal-prorroga-isencao-de-impostos-na-gasolina-ate-31-de-janeiro-mas-desconto-diminui/",
+   "data": "2026-12-31T13:14:00Z",
+   "coletado_em": "2026-12-31T15:17:21Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
    ]
   },
   {
