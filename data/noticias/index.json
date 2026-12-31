@@ -1,6 +1,6 @@
 {
  "ref": "2026-12-31",
- "gerado_em": "2026-12-31T15:17:21Z",
+ "gerado_em": "2026-12-31T16:17:28Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,15 +25,15 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 43,
-   "aceitos": 22,
+   "lidos": 41,
+   "aceitos": 21,
    "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 19,
+   "lidos": 22,
    "aceitos": 4,
    "possiveis": 4
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 58,
+   "lidos": 63,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 60,
+   "lidos": 59,
    "aceitos": 3,
    "possiveis": 4
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 51,
    "aceitos": 9,
-   "possiveis": 6
+   "possiveis": 5
   },
   {
    "fonte": "Google Notícias",
@@ -211,7 +211,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 5,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Folha Vitória",
@@ -279,21 +279,35 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "oficial_sem_tema": 4,
-  "sem_contexto": 476,
-  "possivel": 36,
-  "excluir": 29,
-  "sigla_sem_ancora": 11,
+  "sem_contexto": 479,
+  "possivel": 35,
+  "excluir": 27,
+  "sigla_sem_ancora": 10,
+  "veiculo_excluido": 45,
   "sem_contexto_com_tema": 16,
   "generico_sem_ancora": 4,
-  "outro_estado": 21,
+  "outro_estado": 22,
   "exterior_sem_ancora": 6,
-  "veiculo_excluido": 39,
   "veiculo_outra_praca": 16
  },
  "itens": [
+  {
+   "id": "41a6c1fcaa03",
+   "titulo": "Cesan tem até esta quinta (31) para detalhar abastecimento e entrega de água ao MPES",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/es/cotidiano/cesan-tem-ate-esta-quinta-31-para-detalhar-abastecimento-e-entrega-de-agua-ao-mpes-1226",
+   "data": "2026-12-31T15:57:13Z",
+   "coletado_em": "2026-12-31T16:17:28Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
+  },
   {
    "id": "2fd17c709c9c",
    "titulo": "Licia Caliman no Turimmos do Governo Pazolini",
