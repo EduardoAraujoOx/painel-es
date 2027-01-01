@@ -1,6 +1,6 @@
 {
- "ref": "2026-12-31",
- "gerado_em": "2026-12-31T23:17:17Z",
+ "ref": "2027-01-01",
+ "gerado_em": "2027-01-01T00:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 31,
+   "lidos": 32,
    "aceitos": 17,
    "possiveis": 2
   },
@@ -25,8 +25,8 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 40,
-   "aceitos": 19,
+   "lidos": 39,
+   "aceitos": 18,
    "possiveis": 4
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 28,
+   "lidos": 29,
    "aceitos": 6,
    "possiveis": 5
   },
@@ -57,8 +57,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 2,
-   "aceitos": 1,
+   "lidos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -74,7 +74,7 @@
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
    "lidos": 9,
-   "aceitos": 3,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 62,
+   "lidos": 63,
    "aceitos": 8,
    "possiveis": 4
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 72,
+   "lidos": 71,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 23,
+   "lidos": 22,
    "aceitos": 0,
    "possiveis": 2
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "lidos": 49,
    "aceitos": 8,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 2,
+   "lidos": 3,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 5,
+   "lidos": 15,
+   "aceitos": 6,
    "possiveis": 2
   },
   {
@@ -278,21 +278,63 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
-  "sem_contexto": 501,
+  "sem_contexto": 502,
   "possivel": 28,
   "oficial_sem_tema": 2,
+  "outro_estado": 23,
   "veiculo_excluido": 43,
-  "sem_contexto_com_tema": 14,
+  "sem_contexto_com_tema": 15,
   "generico_sem_ancora": 6,
-  "excluir": 29,
+  "excluir": 28,
   "exterior_sem_ancora": 4,
-  "outro_estado": 21,
-  "veiculo_outra_praca": 14,
-  "sigla_sem_ancora": 6
+  "veiculo_outra_praca": 13,
+  "sigla_sem_ancora": 5
  },
  "itens": [
+  {
+   "id": "28d9aedb3f79",
+   "titulo": "Pazolini anuncia nova secretária de Turismo do ES",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYklVbGltVnVldUdQR01TRXpzMXlwc1JiRGFReWN5ODBOejdObnA4bDU1cFpJSGcxNF9ZeFRoU3UtMkpLSzN3LV84YVZsTzNXeEdSanVyb1ZyWUVUT2ZleUkzUjRvZEU1dTZvNXBneUpsZk1ydXpoZEJyWWRLU0VJMUJ4czZOMmNjcG44M1lR?oc=5",
+   "data": "2026-12-31T23:48:00Z",
+   "coletado_em": "2027-01-01T00:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "b9c597967402",
+   "titulo": "Karla Malta é anunciada como secretária no governo Pazolini",
+   "veiculo": "portal jornal do norte",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ3BocGNjTjdIZXNKNVVrc2RDUUlVVjR3cUlkTXllc0lVSmRCRUdZRnR4cEUzajlnZ3ZjOUYtblluRmdQTTBrQWJwMHJ5WHNGTlFyY0swTkFZWVJQQVBNNTl1SHlXTmk5MWdta2Zyd3UtdDdZYUNOOTFNWFVmekhNdHhZYVh6VUJPZGx0NWl1UThoVHFkR053UDZuNA?oc=5",
+   "data": "2026-12-31T23:45:00Z",
+   "coletado_em": "2027-01-01T00:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "e28600fa9afc",
+   "titulo": "Pazolini anuncia duas novas secretárias de governo",
+   "veiculo": "G1",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVUFNNURGYlFKUzNZaGNoVE5XTDlpVVZIbUtDdDZQSWI0cHFzdjAwa3ZmUE1iVlpJdTZ2RzFxWnlYSy1iQ1BQRWtBaklhU3pDR3N3QzdZaDhMLUM5ak4yaXhLN3FsSDdiY1ZFVk40U3BrYkNJaE5NX0xSeHM1dTVNRVZwcUdSNnRSeU5SUTM1elpoSjg2a0tSdGprRWZXUXNkQ0ZQcW4tcU5YcGlHTjR0ZncycWw0OEV0NGtMaFRRaWJ6SXpUbnV3ZnNJSdIB2gFBVV95cUxNcVdjUWpTREs5QU0ySl9tekpIMWliVEZRY1FvcnlTbi02T3RsZ1NnVXRxYXBYcnZ2bi1oUmp5RFAzUkJxR0xiZ2JTQUxkU2lzRG1nbm5Xc19iSm9uUnI3d1drWUxwUEh1RDIzemdBRmREUVhqSjVBaWgwVVZobGo2alZwVjBsNmFVSEFVMEpWNUxXUHhkR2tMRHU3TFhkdTJBN09nTXpGX3Y4V3dyaFlqdmtJaEMxMWZKemp5SlFDR3NseWk3cHhXclFneFRuNzZkNVlVdF9Vc1dMUQ?oc=5",
+   "data": "2026-12-31T23:08:38Z",
+   "coletado_em": "2027-01-01T00:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "d4baa94ba1a6",
    "titulo": "Onda de calor pressiona abastecimento e Cesan recorre a caminhões-pipa",
