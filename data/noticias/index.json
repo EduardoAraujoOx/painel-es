@@ -1,6 +1,6 @@
 {
  "ref": "2027-01-01",
- "gerado_em": "2027-01-01T22:17:27Z",
+ "gerado_em": "2027-01-01T23:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -27,13 +27,13 @@
    "ok": true,
    "lidos": 40,
    "aceitos": 22,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 7,
+   "lidos": 8,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -42,16 +42,16 @@
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
    "lidos": 10,
-   "aceitos": 10,
-   "possiveis": 0
+   "aceitos": 9,
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 21,
+   "lidos": 20,
    "aceitos": 2,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -89,16 +89,16 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 26,
-   "aceitos": 3,
-   "possiveis": 3
+   "lidos": 24,
+   "aceitos": 2,
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 5,
+   "aceitos": 3,
    "possiveis": 6
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 12,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 40,
+   "lidos": 38,
    "aceitos": 2,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 17,
+   "lidos": 16,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 59,
-   "aceitos": 7,
-   "possiveis": 4
+   "lidos": 56,
+   "aceitos": 6,
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -232,11 +232,10 @@
   {
    "fonte": "ES Hoje",
    "consulta": "https://eshoje.com.br/feed/",
-   "ok": false,
-   "lidos": 0,
-   "aceitos": 0,
-   "possiveis": 0,
-   "erro": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "lidos": 30,
+   "aceitos": 2,
+   "possiveis": 1
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -279,21 +278,35 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
   "oficial_sem_tema": 2,
-  "sem_contexto": 397,
-  "possivel": 21,
-  "veiculo_excluido": 30,
+  "sem_contexto": 429,
+  "excluir": 15,
+  "possivel": 20,
+  "veiculo_excluido": 24,
   "outro_estado": 24,
   "sem_contexto_com_tema": 15,
   "generico_sem_ancora": 2,
-  "excluir": 15,
-  "exterior_sem_ancora": 6,
-  "veiculo_outra_praca": 17,
+  "exterior_sem_ancora": 7,
+  "veiculo_outra_praca": 15,
   "sigla_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "c4e43a8ed773",
+   "titulo": "LOA SANCIONADA – Orçamento de Mato Grosso para 2027 prevê R$ 5,85 bilhões em investimentos",
+   "veiculo": "MT Esporte",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeUFPSEVQTzJuZ2psdnNqc2hGcVhiTFZxd2syQTdYN19HSE40WTBrU3BzU1IxWnFKTVc5Vmx0T1J1RHJNYkkwU3VaSW9UbHRhZko1R3h4LUMzRS1YMFAtTFpYVG1NZzBXRk93SVM5RnAwRXpNbnNqZVU2S2xrMUVvek5wM1Frckg3S3pidkRHQjlzXzhRZGJ0VXU5UlJSbTNqOEpmUW9GWTU5Yk1hcG5Yc0pjSWlGX20yWjJmQXRB?oc=5",
+   "data": "2027-01-01T23:08:51Z",
+   "coletado_em": "2027-01-01T23:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
   {
    "id": "62e22eaed962",
    "titulo": "Pazolini destaca importância de Alckmin para segurança pública no Espírito Santo",
@@ -415,6 +428,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "25c4d5376416",
+   "titulo": "VÍDEO: Delação ao MPES cita advogados e diretores em corrupção nos presídios do ES",
+   "veiculo": "Folha do ES",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMnFhbFpwbzlNWXd0VnV0VVdLLXoyX0RyUWFsMGs1VEdRM2taei1WUUROVUxIY1lhZ2ZON2JjTnVDWUxXN3B2OWpiRWZ2VVRpSEtXa3h2cVg1NWFBLTZabkNGcGdOdFBrcnlkZ1RralItWnRWN1BkaEh5S0hncXRtLUpLRHhFbmJjSXhKRllOcjd6WW96emtOa2NiQURuZktOUTRUa2N3?oc=5",
+   "data": "2027-01-01T18:58:56Z",
+   "coletado_em": "2027-01-01T23:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "controle"
+   ]
   },
   {
    "id": "092bb7cc7a2c",
@@ -1120,6 +1147,20 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeDhUSDVjTDZONVJJWkliTTFIblUzV1VxQTIyaFNFT05oZHk3SWdyOVhfd1hNSHVKS21KUVo0dzJndVFXZlJPVV9JMlZOR2tKSmtxR2tITUc2YlBQbEh3ZXRsRTJ5TW9JNW52Qm1oME81b1dUNlFFa2xCWHN0V3Utd2pQRXBYUl9rZGp2ZzJJaUFKOEk3Y1hwM2xFVzUyNk5MdWEzZHBLRnZTUmVaRFE?oc=5",
    "data": "2026-12-31T18:05:00Z",
    "coletado_em": "2026-12-31T18:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "financas"
+   ]
+  },
+  {
+   "id": "649e7bd2eab5",
+   "titulo": "Dívidas do MEI: perdão automático começa em janeiro",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOXlJYlNUeThZT3FNY3Y5Q2NtY012TUZzV25tNV9uVUF1bXE4Qms5dE00ZFRlald2VnBZYks2V3Z5bXhnNzgxY0xxd0xQY04tVlBUVGlKYmhXYUUwN1pEeVd3SVFTakhzNUFhUDZ4b2QtR2RVcDdQbGlwdzlIMEItbnhUeFk0RzBfUTAyMXNHRTB0bEk?oc=5",
+   "data": "2026-12-31T18:04:27Z",
+   "coletado_em": "2027-01-01T23:17:13Z",
    "outras": [],
    "possivel": true,
    "triagem": 9,
