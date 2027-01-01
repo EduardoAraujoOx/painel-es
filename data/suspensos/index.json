@@ -1,11 +1,11 @@
 {
- "ref": "2026-12-17",
- "gerado_em": "2026-12-17T21:20:36Z",
+ "ref": "2027-01-01",
+ "gerado_em": "2027-01-01T11:20:25Z",
  "primeiro_levantamento": "2026-10-30",
  "baseline": false,
  "contagem": {
   "suspenso": 25,
-  "rescindido": 79,
+  "rescindido": 78,
   "anulado": 50
  },
  "serie": [
@@ -79,6 +79,12 @@
    "data": "2026-12-17",
    "suspenso": 25,
    "rescindido": 79,
+   "anulado": 50
+  },
+  {
+   "data": "2027-01-01",
+   "suspenso": 25,
+   "rescindido": 78,
    "anulado": 50
   }
  ],
@@ -175,13 +181,6 @@
    "valor": 2073442.68
   },
   {
-   "orgao": "SECRETARIA DE ESTADO DA EDUCAÇÃO",
-   "suspenso": 0,
-   "rescindido": 3,
-   "anulado": 0,
-   "valor": 69043597.16
-  },
-  {
    "orgao": "CENTRO DE ATENDIMENTO PSQUIÁTRICO ARISTIDES ALEXANDRE CAMPOS",
    "suspenso": 0,
    "rescindido": 0,
@@ -208,6 +207,13 @@
    "rescindido": 2,
    "anulado": 0,
    "valor": 53669.95
+  },
+  {
+   "orgao": "SECRETARIA DE ESTADO DA EDUCAÇÃO",
+   "suspenso": 0,
+   "rescindido": 2,
+   "anulado": 0,
+   "valor": 318000.0
   },
   {
    "orgao": "SECRETARIA DE ESTADO DE CONTROLE E TRANSPARÊNCIA",
@@ -352,6 +358,25 @@
    "ano": "2026",
    "visto_em": "2026-11-27T15:20:24Z",
    "saiu_em": "2026-12-12T15:20:21Z"
+  },
+  {
+   "id": "25|Contrato 00016/2023|Contrato|22153445000144|2022-04-24",
+   "orgao": "SECRETARIA DE ESTADO DA EDUCAÇÃO",
+   "orgao_id": "25",
+   "documento": "Contrato 00016/2023",
+   "tipo": "Contrato",
+   "fornecedor": "MIRANDA ENGENHARIA EIRELI ME",
+   "cnpj": "22153445000144",
+   "objeto": "Contratação de empresa especializada em serviços de engenharia para execução de reconstrução da EEEFM Professora Filomena Quitiba, localizada em Piúma/ES, com fornecimento de mão-de-obra e materiais.",
+   "valor_inicial": 12312108.38,
+   "valor_final": 68725597.16,
+   "celebracao": "2022-04-24",
+   "fim": "2026-10-09",
+   "situacao": "Rescisão Contratual",
+   "categoria": "rescindido",
+   "ano": "2022",
+   "visto_em": null,
+   "saiu_em": "2027-01-01T11:20:25Z"
   }
  ],
  "itens": [
@@ -803,24 +828,6 @@
    "situacao": "Instrumento Contratual Suspenso",
    "categoria": "suspenso",
    "ano": "2025",
-   "visto_em": null
-  },
-  {
-   "id": "25|Contrato 00016/2023|Contrato|22153445000144|2022-04-24",
-   "orgao": "SECRETARIA DE ESTADO DA EDUCAÇÃO",
-   "orgao_id": "25",
-   "documento": "Contrato 00016/2023",
-   "tipo": "Contrato",
-   "fornecedor": "MIRANDA ENGENHARIA EIRELI ME",
-   "cnpj": "22153445000144",
-   "objeto": "Contratação de empresa especializada em serviços de engenharia para execução de reconstrução da EEEFM Professora Filomena Quitiba, localizada em Piúma/ES, com fornecimento de mão-de-obra e materiais.",
-   "valor_inicial": 12312108.38,
-   "valor_final": 68725597.16,
-   "celebracao": "2022-04-24",
-   "fim": "2026-10-09",
-   "situacao": "Rescisão Contratual",
-   "categoria": "rescindido",
-   "ano": "2022",
    "visto_em": null
   },
   {

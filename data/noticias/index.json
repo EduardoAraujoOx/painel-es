@@ -1,6 +1,6 @@
 {
  "ref": "2027-01-01",
- "gerado_em": "2027-01-01T09:17:16Z",
+ "gerado_em": "2027-01-01T11:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 29,
+   "lidos": 30,
    "aceitos": 16,
    "possiveis": 1
   },
@@ -26,14 +26,14 @@
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
    "lidos": 39,
-   "aceitos": 20,
+   "aceitos": 19,
    "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
    "consulta": "transição \"governo do ES\"",
    "ok": true,
-   "lidos": 10,
+   "lidos": 9,
    "aceitos": 5,
    "possiveis": 0
   },
@@ -49,8 +49,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 27,
-   "aceitos": 6,
+   "lidos": 26,
+   "aceitos": 5,
    "possiveis": 4
   },
   {
@@ -65,16 +65,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 1,
-   "aceitos": 0,
+   "lidos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 4,
+   "lidos": 8,
+   "aceitos": 3,
    "possiveis": 0
   },
   {
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 53,
+   "lidos": 52,
    "aceitos": 6,
    "possiveis": 3
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 7,
-   "possiveis": 5
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 10,
+   "lidos": 11,
    "aceitos": 2,
    "possiveis": 2
   },
@@ -129,23 +129,23 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 24,
-   "aceitos": 3,
+   "lidos": 25,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
-   "aceitos": 4,
+   "lidos": 58,
+   "aceitos": 3,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 22,
+   "lidos": 24,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 50,
+   "lidos": 49,
    "aceitos": 8,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 14,
-   "aceitos": 5,
+   "lidos": 11,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 4,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 2,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
@@ -278,21 +278,33 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 3,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
-  "sem_contexto": 461,
+  "sem_contexto": 468,
   "possivel": 23,
   "oficial_sem_tema": 2,
-  "outro_estado": 25,
-  "sem_contexto_com_tema": 14,
+  "outro_estado": 26,
+  "sem_contexto_com_tema": 12,
   "generico_sem_ancora": 5,
-  "veiculo_excluido": 39,
-  "excluir": 25,
-  "exterior_sem_ancora": 4,
-  "veiculo_outra_praca": 14,
-  "sigla_sem_ancora": 4
+  "veiculo_excluido": 38,
+  "excluir": 26,
+  "exterior_sem_ancora": 5,
+  "veiculo_outra_praca": 16,
+  "sigla_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "e6adf5e9edce",
+   "titulo": "Governo anuncia mudança e brasileiros agora podem emitir passaporte pelo Gov.br",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc0dEVzktS0gyNkpFMnVLekh5Rl85ZC1QYUpFcDNwSFI1M05hM2E4YTlKcUFIbG55OHlvc01TenIzSFE5X2FwelhZNG1tMDUtV1Z6LTA1M2RIYlFwVS1jdERYaG55TU9RWW9YWWhEdW1zM3NVYUtwMFJLTnctT3QtczdVeDhNX0dKNmZIeFItNnJnNWtfZ1hnQkR5Q3NMX3ZVbzBBVWtqcUQ4UG5XaTdwelVYeWpId1BMOUR5VQ?oc=5",
+   "data": "2027-01-01T10:54:00Z",
+   "coletado_em": "2027-01-01T11:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "02e157be6e55",
    "titulo": "Transcol reforça ônibus para praias da Grande Vitória no verão; veja quais são as linhas",
