@@ -1,6 +1,6 @@
 {
  "ref": "2027-01-01",
- "gerado_em": "2027-01-01T20:17:14Z",
+ "gerado_em": "2027-01-01T21:17:13Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,17 +17,17 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 24,
-   "aceitos": 10,
+   "lidos": 23,
+   "aceitos": 9,
    "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 40,
+   "lidos": 41,
    "aceitos": 20,
-   "possiveis": 2
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -41,16 +41,16 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 9,
+   "lidos": 10,
    "aceitos": 9,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 23,
-   "aceitos": 3,
+   "lidos": 22,
+   "aceitos": 2,
    "possiveis": 3
   },
   {
@@ -89,8 +89,8 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 30,
-   "aceitos": 4,
+   "lidos": 25,
+   "aceitos": 3,
    "possiveis": 3
   },
   {
@@ -98,8 +98,8 @@
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
    "lidos": 100,
-   "aceitos": 6,
-   "possiveis": 7
+   "aceitos": 5,
+   "possiveis": 6
   },
   {
    "fonte": "Google Notícias",
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 15,
+   "lidos": 13,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 41,
+   "lidos": 40,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -145,7 +145,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -153,8 +153,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 61,
-   "aceitos": 8,
+   "lidos": 60,
+   "aceitos": 7,
    "possiveis": 4
   },
   {
@@ -169,8 +169,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 3,
-   "aceitos": 1,
+   "lidos": 2,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -185,8 +185,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"próximo governador\" OR \"futuro governador\" Espírito Santo (contas OR caixa OR receita OR orçamento OR dívida OR \"bombas fiscais\")",
    "ok": true,
-   "lidos": 1,
-   "aceitos": 1,
+   "lidos": 0,
+   "aceitos": 0,
    "possiveis": 0
   },
   {
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 8,
+   "aceitos": 7,
    "possiveis": 5
   },
   {
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 5,
+   "aceitos": 4,
    "possiveis": 1
   },
   {
@@ -278,21 +278,63 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 3,
  "descartes_na_coleta": {
   "oficial_sem_tema": 2,
   "sem_contexto": 432,
-  "excluir": 19,
-  "possivel": 22,
-  "veiculo_excluido": 32,
-  "outro_estado": 26,
-  "sem_contexto_com_tema": 16,
+  "excluir": 13,
+  "possivel": 23,
+  "veiculo_excluido": 30,
+  "outro_estado": 27,
+  "sem_contexto_com_tema": 15,
   "generico_sem_ancora": 3,
-  "exterior_sem_ancora": 7,
-  "veiculo_outra_praca": 14,
+  "exterior_sem_ancora": 6,
+  "veiculo_outra_praca": 16,
   "sigla_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "6a3073152262",
+   "titulo": "Alckmin será “fundamental” para segurança no Espírito Santo, diz governador eleito",
+   "veiculo": "Brasil 247",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV2dUdW5uVmdWRmF5cktkOGZmWF81VWIzaFdPU3RtSlBUWHV4Qk11UjlfS1RLZDJ3MUpwQmYySmhGTEtRYjhDdVBUQ0hDUjNNZV92RXcyUmtnODlCZFA1VXJZT0F5S1RTNEhSN2lpNnNOaDBHNkxJUUpKeGpvZm9HUjZ4NFlNQXY4X0dvdHVVNlF6NnI4QkpCVWxZeDMxbjV6ZWVkZHFCby1kNGs2UDRZY3BR?oc=5",
+   "data": "2027-01-01T20:51:03Z",
+   "coletado_em": "2027-01-01T21:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "829cdabe2432",
+   "titulo": "Lula veta proteção contra bloqueio de verbas em universidades e institutos federais",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/brasil/lula-veta-protecao-contra-bloqueio-de-verbas-em-universidades-e-institutos-federais-0127",
+   "data": "2027-01-01T20:49:43Z",
+   "coletado_em": "2027-01-01T21:17:13Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": [
+    "restricao"
+   ]
+  },
+  {
+   "id": "e84dbb9d613f",
+   "titulo": "Governador eleito do Espírito Santo aponta papel de Geraldo Alckmin",
+   "veiculo": "Paraná Urgente",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPazVoakw1SVlGd3BGUkt4aHNoV1N2azRXcDM4dDY3WmxJdEQ2ZXAweWo2NWlZb3kxU1pUSENVZS1zaE9tZEcxRFItMEFKQWxabmhYTUk3aHNtelVjWDNnSm1hNVZrYzZ0d3lRZFowYnFoaHY3ajJ4Q0E1U2VaS1NKWkNmemFWTVZVZ1N2bndIMXNwQ1ZUeVE4VGNJOVFoRF9JNnotZ0Z4U2pScktS?oc=5",
+   "data": "2027-01-01T20:37:00Z",
+   "coletado_em": "2027-01-01T21:17:13Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
   {
    "id": "7d1a542889d7",
    "titulo": "Alckmin será fundamental para segurança no ES, diz novo governador do estado",
