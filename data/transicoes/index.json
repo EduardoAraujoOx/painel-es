@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T11:17:43Z",
+ "gerado_em": "2027-01-01T15:17:51Z",
  "ref": "2027-01-01",
  "desde": "2026-10-04",
  "estados": [
@@ -8,14 +8,14 @@
    "nome": "Alagoas",
    "eleito": "JHC",
    "partido": "PSDB",
-   "total": 295
+   "total": 296
   },
   {
    "uf": "AP",
    "nome": "Amapá",
    "eleito": "Dr. Furlan",
    "partido": "PSD",
-   "total": 86
+   "total": 89
   },
   {
    "uf": "AM",
@@ -36,14 +36,14 @@
    "nome": "Minas Gerais",
    "eleito": "Cleitinho Azevedo",
    "partido": "Republicanos",
-   "total": 835
+   "total": 836
   },
   {
    "uf": "PA",
    "nome": "Pará",
    "eleito": "Dr. Daniel Santos",
    "partido": "Podemos",
-   "total": 161
+   "total": 162
   },
   {
    "uf": "PR",
@@ -64,14 +64,14 @@
    "nome": "Rio Grande do Norte",
    "eleito": "Cadu Xavier",
    "partido": "PT",
-   "total": 411
+   "total": 412
   },
   {
    "uf": "RS",
    "nome": "Rio Grande do Sul",
    "eleito": "Luciano Zucco",
    "partido": "PL",
-   "total": 616
+   "total": 617
   },
   {
    "uf": "RO",
@@ -106,11 +106,106 @@
   "fndr": "FNDR e reforma tributária"
  },
  "contagem": {
-  "total": 4960,
-  "medidas": 1654,
-  "equipe": 3306
+  "total": 4968,
+  "medidas": 1659,
+  "equipe": 3309
  },
  "itens": [
+  {
+   "id": "f5089b399848",
+   "titulo": "Governador eleito do Amapá aponta dívida de R$ 12,5 bilhões e promete austeridade",
+   "veiculo": "O Antagonista",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS21GWENVUkFsaDY1WlBOaXVYT25JTFl0MjIzWHUzYkhUcVRkdkdtTTd1MmxuNm12MGdZT1dydDlrRWtEakVybHdDUmxtYmN1clduWkx5VlluOG9XZkF3ZmszOFNVQ1UzRjh1bks1T2g3T0M4Z29yNDVZREd3T1U5bEk4UFBmYTlqaGdvQUF4S1RxVldVb2M4cFlWaVJDM0VKSEYzYjVCYVFoLTV5dXlpZkRwR3BBQQ?oc=5",
+   "data": "2027-01-01T14:54:00Z",
+   "coletado_em": "2027-01-01T15:17:51Z",
+   "outras": [],
+   "ufs": [
+    "AP"
+   ],
+   "temas": [
+    "gastos",
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "512f8bf983f7",
+   "titulo": "Transição no Amapá aponta R$ 12,57 bilhões em dívidas e obrigações estaduais",
+   "veiculo": "Vero Notícias",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV2hXRXZOTFV0MnN2bk1XSlJPbDVfX1NXeDI2S29IOGgxaGxqcUtWY09PNnI0TTQ3SVpqSkowVXBaVURwUW1oR3ZFcWU2M3Z4MjVFbEJlYkMzN0czRHBoY2RlWmZ2dWVHS3Q4NDRMWldwVHBRano0YW4xYnFjb2N4MjZUVWxlSlJodXQxMEU5MEZ1djhETHlsVXYwVEJ4MmJZTElqQ0dwNk5wMjJpTnc?oc=5",
+   "data": "2027-01-01T14:45:51Z",
+   "coletado_em": "2027-01-01T15:17:51Z",
+   "outras": [],
+   "ufs": [
+    "AP"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "c7f2c6294939",
+   "titulo": "Com dívida de R$ 12,57 bilhões, Furlan afirma que o Amapá está na UTI",
+   "veiculo": "Ponto da Pauta",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LQzJFY0JVQ01Jd3pLSWh6OWF2YTIwM05lLWR0X1hnTVMxT2oyTm91ZVdDbDFQNmdrUkczX1hJaWNiblVBcGRabmJKS0RFWFFCejhFTzFfVXZhODV3M2J2UDZfTlZuNWVWMzVDa1Q5aw?oc=5",
+   "data": "2027-01-01T14:23:57Z",
+   "coletado_em": "2027-01-01T15:17:51Z",
+   "outras": [],
+   "ufs": [
+    "AP"
+   ],
+   "temas": [
+    "diagnostico"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "a9a22557d4b8",
+   "titulo": "IPVA menor, reajuste a servidores e guerra às facções: as promessas de Cleitinho ao assumir Minas",
+   "veiculo": "Por Dentro de Tudo",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbUl4Q2MyZXlNX2ZOelNaTFgtUU1iZ3YtWVE0OE9CU3lnbzMzcE0xYk9aanJySzdSQ1lTcDZRNzk5UlN1LTZLdDR3SFpFM25YdWJRLS1jWmhIV1hOTEViOVFRYmNqeTN3VUdpQlV3cjdCRXpwODBKNk53Zm1oSTg4a3kxMUV1WGFaaWZsZ2NmcVZPQQ?oc=5",
+   "data": "2027-01-01T13:22:00Z",
+   "coletado_em": "2027-01-01T15:17:51Z",
+   "outras": [],
+   "ufs": [
+    "MG"
+   ],
+   "temas": [
+    "economia",
+    "pessoal"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "7426f07921b1",
+   "titulo": "Cadu vai assumir governo do RN com 24 obras paralisadas ou inacabadas, com contratos que somam R$ 290 milhões, aponta relatório da transição",
+   "veiculo": "Blog do BG",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdEdRWHBYcFdnZm1zdVMxdDZIRmF4ZmVNQ0FFSXk1WmVjS1FvU1F2eU1GZ0w1SFp1dXI2ZnpYVmZWZWIwTGJhS2ZCTW1vQkxzRl9TMDFpQXNUenFNcVFuMmVJek1HRElXd0dXVVltVGZ6UjRMYm9mYUo0SlRZM1dwRUtYalpwZ2h4bF8yak93WC1ONjgxXzFCVzhwRERFeU41MmNuM0phV1VJTkpiZ3hhQ0FjNW8xN0xTb2kzR1pySXpZQURhUHlVdTBxQTJubFRHNnJyVTdld3ZUMkJxVnJuYkw3TEdLR3FSS2FvV0Y0d2dqclhCeUNWZHdB?oc=5",
+   "data": "2027-01-01T12:38:14Z",
+   "coletado_em": "2027-01-01T15:17:51Z",
+   "outras": [],
+   "ufs": [
+    "RN"
+   ],
+   "temas": [
+    "diagnostico",
+    "contratos"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "a0cc5cb24032",
+   "titulo": "Secretários da Sespa e da Seplad pedem exoneração a poucos dias da posse de novo governador do Pará",
+   "veiculo": "Estado do Pará Online",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc1NjN0pFN05ycjMtSW1EU2ZUSV85eUF2c1BFVTVNVGJvZS1SR25Qd0N0ZThOenNsaWdhZ2JQaWVkSU5HR01SU092ZkVxMEJzNm1MWTRmUklMMkNlVGY0UTFySlIwRlJRNTUzcDZfMzM3bmJlVFpDOXlSZFB5OWRLRU9VbHVlTDZSQ0ZjdHB3cE5vRTdjWURrb2NFOGE2UHF0UUVxYkpvaVEyd1VMV1dnVUs5Sl94VEdLbm1GVHZNMW5VS3NKa1ZaaS11Zw?oc=5",
+   "data": "2027-01-01T11:30:21Z",
+   "coletado_em": "2027-01-01T15:17:51Z",
+   "outras": [],
+   "ufs": [
+    "PA"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
   {
    "id": "777ff7666105",
    "titulo": "Os primeiros 100 dias do novo Governo do Maranhão: as promessas e como acompanhá-las",
@@ -1903,6 +1998,22 @@
    "temas": [
     "diagnostico",
     "contratos"
+   ],
+   "categoria": "medida"
+  },
+  {
+   "id": "b5c3e45d9461",
+   "titulo": "Transição de Alagoas: relatório aponta ausências da equipe de JHC",
+   "veiculo": "BR104",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYU5EcjJSTDRQOFJuRXFVQWY1VVFxdi16SVM0d3RRM25jZ3F6WUpvSFhfXzE1ajZOVC1SQ1A5bnNqX18yU1lienlvWEhOVnJzMjRMWGZpZWxaekZ4OGhKb1FveGo5U015N2pFRk4xWWRHTVZyYXZ6UXlFVUxwRm5BZDRiMGR4T3Vkenc?oc=5",
+   "data": "2026-12-29T11:04:46Z",
+   "coletado_em": "2027-01-01T15:17:51Z",
+   "outras": [],
+   "ufs": [
+    "AL"
+   ],
+   "temas": [
+    "diagnostico"
    ],
    "categoria": "medida"
   },
@@ -13147,6 +13258,20 @@
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMnZFMVQ3cG5vRUlQV1NEak10bkxYSnFoWkIwRUZZVkVDX1QtdDgxR01rai1XUzMyNzlwZGVLazNlYVFvMlBFb1lHMHZDd2x0ejFzYzRybW9YXzczd0ljUF93UHFKVnl4RXNKNjBhYXJaVWE0Ny1MaVJLWGxOS2lab3djUFZrUFdZOU13aklaNVB1WlhUVkUwc0t0X3ZTdjI0YlJxWHVGYXhVMGp6aWlvaUJHOFNVV0xfYkhzbmc1QnB4TmR0aS1vamZ6aGYxZjJqMl94alZnWGxSVHZ6WEE?oc=5",
    "data": "2026-12-15T22:21:00Z",
    "coletado_em": "2026-12-16T11:17:54Z",
+   "outras": [],
+   "ufs": [
+    "RS"
+   ],
+   "temas": [],
+   "categoria": "equipe"
+  },
+  {
+   "id": "3b01f5326cbe",
+   "titulo": "Deputados aprovam reforma de Zucco e criação de Secretaria de Proteção e Defesa Civil",
+   "veiculo": "grupo sepé",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wbmJ6dEFTNzZVMTdBUTBLLVd5LUYyTTdsTmtDNDNsSFZlRTdURDlISGNoMDJHcG1neU9feDdzNDVZY3RKd29rQXU5RHYxTDZ6UHNBUVozbTRfNU1uemd0ckhySVBoMU52V05MX29qdw?oc=5",
+   "data": "2026-12-15T22:20:00Z",
+   "coletado_em": "2027-01-01T15:17:51Z",
    "outras": [],
    "ufs": [
     "RS"

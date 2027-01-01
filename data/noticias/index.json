@@ -1,6 +1,6 @@
 {
  "ref": "2027-01-01",
- "gerado_em": "2027-01-01T14:17:13Z",
+ "gerado_em": "2027-01-01T15:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 28,
+   "lidos": 26,
    "aceitos": 12,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 43,
-   "aceitos": 18,
+   "lidos": 41,
+   "aceitos": 19,
    "possiveis": 5
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 23,
+   "lidos": 26,
    "aceitos": 4,
    "possiveis": 4
   },
@@ -65,7 +65,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 5,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -73,9 +73,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 3,
-   "possiveis": 1
+   "lidos": 7,
+   "aceitos": 2,
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 42,
+   "lidos": 38,
    "aceitos": 5,
    "possiveis": 3
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 12,
+   "lidos": 13,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -129,31 +129,31 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 23,
-   "aceitos": 2,
+   "lidos": 20,
+   "aceitos": 1,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 54,
-   "aceitos": 2,
+   "lidos": 53,
+   "aceitos": 1,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 24,
+   "lidos": 22,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 52,
+   "lidos": 53,
    "aceitos": 9,
    "possiveis": 2
   },
@@ -201,7 +201,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (previdência OR Ipajm OR \"regime próprio\" OR \"contribuição previdenciária\" OR aposentadoria)",
    "ok": true,
-   "lidos": 3,
+   "lidos": 2,
    "aceitos": 1,
    "possiveis": 1
   },
@@ -210,7 +210,7 @@
    "consulta": "https://www.agazeta.com.br/rss",
    "ok": true,
    "lidos": 100,
-   "aceitos": 4,
+   "aceitos": 3,
    "possiveis": 5
   },
   {
@@ -234,7 +234,7 @@
    "consulta": "https://eshoje.com.br/feed/",
    "ok": true,
    "lidos": 30,
-   "aceitos": 1,
+   "aceitos": 2,
    "possiveis": 1
   },
   {
@@ -278,21 +278,91 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 8,
  "descartes_na_coleta": {
-  "sem_contexto": 459,
+  "sem_contexto": 456,
   "possivel": 26,
-  "generico_sem_ancora": 8,
   "oficial_sem_tema": 1,
-  "excluir": 26,
-  "outro_estado": 25,
-  "sem_contexto_com_tema": 16,
-  "veiculo_excluido": 35,
-  "exterior_sem_ancora": 5,
+  "excluir": 24,
+  "generico_sem_ancora": 6,
+  "outro_estado": 23,
+  "veiculo_excluido": 37,
+  "sem_contexto_com_tema": 15,
+  "exterior_sem_ancora": 6,
   "veiculo_outra_praca": 12,
-  "sigla_sem_ancora": 5
+  "sigla_sem_ancora": 4
  },
  "itens": [
+  {
+   "id": "363ab4a677b8",
+   "titulo": "Governador eleito passa Réveillon com trabalhadores de empresa em Aracruz",
+   "veiculo": "Aqui Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY3NUU1JZWFVicUtxTk9qRnZjYmFKcC1TXzlFWi1uX3hJVjQ2UVdaMnFfNjJwdThkdXNKbkw0M1llZm4yUEh2MHM0cDlLdzVNSGNiNEVpQmFsSFNnQ2V5ZVdseXZzMGxySlVVRzI3LXVET3dab3NaWURNaFBnOVpHaG1wYnpadVB3eE1jNWRoTUdmUWdsTF8zd09CN2FjaE0wRkYzMklaUHZKV0U?oc=5",
+   "data": "2027-01-01T15:16:07Z",
+   "coletado_em": "2027-01-01T15:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "e1588c13d258",
+   "titulo": "Governador eleito celebra a chegada de 2027 com trabalhadores da Imetame, em Aracruz",
+   "veiculo": "rede noticia es",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeXBzM29VZUlSVG9ORTJwWlFidDBkNi00TXloZWtTY2Y4ZzRwWGd5ZW9hcEFicW9hNlZvakFzQWRJYWQtSFNjMTBKdDhsRkxfU3NXS2JtUzZTbkpfSmQzZ0Rsc0tRdlRQLTR1TE9jbS0wT2U1QXBoRHNRM3ZwN1pURGFLWF9Fc3JCOGtSemkxaUM3ZWE4Nk5CLTZGNzhGdXpueHRCb2RWc0F5MWM?oc=5",
+   "data": "2027-01-01T14:41:41Z",
+   "coletado_em": "2027-01-01T15:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "transicao"
+   ]
+  },
+  {
+   "id": "96cff40154e8",
+   "titulo": "Pazolini vira ano com trabalhadores em Aracruz",
+   "veiculo": "ES Hoje",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BTDZzS0VGVWtTbUVKdHctbHRrTVhybnFMOTZIR3B6NUdjYUxZMnFvSHdDOVJSM2hlYzhXcmFETTIyT0dSdmpWYjV0T2FsQW40TFFMZVNfc1ZxTUlLRldfYjhwYXotTFpJTGVnRTVRWmhLNGV0?oc=5",
+   "data": "2027-01-01T14:39:02Z",
+   "coletado_em": "2027-01-01T15:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "64df2308ac67",
+   "titulo": "Pazolini passa Réveillon com trabalhadores da Imetame em Aracruz",
+   "veiculo": "ES Hoje",
+   "url": "https://eshoje.com.br/politica/2027/01/pazolini-reveillon-aracruz/",
+   "data": "2027-01-01T14:39:02Z",
+   "coletado_em": "2027-01-01T15:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
+  {
+   "id": "e6edcbb30198",
+   "titulo": "Pazolini celebra a chegada de 2027 com trabalhadores da Imetame, em Aracruz",
+   "veiculo": "TC Online",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnRBdEZWYmxMSWJ1QTdhOHV6SFd2eVpEanZJWDVkT3JfRDlyUG42Vl9oUENWVzZQWlVmQUpLdzRnYW9xN3ZRWGNuaWhRQ3lFdk1hRFZ5UGN6YnhsRGVleFdLYXBocVBEY2Fmb05BT0MxODhnTUV0WXlLbWVTVllIVWFXNVo0S0FlN0Q4RHUwTk9jekliaW02QmhodG1oMndV?oc=5",
+   "data": "2027-01-01T14:29:01Z",
+   "coletado_em": "2027-01-01T15:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
+  },
   {
    "id": "f4a52240ab01",
    "titulo": "Ministros do novo governo Lula: veja a lista completa",
@@ -1590,6 +1660,21 @@
    "triagem": 9,
    "temas": [
     "governador"
+   ]
+  },
+  {
+   "id": "37d773fc43a7",
+   "titulo": "Banestes responde ao MPES: suspensão do Pix foi por segurança, mas clientes ainda relatam falhas nesta quarta (30)",
+   "veiculo": "Portal Maratimba",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRG1iQVZNQUdLMEdzT09QdDFUd1pRcEUzN0V1anNtZE9XV2RGb2drbnkxOUdjZXZXakVSTDFxNDU2YUJlRGNnV3h6U0hzeXVERlhiSmhRUFpKWmNPc3k5RzJNdEZYYTRzdER1VmpsSm5MeWpPem9BX0ZtT1RIU1RmTE5SNFk3VUNVOTZSWlU3eHF4cUFlV0JsQl9zZUFoUkNrcG85UQ?oc=5",
+   "data": "2026-12-30T20:08:45Z",
+   "coletado_em": "2027-01-01T15:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "contratos",
+    "controle"
    ]
   },
   {
