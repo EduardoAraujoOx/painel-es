@@ -1,6 +1,6 @@
 {
  "ref": "2027-01-01",
- "gerado_em": "2027-01-01T00:17:14Z",
+ "gerado_em": "2027-01-01T03:49:08Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,15 +17,15 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 32,
+   "lidos": 31,
    "aceitos": 17,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 39,
+   "lidos": 38,
    "aceitos": 18,
    "possiveis": 4
   },
@@ -49,9 +49,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 29,
+   "lidos": 27,
    "aceitos": 6,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Google Notícias",
@@ -65,9 +65,9 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (nomeação OR exoneração OR \"cargos comissionados\" OR concurso OR reajuste OR servidores)",
    "ok": true,
-   "lidos": 2,
+   "lidos": 1,
    "aceitos": 0,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -75,7 +75,7 @@
    "ok": true,
    "lidos": 9,
    "aceitos": 4,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
@@ -89,9 +89,9 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 63,
+   "lidos": 61,
    "aceitos": 8,
-   "possiveis": 4
+   "possiveis": 3
   },
   {
    "fonte": "Google Notícias",
@@ -113,8 +113,8 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 1,
+   "lidos": 9,
+   "aceitos": 2,
    "possiveis": 2
   },
   {
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 71,
+   "lidos": 58,
    "aceitos": 3,
    "possiveis": 0
   },
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 55,
+   "lidos": 54,
    "aceitos": 4,
    "possiveis": 1
   },
@@ -145,17 +145,17 @@
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 22,
+   "lidos": 20,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 49,
+   "lidos": 48,
    "aceitos": 8,
-   "possiveis": 3
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
@@ -169,7 +169,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Assembleia\" Espírito Santo (LDO OR LOA OR \"orçamento de 2027\" OR \"emendas impositivas\" OR PEC) governo estadual",
    "ok": true,
-   "lidos": 3,
+   "lidos": 4,
    "aceitos": 2,
    "possiveis": 0
   },
@@ -195,7 +195,7 @@
    "ok": true,
    "lidos": 15,
    "aceitos": 6,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -218,7 +218,7 @@
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 3,
+   "aceitos": 2,
    "possiveis": 0
   },
   {
@@ -278,19 +278,19 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 4,
+ "novos_na_coleta": 2,
  "descartes_na_coleta": {
-  "sem_contexto": 502,
-  "possivel": 28,
+  "sem_contexto": 487,
+  "possivel": 23,
   "oficial_sem_tema": 2,
-  "outro_estado": 23,
-  "veiculo_excluido": 43,
+  "outro_estado": 21,
   "sem_contexto_com_tema": 15,
-  "generico_sem_ancora": 6,
+  "veiculo_excluido": 44,
+  "generico_sem_ancora": 5,
   "excluir": 28,
   "exterior_sem_ancora": 4,
-  "veiculo_outra_praca": 13,
-  "sigla_sem_ancora": 5
+  "veiculo_outra_praca": 15,
+  "sigla_sem_ancora": 3
  },
  "itens": [
   {
@@ -426,6 +426,20 @@
    "possivel": false,
    "triagem": 9,
    "temas": []
+  },
+  {
+   "id": "d97fb79764c2",
+   "titulo": "Pazolini ainda tem nomes para anunciar na composição do Governo do Espírito Santo",
+   "veiculo": "A Notícia do Caparaó",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2diWkprSlAwcXRmeFlXM0JxTkVlRlE1ZXlSdGFPdDJNXy0xR2NGb2hSSWN2SzFxamZXME5uZXQ5aXhjeTh2M0ZHeEhPR2h6SUNhUW1lNnA5OEVNME5IRUhSWEQ5UE5jTUVnVDFKeGFGTGRHaFdrQjBEN3plc21rM1doYzQ4LXBnOFhYcDNJaEVTTVZ6clJtSzN0dFlYdXozY2c?oc=5",
+   "data": "2026-12-31T19:11:46Z",
+   "coletado_em": "2027-01-01T03:49:08Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador"
+   ]
   },
   {
    "id": "817edb55636b",
@@ -859,7 +873,12 @@
    "url": "https://eshoje.com.br/politica/2026/12/pazolini-trade-setur/",
    "data": "2026-12-31T16:28:14Z",
    "coletado_em": "2026-12-31T17:13:23Z",
-   "outras": [],
+   "outras": [
+    {
+     "veiculo": "Prensa Mercosur",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmZLMzF0TlgtWTdCb3RTdmxMOVctQUpjY3ZNTWdoRmJPMlFWbWNuVEVTaW9GNHpJczlvdzVsSHc2LVpyaXh2MHRDWlNPT0s3ZW1ndnhjWVVBU0NaYTY2NDZBTjd4VFJzT3VzajdjY2NSSzFZcHhORy1MN0E5ZGdjSHNVdWxWcG5VV3phYzJhZG1BNEdKU3RWc1Y4d3RBeURqd04zVVVsLXN4R05FWC04d0Y4ZVVQOXNF?oc=5"
+    }
+   ],
    "possivel": false,
    "triagem": 9,
    "temas": [
