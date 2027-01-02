@@ -1,6 +1,6 @@
 {
  "ref": "2027-01-02",
- "gerado_em": "2027-01-02T09:17:26Z",
+ "gerado_em": "2027-01-02T10:17:25Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,7 +17,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 23,
+   "lidos": 22,
    "aceitos": 8,
    "possiveis": 1
   },
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 35,
+   "lidos": 36,
    "aceitos": 21,
    "possiveis": 1
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 9,
+   "lidos": 11,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,9 +137,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 40,
+   "lidos": 41,
    "aceitos": 1,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -153,8 +153,8 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 48,
-   "aceitos": 5,
+   "lidos": 47,
+   "aceitos": 3,
    "possiveis": 3
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 9,
-   "aceitos": 5,
+   "lidos": 8,
+   "aceitos": 4,
    "possiveis": 0
   },
   {
@@ -282,16 +282,17 @@
  "novos_na_coleta": 1,
  "descartes_na_coleta": {
   "oficial_sem_tema": 2,
-  "sem_contexto": 394,
+  "sem_contexto": 395,
   "outro_estado": 24,
   "possivel": 19,
-  "sem_contexto_com_tema": 18,
-  "veiculo_excluido": 12,
+  "sem_contexto_com_tema": 19,
+  "veiculo_excluido": 13,
   "generico_sem_ancora": 2,
   "exterior_sem_ancora": 8,
   "excluir": 14,
   "veiculo_outra_praca": 14,
-  "sigla_sem_ancora": 3
+  "sigla_sem_ancora": 2,
+  "caixa_alta": 1
  },
  "itens": [
   {
@@ -910,6 +911,18 @@
    "temas": [
     "financas"
    ]
+  },
+  {
+   "id": "8e657cdd5f97",
+   "titulo": "Frota de veículos elétricos salta 393% no Rio Grande do Norte, aponta Detran",
+   "veiculo": "Brasil 247",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcG9qemtjSm5hUE00MVNKaGFIWWhEZlhSQkhfVDhhOW1tcnNxVEJLenFYaktZVG14VEpFLVRFaUgtaUpMLXB2ci1CT1NueXQ3TXh4MkpHc043RmRQMHM0YlE1MTI1RWY0Ql8tRzRYUzNzUExmYU5zMEI3Rjg0QVFoZ1Y0QjBqelFkTWVpeWdEX0RRd3MzbWtxSERyVVp0UTV2VHkwOGdTenhJQ0xlVl91VkI3SUN1V1ZiQ2tZUQ?oc=5",
+   "data": "2026-12-31T20:14:00Z",
+   "coletado_em": "2027-01-02T10:17:25Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "128f0d8ac351",
