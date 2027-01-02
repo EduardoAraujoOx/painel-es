@@ -1,6 +1,6 @@
 {
  "ref": "2027-01-02",
- "gerado_em": "2027-01-02T00:17:15Z",
+ "gerado_em": "2027-01-02T01:17:16Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -25,7 +25,7 @@
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 39,
+   "lidos": 38,
    "aceitos": 22,
    "possiveis": 1
   },
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 20,
+   "lidos": 19,
    "aceitos": 2,
    "possiveis": 1
   },
@@ -73,7 +73,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (TCE-ES OR \"Ministério Público\" OR \"Polícia Federal\" OR Assembleia OR Ales)",
    "ok": true,
-   "lidos": 6,
+   "lidos": 7,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 3,
-   "possiveis": 6
+   "possiveis": 7
   },
   {
    "fonte": "Google Notícias",
@@ -137,7 +137,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 44,
+   "lidos": 41,
    "aceitos": 1,
    "possiveis": 2
   },
@@ -153,7 +153,7 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 47,
+   "lidos": 57,
    "aceitos": 5,
    "possiveis": 3
   },
@@ -278,21 +278,33 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
   "oficial_sem_tema": 2,
-  "sem_contexto": 427,
-  "excluir": 16,
-  "veiculo_excluido": 19,
+  "sem_contexto": 426,
   "outro_estado": 26,
   "sem_contexto_com_tema": 16,
+  "veiculo_excluido": 24,
   "generico_sem_ancora": 2,
-  "possivel": 18,
+  "possivel": 19,
+  "excluir": 15,
   "exterior_sem_ancora": 8,
   "veiculo_outra_praca": 15,
   "sigla_sem_ancora": 3
  },
  "itens": [
+  {
+   "id": "a4cfdf55fb14",
+   "titulo": "Governo anuncia consulta que pode garantir até um salário mínimo adicional a 25,4 milhões de trabalhadores",
+   "veiculo": "Tribuna Online",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWmt3V09kMkJONHplTWlYQnVQUklFWVBiU2tIVzExZ2VaSFJnd0o0SDFQZngwVWdHaGh0V1ZERGM5eG1RdFpjY212UlFwczU2Rk1sUWZOekhBdGlBTUNqMFFaTUMxcXdNY0hLaDRiemxCUHRSMU5Bc3cxOXA0SmphVWRFYlhXc25ucE5DU2piaDVrSUwyMGowRFdpYkRmc3ZBSkVqWmh3MDhWY1BEMThxbDZlVkFBQ19UY1hzVEpSc1EtMjB4bEs5NHYwSTFHaGk5WTZjbHY1VG0wbW53TFhN?oc=5",
+   "data": "2027-01-02T01:01:00Z",
+   "coletado_em": "2027-01-02T01:17:16Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
+  },
   {
    "id": "0079f7215d8f",
    "titulo": "Pazolini anuncia Karla Malta para Ciência e Tecnologia; Saúde e PGE seguem sem titular a cinco dias da posse",
