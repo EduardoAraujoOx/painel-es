@@ -1,6 +1,6 @@
 {
  "ref": "2027-01-02",
- "gerado_em": "2027-01-02T19:17:13Z",
+ "gerado_em": "2027-01-02T20:17:15Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,16 +17,16 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 20,
-   "aceitos": 7,
+   "lidos": 19,
+   "aceitos": 6,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "governador \"Espírito Santo\"",
    "ok": true,
-   "lidos": 34,
-   "aceitos": 19,
+   "lidos": 33,
+   "aceitos": 18,
    "possiveis": 1
   },
   {
@@ -41,23 +41,23 @@
    "fonte": "Google Notícias",
    "consulta": "Pazolini governador eleito transição",
    "ok": true,
-   "lidos": 10,
-   "aceitos": 10,
+   "lidos": 9,
+   "aceitos": 9,
    "possiveis": 0
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 23,
-   "aceitos": 2,
+   "lidos": 22,
+   "aceitos": 1,
    "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "\"governo do ES\" (contrato OR licitação OR rescisão OR cancelamento OR aditivo OR \"dispensa de licitação\")",
    "ok": true,
-   "lidos": 5,
+   "lidos": 6,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 24,
    "aceitos": 3,
    "possiveis": 1
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 95,
+   "lidos": 93,
    "aceitos": 0,
    "possiveis": 6
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 25,
+   "lidos": 22,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -139,13 +139,13 @@
    "ok": true,
    "lidos": 33,
    "aceitos": 0,
-   "possiveis": 2
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 12,
+   "lidos": 11,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -153,9 +153,9 @@
    "fonte": "Google Notícias",
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 48,
+   "lidos": 52,
    "aceitos": 2,
-   "possiveis": 0
+   "possiveis": 1
   },
   {
    "fonte": "Google Notícias",
@@ -278,17 +278,17 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 2,
+ "novos_na_coleta": 1,
  "descartes_na_coleta": {
   "oficial_sem_tema": 2,
-  "sem_contexto": 430,
+  "sem_contexto": 426,
   "possivel": 13,
   "excluir": 14,
-  "veiculo_outra_praca": 9,
+  "veiculo_outra_praca": 12,
   "generico_sem_ancora": 3,
   "sem_contexto_com_tema": 11,
-  "exterior_sem_ancora": 16,
-  "veiculo_excluido": 19,
+  "exterior_sem_ancora": 17,
+  "veiculo_excluido": 17,
   "outro_estado": 25,
   "sigla_sem_ancora": 1
  },
@@ -1039,6 +1039,18 @@
    "temas": [
     "governador"
    ]
+  },
+  {
+   "id": "6643484c1b55",
+   "titulo": "Niterói interdita parcialmente rua para exames do Detran",
+   "veiculo": "O Fluminense",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWVgzVnBCSktzSFNTRHJLVV9WN21MZVFjNmVkNzFDY1JxcWs2VXB2bE8tMzVFM1RGUTlST09UeDZocS1IMUg0dHBxekM0OVpfTjJwcTdpM2RxTGRPNEtBcE5ibTBOd2ROTlRaZVZ4S1pPbDV3TVdPLUM3c3oxTlFqS3VIcVlUeHV0d2FjenR4dF9pM1VDekpoamFYOA?oc=5",
+   "data": "2026-12-31T23:15:00Z",
+   "coletado_em": "2027-01-02T20:17:15Z",
+   "outras": [],
+   "possivel": true,
+   "triagem": 9,
+   "temas": []
   },
   {
    "id": "e28600fa9afc",
