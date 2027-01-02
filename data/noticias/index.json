@@ -1,6 +1,6 @@
 {
  "ref": "2027-01-02",
- "gerado_em": "2027-01-02T11:17:14Z",
+ "gerado_em": "2027-01-02T12:17:14Z",
  "janela_dias": 2,
  "desde": "2026-10-25",
  "temas": {
@@ -17,8 +17,8 @@
    "fonte": "Google Notícias",
    "consulta": "\"governo do Espírito Santo\"",
    "ok": true,
-   "lidos": 21,
-   "aceitos": 8,
+   "lidos": 22,
+   "aceitos": 9,
    "possiveis": 1
   },
   {
@@ -49,7 +49,7 @@
    "fonte": "Google Notícias",
    "consulta": "\"Espírito Santo\" governo (orçamento OR remanejamento OR \"crédito suplementar\" OR \"restos a pagar\" OR déficit OR \"caixa do Estado\")",
    "ok": true,
-   "lidos": 23,
+   "lidos": 25,
    "aceitos": 3,
    "possiveis": 2
   },
@@ -81,7 +81,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:seculodiario.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 1,
+   "lidos": 2,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -89,7 +89,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:folhadoes.com (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 26,
+   "lidos": 29,
    "aceitos": 4,
    "possiveis": 2
   },
@@ -97,7 +97,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:tribunaonline.com.br (governo OR governador OR secretaria OR TCE OR contrato OR orçamento)",
    "ok": true,
-   "lidos": 100,
+   "lidos": 99,
    "aceitos": 3,
    "possiveis": 7
   },
@@ -113,7 +113,7 @@
    "fonte": "Google Notícias",
    "consulta": "(suspende OR suspensão OR cancela OR rescinde OR paralisa) (contratos OR serviços OR obras) Espírito Santo secretaria Estado",
    "ok": true,
-   "lidos": 7,
+   "lidos": 6,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -129,7 +129,7 @@
    "fonte": "Google Notícias",
    "consulta": "site:g1.globo.com/es (suspende OR suspensão OR cancela OR rescinde OR \"falta de recursos\" OR \"corte de gastos\" OR contingenciamento) (governo OR secretaria OR Estado)",
    "ok": true,
-   "lidos": 12,
+   "lidos": 16,
    "aceitos": 0,
    "possiveis": 0
   },
@@ -137,15 +137,15 @@
    "fonte": "Google Notícias",
    "consulta": "(Sejus OR Sesp OR Sesa OR Sedu OR Sefaz OR Seger OR Sesport) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 37,
+   "lidos": 35,
    "aceitos": 1,
-   "possiveis": 1
+   "possiveis": 2
   },
   {
    "fonte": "Google Notícias",
    "consulta": "(Seag OR Seama OR Sedurb OR Setur OR Semobi OR Secult OR Secti) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
-   "lidos": 13,
+   "lidos": 15,
    "aceitos": 1,
    "possiveis": 0
   },
@@ -154,7 +154,7 @@
    "consulta": "(Detran OR Iases OR Idaf OR Incaper OR Ipajm OR Agerh OR Iema) (suspende OR suspensão OR corte OR cortes OR atraso OR \"falta de recursos\" OR contrato OR contratos OR concurso OR orçamento)",
    "ok": true,
    "lidos": 46,
-   "aceitos": 2,
+   "aceitos": 3,
    "possiveis": 3
   },
   {
@@ -193,8 +193,8 @@
    "fonte": "Google Notícias",
    "consulta": "Espírito Santo (\"Acordo do Rio Doce\" OR royalties OR \"fundo soberano\" OR FNDR OR \"reforma tributária\" OR \"gestão fiscal\") governo do Estado",
    "ok": true,
-   "lidos": 8,
-   "aceitos": 4,
+   "lidos": 9,
+   "aceitos": 5,
    "possiveis": 0
   },
   {
@@ -211,14 +211,14 @@
    "ok": true,
    "lidos": 100,
    "aceitos": 6,
-   "possiveis": 5
+   "possiveis": 4
   },
   {
    "fonte": "Folha Vitória",
    "consulta": "https://www.folhavitoria.com.br/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 0,
+   "aceitos": 1,
    "possiveis": 1
   },
   {
@@ -226,7 +226,7 @@
    "consulta": "https://www.folhavitoria.com.br/politica/feed/",
    "ok": true,
    "lidos": 10,
-   "aceitos": 4,
+   "aceitos": 5,
    "possiveis": 1
   },
   {
@@ -235,7 +235,7 @@
    "ok": true,
    "lidos": 30,
    "aceitos": 2,
-   "possiveis": 1
+   "possiveis": 0
   },
   {
    "fonte": "G1 Espírito Santo",
@@ -278,22 +278,66 @@
    "possiveis": 0
   }
  ],
- "novos_na_coleta": 1,
+ "novos_na_coleta": 4,
  "descartes_na_coleta": {
   "oficial_sem_tema": 2,
-  "sem_contexto": 420,
-  "possivel": 20,
-  "outro_estado": 23,
-  "sem_contexto_com_tema": 18,
+  "sem_contexto": 429,
+  "veiculo_outra_praca": 15,
+  "possivel": 18,
+  "outro_estado": 22,
+  "sem_contexto_com_tema": 19,
   "generico_sem_ancora": 2,
   "exterior_sem_ancora": 9,
-  "excluir": 12,
-  "veiculo_outra_praca": 15,
-  "veiculo_excluido": 11,
-  "sigla_sem_ancora": 2,
+  "excluir": 13,
+  "veiculo_excluido": 9,
+  "sigla_sem_ancora": 3,
   "caixa_alta": 1
  },
  "itens": [
+  {
+   "id": "9f431326c6e7",
+   "titulo": "Reforma tributária: Pazolini quer transformar ES em hub logístico",
+   "veiculo": "Folha Vitória",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdncxbzRpUDRHd1FROTJEc0JGQXZvbzRYcTZISXVCbDZVQVFDcGVqMEJTOVZJQm1HUmZxc3R5SVF5NXlxRlVhdnNCSjNlZkM2U1VJNnNBZktSN1VZMU0xMGJDTlhzNkZBcF9BXzJzZ250UjdkcDdnUU5OcHBwNkhqZUJLZktFaGk0OWo5OTJnMWhMSlRNTW9OdVdoOXJVdGZ4YmFRTHpyU3lucllGd0ZNdWd5SUxONk9tT2c?oc=5",
+   "data": "2027-01-02T12:00:00Z",
+   "coletado_em": "2027-01-02T12:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "financas"
+   ]
+  },
+  {
+   "id": "608f32d0d321",
+   "titulo": "Reforma tributária e hub logístico: o plano de Pazolini para a economia do ES",
+   "veiculo": "Folha Vitória",
+   "url": "https://www.folhavitoria.com.br/politica/reforma-tributaria-e-hub-logistico-o-plano-de-pazolini-para-a-economia-do-es/",
+   "data": "2027-01-02T12:00:00Z",
+   "coletado_em": "2027-01-02T12:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "governador",
+    "financas"
+   ]
+  },
+  {
+   "id": "adea907fd65f",
+   "titulo": "Concurso do IPAJM abre vagas para peritos, psicólogos e assistentes sociais",
+   "veiculo": "O Fluminense",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOGlMcjAwU0hMWWxQMFZhRGgzWi1rcF9XaXEtWXlfOTdkVFllUzFMbUlCY0Vid2todk12YUtGUnFkMzZGTThKajJzNFIzd1VpWl9sNFBzR0JWcnhLOW1ManllQ3pSQ091dkRMLUZ2X1RJRFZZWmtuWXNDRWhFZnIzU1F6bXhkc0hzYmNUZGE0cFJhQ28?oc=5",
+   "data": "2027-01-02T11:11:00Z",
+   "coletado_em": "2027-01-02T12:17:14Z",
+   "outras": [],
+   "possivel": false,
+   "triagem": 9,
+   "temas": [
+    "pessoal"
+   ]
+  },
   {
    "id": "e4daaaf5a346",
    "titulo": "Filha de Magno Malta vai comandar Ciência e Tecnologia no governo Pazolini, apesar de currículo ligado à comunicação e à política",
